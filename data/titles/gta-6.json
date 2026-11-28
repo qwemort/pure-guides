@@ -986,15 +986,43 @@
     "checked": "2026-11-28",
     "facts": [
       {
-        "type": "release_country",
-        "date": "2026-05-26",
-        "place": "worldwide",
-        "note": "release in worldwide",
+        "type": "leak",
+        "date": "2026-11-13",
+        "place": "",
+        "note": "Xbox build executable leaked online",
         "sources": [
           {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q23648408",
-            "quote": ""
+            "host": "dsogaming.com",
+            "url": "https://www.dsogaming.com/news/cyberleek-just-leaked-gta-6-xbox-series-x-build-executable/",
+            "quote": "CyberLeek has just released the .EXE executable file for the leaked Xbox Series X build of Grand Theft Auto 6."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-11-15",
+        "place": "",
+        "note": "Soundtrack track list leaked online",
+        "sources": [
+          {
+            "host": "ign.com",
+            "url": "https://www.ign.com/articles/gta-6-leak-seemingly-reveals-full-track-list-days-before-launch",
+            "quote": "The full track list for Grand Theft Auto VI: The Album seems to have leaked online just days before GTA 6 's launch."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "review_embargo",
+        "date": "2026-11-18",
+        "place": "",
+        "note": "Review embargo reportedly lifts on November 18",
+        "sources": [
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/gta-6-review-embargo-date-november-18-174367/",
+            "quote": "Grand Theft Auto VI now appears to be following that same script, because Genki_JPN reported on X that the GTA 6 review embargo is apparently set for November 18."
           }
         ],
         "status": "reported"
@@ -1023,9 +1051,14 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q23648408",
             "quote": ""
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q23648408",
+            "quote": ""
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "platform_later",
@@ -1064,10 +1097,10 @@
     "threat": {
       "level": "everyone_knows",
       "whispers_from": "2026-11-05",
-      "leaking_from": "2026-05-26",
+      "leaking_from": "2026-11-16",
       "everyone_knows_from": "2026-11-27",
       "all_clear": "2026-12-10",
-      "first_out": "2026-05-26"
+      "first_out": "2026-11-18"
     }
   }
 }

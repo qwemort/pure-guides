@@ -689,9 +689,14 @@
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-review-embargo-marvel-201701028.html",
             "quote": "The movie's world premiere is reportedly scheduled for December 14, while early fan screenings are expected to begin on December 16."
+          },
+          {
+            "host": "piratesandprincesses.net",
+            "url": "https://piratesandprincesses.net/avengers-doomsday-world-tour-names-9-cities-but-no-dates-yet/",
+            "quote": "Cosmic Book News reported that the world premiere is expected in Los Angeles on Dec. 14, citing other reports."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "review_embargo",
@@ -703,9 +708,14 @@
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-review-embargo-marvel-201701028.html",
             "quote": "According to ComicBookMovie , the review embargo is reportedly set to lift on December 15."
+          },
+          {
+            "host": "gram.pl",
+            "url": "https://www.gram.pl/news/robert-downey-jr-wraca-do-mcu-kiedy-dowiemy-sie-czy-marvel-podolal-wyzwaniu",
+            "quote": "Embargo na teksty oceniające nową odsłonę Filmowego Uniwersum Marvela ma spaść 15 grudnia o godzinie 15:00 czasu pacyficznego"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
@@ -731,9 +741,14 @@
             "host": "fictionhorizon.com",
             "url": "https://fictionhorizon.com/chris-evans-and-letitia-wright-surprise-a-young-superfan-with-an-avengers-doomsday-red-carpet-invite/",
             "quote": "‘Avengers: Doomsday' arrives in UK cinemas on December 16, 2026, before opening in US theaters on December 18, 2026."
+          },
+          {
+            "host": "digitalspy.com",
+            "url": "https://www.digitalspy.com/movies/a73821246/avengers-doomsday-earlier-uk-release-date/?pubDate=20260924",
+            "quote": "Disney has confirmed to Digital Spy that Avengers: Doomsday will be released in UK cinemas on Wednesday 16 December ."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -745,9 +760,14 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q113244839",
             "quote": ""
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244839",
+            "quote": ""
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -764,9 +784,33 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q113244839",
             "quote": ""
+          },
+          {
+            "host": "piratesandprincesses.net",
+            "url": "https://piratesandprincesses.net/avengers-doomsday-world-tour-names-9-cities-but-no-dates-yet/",
+            "quote": "Avengers: Doomsday opens in U.S. theaters Friday, Dec. 18 ."
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244839",
+            "quote": ""
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "early_screening",
+        "date": "",
+        "place": "",
+        "note": "Will skip awards screenings to protect spoilers",
+        "sources": [
+          {
+            "host": "newsmobile.in",
+            "url": "https://www.newsmobile.in/entertainment-2/avengers-doomsday-skips-awards-screenings-to-protect-spoilers-ahead-of-release/",
+            "quote": "Doomsday will not be screened for awards voting bodies before its world premiere, a move aimed at protecting the film’s closely guarded plot twists"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {

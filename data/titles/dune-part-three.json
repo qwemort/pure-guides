@@ -715,9 +715,14 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q124714245",
             "quote": ""
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q124714245",
+            "quote": ""
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -748,6 +753,11 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q124714245",
             "quote": ""
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q124714245",
+            "quote": ""
           }
         ],
         "status": "confirmed"
@@ -770,10 +780,10 @@
     "threat": {
       "level": "whispers",
       "whispers_from": "2026-11-28",
-      "leaking_from": "2026-12-04",
+      "leaking_from": "2026-12-15",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
-      "first_out": "2026-12-04"
+      "first_out": "2026-12-16"
     }
   }
 }

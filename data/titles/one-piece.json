@@ -331,28 +331,28 @@
     "facts": [
       {
         "type": "leak",
-        "date": "2026-09-14",
+        "date": "2026-09-13",
         "place": "",
-        "note": "Fortnite x One Piece collaboration files leaked",
+        "note": "One Piece x Fortnite collab leaked through Rocket League files",
         "sources": [
           {
-            "host": "timesofindia.indiatimes.com",
-            "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-x-one-piece-collaboration-release-date-skins-and-more/articleshow/134219369.cms",
-            "quote": "The Fortnite x One Piece collaboration has been leaked"
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/rocket-league-files-confirm-one-piece-x-fortnite-2026-164369/",
+            "quote": "Leaked through Rocket League files, spotted by @SamLeakss & @stevpeifer"
           }
         ],
         "status": "reported"
       },
       {
-        "type": "platform_later",
+        "type": "release_country",
         "date": "2026-10-20",
-        "place": "Crunchyroll",
-        "note": "Elbaph arc English dub premiere date",
+        "place": "United States",
+        "note": " Crunchyroll announces One Piece Elbaph arc English dub premiere for October 2026",
         "sources": [
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/crunchyroll-announces-one-piece-elbaph-090000000.html",
-            "quote": "according to official sources, it has been confirmed that the English dub of the anime will start airing on October 20, 2026."
+            "quote": "Crunchyroll has made an announcement that there is going to be an English dub for the Elbaph arc. According to official sources, it has been confirmed that the English dub of the anime will start airing on October 20, 2026."
           }
         ],
         "status": "reported"
@@ -361,12 +361,12 @@
         "type": "leak",
         "date": "2026-10-26",
         "place": "",
-        "note": "Fortnite x One Piece posters and skins leaked",
+        "note": "Fortnite x One Piece posters showing Luffy, Ace, and Buggy leaked",
         "sources": [
           {
             "host": "happygamer.com",
             "url": "https://happygamer.com/fortnite-one-piece-collab-skins-leak-luffy-ace-buggy-170302/",
-            "quote": "Leaker HYPEX shared One Piece x Fortnite posters on X on Monday, October 26."
+            "quote": "Leaker HYPEX shared One Piece x Fortnite posters on X on Monday, October 26. They show Monkey D. Luffy, Portgas D. Ace and Buggy."
           }
         ],
         "status": "reported"
