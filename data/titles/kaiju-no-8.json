@@ -1,316 +1,364 @@
 {
- "id": "kaiju-8",
- "slug": "kaiju-no-8",
- "media": "anime",
- "url": "/anime/kaiju-no-8/",
- "names": {
-  "en": "Kaiju No. 8",
-  "ru": "Кайдзю номер восемь",
-  "uk": "Кайдзю номер вісім",
-  "pl": "Kaiju No. 8",
-  "de": "Kaiju No. 8",
-  "fr": "Kaiju No. 8",
-  "es": "Kaiju No. 8",
-  "it": "Kaiju No. 8",
-  "pt-BR": "Kaiju No. 8",
-  "tr": "Kaiju No. 8",
-  "ja": "怪獣8号",
-  "ko": "괴수 8호",
-  "zh-CN": "怪兽8号"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2020-07-03"
- },
- "season": null,
- "wikidata": "Q103888159",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju no 8 season 2",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "kafka hibino",
-    "mina ashiro",
-    "kikoru"
-   ]
+  "id": "kaiju-8",
+  "slug": "kaiju-no-8",
+  "media": "anime",
+  "url": "/anime/kaiju-no-8/",
+  "names": {
+    "en": "Kaiju No. 8",
+    "ru": "Кайдзю номер восемь",
+    "uk": "Кайдзю номер вісім",
+    "pl": "Kaiju No. 8",
+    "de": "Kaiju No. 8",
+    "fr": "Kaiju No. 8",
+    "es": "Kaiju No. 8",
+    "it": "Kaiju No. 8",
+    "pt-BR": "Kaiju No. 8",
+    "tr": "Kaiju No. 8",
+    "ja": "怪獣8号",
+    "ko": "괴수 8호",
+    "zh-CN": "怪兽8号"
   },
-  "de": {
-   "basic": [
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju no 8 season 2",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "kafka hibino",
-    "mina ashiro",
-    "kikoru"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2020-07-03"
   },
-  "es": {
-   "basic": [
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju no 8 season 2",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "kafka hibino",
-    "mina ashiro",
-    "kikoru"
-   ]
+  "season": null,
+  "wikidata": "Q103888159",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju no 8 season 2",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "kafka hibino",
+        "mina ashiro",
+        "kikoru"
+      ]
+    },
+    "de": {
+      "basic": [
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju no 8 season 2",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "kafka hibino",
+        "mina ashiro",
+        "kikoru"
+      ]
+    },
+    "es": {
+      "basic": [
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju no 8 season 2",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "kafka hibino",
+        "mina ashiro",
+        "kikoru"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju no 8 season 2",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "kafka hibino",
+        "mina ashiro",
+        "kikoru"
+      ]
+    },
+    "it": {
+      "basic": [
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju no 8 season 2",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "kafka hibino",
+        "mina ashiro",
+        "kikoru"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "怪獣8号",
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "日比野カフカ",
+        "亜白ミナ",
+        "四ノ宮キコル"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "괴수 8호",
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "히비노 카프카",
+        "아시로 미나",
+        "키코루"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju no 8 season 2",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "kafka hibino",
+        "mina ashiro",
+        "kikoru"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju no 8 season 2",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "kafka hibino",
+        "mina ashiro",
+        "kikoru"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "кайдзю номер восемь",
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "кафка хибино",
+        "мина асиро",
+        "кикору"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju no 8 season 2",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "kafka hibino",
+        "mina ashiro",
+        "kikoru"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "кайдзю номер вісім",
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "кафка хібіно",
+        "міна асіро",
+        "кікору"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "怪兽8号",
+        "kaiju no 8",
+        "kaiju no. 8",
+        "kaiju 8 manga"
+      ],
+      "balanced": [
+        "日比野卡夫卡",
+        "亚白米娜",
+        "四之宫琪歌露"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju no 8 season 2",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "kafka hibino",
-    "mina ashiro",
-    "kikoru"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Kaiju No. 8",
+      "desc": "The Kaiju No. 8 manga is finished, so the full story is online while the anime adapts it. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Naoya Matsumoto's manga has ended, so the final fights and the truth about the strongest kaiju are already online.",
+      "why_h": "The ending is out, the anime is catching up",
+      "why": "<p>Manga readers know how the Defense Force's war ends, and they post panels of the last battles as art. Anime-only viewers will run into them in recommendations.</p><p>Mute the title with Kafka, Kaiju No. 9 and words like manga, ending and chapter.</p>"
+    },
+    "ru": {
+      "name": "Кайдзю номер восемь",
+      "desc": "Манга «Кайдзю номер восемь» закончена, поэтому вся история в сети, пока аниме её экранизирует. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Манга Наои Мацумото закончилась, так что последние битвы и правда о сильнейшем кайдзю уже в сети.",
+      "why_h": "Концовка вышла, аниме догоняет",
+      "why": "<p>Читатели манги знают, чем кончится война Сил обороны, и выкладывают страницы последних битв как арт. Те, кто смотрит только аниме, наткнутся на них в рекомендациях.</p><p>Мьють название вместе с «Кафка», «Кайдзю номер 9» и словами «манга», «концовка» и «глава».</p>"
+    },
+    "uk": {
+      "name": "Кайдзю номер вісім"
+    },
+    "pl": {
+      "name": "Kaiju No. 8",
+      "desc": "Manga Kaiju No. 8 jest skończona, więc cała historia jest w sieci, a anime ją adaptuje. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Manga Naoyi Matsumoto się skończyła, więc ostatnie walki i prawda o najsilniejszym kaiju są już w sieci.",
+      "why_h": "Zakończenie wyszło, anime goni",
+      "why": "<p>Czytelnicy mangi wiedzą, jak kończy się wojna Sił Obrony, i wrzucają strony z ostatnich walk jako art. Widzowie samego anime trafią na nie w polecanych.</p><p>Wycisz tytuł razem z Kafka, Kaiju No. 9 i słowami manga, zakończenie i rozdział.</p>"
+    },
+    "de": {
+      "name": "Kaiju No. 8"
+    },
+    "fr": {
+      "name": "Kaiju No. 8"
+    },
+    "es": {
+      "name": "Kaiju No. 8"
+    },
+    "it": {
+      "name": "Kaiju No. 8"
+    },
+    "pt-BR": {
+      "name": "Kaiju No. 8",
+      "desc": "O mangá de Kaiju No. 8 terminou, então a história completa está na internet enquanto o anime adapta. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O mangá de Naoya Matsumoto terminou, então as lutas finais e a verdade sobre o kaiju mais forte já estão na internet.",
+      "why_h": "O final saiu, o anime está alcançando",
+      "why": "<p>Quem leu o mangá sabe como termina a guerra da Força de Defesa e posta páginas das últimas batalhas como arte. Quem só vê o anime vai topar com elas nas recomendações.</p><p>Silencie o título com Kafka, Kaiju No. 9 e palavras como mangá, final e capítulo.</p>"
+    },
+    "tr": {
+      "name": "Kaiju No. 8"
+    },
+    "ja": {
+      "name": "怪獣8号"
+    },
+    "ko": {
+      "name": "괴수 8호"
+    },
+    "zh-CN": {
+      "name": "怪兽8号"
+    }
   },
-  "it": {
-   "basic": [
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju no 8 season 2",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "kafka hibino",
-    "mina ashiro",
-    "kikoru"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-kaiju-no-8-spoilers.html",
+      "block/kaiju-8.html",
+      "mute-list/kaiju-8.html"
+    ],
+    "de": [
+      "avoid-kaiju-no-8-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-kaiju-no-8-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-kaiju-no-8-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-kaiju-no-8-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-kaiju-no-8-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-kaiju-no-8-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-kaiju-no-8-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-kaiju-no-8-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-kaiju-no-8-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-kaiju-no-8-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-kaiju-no-8-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-kaiju-no-8-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "怪獣8号",
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "日比野カフカ",
-    "亜白ミナ",
-    "四ノ宮キコル"
-   ]
+  "legacy": {
+    "page": "avoid-kaiju-no-8-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "괴수 8호",
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "히비노 카프카",
-    "아시로 미나",
-    "키코루"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju no 8 season 2",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "kafka hibino",
-    "mina ashiro",
-    "kikoru"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju no 8 season 2",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "kafka hibino",
-    "mina ashiro",
-    "kikoru"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "кайдзю номер восемь",
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "кафка хибино",
-    "мина асиро",
-    "кикору"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju no 8 season 2",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "kafka hibino",
-    "mina ashiro",
-    "kikoru"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "кайдзю номер вісім",
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "кафка хібіно",
-    "міна асіро",
-    "кікору"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "怪兽8号",
-    "kaiju no 8",
-    "kaiju no. 8",
-    "kaiju 8 manga"
-   ],
-   "balanced": [
-    "日比野卡夫卡",
-    "亚白米娜",
-    "四之宫琪歌露"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2020-07-03",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q103888159",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-09-05",
+        "place": "Japan",
+        "note": "Short anime series premieres in Japan on YouTube",
+        "sources": [
+          {
+            "host": "polygon.com",
+            "url": "https://www.polygon.com/kaiju-no-8-new-season-narumis-week-at-work/",
+            "quote": "In Japan, the episodes will premiere on Saturdays at 8 p.m. JST on TOHO animation's YouTube channel ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-01",
+        "place": "Japan",
+        "note": "Anime film final mission scheduled for Japan release in 2027",
+        "sources": [
+          {
+            "host": "hypebeast.com",
+            "url": "https://hypebeast.com/fr/2026/10/production-i-g-kaiju-no-8-the-final-mission-anime-film-opening-2027-release-info",
+            "quote": "Le film sortira officiellement au Japon dans le courant de l'année 2027."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Kaiju No. 8",
-   "desc": "The Kaiju No. 8 manga is finished, so the full story is online while the anime adapts it. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Naoya Matsumoto's manga has ended, so the final fights and the truth about the strongest kaiju are already online.",
-   "why_h": "The ending is out, the anime is catching up",
-   "why": "<p>Manga readers know how the Defense Force's war ends, and they post panels of the last battles as art. Anime-only viewers will run into them in recommendations.</p><p>Mute the title with Kafka, Kaiju No. 9 and words like manga, ending and chapter.</p>"
-  },
-  "ru": {
-   "name": "Кайдзю номер восемь",
-   "desc": "Манга «Кайдзю номер восемь» закончена, поэтому вся история в сети, пока аниме её экранизирует. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Манга Наои Мацумото закончилась, так что последние битвы и правда о сильнейшем кайдзю уже в сети.",
-   "why_h": "Концовка вышла, аниме догоняет",
-   "why": "<p>Читатели манги знают, чем кончится война Сил обороны, и выкладывают страницы последних битв как арт. Те, кто смотрит только аниме, наткнутся на них в рекомендациях.</p><p>Мьють название вместе с «Кафка», «Кайдзю номер 9» и словами «манга», «концовка» и «глава».</p>"
-  },
-  "uk": {
-   "name": "Кайдзю номер вісім"
-  },
-  "pl": {
-   "name": "Kaiju No. 8",
-   "desc": "Manga Kaiju No. 8 jest skończona, więc cała historia jest w sieci, a anime ją adaptuje. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Manga Naoyi Matsumoto się skończyła, więc ostatnie walki i prawda o najsilniejszym kaiju są już w sieci.",
-   "why_h": "Zakończenie wyszło, anime goni",
-   "why": "<p>Czytelnicy mangi wiedzą, jak kończy się wojna Sił Obrony, i wrzucają strony z ostatnich walk jako art. Widzowie samego anime trafią na nie w polecanych.</p><p>Wycisz tytuł razem z Kafka, Kaiju No. 9 i słowami manga, zakończenie i rozdział.</p>"
-  },
-  "de": {
-   "name": "Kaiju No. 8"
-  },
-  "fr": {
-   "name": "Kaiju No. 8"
-  },
-  "es": {
-   "name": "Kaiju No. 8"
-  },
-  "it": {
-   "name": "Kaiju No. 8"
-  },
-  "pt-BR": {
-   "name": "Kaiju No. 8",
-   "desc": "O mangá de Kaiju No. 8 terminou, então a história completa está na internet enquanto o anime adapta. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O mangá de Naoya Matsumoto terminou, então as lutas finais e a verdade sobre o kaiju mais forte já estão na internet.",
-   "why_h": "O final saiu, o anime está alcançando",
-   "why": "<p>Quem leu o mangá sabe como termina a guerra da Força de Defesa e posta páginas das últimas batalhas como arte. Quem só vê o anime vai topar com elas nas recomendações.</p><p>Silencie o título com Kafka, Kaiju No. 9 e palavras como mangá, final e capítulo.</p>"
-  },
-  "tr": {
-   "name": "Kaiju No. 8"
-  },
-  "ja": {
-   "name": "怪獣8号"
-  },
-  "ko": {
-   "name": "괴수 8호"
-  },
-  "zh-CN": {
-   "name": "怪兽8号"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-kaiju-no-8-spoilers.html",
-   "block/kaiju-8.html",
-   "mute-list/kaiju-8.html"
-  ],
-  "de": [
-   "avoid-kaiju-no-8-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-kaiju-no-8-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-kaiju-no-8-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-kaiju-no-8-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-kaiju-no-8-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-kaiju-no-8-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-kaiju-no-8-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-kaiju-no-8-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-kaiju-no-8-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-kaiju-no-8-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-kaiju-no-8-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-kaiju-no-8-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-kaiju-no-8-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }
