@@ -1,321 +1,355 @@
 {
- "id": "black-doves",
- "slug": "black-doves",
- "media": "tv",
- "url": "/tv/black-doves/",
- "names": {
-  "en": "Black Doves",
-  "ru": "Чёрные голуби",
-  "uk": "Чорні голуби",
-  "pl": "Czarne gołębie",
-  "de": "Black Doves",
-  "fr": "Black Doves",
-  "es": "Black Doves",
-  "it": "Black Doves",
-  "pt-BR": "Black Doves",
-  "tr": "Black Doves",
-  "ja": "ブラック・ダヴス",
-  "ko": "블랙 도브스",
-  "zh-CN": "黑鸽"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2024-12-05"
- },
- "season": null,
- "wikidata": "Q123153922",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "black doves",
-    "black doves season 2",
-    "black doves netflix",
-    "black doves finale"
-   ],
-   "balanced": [
-    "helen webb",
-    "sam young",
-    "wallace webb"
-   ]
+  "id": "black-doves",
+  "slug": "black-doves",
+  "media": "tv",
+  "url": "/tv/black-doves/",
+  "names": {
+    "en": "Black Doves",
+    "ru": "Чёрные голуби",
+    "uk": "Чорні голуби",
+    "pl": "Czarne gołębie",
+    "de": "Black Doves",
+    "fr": "Black Doves",
+    "es": "Black Doves",
+    "it": "Black Doves",
+    "pt-BR": "Black Doves",
+    "tr": "Black Doves",
+    "ja": "ブラック・ダヴス",
+    "ko": "블랙 도브스",
+    "zh-CN": "黑鸽"
   },
-  "de": {
-   "basic": [
-    "black doves",
-    "black doves season 2",
-    "black doves netflix",
-    "black doves finale"
-   ],
-   "balanced": [
-    "helen webb",
-    "sam young",
-    "wallace webb"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2024-12-05"
   },
-  "es": {
-   "basic": [
-    "black doves",
-    "black doves season 2",
-    "black doves netflix",
-    "black doves finale"
-   ],
-   "balanced": [
-    "helen webb",
-    "sam young",
-    "wallace webb"
-   ]
+  "season": null,
+  "wikidata": "Q123153922",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "black doves",
+        "black doves season 2",
+        "black doves netflix",
+        "black doves finale"
+      ],
+      "balanced": [
+        "helen webb",
+        "sam young",
+        "wallace webb"
+      ]
+    },
+    "de": {
+      "basic": [
+        "black doves",
+        "black doves season 2",
+        "black doves netflix",
+        "black doves finale"
+      ],
+      "balanced": [
+        "helen webb",
+        "sam young",
+        "wallace webb"
+      ]
+    },
+    "es": {
+      "basic": [
+        "black doves",
+        "black doves season 2",
+        "black doves netflix",
+        "black doves finale"
+      ],
+      "balanced": [
+        "helen webb",
+        "sam young",
+        "wallace webb"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "black doves",
+        "black doves season 2",
+        "black doves netflix",
+        "black doves finale"
+      ],
+      "balanced": [
+        "helen webb",
+        "sam young",
+        "wallace webb"
+      ]
+    },
+    "it": {
+      "basic": [
+        "black doves",
+        "black doves season 2",
+        "black doves netflix",
+        "black doves finale"
+      ],
+      "balanced": [
+        "helen webb",
+        "sam young",
+        "wallace webb"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ブラック・ダヴス",
+        "black doves",
+        "black doves season 2",
+        "black doves finale"
+      ],
+      "balanced": [
+        "ヘレン・ウェッブ",
+        "サム・ヤング",
+        "リード",
+        "ウォレス・ウェッブ"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "블랙 도브스",
+        "black doves",
+        "black doves season 2",
+        "black doves finale"
+      ],
+      "balanced": [
+        "헬렌 웹",
+        "샘 영",
+        "리드",
+        "월리스 웹"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "czarne gołębie",
+        "black doves",
+        "black doves season 2",
+        "black doves finale"
+      ],
+      "balanced": [
+        "helen webb",
+        "sam young",
+        "wallace webb"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "black doves",
+        "black doves season 2",
+        "black doves netflix",
+        "black doves finale"
+      ],
+      "balanced": [
+        "helen webb",
+        "sam young",
+        "wallace webb"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "чёрные голуби",
+        "black doves",
+        "black doves season 2",
+        "black doves finale"
+      ],
+      "balanced": [
+        "хелен уэбб",
+        "сэм янг",
+        "рид",
+        "уоллес уэбб"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "black doves",
+        "black doves season 2",
+        "black doves netflix",
+        "black doves finale"
+      ],
+      "balanced": [
+        "helen webb",
+        "sam young",
+        "wallace webb"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "чорні голуби",
+        "black doves",
+        "black doves season 2",
+        "black doves finale"
+      ],
+      "balanced": [
+        "гелен вебб",
+        "сем янг",
+        "рід",
+        "воллес вебб"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "黑鸽",
+        "black doves",
+        "black doves season 2",
+        "black doves finale"
+      ],
+      "balanced": [
+        "海伦·韦伯",
+        "萨姆·扬",
+        "里德",
+        "华莱士·韦伯"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "black doves",
-    "black doves season 2",
-    "black doves netflix",
-    "black doves finale"
-   ],
-   "balanced": [
-    "helen webb",
-    "sam young",
-    "wallace webb"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Black Doves",
+      "desc": "Black Doves is a Netflix spy thriller released all at once, so twists spread the same weekend. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Netflix releases the whole season on one day, so the twists of this spy thriller are everywhere by the first weekend.",
+      "why_h": "Binge release, instant spoilers",
+      "why": "<p>With every episode out at once, fast viewers finish in a day and post about betrayals and deaths while you are still on episode two.</p><p>Mute the title with the main characters' names and words like ending, twist and season.</p>"
+    },
+    "ru": {
+      "name": "Чёрные голуби",
+      "desc": "«Чёрные голуби» — шпионский триллер Netflix, который выходит целиком, и повороты разлетаются в первые выходные. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Netflix выкладывает весь сезон в один день, так что повороты этого шпионского триллера везде уже к первым выходным.",
+      "why_h": "Выход целиком, спойлеры сразу",
+      "why": "<p>Когда все серии выходят сразу, быстрые зрители досматривают за день и постят о предательствах и смертях, пока ты ещё на второй серии.</p><p>Мьють название вместе с именами главных героев и словами «концовка», «поворот» и «сезон».</p>"
+    },
+    "uk": {
+      "name": "Чорні голуби"
+    },
+    "pl": {
+      "name": "Czarne gołębie",
+      "desc": "Black Doves to szpiegowski thriller Netflixa wydawany w całości, więc zwroty rozchodzą się w pierwszy weekend. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Netflix wypuszcza cały sezon jednego dnia, więc zwroty tego thrillera szpiegowskiego są wszędzie już w pierwszy weekend.",
+      "why_h": "Premiera w całości, spoilery od razu",
+      "why": "<p>Gdy wszystkie odcinki wychodzą naraz, szybcy widzowie kończą w jeden dzień i piszą o zdradach i śmierciach, kiedy ty jesteś na drugim odcinku.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami zakończenie, zwrot i sezon.</p>"
+    },
+    "de": {
+      "name": "Black Doves"
+    },
+    "fr": {
+      "name": "Black Doves"
+    },
+    "es": {
+      "name": "Black Doves"
+    },
+    "it": {
+      "name": "Black Doves"
+    },
+    "pt-BR": {
+      "name": "Black Doves",
+      "desc": "Black Doves é um thriller de espionagem da Netflix lançado de uma vez, então as viradas se espalham no primeiro fim de semana. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A Netflix lança a temporada inteira num dia, então as viradas deste thriller de espionagem estão em todo lugar no primeiro fim de semana.",
+      "why_h": "Lançamento inteiro, spoiler imediato",
+      "why": "<p>Com todos os episódios disponíveis, quem assiste rápido termina num dia e posta sobre traições e mortes enquanto você ainda está no episódio dois.</p><p>Silencie o título com os nomes dos protagonistas e palavras como final, reviravolta e temporada.</p>"
+    },
+    "tr": {
+      "name": "Black Doves"
+    },
+    "ja": {
+      "name": "ブラック・ダヴス"
+    },
+    "ko": {
+      "name": "블랙 도브스"
+    },
+    "zh-CN": {
+      "name": "黑鸽"
+    }
   },
-  "it": {
-   "basic": [
-    "black doves",
-    "black doves season 2",
-    "black doves netflix",
-    "black doves finale"
-   ],
-   "balanced": [
-    "helen webb",
-    "sam young",
-    "wallace webb"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-black-doves-spoilers.html",
+      "block/black-doves.html",
+      "mute-list/black-doves.html"
+    ],
+    "de": [
+      "avoid-black-doves-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-black-doves-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-black-doves-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-black-doves-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-black-doves-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-black-doves-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-black-doves-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-black-doves-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-black-doves-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-black-doves-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-black-doves-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-black-doves-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ブラック・ダヴス",
-    "black doves",
-    "black doves season 2",
-    "black doves finale"
-   ],
-   "balanced": [
-    "ヘレン・ウェッブ",
-    "サム・ヤング",
-    "リード",
-    "ウォレス・ウェッブ"
-   ]
+  "legacy": {
+    "page": "avoid-black-doves-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "블랙 도브스",
-    "black doves",
-    "black doves season 2",
-    "black doves finale"
-   ],
-   "balanced": [
-    "헬렌 웹",
-    "샘 영",
-    "리드",
-    "월리스 웹"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "czarne gołębie",
-    "black doves",
-    "black doves season 2",
-    "black doves finale"
-   ],
-   "balanced": [
-    "helen webb",
-    "sam young",
-    "wallace webb"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "black doves",
-    "black doves season 2",
-    "black doves netflix",
-    "black doves finale"
-   ],
-   "balanced": [
-    "helen webb",
-    "sam young",
-    "wallace webb"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "чёрные голуби",
-    "black doves",
-    "black doves season 2",
-    "black doves finale"
-   ],
-   "balanced": [
-    "хелен уэбб",
-    "сэм янг",
-    "рид",
-    "уоллес уэбб"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "black doves",
-    "black doves season 2",
-    "black doves netflix",
-    "black doves finale"
-   ],
-   "balanced": [
-    "helen webb",
-    "sam young",
-    "wallace webb"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "чорні голуби",
-    "black doves",
-    "black doves season 2",
-    "black doves finale"
-   ],
-   "balanced": [
-    "гелен вебб",
-    "сем янг",
-    "рід",
-    "воллес вебб"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "黑鸽",
-    "black doves",
-    "black doves season 2",
-    "black doves finale"
-   ],
-   "balanced": [
-    "海伦·韦伯",
-    "萨姆·扬",
-    "里德",
-    "华莱士·韦伯"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2024-12-01",
+        "place": "",
+        "note": "Black Doves season 1 premiered on Netflix",
+        "sources": [
+          {
+            "host": "elle.com",
+            "url": "https://www.elle.com/uk/life-and-culture/a74356484/black-doves-season-3-news-cat-plot-release-date/",
+            "quote": "Black Doves season 1 premiered on Netflix in December 2024"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-05",
+        "place": "",
+        "note": "Black Doves season 2 premiered on Netflix",
+        "sources": [
+          {
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/185611/black-doves-season-2-release-date-cast-everything-we-know/",
+            "quote": "Black Doves' Season 2 premieres Nov. 5 on Netflix."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Black Doves",
-   "desc": "Black Doves is a Netflix spy thriller released all at once, so twists spread the same weekend. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Netflix releases the whole season on one day, so the twists of this spy thriller are everywhere by the first weekend.",
-   "why_h": "Binge release, instant spoilers",
-   "why": "<p>With every episode out at once, fast viewers finish in a day and post about betrayals and deaths while you are still on episode two.</p><p>Mute the title with the main characters' names and words like ending, twist and season.</p>"
-  },
-  "ru": {
-   "name": "Чёрные голуби",
-   "desc": "«Чёрные голуби» — шпионский триллер Netflix, который выходит целиком, и повороты разлетаются в первые выходные. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Netflix выкладывает весь сезон в один день, так что повороты этого шпионского триллера везде уже к первым выходным.",
-   "why_h": "Выход целиком, спойлеры сразу",
-   "why": "<p>Когда все серии выходят сразу, быстрые зрители досматривают за день и постят о предательствах и смертях, пока ты ещё на второй серии.</p><p>Мьють название вместе с именами главных героев и словами «концовка», «поворот» и «сезон».</p>"
-  },
-  "uk": {
-   "name": "Чорні голуби"
-  },
-  "pl": {
-   "name": "Czarne gołębie",
-   "desc": "Black Doves to szpiegowski thriller Netflixa wydawany w całości, więc zwroty rozchodzą się w pierwszy weekend. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Netflix wypuszcza cały sezon jednego dnia, więc zwroty tego thrillera szpiegowskiego są wszędzie już w pierwszy weekend.",
-   "why_h": "Premiera w całości, spoilery od razu",
-   "why": "<p>Gdy wszystkie odcinki wychodzą naraz, szybcy widzowie kończą w jeden dzień i piszą o zdradach i śmierciach, kiedy ty jesteś na drugim odcinku.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami zakończenie, zwrot i sezon.</p>"
-  },
-  "de": {
-   "name": "Black Doves"
-  },
-  "fr": {
-   "name": "Black Doves"
-  },
-  "es": {
-   "name": "Black Doves"
-  },
-  "it": {
-   "name": "Black Doves"
-  },
-  "pt-BR": {
-   "name": "Black Doves",
-   "desc": "Black Doves é um thriller de espionagem da Netflix lançado de uma vez, então as viradas se espalham no primeiro fim de semana. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A Netflix lança a temporada inteira num dia, então as viradas deste thriller de espionagem estão em todo lugar no primeiro fim de semana.",
-   "why_h": "Lançamento inteiro, spoiler imediato",
-   "why": "<p>Com todos os episódios disponíveis, quem assiste rápido termina num dia e posta sobre traições e mortes enquanto você ainda está no episódio dois.</p><p>Silencie o título com os nomes dos protagonistas e palavras como final, reviravolta e temporada.</p>"
-  },
-  "tr": {
-   "name": "Black Doves"
-  },
-  "ja": {
-   "name": "ブラック・ダヴス"
-  },
-  "ko": {
-   "name": "블랙 도브스"
-  },
-  "zh-CN": {
-   "name": "黑鸽"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-black-doves-spoilers.html",
-   "block/black-doves.html",
-   "mute-list/black-doves.html"
-  ],
-  "de": [
-   "avoid-black-doves-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-black-doves-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-black-doves-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-black-doves-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-black-doves-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-black-doves-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-black-doves-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-black-doves-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-black-doves-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-black-doves-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-black-doves-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-black-doves-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-black-doves-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

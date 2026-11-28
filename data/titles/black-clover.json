@@ -1,329 +1,405 @@
 {
- "id": "black-clover",
- "slug": "black-clover",
- "media": "anime",
- "url": "/anime/black-clover/",
- "names": {
-  "en": "Black Clover",
-  "ru": "Чёрный клевер",
-  "uk": "Чорна конюшина",
-  "pl": "Black Clover",
-  "de": "Black Clover",
-  "fr": "Black Clover",
-  "es": "Black Clover",
-  "it": "Black Clover",
-  "pt-BR": "Black Clover",
-  "tr": "Black Clover",
-  "ja": "ブラッククローバー",
-  "ko": "블랙 클로버",
-  "zh-CN": "黑色五叶草"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2015-02-16"
- },
- "season": null,
- "wikidata": "Q20638503",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "black clover",
-    "black clover anime",
-    "black clover season 5",
-    "black bulls"
-   ],
-   "balanced": [
-    "asta",
-    "yuno",
-    "yami",
-    "lucius zogratis"
-   ]
+  "id": "black-clover",
+  "slug": "black-clover",
+  "media": "anime",
+  "url": "/anime/black-clover/",
+  "names": {
+    "en": "Black Clover",
+    "ru": "Чёрный клевер",
+    "uk": "Чорна конюшина",
+    "pl": "Black Clover",
+    "de": "Black Clover",
+    "fr": "Black Clover",
+    "es": "Black Clover",
+    "it": "Black Clover",
+    "pt-BR": "Black Clover",
+    "tr": "Black Clover",
+    "ja": "ブラッククローバー",
+    "ko": "블랙 클로버",
+    "zh-CN": "黑色五叶草"
   },
-  "de": {
-   "basic": [
-    "black clover",
-    "black clover anime",
-    "black clover season 5",
-    "black bulls"
-   ],
-   "balanced": [
-    "asta",
-    "yuno",
-    "yami",
-    "lucius zogratis"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2015-02-16"
   },
-  "es": {
-   "basic": [
-    "black clover",
-    "black clover anime",
-    "black clover season 5",
-    "black bulls"
-   ],
-   "balanced": [
-    "asta",
-    "yuno",
-    "yami",
-    "lucius zogratis"
-   ]
+  "season": null,
+  "wikidata": "Q20638503",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "black clover",
+        "black clover anime",
+        "black clover season 5",
+        "black bulls"
+      ],
+      "balanced": [
+        "asta",
+        "yuno",
+        "yami",
+        "lucius zogratis"
+      ]
+    },
+    "de": {
+      "basic": [
+        "black clover",
+        "black clover anime",
+        "black clover season 5",
+        "black bulls"
+      ],
+      "balanced": [
+        "asta",
+        "yuno",
+        "yami",
+        "lucius zogratis"
+      ]
+    },
+    "es": {
+      "basic": [
+        "black clover",
+        "black clover anime",
+        "black clover season 5",
+        "black bulls"
+      ],
+      "balanced": [
+        "asta",
+        "yuno",
+        "yami",
+        "lucius zogratis"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "black clover",
+        "black clover anime",
+        "black clover season 5",
+        "black bulls"
+      ],
+      "balanced": [
+        "asta",
+        "yuno",
+        "yami",
+        "lucius zogratis"
+      ]
+    },
+    "it": {
+      "basic": [
+        "black clover",
+        "black clover anime",
+        "black clover season 5",
+        "black bulls"
+      ],
+      "balanced": [
+        "asta",
+        "yuno",
+        "yami",
+        "lucius zogratis"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ブラッククローバー",
+        "black clover",
+        "black clover anime",
+        "black bulls"
+      ],
+      "balanced": [
+        "アスタ",
+        "ユノ",
+        "ヤミ",
+        "ルシウス・ゾグラティス"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "블랙 클로버",
+        "black clover",
+        "black clover anime",
+        "black bulls"
+      ],
+      "balanced": [
+        "아스타",
+        "유노",
+        "야미",
+        "루시우스 조그라티스"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "black clover",
+        "black clover anime",
+        "black clover season 5",
+        "black bulls"
+      ],
+      "balanced": [
+        "asta",
+        "yuno",
+        "yami",
+        "lucius zogratis"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "black clover",
+        "black clover anime",
+        "black clover season 5",
+        "black bulls"
+      ],
+      "balanced": [
+        "asta",
+        "yuno",
+        "yami",
+        "lucius zogratis"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "чёрный клевер",
+        "black clover",
+        "black clover anime",
+        "black bulls"
+      ],
+      "balanced": [
+        "аста",
+        "юно",
+        "ями",
+        "люциус зогратис"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "black clover",
+        "black clover anime",
+        "black clover season 5",
+        "black bulls"
+      ],
+      "balanced": [
+        "asta",
+        "yuno",
+        "yami",
+        "lucius zogratis"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "чорна конюшина",
+        "black clover",
+        "black clover anime",
+        "black bulls"
+      ],
+      "balanced": [
+        "аста",
+        "юно",
+        "ямі",
+        "люціус зоґратіс"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "黑色五叶草",
+        "black clover",
+        "black clover anime",
+        "black bulls"
+      ],
+      "balanced": [
+        "亚斯塔",
+        "尤诺",
+        "夜见",
+        "路西乌斯·佐格拉提斯"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "black clover",
-    "black clover anime",
-    "black clover season 5",
-    "black bulls"
-   ],
-   "balanced": [
-    "asta",
-    "yuno",
-    "yami",
-    "lucius zogratis"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Black Clover",
+      "desc": "The Black Clover manga is far ahead of the anime and is in its final arc. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Yuki Tabata's manga is deep into its final arc, years past the point where the anime stopped, so anime-only fans are far behind.",
+      "why_h": "The anime stopped, the manga kept going",
+      "why": "<p>Everything after the anime's last episode is manga-only, and that includes the biggest fights and reveals about the main villains. Readers post panels as fan art, so they show up in feeds without warning.</p><p>Mute the title with words like manga, final arc and chapter, and keep it on until you have caught up or the anime returns.</p>"
+    },
+    "ru": {
+      "name": "Чёрный клевер",
+      "desc": "Манга «Чёрный клевер» далеко впереди аниме и идёт к финальной арке. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Манга Юки Табаты глубоко в финальной арке, на годы дальше места, где остановилось аниме.",
+      "why_h": "Аниме остановилось, манга пошла дальше",
+      "why": "<p>Всё после последней серии аниме есть только в манге, включая главные битвы и раскрытия о главных злодеях. Читатели выкладывают страницы как фан-арт, и они попадают в ленту без предупреждения.</p><p>Мьють название вместе со словами «манга», «финальная арка» и «глава» и держи, пока не догонишь или пока не вернётся аниме.</p>"
+    },
+    "uk": {
+      "name": "Чорна конюшина"
+    },
+    "pl": {
+      "name": "Black Clover",
+      "desc": "Manga Black Clover jest daleko przed anime i zmierza do ostatniego arcu. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Manga Yukiego Tabaty jest głęboko w ostatnim arcu, lata dalej niż miejsce, gdzie skończyło się anime.",
+      "why_h": "Anime stanęło, manga poszła dalej",
+      "why": "<p>Wszystko po ostatnim odcinku anime jest tylko w mandze, łącznie z największymi walkami i odkryciami o głównych złoczyńcach. Czytelnicy wrzucają strony jako fanarty, więc trafiają do feedu bez ostrzeżenia.</p><p>Wycisz tytuł razem ze słowami manga, ostatni arc i rozdział i trzymaj, dopóki nie nadrobisz albo anime nie wróci.</p>"
+    },
+    "de": {
+      "name": "Black Clover"
+    },
+    "fr": {
+      "name": "Black Clover"
+    },
+    "es": {
+      "name": "Black Clover"
+    },
+    "it": {
+      "name": "Black Clover"
+    },
+    "pt-BR": {
+      "name": "Black Clover",
+      "desc": "O mangá de Black Clover está muito à frente do anime e caminha para o arco final. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O mangá de Yuki Tabata está no arco final, anos depois de onde o anime parou.",
+      "why_h": "O anime parou, o mangá continuou",
+      "why": "<p>Tudo depois do último episódio do anime está só no mangá, inclusive as maiores lutas e as revelações sobre os vilões principais. Os leitores postam páginas como fanart, então elas aparecem no feed sem aviso.</p><p>Silencie o título com palavras como mangá, arco final e capítulo, e mantenha até se atualizar ou o anime voltar.</p>"
+    },
+    "tr": {
+      "name": "Black Clover"
+    },
+    "ja": {
+      "name": "ブラッククローバー"
+    },
+    "ko": {
+      "name": "블랙 클로버"
+    },
+    "zh-CN": {
+      "name": "黑色五叶草"
+    }
   },
-  "it": {
-   "basic": [
-    "black clover",
-    "black clover anime",
-    "black clover season 5",
-    "black bulls"
-   ],
-   "balanced": [
-    "asta",
-    "yuno",
-    "yami",
-    "lucius zogratis"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-black-clover-spoilers.html",
+      "block/black-clover.html",
+      "mute-list/black-clover.html"
+    ],
+    "de": [
+      "avoid-black-clover-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-black-clover-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-black-clover-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-black-clover-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-black-clover-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-black-clover-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-black-clover-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-black-clover-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-black-clover-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-black-clover-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-black-clover-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-black-clover-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ブラッククローバー",
-    "black clover",
-    "black clover anime",
-    "black bulls"
-   ],
-   "balanced": [
-    "アスタ",
-    "ユノ",
-    "ヤミ",
-    "ルシウス・ゾグラティス"
-   ]
+  "legacy": {
+    "page": "avoid-black-clover-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "블랙 클로버",
-    "black clover",
-    "black clover anime",
-    "black bulls"
-   ],
-   "balanced": [
-    "아스타",
-    "유노",
-    "야미",
-    "루시우스 조그라티스"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "black clover",
-    "black clover anime",
-    "black clover season 5",
-    "black bulls"
-   ],
-   "balanced": [
-    "asta",
-    "yuno",
-    "yami",
-    "lucius zogratis"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "black clover",
-    "black clover anime",
-    "black clover season 5",
-    "black bulls"
-   ],
-   "balanced": [
-    "asta",
-    "yuno",
-    "yami",
-    "lucius zogratis"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "чёрный клевер",
-    "black clover",
-    "black clover anime",
-    "black bulls"
-   ],
-   "balanced": [
-    "аста",
-    "юно",
-    "ями",
-    "люциус зогратис"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "black clover",
-    "black clover anime",
-    "black clover season 5",
-    "black bulls"
-   ],
-   "balanced": [
-    "asta",
-    "yuno",
-    "yami",
-    "lucius zogratis"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "чорна конюшина",
-    "black clover",
-    "black clover anime",
-    "black bulls"
-   ],
-   "balanced": [
-    "аста",
-    "юно",
-    "ямі",
-    "люціус зоґратіс"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "黑色五叶草",
-    "black clover",
-    "black clover anime",
-    "black bulls"
-   ],
-   "balanced": [
-    "亚斯塔",
-    "尤诺",
-    "夜见",
-    "路西乌斯·佐格拉提斯"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2015-02-16",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q20638503",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2019-07-01",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q20638503",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-09-21",
+        "place": "United States and Canada",
+        "note": "Crunchyroll broadcast Black Clover Season 2 Episode 1 in theaters.",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/black-clover-new-content-season-2/",
+            "quote": "Crunchyroll rolled out Anime Night, which saw the broadcast of Black Clover Season 2 Episode 1 in some theaters across the USA and Canada ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-10-03",
+        "place": "Japan",
+        "note": "Black Clover Season 2 begins its run on October 3, 2026.",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/black-clover-new-content-season-2/",
+            "quote": "Black Clover Season 2 would begin its run on October 3, 2026 ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-11-21",
+        "place": "Crunchyroll",
+        "note": "Episode 9 was accidentally released early before being taken down.",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/major-crunchyroll-blunder-officially-gives-black-clover-its-biggest-2026-setback/",
+            "quote": "Crunchyroll accidentally made Episode 9 available a week before its scheduled release, allowing some viewers to watch the next installment of the Spade Kingdom Raid early."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Black Clover",
-   "desc": "The Black Clover manga is far ahead of the anime and is in its final arc. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Yuki Tabata's manga is deep into its final arc, years past the point where the anime stopped, so anime-only fans are far behind.",
-   "why_h": "The anime stopped, the manga kept going",
-   "why": "<p>Everything after the anime's last episode is manga-only, and that includes the biggest fights and reveals about the main villains. Readers post panels as fan art, so they show up in feeds without warning.</p><p>Mute the title with words like manga, final arc and chapter, and keep it on until you have caught up or the anime returns.</p>"
-  },
-  "ru": {
-   "name": "Чёрный клевер",
-   "desc": "Манга «Чёрный клевер» далеко впереди аниме и идёт к финальной арке. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Манга Юки Табаты глубоко в финальной арке, на годы дальше места, где остановилось аниме.",
-   "why_h": "Аниме остановилось, манга пошла дальше",
-   "why": "<p>Всё после последней серии аниме есть только в манге, включая главные битвы и раскрытия о главных злодеях. Читатели выкладывают страницы как фан-арт, и они попадают в ленту без предупреждения.</p><p>Мьють название вместе со словами «манга», «финальная арка» и «глава» и держи, пока не догонишь или пока не вернётся аниме.</p>"
-  },
-  "uk": {
-   "name": "Чорна конюшина"
-  },
-  "pl": {
-   "name": "Black Clover",
-   "desc": "Manga Black Clover jest daleko przed anime i zmierza do ostatniego arcu. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Manga Yukiego Tabaty jest głęboko w ostatnim arcu, lata dalej niż miejsce, gdzie skończyło się anime.",
-   "why_h": "Anime stanęło, manga poszła dalej",
-   "why": "<p>Wszystko po ostatnim odcinku anime jest tylko w mandze, łącznie z największymi walkami i odkryciami o głównych złoczyńcach. Czytelnicy wrzucają strony jako fanarty, więc trafiają do feedu bez ostrzeżenia.</p><p>Wycisz tytuł razem ze słowami manga, ostatni arc i rozdział i trzymaj, dopóki nie nadrobisz albo anime nie wróci.</p>"
-  },
-  "de": {
-   "name": "Black Clover"
-  },
-  "fr": {
-   "name": "Black Clover"
-  },
-  "es": {
-   "name": "Black Clover"
-  },
-  "it": {
-   "name": "Black Clover"
-  },
-  "pt-BR": {
-   "name": "Black Clover",
-   "desc": "O mangá de Black Clover está muito à frente do anime e caminha para o arco final. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O mangá de Yuki Tabata está no arco final, anos depois de onde o anime parou.",
-   "why_h": "O anime parou, o mangá continuou",
-   "why": "<p>Tudo depois do último episódio do anime está só no mangá, inclusive as maiores lutas e as revelações sobre os vilões principais. Os leitores postam páginas como fanart, então elas aparecem no feed sem aviso.</p><p>Silencie o título com palavras como mangá, arco final e capítulo, e mantenha até se atualizar ou o anime voltar.</p>"
-  },
-  "tr": {
-   "name": "Black Clover"
-  },
-  "ja": {
-   "name": "ブラッククローバー"
-  },
-  "ko": {
-   "name": "블랙 클로버"
-  },
-  "zh-CN": {
-   "name": "黑色五叶草"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-black-clover-spoilers.html",
-   "block/black-clover.html",
-   "mute-list/black-clover.html"
-  ],
-  "de": [
-   "avoid-black-clover-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-black-clover-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-black-clover-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-black-clover-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-black-clover-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-black-clover-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-black-clover-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-black-clover-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-black-clover-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-black-clover-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-black-clover-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-black-clover-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-black-clover-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

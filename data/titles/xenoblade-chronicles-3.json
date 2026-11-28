@@ -1,296 +1,357 @@
 {
- "id": "xenoblade-3",
- "slug": "xenoblade-chronicles-3",
- "media": "games",
- "url": "/games/xenoblade-chronicles-3/",
- "names": {
-  "en": "Xenoblade Chronicles 3",
-  "ru": "Xenoblade Chronicles 3",
-  "uk": "Xenoblade Chronicles 3",
-  "pl": "Xenoblade Chronicles 3",
-  "de": "Xenoblade Chronicles 3",
-  "fr": "Xenoblade Chronicles 3",
-  "es": "Xenoblade Chronicles 3",
-  "it": "Xenoblade Chronicles 3",
-  "pt-BR": "Xenoblade Chronicles 3",
-  "tr": "Xenoblade Chronicles 3",
-  "ja": "ゼノブレイド3",
-  "ko": "제노블레이드 크로니클스 3",
-  "zh-CN": "异度神剑3"
- },
- "release": {
-  "date": "2022-07-29",
-  "status": "confirmed",
-  "source": "https://www.wikidata.org/wiki/Q110875814",
-  "platforms": null,
-  "wikidata_date": "2022-07-29"
- },
- "season": null,
- "wikidata": "Q110875814",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "xc3",
-    "future redeemed"
-   ],
-   "balanced": [
-    "aionios",
-    "keves",
-    "agnus"
-   ]
+  "id": "xenoblade-3",
+  "slug": "xenoblade-chronicles-3",
+  "media": "games",
+  "url": "/games/xenoblade-chronicles-3/",
+  "names": {
+    "en": "Xenoblade Chronicles 3",
+    "ru": "Xenoblade Chronicles 3",
+    "uk": "Xenoblade Chronicles 3",
+    "pl": "Xenoblade Chronicles 3",
+    "de": "Xenoblade Chronicles 3",
+    "fr": "Xenoblade Chronicles 3",
+    "es": "Xenoblade Chronicles 3",
+    "it": "Xenoblade Chronicles 3",
+    "pt-BR": "Xenoblade Chronicles 3",
+    "tr": "Xenoblade Chronicles 3",
+    "ja": "ゼノブレイド3",
+    "ko": "제노블레이드 크로니클스 3",
+    "zh-CN": "异度神剑3"
   },
-  "de": {
-   "basic": [
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "xc3",
-    "future redeemed"
-   ],
-   "balanced": [
-    "aionios",
-    "keves",
-    "agnus"
-   ]
+  "release": {
+    "date": "2022-07-29",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q110875814",
+    "platforms": null,
+    "wikidata_date": "2022-07-29"
   },
-  "es": {
-   "basic": [
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "xc3",
-    "future redeemed"
-   ],
-   "balanced": [
-    "aionios",
-    "keves",
-    "agnus"
-   ]
+  "season": null,
+  "wikidata": "Q110875814",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "xc3",
+        "future redeemed"
+      ],
+      "balanced": [
+        "aionios",
+        "keves",
+        "agnus"
+      ]
+    },
+    "de": {
+      "basic": [
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "xc3",
+        "future redeemed"
+      ],
+      "balanced": [
+        "aionios",
+        "keves",
+        "agnus"
+      ]
+    },
+    "es": {
+      "basic": [
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "xc3",
+        "future redeemed"
+      ],
+      "balanced": [
+        "aionios",
+        "keves",
+        "agnus"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "xc3",
+        "future redeemed"
+      ],
+      "balanced": [
+        "aionios",
+        "keves",
+        "agnus"
+      ]
+    },
+    "it": {
+      "basic": [
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "xc3",
+        "future redeemed"
+      ],
+      "balanced": [
+        "aionios",
+        "keves",
+        "agnus"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ゼノブレイド3",
+        "ゼノブレ3",
+        "xenoblade 3",
+        "future redeemed"
+      ],
+      "balanced": []
+    },
+    "ko": {
+      "basic": [
+        "제노블레이드 3",
+        "제노블 3",
+        "xenoblade 3",
+        "future redeemed"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "xc3",
+        "future redeemed"
+      ],
+      "balanced": [
+        "aionios",
+        "keves",
+        "agnus"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "xc3",
+        "future redeemed"
+      ],
+      "balanced": [
+        "aionios",
+        "keves",
+        "agnus"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "ксеноблейд 3",
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "future redeemed"
+      ],
+      "balanced": []
+    },
+    "tr": {
+      "basic": [
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "xc3",
+        "future redeemed"
+      ],
+      "balanced": [
+        "aionios",
+        "keves",
+        "agnus"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "ксеноблейд 3",
+        "xenoblade chronicles 3",
+        "xenoblade 3",
+        "future redeemed"
+      ],
+      "balanced": []
+    },
+    "zh-CN": {
+      "basic": [
+        "异度神剑3",
+        "异度3",
+        "xenoblade 3",
+        "future redeemed"
+      ],
+      "balanced": []
+    }
   },
-  "fr": {
-   "basic": [
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "xc3",
-    "future redeemed"
-   ],
-   "balanced": [
-    "aionios",
-    "keves",
-    "agnus"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Xenoblade Chronicles 3",
+      "desc": "Xenoblade Chronicles 3 is a long RPG whose late twists tie the whole series together. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Monolith Soft's 2022 RPG takes dozens of hours, and its late reveals connect the earlier Xenoblade games, so lore talk spoils it.",
+      "why_h": "Series lore is the spoiler",
+      "why": "<p>The biggest twists are about who the enemy really is and how this world links to Xenoblade 1 and 2. Fans explain those links in lore videos, and the Future Redeemed expansion adds more.</p><p>Mute the title with Xenoblade 3, Noah, Mio and words like ending, lore and Future Redeemed.</p>"
+    },
+    "ru": {
+      "name": "Xenoblade Chronicles 3",
+      "desc": "Xenoblade Chronicles 3 — длинная RPG, поздние повороты которой связывают всю серию. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "RPG от Monolith Soft 2022 года проходится десятки часов, а поздние раскрытия связывают её с прошлыми Xenoblade, поэтому разговоры о лоре её спойлерят.",
+      "why_h": "Лор серии и есть спойлер",
+      "why": "<p>Главные повороты — кто на самом деле враг и как этот мир связан с Xenoblade 1 и 2. Фанаты разбирают эти связи в роликах по лору, а дополнение Future Redeemed добавляет ещё.</p><p>Мьють название вместе с Xenoblade 3, «Ноа», «Мио» и словами «концовка», «лор» и Future Redeemed.</p>"
+    },
+    "uk": {
+      "name": "Xenoblade Chronicles 3"
+    },
+    "pl": {
+      "name": "Xenoblade Chronicles 3",
+      "desc": "Xenoblade Chronicles 3 to długie RPG, którego późne zwroty łączą całą serię. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "RPG od Monolith Soft z 2022 roku zajmuje dziesiątki godzin, a późne odkrycia łączą je z wcześniejszymi Xenoblade, więc rozmowy o lore je spoilerują.",
+      "why_h": "Lore serii to spoiler",
+      "why": "<p>Największe zwroty dotyczą tego, kim naprawdę jest wróg i jak ten świat łączy się z Xenoblade 1 i 2. Fani tłumaczą te powiązania w filmikach o lore, a dodatek Future Redeemed dokłada więcej.</p><p>Wycisz tytuł razem z Xenoblade 3, Noah, Mio i słowami zakończenie, lore i Future Redeemed.</p>"
+    },
+    "de": {
+      "name": "Xenoblade Chronicles 3"
+    },
+    "fr": {
+      "name": "Xenoblade Chronicles 3"
+    },
+    "es": {
+      "name": "Xenoblade Chronicles 3"
+    },
+    "it": {
+      "name": "Xenoblade Chronicles 3"
+    },
+    "pt-BR": {
+      "name": "Xenoblade Chronicles 3",
+      "desc": "Xenoblade Chronicles 3 é um RPG longo cujas viradas finais amarram a série toda. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O RPG de 2022 da Monolith Soft leva dezenas de horas, e as revelações finais ligam o jogo aos Xenoblade anteriores, então falar de lore estraga.",
+      "why_h": "O lore da série é o spoiler",
+      "why": "<p>As maiores viradas são sobre quem é o inimigo de verdade e como este mundo se liga a Xenoblade 1 e 2. Os fãs explicam essas ligações em vídeos de lore, e a expansão Future Redeemed acrescenta mais.</p><p>Silencie o título com Xenoblade 3, Noah, Mio e palavras como final, lore e Future Redeemed.</p>"
+    },
+    "tr": {
+      "name": "Xenoblade Chronicles 3"
+    },
+    "ja": {
+      "name": "ゼノブレイド3"
+    },
+    "ko": {
+      "name": "제노블레이드 크로니클스 3"
+    },
+    "zh-CN": {
+      "name": "异度神剑3"
+    }
   },
-  "it": {
-   "basic": [
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "xc3",
-    "future redeemed"
-   ],
-   "balanced": [
-    "aionios",
-    "keves",
-    "agnus"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-xenoblade-chronicles-3-spoilers.html",
+      "block/xenoblade-3.html",
+      "mute-list/xenoblade-3.html"
+    ],
+    "de": [
+      "avoid-xenoblade-chronicles-3-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-xenoblade-chronicles-3-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-xenoblade-chronicles-3-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-xenoblade-chronicles-3-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-xenoblade-chronicles-3-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-xenoblade-chronicles-3-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-xenoblade-chronicles-3-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-xenoblade-chronicles-3-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-xenoblade-chronicles-3-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-xenoblade-chronicles-3-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-xenoblade-chronicles-3-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-xenoblade-chronicles-3-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ゼノブレイド3",
-    "ゼノブレ3",
-    "xenoblade 3",
-    "future redeemed"
-   ],
-   "balanced": []
+  "legacy": {
+    "page": "avoid-xenoblade-chronicles-3-spoilers",
+    "kind": "game"
   },
-  "ko": {
-   "basic": [
-    "제노블레이드 3",
-    "제노블 3",
-    "xenoblade 3",
-    "future redeemed"
-   ],
-   "balanced": []
-  },
-  "pl": {
-   "basic": [
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "xc3",
-    "future redeemed"
-   ],
-   "balanced": [
-    "aionios",
-    "keves",
-    "agnus"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "xc3",
-    "future redeemed"
-   ],
-   "balanced": [
-    "aionios",
-    "keves",
-    "agnus"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "ксеноблейд 3",
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "future redeemed"
-   ],
-   "balanced": []
-  },
-  "tr": {
-   "basic": [
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "xc3",
-    "future redeemed"
-   ],
-   "balanced": [
-    "aionios",
-    "keves",
-    "agnus"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "ксеноблейд 3",
-    "xenoblade chronicles 3",
-    "xenoblade 3",
-    "future redeemed"
-   ],
-   "balanced": []
-  },
-  "zh-CN": {
-   "basic": [
-    "异度神剑3",
-    "异度3",
-    "xenoblade 3",
-    "future redeemed"
-   ],
-   "balanced": []
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2022-07-29",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q110875814",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-12-03",
+        "place": "Nintendo Switch 2",
+        "note": "Switch 2 edition launches December 3, 2026",
+        "sources": [
+          {
+            "host": "geo.tv",
+            "url": "https://www.geo.tv/latest/692920-nintendo-switch-2-bound-xenoblade-chronicles-3-gets-version-300-update",
+            "quote": "The game Xenoblade Chronicles 3 has now received a new Version 3.0.0 update, which prepares the ground for the Nintendo Switch 2 Edition that is scheduled for December 3, 2026."
+          },
+          {
+            "host": "theouterhaven.net",
+            "url": "https://www.theouterhaven.net/nintendo-reveals-xenoblade-chronicles-3-switch-2-enhancements-and-new-content-in-latest-trailer/",
+            "quote": "Nintendo has released a new overview trailer for Xenoblade Chronicles 3 – Nintendo Switch 2 Edition , highlighting several performance enhancements and new content ahead of its December 3, 2026, release."
+          },
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/xenoblade-chronicles-3-switch-2-edition-update-177553/",
+            "quote": "That's when the Xenoblade Chronicles 3 Switch 2 Edition arrives, and Nintendo has already shipped the update that prepares the game for it."
+          },
+          {
+            "host": "gematsu.com",
+            "url": "https://www.gematsu.com/2026/09/xenoblade-chronicles-3-nintendo-switch-2-edition-reveals-heroes-vault-mode-new-hero-shimmer",
+            "quote": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition is due out on December 3."
+          },
+          {
+            "host": "wccftech.com",
+            "url": "https://wccftech.com/xenoblade-chronicles-3-4k60-fps-switch-2-xenoblade-2-pc-port-120-fps/",
+            "quote": "The trailer confirms the improvements coming to the game on December 3 , which include enhanced 4K resolution in docked mode and 1080p resolution in handheld mode, newly voiced event scenes, and 60 FPS gameplay over the 30 FPS of the origin"
+          }
+        ],
+        "status": "confirmed"
+      }
+    ],
+    "threat": {
+      "level": "archive",
+      "whispers_from": "2022-07-15",
+      "leaking_from": "2022-07-26",
+      "everyone_knows_from": "2022-08-06",
+      "all_clear": "2022-08-19",
+      "first_out": "2022-07-29"
+    }
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Xenoblade Chronicles 3",
-   "desc": "Xenoblade Chronicles 3 is a long RPG whose late twists tie the whole series together. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Monolith Soft's 2022 RPG takes dozens of hours, and its late reveals connect the earlier Xenoblade games, so lore talk spoils it.",
-   "why_h": "Series lore is the spoiler",
-   "why": "<p>The biggest twists are about who the enemy really is and how this world links to Xenoblade 1 and 2. Fans explain those links in lore videos, and the Future Redeemed expansion adds more.</p><p>Mute the title with Xenoblade 3, Noah, Mio and words like ending, lore and Future Redeemed.</p>"
-  },
-  "ru": {
-   "name": "Xenoblade Chronicles 3",
-   "desc": "Xenoblade Chronicles 3 — длинная RPG, поздние повороты которой связывают всю серию. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "RPG от Monolith Soft 2022 года проходится десятки часов, а поздние раскрытия связывают её с прошлыми Xenoblade, поэтому разговоры о лоре её спойлерят.",
-   "why_h": "Лор серии и есть спойлер",
-   "why": "<p>Главные повороты — кто на самом деле враг и как этот мир связан с Xenoblade 1 и 2. Фанаты разбирают эти связи в роликах по лору, а дополнение Future Redeemed добавляет ещё.</p><p>Мьють название вместе с Xenoblade 3, «Ноа», «Мио» и словами «концовка», «лор» и Future Redeemed.</p>"
-  },
-  "uk": {
-   "name": "Xenoblade Chronicles 3"
-  },
-  "pl": {
-   "name": "Xenoblade Chronicles 3",
-   "desc": "Xenoblade Chronicles 3 to długie RPG, którego późne zwroty łączą całą serię. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "RPG od Monolith Soft z 2022 roku zajmuje dziesiątki godzin, a późne odkrycia łączą je z wcześniejszymi Xenoblade, więc rozmowy o lore je spoilerują.",
-   "why_h": "Lore serii to spoiler",
-   "why": "<p>Największe zwroty dotyczą tego, kim naprawdę jest wróg i jak ten świat łączy się z Xenoblade 1 i 2. Fani tłumaczą te powiązania w filmikach o lore, a dodatek Future Redeemed dokłada więcej.</p><p>Wycisz tytuł razem z Xenoblade 3, Noah, Mio i słowami zakończenie, lore i Future Redeemed.</p>"
-  },
-  "de": {
-   "name": "Xenoblade Chronicles 3"
-  },
-  "fr": {
-   "name": "Xenoblade Chronicles 3"
-  },
-  "es": {
-   "name": "Xenoblade Chronicles 3"
-  },
-  "it": {
-   "name": "Xenoblade Chronicles 3"
-  },
-  "pt-BR": {
-   "name": "Xenoblade Chronicles 3",
-   "desc": "Xenoblade Chronicles 3 é um RPG longo cujas viradas finais amarram a série toda. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O RPG de 2022 da Monolith Soft leva dezenas de horas, e as revelações finais ligam o jogo aos Xenoblade anteriores, então falar de lore estraga.",
-   "why_h": "O lore da série é o spoiler",
-   "why": "<p>As maiores viradas são sobre quem é o inimigo de verdade e como este mundo se liga a Xenoblade 1 e 2. Os fãs explicam essas ligações em vídeos de lore, e a expansão Future Redeemed acrescenta mais.</p><p>Silencie o título com Xenoblade 3, Noah, Mio e palavras como final, lore e Future Redeemed.</p>"
-  },
-  "tr": {
-   "name": "Xenoblade Chronicles 3"
-  },
-  "ja": {
-   "name": "ゼノブレイド3"
-  },
-  "ko": {
-   "name": "제노블레이드 크로니클스 3"
-  },
-  "zh-CN": {
-   "name": "异度神剑3"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-xenoblade-chronicles-3-spoilers.html",
-   "block/xenoblade-3.html",
-   "mute-list/xenoblade-3.html"
-  ],
-  "de": [
-   "avoid-xenoblade-chronicles-3-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-xenoblade-chronicles-3-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-xenoblade-chronicles-3-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-xenoblade-chronicles-3-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-xenoblade-chronicles-3-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-xenoblade-chronicles-3-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-xenoblade-chronicles-3-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-xenoblade-chronicles-3-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-xenoblade-chronicles-3-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-xenoblade-chronicles-3-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-xenoblade-chronicles-3-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-xenoblade-chronicles-3-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-xenoblade-chronicles-3-spoilers",
-  "kind": "game"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

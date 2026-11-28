@@ -1,316 +1,399 @@
 {
- "id": "metaphor-refantazio",
- "slug": "metaphor-refantazio",
- "media": "games",
- "url": "/games/metaphor-refantazio/",
- "names": {
-  "en": "Metaphor: ReFantazio",
-  "ru": "Metaphor: ReFantazio",
-  "uk": "Metaphor: ReFantazio",
-  "pl": "Metaphor: ReFantazio",
-  "de": "Metaphor: ReFantazio",
-  "fr": "Metaphor: ReFantazio",
-  "es": "Metaphor: ReFantazio",
-  "it": "Metaphor: ReFantazio",
-  "pt-BR": "Metaphor: ReFantazio",
-  "tr": "Metaphor: ReFantazio",
-  "ja": "メタファー：リファンタジオ",
-  "ko": "메타포: 리판타지오",
-  "zh-CN": "暗喻幻想：ReFantazio"
- },
- "release": {
-  "date": "2024-10-11",
-  "status": "confirmed",
-  "source": "https://www.wikidata.org/wiki/Q119362054",
-  "platforms": null,
-  "wikidata_date": "2024-10-11"
- },
- "season": null,
- "wikidata": "Q119362054",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "metaphor refantazio",
-    "metaphor: refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "louis guiabern",
-    "strohl",
-    "grius"
-   ]
+  "id": "metaphor-refantazio",
+  "slug": "metaphor-refantazio",
+  "media": "games",
+  "url": "/games/metaphor-refantazio/",
+  "names": {
+    "en": "Metaphor: ReFantazio",
+    "ru": "Metaphor: ReFantazio",
+    "uk": "Metaphor: ReFantazio",
+    "pl": "Metaphor: ReFantazio",
+    "de": "Metaphor: ReFantazio",
+    "fr": "Metaphor: ReFantazio",
+    "es": "Metaphor: ReFantazio",
+    "it": "Metaphor: ReFantazio",
+    "pt-BR": "Metaphor: ReFantazio",
+    "tr": "Metaphor: ReFantazio",
+    "ja": "メタファー：リファンタジオ",
+    "ko": "메타포: 리판타지오",
+    "zh-CN": "暗喻幻想：ReFantazio"
   },
-  "de": {
-   "basic": [
-    "metaphor refantazio",
-    "metaphor: refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "louis guiabern",
-    "strohl",
-    "grius"
-   ]
+  "release": {
+    "date": "2024-10-11",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q119362054",
+    "platforms": null,
+    "wikidata_date": "2024-10-11"
   },
-  "es": {
-   "basic": [
-    "metaphor refantazio",
-    "metaphor: refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "louis guiabern",
-    "strohl",
-    "grius"
-   ]
+  "season": null,
+  "wikidata": "Q119362054",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "metaphor refantazio",
+        "metaphor: refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "louis guiabern",
+        "strohl",
+        "grius"
+      ]
+    },
+    "de": {
+      "basic": [
+        "metaphor refantazio",
+        "metaphor: refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "louis guiabern",
+        "strohl",
+        "grius"
+      ]
+    },
+    "es": {
+      "basic": [
+        "metaphor refantazio",
+        "metaphor: refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "louis guiabern",
+        "strohl",
+        "grius"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "metaphor refantazio",
+        "metaphor: refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "louis guiabern",
+        "strohl",
+        "grius"
+      ]
+    },
+    "it": {
+      "basic": [
+        "metaphor refantazio",
+        "metaphor: refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "louis guiabern",
+        "strohl",
+        "grius"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "メタファー リファンタジオ",
+        "メタファー",
+        "metaphor refantazio",
+        "euchronia"
+      ],
+      "balanced": [
+        "ルイ・グイアベルン",
+        "ストロール",
+        "グリウス"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "메타포 리판타지오",
+        "메타포",
+        "metaphor refantazio",
+        "euchronia"
+      ],
+      "balanced": [
+        "루이 기아베른",
+        "스트롤",
+        "그리우스"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "metaphor refantazio",
+        "metaphor: refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "louis guiabern",
+        "strohl",
+        "grius"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "metaphor refantazio",
+        "metaphor: refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "louis guiabern",
+        "strohl",
+        "grius"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "метафора рефантазио",
+        "metaphor refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "луи гиаберн",
+        "штрол",
+        "гриус"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "metaphor refantazio",
+        "metaphor: refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "louis guiabern",
+        "strohl",
+        "grius"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "метафора рефантазіо",
+        "metaphor refantazio",
+        "metaphor atlus",
+        "euchronia"
+      ],
+      "balanced": [
+        "луї гіаберн",
+        "штрол",
+        "гріус"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "暗喻幻想",
+        "refantazio",
+        "metaphor refantazio",
+        "euchronia"
+      ],
+      "balanced": [
+        "路易·吉亚贝伦",
+        "斯特罗尔",
+        "格里乌斯"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "metaphor refantazio",
-    "metaphor: refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "louis guiabern",
-    "strohl",
-    "grius"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Metaphor: ReFantazio",
+      "desc": "Metaphor: ReFantazio is a long Atlus RPG, so players spend weeks in it while the late-game twists are online. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Atlus' fantasy RPG takes many dozens of hours to finish, so most players are still mid-game when the twists are already online.",
+      "why_h": "A long game gives spoilers time",
+      "why": "<p>The election plot, the true villain and the final dungeon are discussed in guides and videos long before an average player gets there. Searching for a boss strategy often shows story spoilers in the results.</p><p>Mute the title with Metaphor, Louis and words like ending, final dungeon and true villain.</p>"
+    },
+    "ru": {
+      "name": "Metaphor: ReFantazio",
+      "desc": "Metaphor: ReFantazio — длинная RPG от Atlus: игроки неделями в ней, а поздние повороты уже в сети. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Фэнтези-RPG от Atlus проходится многие десятки часов, так что большинство ещё в середине, когда повороты уже в сети.",
+      "why_h": "Длинная игра даёт спойлерам время",
+      "why": "<p>Сюжет с выборами, настоящий злодей и финальное подземелье разобраны в гайдах и роликах задолго до того, как туда дойдёт обычный игрок. Поиск тактики против босса часто выдаёт спойлеры прямо в результатах.</p><p>Мьють название вместе с Metaphor, «Луи» и словами «концовка», «финальное подземелье» и «настоящий злодей».</p>"
+    },
+    "uk": {
+      "name": "Metaphor: ReFantazio"
+    },
+    "pl": {
+      "name": "Metaphor: ReFantazio",
+      "desc": "Metaphor: ReFantazio to długie RPG od Atlusa, więc gracze siedzą w nim tygodniami, a późne zwroty są już w sieci. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Fantasy RPG od Atlusa zajmuje dziesiątki godzin, więc większość graczy jest w połowie, gdy zwroty już krążą w sieci.",
+      "why_h": "Długa gra daje spoilerom czas",
+      "why": "<p>Wątek wyborów, prawdziwy złoczyńca i ostatni loch są omawiane w poradnikach i filmikach na długo, zanim dotrze tam przeciętny gracz. Szukanie taktyki na bossa często pokazuje spoilery w wynikach.</p><p>Wycisz tytuł razem z Metaphor, Louis i słowami zakończenie, ostatni loch i prawdziwy złoczyńca.</p>"
+    },
+    "de": {
+      "name": "Metaphor: ReFantazio"
+    },
+    "fr": {
+      "name": "Metaphor: ReFantazio"
+    },
+    "es": {
+      "name": "Metaphor: ReFantazio"
+    },
+    "it": {
+      "name": "Metaphor: ReFantazio"
+    },
+    "pt-BR": {
+      "name": "Metaphor: ReFantazio",
+      "desc": "Metaphor: ReFantazio é um RPG longo da Atlus, então os jogadores passam semanas nele enquanto as viradas finais já estão na internet. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O RPG de fantasia da Atlus leva dezenas de horas, então a maioria ainda está no meio quando as viradas já estão na internet.",
+      "why_h": "Um jogo longo dá tempo ao spoiler",
+      "why": "<p>A trama da eleição, o verdadeiro vilão e a masmorra final são discutidos em guias e vídeos muito antes de um jogador comum chegar lá. Buscar estratégia para um chefe muitas vezes mostra spoiler nos resultados.</p><p>Silencie o título com Metaphor, Louis e palavras como final, masmorra final e verdadeiro vilão.</p>"
+    },
+    "tr": {
+      "name": "Metaphor: ReFantazio"
+    },
+    "ja": {
+      "name": "メタファー：リファンタジオ"
+    },
+    "ko": {
+      "name": "메타포: 리판타지오"
+    },
+    "zh-CN": {
+      "name": "暗喻幻想：ReFantazio"
+    }
   },
-  "it": {
-   "basic": [
-    "metaphor refantazio",
-    "metaphor: refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "louis guiabern",
-    "strohl",
-    "grius"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-metaphor-refantazio-spoilers.html",
+      "block/metaphor-refantazio.html",
+      "mute-list/metaphor-refantazio.html"
+    ],
+    "de": [
+      "avoid-metaphor-refantazio-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-metaphor-refantazio-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-metaphor-refantazio-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-metaphor-refantazio-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-metaphor-refantazio-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-metaphor-refantazio-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-metaphor-refantazio-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-metaphor-refantazio-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-metaphor-refantazio-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-metaphor-refantazio-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-metaphor-refantazio-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-metaphor-refantazio-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "メタファー リファンタジオ",
-    "メタファー",
-    "metaphor refantazio",
-    "euchronia"
-   ],
-   "balanced": [
-    "ルイ・グイアベルン",
-    "ストロール",
-    "グリウス"
-   ]
+  "legacy": {
+    "page": "avoid-metaphor-refantazio-spoilers",
+    "kind": "game"
   },
-  "ko": {
-   "basic": [
-    "메타포 리판타지오",
-    "메타포",
-    "metaphor refantazio",
-    "euchronia"
-   ],
-   "balanced": [
-    "루이 기아베른",
-    "스트롤",
-    "그리우스"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "metaphor refantazio",
-    "metaphor: refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "louis guiabern",
-    "strohl",
-    "grius"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "metaphor refantazio",
-    "metaphor: refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "louis guiabern",
-    "strohl",
-    "grius"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "метафора рефантазио",
-    "metaphor refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "луи гиаберн",
-    "штрол",
-    "гриус"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "metaphor refantazio",
-    "metaphor: refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "louis guiabern",
-    "strohl",
-    "grius"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "метафора рефантазіо",
-    "metaphor refantazio",
-    "metaphor atlus",
-    "euchronia"
-   ],
-   "balanced": [
-    "луї гіаберн",
-    "штрол",
-    "гріус"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "暗喻幻想",
-    "refantazio",
-    "metaphor refantazio",
-    "euchronia"
-   ],
-   "balanced": [
-    "路易·吉亚贝伦",
-    "斯特罗尔",
-    "格里乌斯"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2024-10-11",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q119362054",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2025-05-02",
+        "place": "",
+        "note": "PC case components collaboration announced",
+        "sources": [
+          {
+            "host": "animenewsnetwork.com",
+            "url": "https://www.animenewsnetwork.com/press-release/2025-05-02/atlus-debuts-new-line-of-metaphor-refantazio-pc-case-components-designed-in-collaboration-with-hyte/.224138",
+            "quote": "Atlus Debuts New Line Of Metaphor: ReFantazio™ PC Case Components Designed In Collaboration With HYTE"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-10-12",
+        "place": "Japan",
+        "note": "Prologue demo released on Japanese eShop",
+        "sources": [
+          {
+            "host": "polygon.com",
+            "url": "https://www.polygon.com/nintendo-switch-2-metaphor-refantazio-rpg-prologue-demo-released/",
+            "quote": "As spotted by RPG Site , the game's Prologue Demo has started to appear for download as of Oct. 12. Currently, the demo is available on the Japanese and Australian eShops"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-10-12",
+        "place": "Australia",
+        "note": "Prologue demo released on Australian eShop",
+        "sources": [
+          {
+            "host": "polygon.com",
+            "url": "https://www.polygon.com/nintendo-switch-2-metaphor-refantazio-rpg-prologue-demo-released/",
+            "quote": "As spotted by RPG Site , the game's Prologue Demo has started to appear for download as of Oct. 12. Currently, the demo is available on the Japanese and Australian eShops"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-12",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q119362054",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "archive",
+      "whispers_from": "2024-09-27",
+      "leaking_from": "2024-10-08",
+      "everyone_knows_from": "2024-10-19",
+      "all_clear": "2024-11-01",
+      "first_out": "2024-10-11"
+    }
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Metaphor: ReFantazio",
-   "desc": "Metaphor: ReFantazio is a long Atlus RPG, so players spend weeks in it while the late-game twists are online. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Atlus' fantasy RPG takes many dozens of hours to finish, so most players are still mid-game when the twists are already online.",
-   "why_h": "A long game gives spoilers time",
-   "why": "<p>The election plot, the true villain and the final dungeon are discussed in guides and videos long before an average player gets there. Searching for a boss strategy often shows story spoilers in the results.</p><p>Mute the title with Metaphor, Louis and words like ending, final dungeon and true villain.</p>"
-  },
-  "ru": {
-   "name": "Metaphor: ReFantazio",
-   "desc": "Metaphor: ReFantazio — длинная RPG от Atlus: игроки неделями в ней, а поздние повороты уже в сети. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Фэнтези-RPG от Atlus проходится многие десятки часов, так что большинство ещё в середине, когда повороты уже в сети.",
-   "why_h": "Длинная игра даёт спойлерам время",
-   "why": "<p>Сюжет с выборами, настоящий злодей и финальное подземелье разобраны в гайдах и роликах задолго до того, как туда дойдёт обычный игрок. Поиск тактики против босса часто выдаёт спойлеры прямо в результатах.</p><p>Мьють название вместе с Metaphor, «Луи» и словами «концовка», «финальное подземелье» и «настоящий злодей».</p>"
-  },
-  "uk": {
-   "name": "Metaphor: ReFantazio"
-  },
-  "pl": {
-   "name": "Metaphor: ReFantazio",
-   "desc": "Metaphor: ReFantazio to długie RPG od Atlusa, więc gracze siedzą w nim tygodniami, a późne zwroty są już w sieci. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Fantasy RPG od Atlusa zajmuje dziesiątki godzin, więc większość graczy jest w połowie, gdy zwroty już krążą w sieci.",
-   "why_h": "Długa gra daje spoilerom czas",
-   "why": "<p>Wątek wyborów, prawdziwy złoczyńca i ostatni loch są omawiane w poradnikach i filmikach na długo, zanim dotrze tam przeciętny gracz. Szukanie taktyki na bossa często pokazuje spoilery w wynikach.</p><p>Wycisz tytuł razem z Metaphor, Louis i słowami zakończenie, ostatni loch i prawdziwy złoczyńca.</p>"
-  },
-  "de": {
-   "name": "Metaphor: ReFantazio"
-  },
-  "fr": {
-   "name": "Metaphor: ReFantazio"
-  },
-  "es": {
-   "name": "Metaphor: ReFantazio"
-  },
-  "it": {
-   "name": "Metaphor: ReFantazio"
-  },
-  "pt-BR": {
-   "name": "Metaphor: ReFantazio",
-   "desc": "Metaphor: ReFantazio é um RPG longo da Atlus, então os jogadores passam semanas nele enquanto as viradas finais já estão na internet. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O RPG de fantasia da Atlus leva dezenas de horas, então a maioria ainda está no meio quando as viradas já estão na internet.",
-   "why_h": "Um jogo longo dá tempo ao spoiler",
-   "why": "<p>A trama da eleição, o verdadeiro vilão e a masmorra final são discutidos em guias e vídeos muito antes de um jogador comum chegar lá. Buscar estratégia para um chefe muitas vezes mostra spoiler nos resultados.</p><p>Silencie o título com Metaphor, Louis e palavras como final, masmorra final e verdadeiro vilão.</p>"
-  },
-  "tr": {
-   "name": "Metaphor: ReFantazio"
-  },
-  "ja": {
-   "name": "メタファー：リファンタジオ"
-  },
-  "ko": {
-   "name": "메타포: 리판타지오"
-  },
-  "zh-CN": {
-   "name": "暗喻幻想：ReFantazio"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-metaphor-refantazio-spoilers.html",
-   "block/metaphor-refantazio.html",
-   "mute-list/metaphor-refantazio.html"
-  ],
-  "de": [
-   "avoid-metaphor-refantazio-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-metaphor-refantazio-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-metaphor-refantazio-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-metaphor-refantazio-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-metaphor-refantazio-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-metaphor-refantazio-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-metaphor-refantazio-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-metaphor-refantazio-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-metaphor-refantazio-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-metaphor-refantazio-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-metaphor-refantazio-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-metaphor-refantazio-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-metaphor-refantazio-spoilers",
-  "kind": "game"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

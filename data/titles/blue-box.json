@@ -1,329 +1,349 @@
 {
- "id": "blue-box",
- "slug": "blue-box",
- "media": "anime",
- "url": "/anime/blue-box/",
- "names": {
-  "en": "Blue Box",
-  "ru": "Синяя коробка",
-  "uk": "Синя коробка",
-  "pl": "Blue Box",
-  "de": "Blue Box",
-  "fr": "Blue Box",
-  "es": "Blue Box",
-  "it": "Blue Box",
-  "pt-BR": "Blue Box",
-  "tr": "Blue Box",
-  "ja": "アオのハコ",
-  "ko": "아오노 하코",
-  "zh-CN": "青之箱"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2021-04-12"
- },
- "season": null,
- "wikidata": "Q106447820",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "blue box",
-    "blue box season 2",
-    "ao no hako",
-    "blue box manga"
-   ],
-   "balanced": [
-    "taiki inomata",
-    "chinatsu kano",
-    "hina chono",
-    "haryu"
-   ]
+  "id": "blue-box",
+  "slug": "blue-box",
+  "media": "anime",
+  "url": "/anime/blue-box/",
+  "names": {
+    "en": "Blue Box",
+    "ru": "Синяя коробка",
+    "uk": "Синя коробка",
+    "pl": "Blue Box",
+    "de": "Blue Box",
+    "fr": "Blue Box",
+    "es": "Blue Box",
+    "it": "Blue Box",
+    "pt-BR": "Blue Box",
+    "tr": "Blue Box",
+    "ja": "アオのハコ",
+    "ko": "아오노 하코",
+    "zh-CN": "青之箱"
   },
-  "de": {
-   "basic": [
-    "blue box",
-    "blue box season 2",
-    "ao no hako",
-    "blue box manga"
-   ],
-   "balanced": [
-    "taiki inomata",
-    "chinatsu kano",
-    "hina chono",
-    "haryu"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2021-04-12"
   },
-  "es": {
-   "basic": [
-    "blue box",
-    "blue box season 2",
-    "ao no hako",
-    "blue box manga"
-   ],
-   "balanced": [
-    "taiki inomata",
-    "chinatsu kano",
-    "hina chono",
-    "haryu"
-   ]
+  "season": null,
+  "wikidata": "Q106447820",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "blue box",
+        "blue box season 2",
+        "ao no hako",
+        "blue box manga"
+      ],
+      "balanced": [
+        "taiki inomata",
+        "chinatsu kano",
+        "hina chono",
+        "haryu"
+      ]
+    },
+    "de": {
+      "basic": [
+        "blue box",
+        "blue box season 2",
+        "ao no hako",
+        "blue box manga"
+      ],
+      "balanced": [
+        "taiki inomata",
+        "chinatsu kano",
+        "hina chono",
+        "haryu"
+      ]
+    },
+    "es": {
+      "basic": [
+        "blue box",
+        "blue box season 2",
+        "ao no hako",
+        "blue box manga"
+      ],
+      "balanced": [
+        "taiki inomata",
+        "chinatsu kano",
+        "hina chono",
+        "haryu"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "blue box",
+        "blue box season 2",
+        "ao no hako",
+        "blue box manga"
+      ],
+      "balanced": [
+        "taiki inomata",
+        "chinatsu kano",
+        "hina chono",
+        "haryu"
+      ]
+    },
+    "it": {
+      "basic": [
+        "blue box",
+        "blue box season 2",
+        "ao no hako",
+        "blue box manga"
+      ],
+      "balanced": [
+        "taiki inomata",
+        "chinatsu kano",
+        "hina chono",
+        "haryu"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "アオのハコ",
+        "blue box",
+        "blue box season 2",
+        "blue box manga"
+      ],
+      "balanced": [
+        "猪股大喜",
+        "鹿野千夏",
+        "蝶野雛",
+        "針生"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "아오노 하코",
+        "blue box",
+        "blue box season 2",
+        "blue box manga"
+      ],
+      "balanced": [
+        "이노마타 타이키",
+        "카노 치나츠",
+        "쵸노 히나",
+        "하류"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "blue box",
+        "blue box season 2",
+        "ao no hako",
+        "blue box manga"
+      ],
+      "balanced": [
+        "taiki inomata",
+        "chinatsu kano",
+        "hina chono",
+        "haryu"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "blue box",
+        "blue box season 2",
+        "ao no hako",
+        "blue box manga"
+      ],
+      "balanced": [
+        "taiki inomata",
+        "chinatsu kano",
+        "hina chono",
+        "haryu"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "синяя коробка",
+        "blue box",
+        "blue box season 2",
+        "blue box manga"
+      ],
+      "balanced": [
+        "тайки иномата",
+        "тинацу кано",
+        "хина тёно",
+        "харю"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "blue box",
+        "blue box season 2",
+        "ao no hako",
+        "blue box manga"
+      ],
+      "balanced": [
+        "taiki inomata",
+        "chinatsu kano",
+        "hina chono",
+        "haryu"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "синя коробка",
+        "blue box",
+        "blue box season 2",
+        "blue box manga"
+      ],
+      "balanced": [
+        "тайкі іномата",
+        "чінацу кано",
+        "хіна чьоно",
+        "гарю"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "青之箱",
+        "blue box",
+        "blue box season 2",
+        "blue box manga"
+      ],
+      "balanced": [
+        "猪股大喜",
+        "鹿野千夏",
+        "蝶野雏",
+        "针生"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "blue box",
-    "blue box season 2",
-    "ao no hako",
-    "blue box manga"
-   ],
-   "balanced": [
-    "taiki inomata",
-    "chinatsu kano",
-    "hina chono",
-    "haryu"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Blue Box",
+      "desc": "Blue Box is a weekly Shonen Jump romance, and who ends up with whom is the spoiler. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Kouji Miura's manga runs weekly in Shonen Jump, ahead of the anime, and the romance is the whole story.",
+      "why_h": "In a romance, one panel is enough",
+      "why": "<p>The biggest spoilers here are not fights but confessions and couples. A single shared panel or ship edit can tell you how the story goes.</p><p>Mute the title with the main characters' names and words like confession, chapter and manga.</p>"
+    },
+    "ru": {
+      "name": "Синяя коробка",
+      "desc": "«Синяя коробка» — еженедельная романтическая манга в Shonen Jump, и спойлер здесь то, кто с кем будет. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Манга Кодзи Миуры выходит каждую неделю в Shonen Jump, впереди аниме, и вся история держится на романтике.",
+      "why_h": "В романтике хватает одной страницы",
+      "why": "<p>Главные спойлеры тут не битвы, а признания и пары. Одна выложенная страница или эдит с парой расскажут, чем всё идёт.</p><p>Мьють название вместе с именами главных героев и словами «признание», «глава» и «манга».</p>"
+    },
+    "uk": {
+      "name": "Синя коробка"
+    },
+    "pl": {
+      "name": "Blue Box",
+      "desc": "Blue Box to cotygodniowy romans w Shonen Jump, a spoilerem jest to, kto będzie z kim. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Manga Koujiego Miury wychodzi co tydzień w Shonen Jump, przed anime, a cała historia to romans.",
+      "why_h": "W romansie wystarczy jedna strona",
+      "why": "<p>Największe spoilery to tu nie walki, tylko wyznania i pary. Jedna udostępniona strona albo edit z parą powie, w którą stronę idzie historia.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami wyznanie, rozdział i manga.</p>"
+    },
+    "de": {
+      "name": "Blue Box"
+    },
+    "fr": {
+      "name": "Blue Box"
+    },
+    "es": {
+      "name": "Blue Box"
+    },
+    "it": {
+      "name": "Blue Box"
+    },
+    "pt-BR": {
+      "name": "Blue Box",
+      "desc": "Blue Box é um romance semanal da Shonen Jump, e o spoiler é quem fica com quem. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O mangá de Kouji Miura sai toda semana na Shonen Jump, à frente do anime, e o romance é a história inteira.",
+      "why_h": "Num romance, uma página basta",
+      "why": "<p>Os maiores spoilers aqui não são lutas, e sim declarações e casais. Uma página compartilhada ou um edit de casal já mostra para onde a história vai.</p><p>Silencie o título com os nomes dos protagonistas e palavras como declaração, capítulo e mangá.</p>"
+    },
+    "tr": {
+      "name": "Blue Box"
+    },
+    "ja": {
+      "name": "アオのハコ"
+    },
+    "ko": {
+      "name": "아오노 하코"
+    },
+    "zh-CN": {
+      "name": "青之箱"
+    }
   },
-  "it": {
-   "basic": [
-    "blue box",
-    "blue box season 2",
-    "ao no hako",
-    "blue box manga"
-   ],
-   "balanced": [
-    "taiki inomata",
-    "chinatsu kano",
-    "hina chono",
-    "haryu"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-blue-box-spoilers.html",
+      "block/blue-box.html",
+      "mute-list/blue-box.html"
+    ],
+    "de": [
+      "avoid-blue-box-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-blue-box-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-blue-box-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-blue-box-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-blue-box-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-blue-box-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-blue-box-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-blue-box-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-blue-box-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-blue-box-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-blue-box-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-blue-box-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "アオのハコ",
-    "blue box",
-    "blue box season 2",
-    "blue box manga"
-   ],
-   "balanced": [
-    "猪股大喜",
-    "鹿野千夏",
-    "蝶野雛",
-    "針生"
-   ]
+  "legacy": {
+    "page": "avoid-blue-box-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "아오노 하코",
-    "blue box",
-    "blue box season 2",
-    "blue box manga"
-   ],
-   "balanced": [
-    "이노마타 타이키",
-    "카노 치나츠",
-    "쵸노 히나",
-    "하류"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "blue box",
-    "blue box season 2",
-    "ao no hako",
-    "blue box manga"
-   ],
-   "balanced": [
-    "taiki inomata",
-    "chinatsu kano",
-    "hina chono",
-    "haryu"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "blue box",
-    "blue box season 2",
-    "ao no hako",
-    "blue box manga"
-   ],
-   "balanced": [
-    "taiki inomata",
-    "chinatsu kano",
-    "hina chono",
-    "haryu"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "синяя коробка",
-    "blue box",
-    "blue box season 2",
-    "blue box manga"
-   ],
-   "balanced": [
-    "тайки иномата",
-    "тинацу кано",
-    "хина тёно",
-    "харю"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "blue box",
-    "blue box season 2",
-    "ao no hako",
-    "blue box manga"
-   ],
-   "balanced": [
-    "taiki inomata",
-    "chinatsu kano",
-    "hina chono",
-    "haryu"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "синя коробка",
-    "blue box",
-    "blue box season 2",
-    "blue box manga"
-   ],
-   "balanced": [
-    "тайкі іномата",
-    "чінацу кано",
-    "хіна чьоно",
-    "гарю"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "青之箱",
-    "blue box",
-    "blue box season 2",
-    "blue box manga"
-   ],
-   "balanced": [
-    "猪股大喜",
-    "鹿野千夏",
-    "蝶野雏",
-    "针生"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-10-25",
+        "place": "Japan",
+        "note": "Blue Box Season 2 Episode 4 release date",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/blue-box-season-2-episode-053000000.html",
+            "quote": "it has been confirmed that Blue Box Season 2 Episode 4 is going to be released on October 25, 2026"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Blue Box",
-   "desc": "Blue Box is a weekly Shonen Jump romance, and who ends up with whom is the spoiler. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Kouji Miura's manga runs weekly in Shonen Jump, ahead of the anime, and the romance is the whole story.",
-   "why_h": "In a romance, one panel is enough",
-   "why": "<p>The biggest spoilers here are not fights but confessions and couples. A single shared panel or ship edit can tell you how the story goes.</p><p>Mute the title with the main characters' names and words like confession, chapter and manga.</p>"
-  },
-  "ru": {
-   "name": "Синяя коробка",
-   "desc": "«Синяя коробка» — еженедельная романтическая манга в Shonen Jump, и спойлер здесь то, кто с кем будет. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Манга Кодзи Миуры выходит каждую неделю в Shonen Jump, впереди аниме, и вся история держится на романтике.",
-   "why_h": "В романтике хватает одной страницы",
-   "why": "<p>Главные спойлеры тут не битвы, а признания и пары. Одна выложенная страница или эдит с парой расскажут, чем всё идёт.</p><p>Мьють название вместе с именами главных героев и словами «признание», «глава» и «манга».</p>"
-  },
-  "uk": {
-   "name": "Синя коробка"
-  },
-  "pl": {
-   "name": "Blue Box",
-   "desc": "Blue Box to cotygodniowy romans w Shonen Jump, a spoilerem jest to, kto będzie z kim. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Manga Koujiego Miury wychodzi co tydzień w Shonen Jump, przed anime, a cała historia to romans.",
-   "why_h": "W romansie wystarczy jedna strona",
-   "why": "<p>Największe spoilery to tu nie walki, tylko wyznania i pary. Jedna udostępniona strona albo edit z parą powie, w którą stronę idzie historia.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami wyznanie, rozdział i manga.</p>"
-  },
-  "de": {
-   "name": "Blue Box"
-  },
-  "fr": {
-   "name": "Blue Box"
-  },
-  "es": {
-   "name": "Blue Box"
-  },
-  "it": {
-   "name": "Blue Box"
-  },
-  "pt-BR": {
-   "name": "Blue Box",
-   "desc": "Blue Box é um romance semanal da Shonen Jump, e o spoiler é quem fica com quem. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O mangá de Kouji Miura sai toda semana na Shonen Jump, à frente do anime, e o romance é a história inteira.",
-   "why_h": "Num romance, uma página basta",
-   "why": "<p>Os maiores spoilers aqui não são lutas, e sim declarações e casais. Uma página compartilhada ou um edit de casal já mostra para onde a história vai.</p><p>Silencie o título com os nomes dos protagonistas e palavras como declaração, capítulo e mangá.</p>"
-  },
-  "tr": {
-   "name": "Blue Box"
-  },
-  "ja": {
-   "name": "アオのハコ"
-  },
-  "ko": {
-   "name": "아오노 하코"
-  },
-  "zh-CN": {
-   "name": "青之箱"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-blue-box-spoilers.html",
-   "block/blue-box.html",
-   "mute-list/blue-box.html"
-  ],
-  "de": [
-   "avoid-blue-box-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-blue-box-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-blue-box-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-blue-box-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-blue-box-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-blue-box-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-blue-box-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-blue-box-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-blue-box-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-blue-box-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-blue-box-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-blue-box-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-blue-box-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

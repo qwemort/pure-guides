@@ -1,293 +1,313 @@
 {
- "id": "bad-monkey",
- "slug": "bad-monkey",
- "media": "tv",
- "url": "/tv/bad-monkey/",
- "names": {
-  "en": "Bad Monkey",
-  "ru": "Плохая обезьяна",
-  "uk": "Погана мавпа",
-  "pl": "Bad Monkey",
-  "de": "Bad Monkey",
-  "fr": "Bad Monkey",
-  "es": "Bad Monkey",
-  "it": "Bad Monkey",
-  "pt-BR": "Bad Monkey",
-  "tr": "Bad Monkey",
-  "ja": "バッド・モンキー",
-  "ko": "배드 몽키",
-  "zh-CN": "坏猴子"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2024-08-14"
- },
- "season": null,
- "wikidata": "Q110864087",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey apple tv",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "andrew yancy",
-    "rosa campesino",
-    "eve stripling",
-    "neville stafford"
-   ]
+  "id": "bad-monkey",
+  "slug": "bad-monkey",
+  "media": "tv",
+  "url": "/tv/bad-monkey/",
+  "names": {
+    "en": "Bad Monkey",
+    "ru": "Плохая обезьяна",
+    "uk": "Погана мавпа",
+    "pl": "Bad Monkey",
+    "de": "Bad Monkey",
+    "fr": "Bad Monkey",
+    "es": "Bad Monkey",
+    "it": "Bad Monkey",
+    "pt-BR": "Bad Monkey",
+    "tr": "Bad Monkey",
+    "ja": "バッド・モンキー",
+    "ko": "배드 몽키",
+    "zh-CN": "坏猴子"
   },
-  "de": {
-   "basic": [
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey apple tv",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "andrew yancy"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2024-08-14"
   },
-  "es": {
-   "basic": [
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey apple tv",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "andrew yancy"
-   ]
+  "season": null,
+  "wikidata": "Q110864087",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey apple tv",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "andrew yancy",
+        "rosa campesino",
+        "eve stripling",
+        "neville stafford"
+      ]
+    },
+    "de": {
+      "basic": [
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey apple tv",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "andrew yancy"
+      ]
+    },
+    "es": {
+      "basic": [
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey apple tv",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "andrew yancy"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey apple tv",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "andrew yancy"
+      ]
+    },
+    "it": {
+      "basic": [
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey apple tv",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "andrew yancy"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "バッド・モンキー",
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "アンドリュー・ヤンシー"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "배드 몽키",
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "앤드루 얀시"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey apple tv",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "andrew yancy"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey apple tv",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "andrew yancy"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "плохая обезьяна",
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "эндрю янси"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey apple tv",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "andrew yancy"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "погана мавпа",
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "ендрю янсі"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "坏猴子",
+        "bad monkey",
+        "bad monkey season 2",
+        "bad monkey finale"
+      ],
+      "balanced": [
+        "安德鲁·扬西"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey apple tv",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "andrew yancy"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Bad Monkey",
+      "desc": "Bad Monkey adapts Carl Hiaasen's novel, so book readers already know how the mystery ends. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The Apple TV+ series adapts Carl Hiaasen's 2013 novel, so readers already know who is behind the crime that starts it all.",
+      "why_h": "A mystery with a published answer",
+      "why": "<p>The whole show hangs on one question, and the book answers it. Recaps and \"book vs show\" posts often mention the answer in the title.</p><p>Mute the title with the main characters' names and words like killer, ending and book.</p>"
+    },
+    "ru": {
+      "name": "Плохая обезьяна",
+      "desc": "«Плохая обезьяна» экранизирует роман Карла Хайасена, так что читатели знают разгадку. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал Apple TV+ экранизирует роман Карла Хайасена 2013 года, и читатели уже знают, кто стоит за преступлением, с которого всё начинается.",
+      "why_h": "Детектив с опубликованным ответом",
+      "why": "<p>Весь сериал держится на одном вопросе, а книга на него отвечает. Пересказы и посты «книга против сериала» часто выдают ответ прямо в заголовке.</p><p>Мьють название вместе с именами главных героев и словами «убийца», «концовка» и «книга».</p>"
+    },
+    "uk": {
+      "name": "Погана мавпа"
+    },
+    "pl": {
+      "name": "Bad Monkey",
+      "desc": "Bad Monkey adaptuje powieść Carla Hiaasena, więc czytelnicy znają rozwiązanie zagadki. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial Apple TV+ adaptuje powieść Carla Hiaasena z 2013 roku, więc czytelnicy wiedzą, kto stoi za zbrodnią, od której wszystko się zaczyna.",
+      "why_h": "Zagadka z opublikowaną odpowiedzią",
+      "why": "<p>Cały serial wisi na jednym pytaniu, a książka na nie odpowiada. Streszczenia i posty „książka kontra serial” często zdradzają odpowiedź w tytule.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami zabójca, zakończenie i książka.</p>"
+    },
+    "de": {
+      "name": "Bad Monkey"
+    },
+    "fr": {
+      "name": "Bad Monkey"
+    },
+    "es": {
+      "name": "Bad Monkey"
+    },
+    "it": {
+      "name": "Bad Monkey"
+    },
+    "pt-BR": {
+      "name": "Bad Monkey",
+      "desc": "Bad Monkey adapta o livro de Carl Hiaasen, então quem leu já sabe como o mistério termina. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série da Apple TV+ adapta o livro de 2013 de Carl Hiaasen, então os leitores já sabem quem está por trás do crime que começa tudo.",
+      "why_h": "Um mistério com resposta publicada",
+      "why": "<p>A série inteira depende de uma pergunta, e o livro responde. Resumos e posts de \"livro vs série\" muitas vezes entregam a resposta no título.</p><p>Silencie o título com os nomes dos protagonistas e palavras como assassino, final e livro.</p>"
+    },
+    "tr": {
+      "name": "Bad Monkey"
+    },
+    "ja": {
+      "name": "バッド・モンキー"
+    },
+    "ko": {
+      "name": "배드 몽키"
+    },
+    "zh-CN": {
+      "name": "坏猴子"
+    }
   },
-  "it": {
-   "basic": [
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey apple tv",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "andrew yancy"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-bad-monkey-spoilers.html",
+      "block/bad-monkey.html",
+      "mute-list/bad-monkey.html"
+    ],
+    "de": [
+      "avoid-bad-monkey-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-bad-monkey-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-bad-monkey-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-bad-monkey-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-bad-monkey-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-bad-monkey-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-bad-monkey-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-bad-monkey-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-bad-monkey-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-bad-monkey-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-bad-monkey-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-bad-monkey-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "バッド・モンキー",
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "アンドリュー・ヤンシー"
-   ]
+  "legacy": {
+    "page": "avoid-bad-monkey-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "배드 몽키",
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "앤드루 얀시"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey apple tv",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "andrew yancy"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey apple tv",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "andrew yancy"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "плохая обезьяна",
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "эндрю янси"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey apple tv",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "andrew yancy"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "погана мавпа",
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "ендрю янсі"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "坏猴子",
-    "bad monkey",
-    "bad monkey season 2",
-    "bad monkey finale"
-   ],
-   "balanced": [
-    "安德鲁·扬西"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-12-02",
+        "place": "Apple TV",
+        "note": "Season 2 premieres on Apple TV",
+        "sources": [
+          {
+            "host": "decider.com",
+            "url": "https://decider.com/2026/11/12/bad-monkey-season-2-release-date-cast-apple-tv/",
+            "quote": "Bad Monkey Season 2 premieres on Apple TV with one episode on Wednesday, December 2, 2026"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Bad Monkey",
-   "desc": "Bad Monkey adapts Carl Hiaasen's novel, so book readers already know how the mystery ends. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The Apple TV+ series adapts Carl Hiaasen's 2013 novel, so readers already know who is behind the crime that starts it all.",
-   "why_h": "A mystery with a published answer",
-   "why": "<p>The whole show hangs on one question, and the book answers it. Recaps and \"book vs show\" posts often mention the answer in the title.</p><p>Mute the title with the main characters' names and words like killer, ending and book.</p>"
-  },
-  "ru": {
-   "name": "Плохая обезьяна",
-   "desc": "«Плохая обезьяна» экранизирует роман Карла Хайасена, так что читатели знают разгадку. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал Apple TV+ экранизирует роман Карла Хайасена 2013 года, и читатели уже знают, кто стоит за преступлением, с которого всё начинается.",
-   "why_h": "Детектив с опубликованным ответом",
-   "why": "<p>Весь сериал держится на одном вопросе, а книга на него отвечает. Пересказы и посты «книга против сериала» часто выдают ответ прямо в заголовке.</p><p>Мьють название вместе с именами главных героев и словами «убийца», «концовка» и «книга».</p>"
-  },
-  "uk": {
-   "name": "Погана мавпа"
-  },
-  "pl": {
-   "name": "Bad Monkey",
-   "desc": "Bad Monkey adaptuje powieść Carla Hiaasena, więc czytelnicy znają rozwiązanie zagadki. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial Apple TV+ adaptuje powieść Carla Hiaasena z 2013 roku, więc czytelnicy wiedzą, kto stoi za zbrodnią, od której wszystko się zaczyna.",
-   "why_h": "Zagadka z opublikowaną odpowiedzią",
-   "why": "<p>Cały serial wisi na jednym pytaniu, a książka na nie odpowiada. Streszczenia i posty „książka kontra serial” często zdradzają odpowiedź w tytule.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami zabójca, zakończenie i książka.</p>"
-  },
-  "de": {
-   "name": "Bad Monkey"
-  },
-  "fr": {
-   "name": "Bad Monkey"
-  },
-  "es": {
-   "name": "Bad Monkey"
-  },
-  "it": {
-   "name": "Bad Monkey"
-  },
-  "pt-BR": {
-   "name": "Bad Monkey",
-   "desc": "Bad Monkey adapta o livro de Carl Hiaasen, então quem leu já sabe como o mistério termina. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série da Apple TV+ adapta o livro de 2013 de Carl Hiaasen, então os leitores já sabem quem está por trás do crime que começa tudo.",
-   "why_h": "Um mistério com resposta publicada",
-   "why": "<p>A série inteira depende de uma pergunta, e o livro responde. Resumos e posts de \"livro vs série\" muitas vezes entregam a resposta no título.</p><p>Silencie o título com os nomes dos protagonistas e palavras como assassino, final e livro.</p>"
-  },
-  "tr": {
-   "name": "Bad Monkey"
-  },
-  "ja": {
-   "name": "バッド・モンキー"
-  },
-  "ko": {
-   "name": "배드 몽키"
-  },
-  "zh-CN": {
-   "name": "坏猴子"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-bad-monkey-spoilers.html",
-   "block/bad-monkey.html",
-   "mute-list/bad-monkey.html"
-  ],
-  "de": [
-   "avoid-bad-monkey-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-bad-monkey-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-bad-monkey-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-bad-monkey-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-bad-monkey-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-bad-monkey-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-bad-monkey-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-bad-monkey-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-bad-monkey-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-bad-monkey-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-bad-monkey-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-bad-monkey-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-bad-monkey-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }
