@@ -167,7 +167,7 @@ async function factSheet(c) {
     const all = [...new Set(Object.values(refs).flat())];
     const R = all.length ? await entities(all, 'labels|claims') : {};
     const lab = (id) => R[id]?.labels?.en?.value || '';
-    for (const [k, ids] of Object.entries(refs)) F[k] = ids.map(lab).filter(Boolean);
+    for (const [k, ids] of Object.entries(refs)) F[k] = [...new Set(ids.map(lab).filter(Boolean))];
     // первоисточник: автор и год (например, роман 1969 года) — только если они есть в Wikidata
     for (const id of refs.based_on) {
       const yr = claimYear(R[id], 'P577');
@@ -206,7 +206,7 @@ HARD RULES (a program checks them; breaking one throws the text away):
 - desc: 120-190 characters, one or two plain sentences, like the examples.
 - lead: 25-45 words, why this title is risky, plain words.
 - why_h: a short heading, max 55 characters.
-- why: exactly two <p> paragraphs, 60-140 words total, only <p> and <em> tags. Say where spoilers usually appear for this type of title (source material if FACT SHEET lists one, press screenings and premieres for films, streams and datamining for games, weekly episodes and manga readers for anime), and one practical tip about what NOT to mute (for example the bare series name, if it would hide news too).
+- why: exactly two <p> paragraphs, 60-140 words total, only <p> and <em> tags. Say where spoilers usually appear for this type of title (source material if FACT SHEET lists one, press screenings and premieres for films, streams and datamining for games, weekly episodes and manga readers for anime), and one practical tip about muting: mute the full title together with words like ending, spoilers and leak; only if the title is a common word or shares a name with a franchise or a book, warn not to mute that bare word because it hides unrelated posts. Never suggest muting people's or companies' names.
 - basic: 2-4 lowercase mute phrases, ONLY variants of the title name (with and without subtitle, number as digit, romaji if given). No character names, no words like "ending".
 - Style: short sentences, calm, honest ("lowers the risk", not "protects from everything"). No hype, no exclamation marks, no em dashes, no "Whether you're", no questions to the reader.`;
 
