@@ -1,0 +1,198 @@
+{
+  "id": "la-bola-negra",
+  "slug": "la-bola-negra",
+  "media": "movies",
+  "url": "/movies/la-bola-negra/",
+  "names": {
+    "en": "La bola negra",
+    "ru": "Чёрный шар (фильм, 2026)",
+    "uk": "Чорна куля",
+    "pl": "Czarna kula",
+    "de": "La bola negra",
+    "fr": "La bola negra",
+    "es": "La bola negra",
+    "it": "La bola negra",
+    "pt-BR": "La Bola Negra",
+    "tr": "La bola negra",
+    "ja": "黒いボール",
+    "ko": "블랙 볼",
+    "zh-CN": "黑球 (電影)"
+  },
+  "release": {
+    "date": "2026-12-16",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q134548431",
+    "platforms": null,
+    "wikidata_date": "2026-12-16"
+  },
+  "season": null,
+  "wikidata": "Q134548431",
+  "checked": "2026-11-28",
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "words": {
+    "en": {
+      "basic": [
+        "la bola negra",
+        "la bola negra spoilers",
+        "la bola negra ending",
+        "la bola negra leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "la bola negra",
+        "la bola negra spoilers",
+        "la bola negra final",
+        "la bola negra vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "czarna kula",
+        "la bola negra",
+        "czarna kula spoilery",
+        "czarna kula zakończenie",
+        "czarna kula przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "чёрный шар фильм 2026",
+        "la bola negra",
+        "чёрный шар фильм 2026 спойлеры",
+        "чёрный шар фильм 2026 концовка",
+        "чёрный шар фильм 2026 слив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "La bola negra",
+      "desc": "La bola negra is out {D}. It adapts a play by Alberto Conejero, so the story is already online. Words to mute on X and Reddit, and what no filter catches.",
+      "lead": "It adapts a play and draws on works by Alberto Conejero, so the story is already out there. What to mute, where, and what no setting can catch.",
+      "why_h": "The source material is the biggest spoiler",
+      "why": "<p>For most films spoilers start at the premiere. For this one they already exist: plot summaries and play details are one search away, and readers bring them up under trailers and in discussion threads. If you have not read the source work, treat anything that mentions the plot as a spoiler.</p><p>Film details then arrive a few days before {D0} from festival screenings and reviews, and comparison breakdowns appear on opening night. Do not mute plain \"La bola negra\": it hides unrelated posts.</p>"
+    },
+    "pt-BR": {
+      "name": "La Bola Negra",
+      "desc": "La Bola Negra já está disponível {D}. O filme adapta uma peça de Alberto Conejero, então a história já está online. Palavras para silenciar no X e no Reddit, e o que nenhum filtro alcança.",
+      "lead": "O filme adapta uma peça e se baseia em obras de Alberto Conejero, então a história já está por aí. O que silenciar, onde e o que nenhuma configuração consegue pegar.",
+      "why_h": "O material de origem é o maior spoiler",
+      "why": "<p>Para a maioria dos filmes, os spoilers começam na estreia. Para este, eles já existem: resumos de enredo e detalhes da peça estão a uma busca de distância, e os leitores os mencionam em comentários de trailers e em tópicos de discussão. Se você não leu a obra original, trate qualquer menção ao enredo como um spoiler.</p><p>Detalhes do filme chegam alguns dias antes de {D0} vindos de exibições em festivais e críticas, e análises comparativas aparecem na noite de estreia. Não silencie apenas \"La Bola Negra\": isso esconde publicações sem relação.</p>"
+    },
+    "pl": {
+      "name": "Czarna kula",
+      "desc": "Czarna kula już jest {D}. To adaptacja sztuki Albert Conejero, więc cała historia jest już w sieci. Słowa do wyciszenia na X i Reddit oraz to, czego nie złapie żaden filtr.",
+      "lead": "To adaptacja sztuki oraz nawiązanie do twórczości Alberto Conejero, więc cała historia jest już znana. Co wyciszyć, gdzie i czego nie wychwyci żadne ustawienie.",
+      "why_h": "Materiał źródłowy to największy spoiler",
+      "why": "<p>W przypadku większości filmów spoilers zaczynają się od premiery. Tutaj one już istnieją: streszczenia fabuły i szczegóły sztuki są na wyciągnięcie ręki, a czytelnicy przywołują je pod zwiastunami i w wątkach dyskusyjnych. Jeśli nie czytałeś materiału źródłowego, traktuj wszystko, co wspominają o fabule, jak spoiler.</p><p>Szczegóły filmu docierają kilka dni przed {D0} z pokazów festiwalowych i recenzji, a analizy porównawcze pojawiają się w noc premiery. Nie wyciszaj samej „Czarnej kuli”: ukryje to powiązane posty.</p>"
+    },
+    "ru": {
+      "name": "Чёрный шар (фильм, 2026)",
+      "desc": "Чёрный шар выходит {D}. Фильм снят по пьесе Альберто Конехеро, поэтому сюжет уже есть в сети. Слова для блокировки в X и Reddit, а также то, что не улавливает ни один фильтр.",
+      "lead": "Фильм адаптирует пьесу и опирается на произведения Альберто Конехеро, так что история уже известна. Что и где заблокировать, а также что не способна поймать ни одна настройка.",
+      "why_h": "Первоисточник таит в себе главный спойлер",
+      "why": "<p>Для большинства фильмов спойлеры появляются с премьерой. Для этого они уже существуют: синопсисы и детали пьесы находятся в один поиск, а читатели делятся ими под трейлерами и в обсуждениях. Если вы не читали первоисточник, воспринимайте любые упоминания сюжета как спойлер.</p><p>Затем детали фильма появляются за несколько дней до {D0} из фестивальных показов и рецензий, а в ночь премьеры публикуются сравнительные разборы. Не глушите просто «Чёрный шар»: это скроет не относящиеся к делу публикации.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "film"
+  },
+  "changelog": [
+    {
+      "date": "2026-11-28",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "Germany",
+        "note": "release in Germany",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q134548431",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-02",
+        "place": "Canada",
+        "note": "release in Canada",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q134548431",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-02",
+        "place": "United States",
+        "note": "release in United States",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q134548431",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-16",
+        "place": "France",
+        "note": "release in France",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q134548431",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-07",
+        "place": "Hungary",
+        "note": "release in Hungary",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q134548431",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "leaking",
+      "whispers_from": "2026-12-02",
+      "leaking_from": "2026-11-19",
+      "everyone_knows_from": "2026-12-24",
+      "all_clear": "2027-01-06",
+      "first_out": "2026-11-19"
+    }
+  }
+}
