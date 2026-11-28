@@ -330,6 +330,20 @@
     "checked": "2026-11-28",
     "facts": [
       {
+        "type": "release_country",
+        "date": "2026-10-20",
+        "place": "worldwide",
+        "note": "Chapter 38 release date",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/boruto-two-blue-vortex-chapter-140000000.html",
+            "quote": "According to official sources, it has been confirmed that Boruto: Two Blue Vortex Chapter 38 is going to be released on October 20, 2026 ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-11-13",
         "place": "naruto-official.com",

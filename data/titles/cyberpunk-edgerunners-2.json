@@ -303,57 +303,15 @@
     "checked": "2026-11-28",
     "facts": [
       {
-        "type": "early_screening",
-        "date": "2026-07-03",
-        "place": "Anime Expo",
-        "note": "First episode shown live at Anime Expo.",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
-            "quote": "The first episode of Cyberpunk: Edgerunners 2 has already been shown live at Anime Expo on July 3."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "world_premiere",
-        "date": "2026-10-20",
-        "place": "Netflix",
-        "note": "Global premiere on Netflix.",
-        "sources": [
-          {
-            "host": "techtimes.com",
-            "url": "https://www.techtimes.com/articles/325209/20260821/edgerunners-2-october-premiere-tests-empathy-machine-can-braindance-beat-camera.htm",
-            "quote": "Netflix and CD Projekt Red confirmed Thursday night at Anime NYC 2026 that Cyberpunk: Edgerunners 2 will premiere globally on October 20 Netflix premiere"
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "release_country",
-        "date": "2026-10-28",
-        "place": "North America",
-        "note": "Blu-rays releasing in North America.",
+        "date": "2026-10-20",
+        "place": "United States",
+        "note": "Cyberpunk: Edgerunners 2 premieres exclusively on Netflix on October 20, 2026.",
         "sources": [
           {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
-            "quote": "A complete set of Blu-rays is coming from Aniplex of America on October 28 in North America, only eight days after the Netflix release."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "2026-10-28",
-        "place": "Europe",
-        "note": "Blu-ray release to follow in Europe.",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
-            "quote": "The release will also go to Europe and be available through Anime Limited and Plaion Pictures."
+            "host": "escapistmagazine.com",
+            "url": "https://www.escapistmagazine.com/news-cyberpunk-edgerunners-2-release-date-netflix-october-20/",
+            "quote": "Cyberpunk: Edgerunners 2 premieres exclusively on Netflix on October 20, 2026."
           }
         ],
         "status": "reported"

@@ -471,6 +471,19 @@
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "saturday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zZUhkYlFsOTNXS0VjemZDQzg1SWMxVGViNk9KQWpDMThtVEpndnVkOFhiOHEzUHJub3ItcmdPYjc3Q01uNmtnSXVKUmRoUnFKWTZUbkp4QnBONFBXNjRxMUtnTmlVeGtLSzF3RUtPTXFTX2N6?oc=5"
+        }
+      ]
+    }
   }
 }

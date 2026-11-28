@@ -308,6 +308,19 @@
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "wednesday",
+      "platform": "Apple TV",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "theweek.in",
+          "url": "https://www.theweek.in/news/entertainment/2026/11/07/bad-monkey-season-2-release-date-apple-tv.html"
+        }
+      ]
+    }
   }
 }
