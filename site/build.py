@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import titlepage
 import exports
 import forecast
+import streamers
 
 R = Path(__file__).resolve().parent.parent
 SITE = R / 'site'
@@ -60,7 +61,8 @@ def footer(hl):
         {'h': F['cat'], 'links': [{'href': f'{P}/{m}/', 'label': Hs[m + '_h']} for m in C['media']]
          + [{'href': f'{P}/upcoming/', 'label': F['upcoming']}, {'href': f'{P}/out-now/', 'label': F['outnow']}, {'href': f'{P}/calendar/', 'label': Hs['cal_nav']}]},
         {'h': F['tools'], 'links': [{'href': f'{P}/guides/{k}/', 'label': GUIDES['guides'][k]['name']} for k in GUIDES['guides']]
-         + [{'href': f'{P}/guides/', 'label': F['guides']}, {'href': f'{P}/extension/', 'label': F['ext']}]},
+         + [{'href': f'{P}/guides/', 'label': F['guides']}, {'href': f'{P}/extension/', 'label': F['ext']}]
+         + ([{'href': '/streamers/', 'label': 'For streamers and mods'}] if hl == 'en' else [])},
         {'h': F['proj'], 'links': [{'href': f'{P}/about/', 'label': F['about']}, {'href': f'{P}/methodology/', 'label': F['method']},
                                    {'href': f'{P}/privacy/', 'label': F['privacy']}, {'href': f'{P}/request/', 'label': F['request']}]},
     ]
@@ -250,6 +252,33 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     write(home(lang), html)
 
 
+def streamers_page(items, sitemap):
+    """/streamers/ (EN) и /badge/ для OBS — п. 5 SITE-PLAN, макет F (28.11.2026)."""
+    if not items:
+        return
+    for x in items:
+        f = DIST / 'lists' / x['slug'] / 'reddit-automod.yaml'
+        x['reddit'] = f.read_text(encoding='utf-8') if f.exists() else ''
+    path = lambda l: '/streamers/'
+    ctx = {**common('en', ['en'], path), 'main_class': 'ms-strm'}
+    chat = [('kxng_w', 'W stream bro'), ('dvd2003', None), ('lilmoe', 'which mission is this'), ('zz_top', None), ('rayy', 'LMAOOO'),
+            ('n0va', 'first time playing?'), ('spoilr99', None), ('pat', 'chat is so clean today'), ('mika_', None), ('jojo', 'go go go'),
+            ('t1lt', 'what was that'), ('xenon', None), ('ash', 'W mods')]
+    plats = [('twitch', 'Twitch'), ('kick', 'Kick'), ('youtube', 'YouTube'), ('discord', 'Discord'), ('reddit', 'Reddit')]
+    html = env.get_template('streamers.html').render(**ctx, title='Spoiler filter for Twitch, Kick and YouTube chat · mutespoilers',
+        description='Free spoiler filters for streamers and mods: copy a ready list for Twitch, Kick, YouTube, Discord or Reddit chat in one click. Updated for each release.',
+        canonical=BASE + '/streamers/', items=items, first=items[0], chat=chat, plats=plats,
+        data=json.dumps(items, ensure_ascii=False).replace('</', '<\\/'))
+    write('/streamers/', html); sitemap.setdefault('en', []).append((BASE + '/streamers/', None))
+    (DIST / 'badge').mkdir(exist_ok=True)
+    (DIST / 'badge' / 'index.html').write_text(
+        '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="' + BASE + '/badge/"><title>Spoiler-free chat badge</title>'
+        '<style>html,body{margin:0;background:transparent}.b{display:inline-flex;align-items:center;gap:10px;background:rgba(20,22,25,.86);color:#F4F5F3;'
+        'border-radius:10px;padding:9px 14px;font:600 18px/1 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;margin:6px}'
+        '.b i{width:26px;height:16px;border-radius:5px;background:#F6D860}.b small{font:600 13px/1 ui-monospace,Menlo,monospace;opacity:.75}</style></head>'
+        '<body><span class="b"><i></i>Spoiler-free chat <small>mutespoilers.com</small></span></body></html>', encoding='utf-8')
+
+
 def main():
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -271,6 +300,9 @@ def main():
     print(f'списков для модераторов и uBlock: {exports.build(titles, DIST, BASE)}')
     sitemap = {}          # lang -> [(loc, lastmod)]
     sitemap.setdefault('en', []).append((BASE + '/s/', None))   # ссылка-спойлер: полезная страница, /bye/ закрыта от поиска
+    vocab_en = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']['en']
+    st_items = streamers.data(titles, vocab_en, BASE)
+    st_slugs = {x['slug'] for x in st_items}
     count = 0
     for t in titles:
         langs = title_langs(t)
@@ -282,6 +314,8 @@ def main():
             name = t['names'].get(lang) or t['names']['en']
             main_html, info = titlepage.render_main(t, lang, s, titles, lambda o, l: f"{prefix(l if l in title_langs(o) else 'en')}/{o['media']}/{o['slug']}/")
             main_html = forecast.inject(main_html, t, lang)   # прогноз угрозы из intel (робот title-intel), 28.11.2026
+            if lang == 'en' and t['slug'] in st_slugs:   # п. 5: блок для стримеров (28.11.2026)
+                main_html = main_html.replace('<div class="ms-grid">', f'<div class="st-block"><span><b>Streaming {name}?</b> Spoiler filter for your Twitch, Kick, YouTube or Discord chat in one click.</span><a class="ms-ghost" href="/streamers/?t={t["slug"]}">Chat filter</a></div><div class="ms-grid">', 1)
             crumbs = {'home': prefix(hl) + '/', 'home_label': C['home'].get(hl, 'Home'),
                       'media': f"{prefix(hl)}/{t['media']}/", 'media_label': C['media'][t['media']].get(hl, C['media'][t['media']]['en'])}
             ctx = common(lang, langs, path_of); ctx['main_class'] = 't-wrap ms-title'
@@ -297,6 +331,7 @@ def main():
 
     hubs(titles, sitemap)
     service_pages(titles, sitemap)
+    streamers_page(st_items, sitemap)
 
     # sitemap: индекс + файл на язык
     for lang, urls in sitemap.items():

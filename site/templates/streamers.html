@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="st">
+<div class="st-hero">
+<div class="st-left">
+ <div class="st-scr" aria-hidden="true">
+  <div class="st-game"><span class="st-live">LIVE</span> <span class="st-mono st-cap">YOUR STREAM · <span data-name>{{ first.name }}</span></span>
+   <div class="st-bwrap"><span class="st-badge"><span class="st-bbar"></span>Spoiler-free chat <small>mutespoilers.com</small></span></div></div>
+  <ul class="st-chat">{% for u, m in chat %}<li><b>{{ u }}</b> {% if m %}{{ m }}{% else %}<span class="st-cov" style="width:{{ 90 + (loop.index * 37) % 80 }}px"></span> <span class="st-mono">filtered</span>{% endif %}</li>{% endfor %}</ul>
+ </div>
+ <div class="st-peakwrap"{% if not first.peak %} hidden{% endif %}><p class="st-lbl">When <span data-name>{{ first.name }}</span> chat gets dangerous</p>
+  <div class="st-pk">{% for i in range(4) %}<div data-pk="{{ i }}"{% if first.phase == i %} class="now"{% endif %}><span class="st-mono">{{ first.peak[i][0] if first.peak else '' }}</span><b>{{ first.peak[i][1] if first.peak else '' }}</b></div>{% endfor %}</div></div>
+</div>
+<div class="st-right">
+ <p class="st-mono">FOR STREAMERS AND MODS</p>
+ <h1>Your chat. Zero spoilers.</h1>
+ <p class="st-lede">Copy one filter for what you stream and paste it into your chat settings. The list stays hidden here: it is a spoiler itself.</p>
+ <div class="st-chips" role="group" aria-label="What are you streaming?">{% for t in items[:5] %}<button type="button" class="st-chip{% if loop.first %} on{% endif %}" data-slug="{{ t.slug }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{% if t.level %}<i aria-hidden="true"></i>{% endif %}{{ t.name }}</button>{% endfor %}
+  <label class="st-more"><span class="st-sr">All titles</span><select id="st-all"><option value="">All titles…</option>{% for t in items|sort(attribute='name') %}<option value="{{ t.slug }}">{{ t.name }}</option>{% endfor %}</select></label></div>
+ <div class="st-card">
+  <div class="st-row"><b data-name>{{ first.name }}</b><span class="st-mono" data-count>{{ first.nspo }} TERMS</span></div>
+  <div class="st-seg" role="group" aria-label="Filter mode"><button type="button" class="on" data-mode="spo" aria-pressed="true">Spoilers only</button><button type="button" data-mode="all" aria-pressed="false">Every mention</button></div>
+  <div class="st-plats">{% for k, label in plats %}<button type="button" class="st-btn{% if not loop.first %} ghost{% endif %}" data-copy="{{ k }}">{{ label }}</button>{% endfor %}<button type="button" class="st-btn ghost" data-copy="pin">Pin text</button></div>
+  <p class="st-how" id="st-how" role="status" aria-live="polite">Pick a platform: the filter is copied in its format.</p>
+  <p class="st-until" data-until{% if not first.until %} hidden{% endif %}><span class="st-dot"></span> Chat is risky now. Keep it on until <b data-untilday>{{ first.until }}</b>.</p>
+ </div>
+ <div class="st-card st-obs"><div><b>Badge for OBS</b><br><span class="st-muted">Optional. Viewers see the chat is clean.</span></div><button type="button" class="st-btn ghost" data-copy="obs">Copy link</button></div>
+ <p class="st-links"><button type="button" class="st-linkbtn" data-copy="mods">Copy this page for my mods</button> · <a data-page href="{{ first.href }}">Full forecast</a></p>
+</div>
+</div>
+</div>
+<script type="application/json" id="st-data">{{ data | safe }}</script>
+{% endblock %}
+{% block scripts %}<script src="/ms-streamers.js" defer></script>{% endblock %}
