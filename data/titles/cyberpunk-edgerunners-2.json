@@ -1,302 +1,378 @@
 {
- "id": "edgerunners-2",
- "slug": "cyberpunk-edgerunners-2",
- "media": "anime",
- "url": "/anime/cyberpunk-edgerunners-2/",
- "names": {
-  "en": "Cyberpunk: Edgerunners 2",
-  "ru": "Киберпанк: Бегущие по краю 2",
-  "uk": "Кіберпанк: Ті, що біжать по краю 2",
-  "pl": "Cyberpunk: Edgerunners 2",
-  "de": "Cyberpunk: Edgerunners 2",
-  "fr": "Cyberpunk: Edgerunners 2",
-  "es": "Cyberpunk: Edgerunners 2",
-  "it": "Cyberpunk: Edgerunners 2",
-  "pt-BR": "Cyberpunk: Edgerunners 2",
-  "tr": "Cyberpunk: Edgerunners 2",
-  "ja": "サイバーパンク エッジランナーズ2",
-  "ko": "사이버펑크: 엣지러너 2",
-  "zh-CN": "赛博朋克：边缘行者2"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null
- },
- "season": null,
- "wikidata": null,
- "checked": null,
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners season 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "night city",
-    "arasaka"
-   ]
+  "id": "edgerunners-2",
+  "slug": "cyberpunk-edgerunners-2",
+  "media": "anime",
+  "url": "/anime/cyberpunk-edgerunners-2/",
+  "names": {
+    "en": "Cyberpunk: Edgerunners 2",
+    "ru": "Киберпанк: Бегущие по краю 2",
+    "uk": "Кіберпанк: Ті, що біжать по краю 2",
+    "pl": "Cyberpunk: Edgerunners 2",
+    "de": "Cyberpunk: Edgerunners 2",
+    "fr": "Cyberpunk: Edgerunners 2",
+    "es": "Cyberpunk: Edgerunners 2",
+    "it": "Cyberpunk: Edgerunners 2",
+    "pt-BR": "Cyberpunk: Edgerunners 2",
+    "tr": "Cyberpunk: Edgerunners 2",
+    "ja": "サイバーパンク エッジランナーズ2",
+    "ko": "사이버펑크: 엣지러너 2",
+    "zh-CN": "赛博朋克：边缘行者2"
   },
-  "de": {
-   "basic": [
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners season 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "night city",
-    "arasaka"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null
   },
-  "es": {
-   "basic": [
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners season 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "night city",
-    "arasaka"
-   ]
+  "season": null,
+  "wikidata": null,
+  "checked": null,
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners season 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "night city",
+        "arasaka"
+      ]
+    },
+    "de": {
+      "basic": [
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners season 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "night city",
+        "arasaka"
+      ]
+    },
+    "es": {
+      "basic": [
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners season 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "night city",
+        "arasaka"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners season 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "night city",
+        "arasaka"
+      ]
+    },
+    "it": {
+      "basic": [
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners season 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "night city",
+        "arasaka"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "サイバーパンク エッジランナーズ2",
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "ナイトシティ",
+        "アラサカ"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "사이버펑크: 엣지러너 2",
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "나이트 시티",
+        "아라사카"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners season 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "night city",
+        "arasaka"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners season 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "night city",
+        "arasaka"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "киберпанк: бегущие по краю 2",
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "найт-сити",
+        "арасака"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners season 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "night city",
+        "arasaka"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "кіберпанк: ті, що біжать по краю 2",
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "найт-сіті",
+        "арасака"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "赛博朋克：边缘行者2",
+        "edgerunners 2",
+        "cyberpunk edgerunners 2",
+        "edgerunners netflix"
+      ],
+      "balanced": [
+        "夜之城",
+        "荒坂"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners season 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "night city",
-    "arasaka"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Cyberpunk: Edgerunners 2",
+      "desc": "Cyberpunk: Edgerunners 2 is a new Studio Trigger season set in Night City. Spoilers will spread from release day. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "A new Studio Trigger season set in the Cyberpunk 2077 world, so there is no book or manga to spoil it in advance.",
+      "why_h": "No source material, so release day is the danger",
+      "why": "<p>The story is original, so spoilers start when episodes come out. Streaming shows usually drop many episodes at once, and clips of the ending travel within a day.</p><p>The first season's ending is still shared as edits. Mute the title with Edgerunners, Night City and words like ending and episode.</p>"
+    },
+    "ru": {
+      "name": "Киберпанк: Бегущие по краю 2",
+      "desc": "«Киберпанк: Бегущие по краю 2» — новый сезон Studio Trigger в Найт-Сити. Спойлеры пойдут с первого дня. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Новый сезон от Studio Trigger в мире Cyberpunk 2077, так что заранее его не заспойлерят ни книга, ни манга.",
+      "why_h": "Первоисточника нет, опасен день выхода",
+      "why": "<p>История оригинальная, значит спойлеры начнутся с выходом серий. Стриминги обычно выкладывают много серий сразу, и клипы с концовкой разлетаются за сутки.</p><p>Концовку первого сезона до сих пор крутят в эдитах. Мьють название вместе с Edgerunners, «Найт-Сити» и словами «концовка» и «серия».</p>"
+    },
+    "uk": {
+      "name": "Кіберпанк: Ті, що біжать по краю 2"
+    },
+    "pl": {
+      "name": "Cyberpunk: Edgerunners 2",
+      "desc": "Cyberpunk: Edgerunners 2 to nowy sezon Studio Trigger w Night City. Spoilery ruszą od dnia premiery. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Nowy sezon Studio Trigger w świecie Cyberpunk 2077, więc nie zaspoileruje go wcześniej ani książka, ani manga.",
+      "why_h": "Bez pierwowzoru groźny jest dzień premiery",
+      "why": "<p>Historia jest oryginalna, więc spoilery zaczną się wraz z odcinkami. Serwisy streamingowe zwykle wrzucają wiele odcinków naraz, a klipy z zakończeniem krążą w ciągu doby.</p><p>Zakończenie pierwszego sezonu wciąż wraca w editach. Wycisz tytuł razem z Edgerunners, Night City i słowami zakończenie i odcinek.</p>"
+    },
+    "de": {
+      "name": "Cyberpunk: Edgerunners 2"
+    },
+    "fr": {
+      "name": "Cyberpunk: Edgerunners 2"
+    },
+    "es": {
+      "name": "Cyberpunk: Edgerunners 2"
+    },
+    "it": {
+      "name": "Cyberpunk: Edgerunners 2"
+    },
+    "pt-BR": {
+      "name": "Cyberpunk: Edgerunners 2",
+      "desc": "Cyberpunk: Edgerunners 2 é uma nova temporada do Studio Trigger em Night City. Os spoilers vão se espalhar no dia do lançamento. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "Uma nova temporada do Studio Trigger no mundo de Cyberpunk 2077, então não existe livro ou mangá para dar spoiler antes.",
+      "why_h": "Sem material original, o perigo é o lançamento",
+      "why": "<p>A história é original, então os spoilers começam quando os episódios saem. Os streamings costumam lançar vários episódios de uma vez, e clipes do final circulam em um dia.</p><p>O final da primeira temporada ainda roda em edits. Silencie o título com Edgerunners, Night City e palavras como final e episódio.</p>"
+    },
+    "tr": {
+      "name": "Cyberpunk: Edgerunners 2"
+    },
+    "ja": {
+      "name": "サイバーパンク エッジランナーズ2"
+    },
+    "ko": {
+      "name": "사이버펑크: 엣지러너 2"
+    },
+    "zh-CN": {
+      "name": "赛博朋克：边缘行者2"
+    }
   },
-  "it": {
-   "basic": [
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners season 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "night city",
-    "arasaka"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.html",
+      "block/edgerunners-2.html",
+      "mute-list/edgerunners-2.html"
+    ],
+    "de": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-cyberpunk-edgerunners-2-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "サイバーパンク エッジランナーズ2",
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "ナイトシティ",
-    "アラサカ"
-   ]
+  "legacy": {
+    "page": "avoid-cyberpunk-edgerunners-2-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "사이버펑크: 엣지러너 2",
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "나이트 시티",
-    "아라사카"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners season 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "night city",
-    "arasaka"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners season 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "night city",
-    "arasaka"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "киберпанк: бегущие по краю 2",
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "найт-сити",
-    "арасака"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners season 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "night city",
-    "arasaka"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "кіберпанк: ті, що біжать по краю 2",
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "найт-сіті",
-    "арасака"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "赛博朋克：边缘行者2",
-    "edgerunners 2",
-    "cyberpunk edgerunners 2",
-    "edgerunners netflix"
-   ],
-   "balanced": [
-    "夜之城",
-    "荒坂"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-07-03",
+        "place": "Anime Expo",
+        "note": "First episode shown live at Anime Expo.",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
+            "quote": "The first episode of Cyberpunk: Edgerunners 2 has already been shown live at Anime Expo on July 3."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-10-20",
+        "place": "Netflix",
+        "note": "Global premiere on Netflix.",
+        "sources": [
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/325209/20260821/edgerunners-2-october-premiere-tests-empathy-machine-can-braindance-beat-camera.htm",
+            "quote": "Netflix and CD Projekt Red confirmed Thursday night at Anime NYC 2026 that Cyberpunk: Edgerunners 2 will premiere globally on October 20 Netflix premiere"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-10-28",
+        "place": "North America",
+        "note": "Blu-rays releasing in North America.",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
+            "quote": "A complete set of Blu-rays is coming from Aniplex of America on October 28 in North America, only eight days after the Netflix release."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-10-28",
+        "place": "Europe",
+        "note": "Blu-ray release to follow in Europe.",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
+            "quote": "The release will also go to Europe and be available through Anime Limited and Plaion Pictures."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "",
+        "place": "Australia and New Zealand",
+        "note": "Distributor handling content in Australia and New Zealand.",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
+            "quote": "The company Sugoi Co is going to be distributing the content in Australia and New Zealand."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Cyberpunk: Edgerunners 2",
-   "desc": "Cyberpunk: Edgerunners 2 is a new Studio Trigger season set in Night City. Spoilers will spread from release day. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "A new Studio Trigger season set in the Cyberpunk 2077 world, so there is no book or manga to spoil it in advance.",
-   "why_h": "No source material, so release day is the danger",
-   "why": "<p>The story is original, so spoilers start when episodes come out. Streaming shows usually drop many episodes at once, and clips of the ending travel within a day.</p><p>The first season's ending is still shared as edits. Mute the title with Edgerunners, Night City and words like ending and episode.</p>"
-  },
-  "ru": {
-   "name": "Киберпанк: Бегущие по краю 2",
-   "desc": "«Киберпанк: Бегущие по краю 2» — новый сезон Studio Trigger в Найт-Сити. Спойлеры пойдут с первого дня. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Новый сезон от Studio Trigger в мире Cyberpunk 2077, так что заранее его не заспойлерят ни книга, ни манга.",
-   "why_h": "Первоисточника нет, опасен день выхода",
-   "why": "<p>История оригинальная, значит спойлеры начнутся с выходом серий. Стриминги обычно выкладывают много серий сразу, и клипы с концовкой разлетаются за сутки.</p><p>Концовку первого сезона до сих пор крутят в эдитах. Мьють название вместе с Edgerunners, «Найт-Сити» и словами «концовка» и «серия».</p>"
-  },
-  "uk": {
-   "name": "Кіберпанк: Ті, що біжать по краю 2"
-  },
-  "pl": {
-   "name": "Cyberpunk: Edgerunners 2",
-   "desc": "Cyberpunk: Edgerunners 2 to nowy sezon Studio Trigger w Night City. Spoilery ruszą od dnia premiery. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Nowy sezon Studio Trigger w świecie Cyberpunk 2077, więc nie zaspoileruje go wcześniej ani książka, ani manga.",
-   "why_h": "Bez pierwowzoru groźny jest dzień premiery",
-   "why": "<p>Historia jest oryginalna, więc spoilery zaczną się wraz z odcinkami. Serwisy streamingowe zwykle wrzucają wiele odcinków naraz, a klipy z zakończeniem krążą w ciągu doby.</p><p>Zakończenie pierwszego sezonu wciąż wraca w editach. Wycisz tytuł razem z Edgerunners, Night City i słowami zakończenie i odcinek.</p>"
-  },
-  "de": {
-   "name": "Cyberpunk: Edgerunners 2"
-  },
-  "fr": {
-   "name": "Cyberpunk: Edgerunners 2"
-  },
-  "es": {
-   "name": "Cyberpunk: Edgerunners 2"
-  },
-  "it": {
-   "name": "Cyberpunk: Edgerunners 2"
-  },
-  "pt-BR": {
-   "name": "Cyberpunk: Edgerunners 2",
-   "desc": "Cyberpunk: Edgerunners 2 é uma nova temporada do Studio Trigger em Night City. Os spoilers vão se espalhar no dia do lançamento. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "Uma nova temporada do Studio Trigger no mundo de Cyberpunk 2077, então não existe livro ou mangá para dar spoiler antes.",
-   "why_h": "Sem material original, o perigo é o lançamento",
-   "why": "<p>A história é original, então os spoilers começam quando os episódios saem. Os streamings costumam lançar vários episódios de uma vez, e clipes do final circulam em um dia.</p><p>O final da primeira temporada ainda roda em edits. Silencie o título com Edgerunners, Night City e palavras como final e episódio.</p>"
-  },
-  "tr": {
-   "name": "Cyberpunk: Edgerunners 2"
-  },
-  "ja": {
-   "name": "サイバーパンク エッジランナーズ2"
-  },
-  "ko": {
-   "name": "사이버펑크: 엣지러너 2"
-  },
-  "zh-CN": {
-   "name": "赛博朋克：边缘行者2"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.html",
-   "block/edgerunners-2.html",
-   "mute-list/edgerunners-2.html"
-  ],
-  "de": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-cyberpunk-edgerunners-2-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-cyberpunk-edgerunners-2-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

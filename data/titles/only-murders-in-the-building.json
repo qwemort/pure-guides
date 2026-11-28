@@ -1,304 +1,352 @@
 {
- "id": "only-murders",
- "slug": "only-murders-in-the-building",
- "media": "tv",
- "url": "/tv/only-murders-in-the-building/",
- "names": {
-  "en": "Only Murders in the Building",
-  "ru": "Убийства в одном здании",
-  "uk": "Убивства в одній будівлі",
-  "pl": "Zbrodnie po sąsiedzku",
-  "de": "Only Murders in the Building",
-  "fr": "Only Murders in the Building",
-  "es": "Solo asesinatos en el edificio",
-  "it": "Only Murders in the Building",
-  "pt-BR": "Only Murders in the Building",
-  "tr": "Only Murders in the Building",
-  "ja": "マーダーズ・イン・ビルディング",
-  "ko": "마더스 인 빌딩",
-  "zh-CN": "大楼里只有谋杀"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2021-08-31"
- },
- "season": null,
- "wikidata": "Q104007235",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "only murders in the building",
-    "only murders",
-    "omitb",
-    "only murders season 6"
-   ],
-   "balanced": [
-    "charles-haden savage",
-    "oliver putnam",
-    "mabel mora",
-    "loretta durkin"
-   ]
+  "id": "only-murders",
+  "slug": "only-murders-in-the-building",
+  "media": "tv",
+  "url": "/tv/only-murders-in-the-building/",
+  "names": {
+    "en": "Only Murders in the Building",
+    "ru": "Убийства в одном здании",
+    "uk": "Убивства в одній будівлі",
+    "pl": "Zbrodnie po sąsiedzku",
+    "de": "Only Murders in the Building",
+    "fr": "Only Murders in the Building",
+    "es": "Solo asesinatos en el edificio",
+    "it": "Only Murders in the Building",
+    "pt-BR": "Only Murders in the Building",
+    "tr": "Only Murders in the Building",
+    "ja": "マーダーズ・イン・ビルディング",
+    "ko": "마더스 인 빌딩",
+    "zh-CN": "大楼里只有谋杀"
   },
-  "de": {
-   "basic": [
-    "only murders in the building",
-    "only murders",
-    "omitb",
-    "only murders season 6"
-   ],
-   "balanced": [
-    "charles-haden savage",
-    "oliver putnam",
-    "mabel mora",
-    "loretta durkin"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2021-08-31"
   },
-  "es": {
-   "basic": [
-    "solo asesinatos en el edificio",
-    "only murders in the building",
-    "only murders",
-    "only murders season 6"
-   ],
-   "balanced": [
-    "charles-haden savage",
-    "oliver putnam",
-    "mabel mora",
-    "loretta durkin"
-   ]
+  "season": null,
+  "wikidata": "Q104007235",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "only murders in the building",
+        "only murders",
+        "omitb",
+        "only murders season 6"
+      ],
+      "balanced": [
+        "charles-haden savage",
+        "oliver putnam",
+        "mabel mora",
+        "loretta durkin"
+      ]
+    },
+    "de": {
+      "basic": [
+        "only murders in the building",
+        "only murders",
+        "omitb",
+        "only murders season 6"
+      ],
+      "balanced": [
+        "charles-haden savage",
+        "oliver putnam",
+        "mabel mora",
+        "loretta durkin"
+      ]
+    },
+    "es": {
+      "basic": [
+        "solo asesinatos en el edificio",
+        "only murders in the building",
+        "only murders",
+        "only murders season 6"
+      ],
+      "balanced": [
+        "charles-haden savage",
+        "oliver putnam",
+        "mabel mora",
+        "loretta durkin"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "only murders in the building",
+        "only murders",
+        "omitb",
+        "only murders season 6"
+      ],
+      "balanced": [
+        "charles-haden savage",
+        "oliver putnam",
+        "mabel mora",
+        "loretta durkin"
+      ]
+    },
+    "it": {
+      "basic": [
+        "only murders in the building",
+        "only murders",
+        "omitb",
+        "only murders season 6"
+      ],
+      "balanced": [
+        "charles-haden savage",
+        "oliver putnam",
+        "mabel mora",
+        "loretta durkin"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "マーダーズ・イン・ビルディング",
+        "only murders in the building",
+        "only murders",
+        "only murders season 6"
+      ],
+      "balanced": []
+    },
+    "ko": {
+      "basic": [
+        "마더스 인 빌딩",
+        "only murders in the building",
+        "only murders",
+        "only murders season 6"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "zbrodnie po sąsiedzku",
+        "only murders in the building",
+        "only murders",
+        "only murders season 6"
+      ],
+      "balanced": [
+        "charles-haden savage",
+        "oliver putnam",
+        "mabel mora",
+        "loretta durkin"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "only murders in the building",
+        "only murders",
+        "omitb",
+        "only murders season 6"
+      ],
+      "balanced": [
+        "charles-haden savage",
+        "oliver putnam",
+        "mabel mora",
+        "loretta durkin"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "убийства в одном здании",
+        "only murders in the building",
+        "only murders",
+        "only murders season 6"
+      ],
+      "balanced": []
+    },
+    "tr": {
+      "basic": [
+        "only murders in the building",
+        "only murders",
+        "omitb",
+        "only murders season 6"
+      ],
+      "balanced": [
+        "charles-haden savage",
+        "oliver putnam",
+        "mabel mora",
+        "loretta durkin"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "убивства в одній будівлі",
+        "only murders in the building",
+        "only murders",
+        "only murders season 6"
+      ],
+      "balanced": []
+    },
+    "zh-CN": {
+      "basic": [
+        "大楼里只有谋杀",
+        "only murders in the building",
+        "only murders",
+        "only murders season 6"
+      ],
+      "balanced": []
+    }
   },
-  "fr": {
-   "basic": [
-    "only murders in the building",
-    "only murders",
-    "omitb",
-    "only murders season 6"
-   ],
-   "balanced": [
-    "charles-haden savage",
-    "oliver putnam",
-    "mabel mora",
-    "loretta durkin"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Only Murders in the Building",
+      "desc": "Only Murders in the Building reveals each season's killer in the finale, and that name spreads fast. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Every season is a new murder with a weekly episode, and the whole point is who did it, so the finale name is the spoiler.",
+      "why_h": "One name ruins a whole season",
+      "why": "<p>Episodes come out weekly, and fans post theories that are often right. On finale night the killer's name trends and lands in headlines and thumbnails.</p><p>Mute the title with OMITB, the hosts' names and words like killer, finale and who did it.</p>"
+    },
+    "ru": {
+      "name": "Убийства в одном здании",
+      "desc": "В «Убийствах в одном здании» убийцу каждого сезона раскрывают в финале, и это имя быстро разлетается. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Каждый сезон — новое убийство и серия в неделю, а весь смысл в том, кто убийца, поэтому имя из финала и есть спойлер.",
+      "why_h": "Одно имя портит весь сезон",
+      "why": "<p>Серии выходят раз в неделю, и фанаты постят теории, которые часто оказываются верными. В ночь финала имя убийцы в трендах, в заголовках и на превью.</p><p>Мьють название вместе с OMITB, именами ведущих подкаста и словами «убийца», «финал» и «кто убил».</p>"
+    },
+    "uk": {
+      "name": "Убивства в одній будівлі"
+    },
+    "pl": {
+      "name": "Zbrodnie po sąsiedzku",
+      "desc": "W Zbrodniach po sąsiedzku zabójcę każdego sezonu ujawnia finał, a to nazwisko szybko się roznosi. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Każdy sezon to nowe morderstwo i odcinek co tydzień, a cała zabawa to kto zabił, więc nazwisko z finału jest spoilerem.",
+      "why_h": "Jedno nazwisko psuje cały sezon",
+      "why": "<p>Odcinki wychodzą co tydzień, a fani wrzucają teorie, które często są trafne. W noc finału nazwisko zabójcy jest w trendach, nagłówkach i miniaturkach.</p><p>Wycisz tytuł razem z OMITB, imionami trójki podcasterów i słowami zabójca, finał i kto zabił.</p>"
+    },
+    "de": {
+      "name": "Only Murders in the Building"
+    },
+    "fr": {
+      "name": "Only Murders in the Building"
+    },
+    "es": {
+      "name": "Solo asesinatos en el edificio"
+    },
+    "it": {
+      "name": "Only Murders in the Building"
+    },
+    "pt-BR": {
+      "name": "Only Murders in the Building",
+      "desc": "Em Only Murders in the Building o assassino de cada temporada aparece no final, e esse nome se espalha rápido. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "Cada temporada é um novo assassinato com episódio semanal, e a graça é descobrir quem foi, então o nome do final é o spoiler.",
+      "why_h": "Um nome estraga a temporada inteira",
+      "why": "<p>Os episódios saem toda semana e os fãs postam teorias que muitas vezes acertam. Na noite do final o nome do assassino vira assunto, manchete e miniatura.</p><p>Silencie o título com OMITB, os nomes do trio do podcast e palavras como assassino, final e quem matou.</p>"
+    },
+    "tr": {
+      "name": "Only Murders in the Building"
+    },
+    "ja": {
+      "name": "マーダーズ・イン・ビルディング"
+    },
+    "ko": {
+      "name": "마더스 인 빌딩"
+    },
+    "zh-CN": {
+      "name": "大楼里只有谋杀"
+    }
   },
-  "it": {
-   "basic": [
-    "only murders in the building",
-    "only murders",
-    "omitb",
-    "only murders season 6"
-   ],
-   "balanced": [
-    "charles-haden savage",
-    "oliver putnam",
-    "mabel mora",
-    "loretta durkin"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-only-murders-in-the-building-spoilers.html",
+      "block/only-murders.html",
+      "mute-list/only-murders.html"
+    ],
+    "de": [
+      "avoid-only-murders-in-the-building-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-only-murders-in-the-building-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-only-murders-in-the-building-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-only-murders-in-the-building-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-only-murders-in-the-building-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-only-murders-in-the-building-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-only-murders-in-the-building-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-only-murders-in-the-building-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-only-murders-in-the-building-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-only-murders-in-the-building-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-only-murders-in-the-building-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-only-murders-in-the-building-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "マーダーズ・イン・ビルディング",
-    "only murders in the building",
-    "only murders",
-    "only murders season 6"
-   ],
-   "balanced": []
+  "legacy": {
+    "page": "avoid-only-murders-in-the-building-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "마더스 인 빌딩",
-    "only murders in the building",
-    "only murders",
-    "only murders season 6"
-   ],
-   "balanced": []
-  },
-  "pl": {
-   "basic": [
-    "zbrodnie po sąsiedzku",
-    "only murders in the building",
-    "only murders",
-    "only murders season 6"
-   ],
-   "balanced": [
-    "charles-haden savage",
-    "oliver putnam",
-    "mabel mora",
-    "loretta durkin"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "only murders in the building",
-    "only murders",
-    "omitb",
-    "only murders season 6"
-   ],
-   "balanced": [
-    "charles-haden savage",
-    "oliver putnam",
-    "mabel mora",
-    "loretta durkin"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "убийства в одном здании",
-    "only murders in the building",
-    "only murders",
-    "only murders season 6"
-   ],
-   "balanced": []
-  },
-  "tr": {
-   "basic": [
-    "only murders in the building",
-    "only murders",
-    "omitb",
-    "only murders season 6"
-   ],
-   "balanced": [
-    "charles-haden savage",
-    "oliver putnam",
-    "mabel mora",
-    "loretta durkin"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "убивства в одній будівлі",
-    "only murders in the building",
-    "only murders",
-    "only murders season 6"
-   ],
-   "balanced": []
-  },
-  "zh-CN": {
-   "basic": [
-    "大楼里只有谋杀",
-    "only murders in the building",
-    "only murders",
-    "only murders season 6"
-   ],
-   "balanced": []
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2026-11-23",
+        "place": "London",
+        "note": "London premiere held at Odeon Luxe Leicester Square",
+        "sources": [
+          {
+            "host": "deadline.com",
+            "url": "https://deadline.com/gallery/only-murders-in-the-building-season-6-london-premiere-red-carpet-photos-hulu/",
+            "quote": "Stars of Only Murders in the Building reunited in London to celebrate the Season 6 premiere."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-08",
+        "place": "United States",
+        "note": "Premieres on Hulu and Hulu on Disney+",
+        "sources": [
+          {
+            "host": "deadline.com",
+            "url": "https://deadline.com/gallery/only-murders-in-the-building-season-6-london-premiere-red-carpet-photos-hulu/",
+            "quote": "The new season, set in London, premieres on Tuesday, December 8, with two episodes on Hulu and Hulu on Disney+ for bundled subscribers in the U.S."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-08",
+        "place": "United Kingdom",
+        "note": "Premieres internationally on Disney+",
+        "sources": [
+          {
+            "host": "deadline.com",
+            "url": "https://deadline.com/gallery/only-murders-in-the-building-season-6-london-premiere-red-carpet-photos-hulu/",
+            "quote": "and on Disney+ internationally."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Only Murders in the Building",
-   "desc": "Only Murders in the Building reveals each season's killer in the finale, and that name spreads fast. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Every season is a new murder with a weekly episode, and the whole point is who did it, so the finale name is the spoiler.",
-   "why_h": "One name ruins a whole season",
-   "why": "<p>Episodes come out weekly, and fans post theories that are often right. On finale night the killer's name trends and lands in headlines and thumbnails.</p><p>Mute the title with OMITB, the hosts' names and words like killer, finale and who did it.</p>"
-  },
-  "ru": {
-   "name": "Убийства в одном здании",
-   "desc": "В «Убийствах в одном здании» убийцу каждого сезона раскрывают в финале, и это имя быстро разлетается. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Каждый сезон — новое убийство и серия в неделю, а весь смысл в том, кто убийца, поэтому имя из финала и есть спойлер.",
-   "why_h": "Одно имя портит весь сезон",
-   "why": "<p>Серии выходят раз в неделю, и фанаты постят теории, которые часто оказываются верными. В ночь финала имя убийцы в трендах, в заголовках и на превью.</p><p>Мьють название вместе с OMITB, именами ведущих подкаста и словами «убийца», «финал» и «кто убил».</p>"
-  },
-  "uk": {
-   "name": "Убивства в одній будівлі"
-  },
-  "pl": {
-   "name": "Zbrodnie po sąsiedzku",
-   "desc": "W Zbrodniach po sąsiedzku zabójcę każdego sezonu ujawnia finał, a to nazwisko szybko się roznosi. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Każdy sezon to nowe morderstwo i odcinek co tydzień, a cała zabawa to kto zabił, więc nazwisko z finału jest spoilerem.",
-   "why_h": "Jedno nazwisko psuje cały sezon",
-   "why": "<p>Odcinki wychodzą co tydzień, a fani wrzucają teorie, które często są trafne. W noc finału nazwisko zabójcy jest w trendach, nagłówkach i miniaturkach.</p><p>Wycisz tytuł razem z OMITB, imionami trójki podcasterów i słowami zabójca, finał i kto zabił.</p>"
-  },
-  "de": {
-   "name": "Only Murders in the Building"
-  },
-  "fr": {
-   "name": "Only Murders in the Building"
-  },
-  "es": {
-   "name": "Solo asesinatos en el edificio"
-  },
-  "it": {
-   "name": "Only Murders in the Building"
-  },
-  "pt-BR": {
-   "name": "Only Murders in the Building",
-   "desc": "Em Only Murders in the Building o assassino de cada temporada aparece no final, e esse nome se espalha rápido. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "Cada temporada é um novo assassinato com episódio semanal, e a graça é descobrir quem foi, então o nome do final é o spoiler.",
-   "why_h": "Um nome estraga a temporada inteira",
-   "why": "<p>Os episódios saem toda semana e os fãs postam teorias que muitas vezes acertam. Na noite do final o nome do assassino vira assunto, manchete e miniatura.</p><p>Silencie o título com OMITB, os nomes do trio do podcast e palavras como assassino, final e quem matou.</p>"
-  },
-  "tr": {
-   "name": "Only Murders in the Building"
-  },
-  "ja": {
-   "name": "マーダーズ・イン・ビルディング"
-  },
-  "ko": {
-   "name": "마더스 인 빌딩"
-  },
-  "zh-CN": {
-   "name": "大楼里只有谋杀"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-only-murders-in-the-building-spoilers.html",
-   "block/only-murders.html",
-   "mute-list/only-murders.html"
-  ],
-  "de": [
-   "avoid-only-murders-in-the-building-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-only-murders-in-the-building-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-only-murders-in-the-building-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-only-murders-in-the-building-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-only-murders-in-the-building-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-only-murders-in-the-building-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-only-murders-in-the-building-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-only-murders-in-the-building-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-only-murders-in-the-building-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-only-murders-in-the-building-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-only-murders-in-the-building-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-only-murders-in-the-building-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-only-murders-in-the-building-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

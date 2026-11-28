@@ -1,328 +1,348 @@
 {
- "id": "demon-slayer",
- "slug": "demon-slayer",
- "media": "anime",
- "url": "/anime/demon-slayer/",
- "names": {
-  "en": "Demon Slayer",
-  "ru": "Клинок, рассекающий демонов",
-  "uk": "Клинок, що знищує демонів",
-  "pl": "Demon Slayer",
-  "de": "Demon Slayer",
-  "fr": "Demon Slayer",
-  "es": "Demon Slayer",
-  "it": "Demon Slayer",
-  "pt-BR": "Demon Slayer",
-  "tr": "Demon Slayer",
-  "ja": "鬼滅の刃",
-  "ko": "귀멸의 칼날",
-  "zh-CN": "鬼灭之刃"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null
- },
- "season": null,
- "wikidata": null,
- "checked": null,
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "demon slayer",
-    "kimetsu no yaiba",
-    "demon slayer infinity castle",
-    "infinity castle"
-   ],
-   "balanced": [
-    "tanjiro",
-    "nezuko",
-    "muzan",
-    "kokushibo"
-   ]
+  "id": "demon-slayer",
+  "slug": "demon-slayer",
+  "media": "anime",
+  "url": "/anime/demon-slayer/",
+  "names": {
+    "en": "Demon Slayer",
+    "ru": "Клинок, рассекающий демонов",
+    "uk": "Клинок, що знищує демонів",
+    "pl": "Demon Slayer",
+    "de": "Demon Slayer",
+    "fr": "Demon Slayer",
+    "es": "Demon Slayer",
+    "it": "Demon Slayer",
+    "pt-BR": "Demon Slayer",
+    "tr": "Demon Slayer",
+    "ja": "鬼滅の刃",
+    "ko": "귀멸의 칼날",
+    "zh-CN": "鬼灭之刃"
   },
-  "de": {
-   "basic": [
-    "demon slayer",
-    "kimetsu no yaiba",
-    "demon slayer infinity castle",
-    "infinity castle"
-   ],
-   "balanced": [
-    "tanjiro",
-    "nezuko",
-    "muzan",
-    "kokushibo"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null
   },
-  "es": {
-   "basic": [
-    "demon slayer",
-    "kimetsu no yaiba",
-    "demon slayer infinity castle",
-    "infinity castle"
-   ],
-   "balanced": [
-    "tanjiro",
-    "nezuko",
-    "muzan",
-    "kokushibo"
-   ]
+  "season": null,
+  "wikidata": null,
+  "checked": null,
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "demon slayer",
+        "kimetsu no yaiba",
+        "demon slayer infinity castle",
+        "infinity castle"
+      ],
+      "balanced": [
+        "tanjiro",
+        "nezuko",
+        "muzan",
+        "kokushibo"
+      ]
+    },
+    "de": {
+      "basic": [
+        "demon slayer",
+        "kimetsu no yaiba",
+        "demon slayer infinity castle",
+        "infinity castle"
+      ],
+      "balanced": [
+        "tanjiro",
+        "nezuko",
+        "muzan",
+        "kokushibo"
+      ]
+    },
+    "es": {
+      "basic": [
+        "demon slayer",
+        "kimetsu no yaiba",
+        "demon slayer infinity castle",
+        "infinity castle"
+      ],
+      "balanced": [
+        "tanjiro",
+        "nezuko",
+        "muzan",
+        "kokushibo"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "demon slayer",
+        "kimetsu no yaiba",
+        "demon slayer infinity castle",
+        "infinity castle"
+      ],
+      "balanced": [
+        "tanjiro",
+        "nezuko",
+        "muzan",
+        "kokushibo"
+      ]
+    },
+    "it": {
+      "basic": [
+        "demon slayer",
+        "kimetsu no yaiba",
+        "demon slayer infinity castle",
+        "infinity castle"
+      ],
+      "balanced": [
+        "tanjiro",
+        "nezuko",
+        "muzan",
+        "kokushibo"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "鬼滅の刃",
+        "demon slayer",
+        "kimetsu no yaiba",
+        "infinity castle"
+      ],
+      "balanced": [
+        "炭治郎",
+        "禰豆子",
+        "無惨",
+        "黒死牟"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "귀멸의 칼날",
+        "demon slayer",
+        "kimetsu no yaiba",
+        "infinity castle"
+      ],
+      "balanced": [
+        "탄지로",
+        "네즈코",
+        "무잔",
+        "코쿠시보"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "demon slayer",
+        "kimetsu no yaiba",
+        "demon slayer infinity castle",
+        "infinity castle"
+      ],
+      "balanced": [
+        "tanjiro",
+        "nezuko",
+        "muzan",
+        "kokushibo"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "demon slayer",
+        "kimetsu no yaiba",
+        "demon slayer infinity castle",
+        "infinity castle"
+      ],
+      "balanced": [
+        "tanjiro",
+        "nezuko",
+        "muzan",
+        "kokushibo"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "клинок, рассекающий демонов",
+        "demon slayer",
+        "kimetsu no yaiba",
+        "infinity castle"
+      ],
+      "balanced": [
+        "танджиро",
+        "нэдзуко",
+        "музан",
+        "кокушибо"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "demon slayer",
+        "kimetsu no yaiba",
+        "demon slayer infinity castle",
+        "infinity castle"
+      ],
+      "balanced": [
+        "tanjiro",
+        "nezuko",
+        "muzan",
+        "kokushibo"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "клинок, що знищує демонів",
+        "demon slayer",
+        "kimetsu no yaiba",
+        "infinity castle"
+      ],
+      "balanced": [
+        "танджіро",
+        "незуко",
+        "музан",
+        "кокушібо"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "鬼灭之刃",
+        "demon slayer",
+        "kimetsu no yaiba",
+        "infinity castle"
+      ],
+      "balanced": [
+        "炭治郎",
+        "祢豆子",
+        "无惨",
+        "黑死牟"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "demon slayer",
-    "kimetsu no yaiba",
-    "demon slayer infinity castle",
-    "infinity castle"
-   ],
-   "balanced": [
-    "tanjiro",
-    "nezuko",
-    "muzan",
-    "kokushibo"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Demon Slayer",
+      "desc": "The Demon Slayer manga ended in 2020 and the anime is adapting the final arc in films. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The manga finished in 2020, and the anime is now adapting the final arc as a series of films.",
+      "why_h": "The final arc is years old",
+      "why": "<p>Everything the films will show has been in the manga since 2020, so who survives the final battle is common knowledge among fans. Every new film release brings a wave of \"manga readers know\" comments and reaction videos.</p><p>Spoilers come from fan art and edits as much as from text, so word filters only cover part of it. Mute the title with words like manga, final arc and ending, and keep it on until you have seen the films.</p>"
+    },
+    "ru": {
+      "name": "Клинок, рассекающий демонов",
+      "desc": "Манга «Клинок, рассекающий демонов» закончилась в 2020 году, а финальную арку аниме экранизирует фильмами. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Манга закончилась в 2020 году, а финальную арку аниме теперь выпускает серией фильмов.",
+      "why_h": "Финальной арке уже несколько лет",
+      "why": "<p>Всё, что покажут фильмы, есть в манге с 2020 года, так что кто переживёт финальную битву, фанаты знают давно. С выходом каждого фильма приходит волна комментариев «читатели манги знают» и роликов с реакциями.</p><p>Спойлеры идут через фан-арт и эдиты не меньше, чем через текст, поэтому фильтр слов ловит только часть. Мьють название вместе со словами «манга», «финальная арка» и «концовка» и держи, пока не посмотришь фильмы.</p>"
+    },
+    "uk": {
+      "name": "Клинок, що знищує демонів"
+    },
+    "pl": {
+      "name": "Demon Slayer",
+      "desc": "Manga Demon Slayer skończyła się w 2020 roku, a anime adaptuje ostatni arc w filmach. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Manga skończyła się w 2020 roku, a anime adaptuje teraz ostatni arc jako serię filmów.",
+      "why_h": "Ostatni arc ma już kilka lat",
+      "why": "<p>Wszystko, co pokażą filmy, jest w mandze od 2020 roku, więc fani dawno wiedzą, kto przeżyje ostatnią bitwę. Każdy nowy film przynosi falę komentarzy „czytelnicy mangi wiedzą” i filmików z reakcjami.</p><p>Spoilery przychodzą przez fanarty i edity tak samo jak przez tekst, więc filtr słów łapie tylko część. Wycisz tytuł razem ze słowami manga, ostatni arc i zakończenie i trzymaj, dopóki nie obejrzysz filmów.</p>"
+    },
+    "de": {
+      "name": "Demon Slayer"
+    },
+    "fr": {
+      "name": "Demon Slayer"
+    },
+    "es": {
+      "name": "Demon Slayer"
+    },
+    "it": {
+      "name": "Demon Slayer"
+    },
+    "pt-BR": {
+      "name": "Demon Slayer",
+      "desc": "O mangá de Demon Slayer terminou em 2020 e o anime está adaptando o arco final em filmes. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O mangá terminou em 2020, e o anime agora adapta o arco final numa série de filmes.",
+      "why_h": "O arco final já tem anos",
+      "why": "<p>Tudo o que os filmes vão mostrar está no mangá desde 2020, então quem sobrevive à batalha final é algo que os fãs sabem há tempos. Cada filme novo traz uma onda de comentários \"quem leu o mangá sabe\" e vídeos de reação.</p><p>Os spoilers vêm tanto de fanart e edits quanto de texto, então o filtro de palavras pega só uma parte. Silencie o título com palavras como mangá, arco final e final, e mantenha até ver os filmes.</p>"
+    },
+    "tr": {
+      "name": "Demon Slayer"
+    },
+    "ja": {
+      "name": "鬼滅の刃"
+    },
+    "ko": {
+      "name": "귀멸의 칼날"
+    },
+    "zh-CN": {
+      "name": "鬼灭之刃"
+    }
   },
-  "it": {
-   "basic": [
-    "demon slayer",
-    "kimetsu no yaiba",
-    "demon slayer infinity castle",
-    "infinity castle"
-   ],
-   "balanced": [
-    "tanjiro",
-    "nezuko",
-    "muzan",
-    "kokushibo"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-demon-slayer-spoilers.html",
+      "block/demon-slayer.html",
+      "mute-list/demon-slayer.html"
+    ],
+    "de": [
+      "avoid-demon-slayer-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-demon-slayer-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-demon-slayer-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-demon-slayer-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-demon-slayer-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-demon-slayer-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-demon-slayer-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-demon-slayer-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-demon-slayer-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-demon-slayer-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-demon-slayer-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-demon-slayer-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "鬼滅の刃",
-    "demon slayer",
-    "kimetsu no yaiba",
-    "infinity castle"
-   ],
-   "balanced": [
-    "炭治郎",
-    "禰豆子",
-    "無惨",
-    "黒死牟"
-   ]
+  "legacy": {
+    "page": "avoid-demon-slayer-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "귀멸의 칼날",
-    "demon slayer",
-    "kimetsu no yaiba",
-    "infinity castle"
-   ],
-   "balanced": [
-    "탄지로",
-    "네즈코",
-    "무잔",
-    "코쿠시보"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "demon slayer",
-    "kimetsu no yaiba",
-    "demon slayer infinity castle",
-    "infinity castle"
-   ],
-   "balanced": [
-    "tanjiro",
-    "nezuko",
-    "muzan",
-    "kokushibo"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "demon slayer",
-    "kimetsu no yaiba",
-    "demon slayer infinity castle",
-    "infinity castle"
-   ],
-   "balanced": [
-    "tanjiro",
-    "nezuko",
-    "muzan",
-    "kokushibo"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "клинок, рассекающий демонов",
-    "demon slayer",
-    "kimetsu no yaiba",
-    "infinity castle"
-   ],
-   "balanced": [
-    "танджиро",
-    "нэдзуко",
-    "музан",
-    "кокушибо"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "demon slayer",
-    "kimetsu no yaiba",
-    "demon slayer infinity castle",
-    "infinity castle"
-   ],
-   "balanced": [
-    "tanjiro",
-    "nezuko",
-    "muzan",
-    "kokushibo"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "клинок, що знищує демонів",
-    "demon slayer",
-    "kimetsu no yaiba",
-    "infinity castle"
-   ],
-   "balanced": [
-    "танджіро",
-    "незуко",
-    "музан",
-    "кокушібо"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "鬼灭之刃",
-    "demon slayer",
-    "kimetsu no yaiba",
-    "infinity castle"
-   ],
-   "balanced": [
-    "炭治郎",
-    "祢豆子",
-    "无惨",
-    "黑死牟"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "platform_later",
+        "date": "2026-09-28",
+        "place": "United States",
+        "note": "Infinity Castle Part 1 starts streaming on Netflix in the US.",
+        "sources": [
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/web-series/news/english/demon-slayer-infinity-castle-part-1-ott-release-japanese-anime-film-set-for-digital-debut-release-date-time-plot-and-other-details-revealed/articleshow/134229939.cms",
+            "quote": "Netflix has announced that the film will begin streaming in the US and additional regions on September 28."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Demon Slayer",
-   "desc": "The Demon Slayer manga ended in 2020 and the anime is adapting the final arc in films. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The manga finished in 2020, and the anime is now adapting the final arc as a series of films.",
-   "why_h": "The final arc is years old",
-   "why": "<p>Everything the films will show has been in the manga since 2020, so who survives the final battle is common knowledge among fans. Every new film release brings a wave of \"manga readers know\" comments and reaction videos.</p><p>Spoilers come from fan art and edits as much as from text, so word filters only cover part of it. Mute the title with words like manga, final arc and ending, and keep it on until you have seen the films.</p>"
-  },
-  "ru": {
-   "name": "Клинок, рассекающий демонов",
-   "desc": "Манга «Клинок, рассекающий демонов» закончилась в 2020 году, а финальную арку аниме экранизирует фильмами. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Манга закончилась в 2020 году, а финальную арку аниме теперь выпускает серией фильмов.",
-   "why_h": "Финальной арке уже несколько лет",
-   "why": "<p>Всё, что покажут фильмы, есть в манге с 2020 года, так что кто переживёт финальную битву, фанаты знают давно. С выходом каждого фильма приходит волна комментариев «читатели манги знают» и роликов с реакциями.</p><p>Спойлеры идут через фан-арт и эдиты не меньше, чем через текст, поэтому фильтр слов ловит только часть. Мьють название вместе со словами «манга», «финальная арка» и «концовка» и держи, пока не посмотришь фильмы.</p>"
-  },
-  "uk": {
-   "name": "Клинок, що знищує демонів"
-  },
-  "pl": {
-   "name": "Demon Slayer",
-   "desc": "Manga Demon Slayer skończyła się w 2020 roku, a anime adaptuje ostatni arc w filmach. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Manga skończyła się w 2020 roku, a anime adaptuje teraz ostatni arc jako serię filmów.",
-   "why_h": "Ostatni arc ma już kilka lat",
-   "why": "<p>Wszystko, co pokażą filmy, jest w mandze od 2020 roku, więc fani dawno wiedzą, kto przeżyje ostatnią bitwę. Każdy nowy film przynosi falę komentarzy „czytelnicy mangi wiedzą” i filmików z reakcjami.</p><p>Spoilery przychodzą przez fanarty i edity tak samo jak przez tekst, więc filtr słów łapie tylko część. Wycisz tytuł razem ze słowami manga, ostatni arc i zakończenie i trzymaj, dopóki nie obejrzysz filmów.</p>"
-  },
-  "de": {
-   "name": "Demon Slayer"
-  },
-  "fr": {
-   "name": "Demon Slayer"
-  },
-  "es": {
-   "name": "Demon Slayer"
-  },
-  "it": {
-   "name": "Demon Slayer"
-  },
-  "pt-BR": {
-   "name": "Demon Slayer",
-   "desc": "O mangá de Demon Slayer terminou em 2020 e o anime está adaptando o arco final em filmes. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O mangá terminou em 2020, e o anime agora adapta o arco final numa série de filmes.",
-   "why_h": "O arco final já tem anos",
-   "why": "<p>Tudo o que os filmes vão mostrar está no mangá desde 2020, então quem sobrevive à batalha final é algo que os fãs sabem há tempos. Cada filme novo traz uma onda de comentários \"quem leu o mangá sabe\" e vídeos de reação.</p><p>Os spoilers vêm tanto de fanart e edits quanto de texto, então o filtro de palavras pega só uma parte. Silencie o título com palavras como mangá, arco final e final, e mantenha até ver os filmes.</p>"
-  },
-  "tr": {
-   "name": "Demon Slayer"
-  },
-  "ja": {
-   "name": "鬼滅の刃"
-  },
-  "ko": {
-   "name": "귀멸의 칼날"
-  },
-  "zh-CN": {
-   "name": "鬼灭之刃"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-demon-slayer-spoilers.html",
-   "block/demon-slayer.html",
-   "mute-list/demon-slayer.html"
-  ],
-  "de": [
-   "avoid-demon-slayer-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-demon-slayer-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-demon-slayer-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-demon-slayer-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-demon-slayer-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-demon-slayer-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-demon-slayer-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-demon-slayer-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-demon-slayer-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-demon-slayer-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-demon-slayer-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-demon-slayer-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-demon-slayer-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

@@ -1,316 +1,364 @@
 {
- "id": "house-dragon",
- "slug": "house-of-the-dragon",
- "media": "tv",
- "url": "/tv/house-of-the-dragon/",
- "names": {
-  "en": "House of the Dragon",
-  "ru": "Дом дракона",
-  "uk": "Дім дракона",
-  "pl": "Ród smoka",
-  "de": "House of the Dragon",
-  "fr": "House of the Dragon",
-  "es": "La casa del dragón",
-  "it": "House of the Dragon",
-  "pt-BR": "A Casa do Dragão",
-  "tr": "Ejderha Hanedanı",
-  "ja": "ハウス・オブ・ザ・ドラゴン",
-  "ko": "하우스 오브 드래곤",
-  "zh-CN": "龙之家族"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2022-08-21"
- },
- "season": null,
- "wikidata": "Q72930269",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "house of the dragon",
-    "hotd",
-    "house of the dragon season 3",
-    "hotd s3"
-   ],
-   "balanced": [
-    "rhaenyra",
-    "aemond",
-    "alicent"
-   ]
+  "id": "house-dragon",
+  "slug": "house-of-the-dragon",
+  "media": "tv",
+  "url": "/tv/house-of-the-dragon/",
+  "names": {
+    "en": "House of the Dragon",
+    "ru": "Дом дракона",
+    "uk": "Дім дракона",
+    "pl": "Ród smoka",
+    "de": "House of the Dragon",
+    "fr": "House of the Dragon",
+    "es": "La casa del dragón",
+    "it": "House of the Dragon",
+    "pt-BR": "A Casa do Dragão",
+    "tr": "Ejderha Hanedanı",
+    "ja": "ハウス・オブ・ザ・ドラゴン",
+    "ko": "하우스 오브 드래곤",
+    "zh-CN": "龙之家族"
   },
-  "de": {
-   "basic": [
-    "house of the dragon",
-    "hotd",
-    "house of the dragon season 3",
-    "hotd s3"
-   ],
-   "balanced": [
-    "rhaenyra",
-    "aemond",
-    "alicent"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2022-08-21"
   },
-  "es": {
-   "basic": [
-    "la casa del dragón",
-    "house of the dragon",
-    "hotd",
-    "hotd s3"
-   ],
-   "balanced": [
-    "rhaenyra",
-    "aemond",
-    "alicent"
-   ]
+  "season": null,
+  "wikidata": "Q72930269",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "house of the dragon",
+        "hotd",
+        "house of the dragon season 3",
+        "hotd s3"
+      ],
+      "balanced": [
+        "rhaenyra",
+        "aemond",
+        "alicent"
+      ]
+    },
+    "de": {
+      "basic": [
+        "house of the dragon",
+        "hotd",
+        "house of the dragon season 3",
+        "hotd s3"
+      ],
+      "balanced": [
+        "rhaenyra",
+        "aemond",
+        "alicent"
+      ]
+    },
+    "es": {
+      "basic": [
+        "la casa del dragón",
+        "house of the dragon",
+        "hotd",
+        "hotd s3"
+      ],
+      "balanced": [
+        "rhaenyra",
+        "aemond",
+        "alicent"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "house of the dragon",
+        "hotd",
+        "house of the dragon season 3",
+        "hotd s3"
+      ],
+      "balanced": [
+        "rhaenyra",
+        "aemond",
+        "alicent"
+      ]
+    },
+    "it": {
+      "basic": [
+        "house of the dragon",
+        "hotd",
+        "house of the dragon season 3",
+        "hotd s3"
+      ],
+      "balanced": [
+        "rhaenyra",
+        "aemond",
+        "alicent"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ハウス・オブ・ザ・ドラゴン",
+        "house of the dragon",
+        "hotd",
+        "hotd s3"
+      ],
+      "balanced": [
+        "レイニラ",
+        "エイモンド",
+        "アリセント"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "하우스 오브 드래곤",
+        "house of the dragon",
+        "hotd",
+        "hotd s3"
+      ],
+      "balanced": [
+        "라에니라",
+        "에이몬드",
+        "알리센트"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "ród smoka",
+        "house of the dragon",
+        "hotd",
+        "hotd s3"
+      ],
+      "balanced": [
+        "rhaenyra",
+        "aemond",
+        "alicent"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "a casa do dragão",
+        "house of the dragon",
+        "hotd",
+        "hotd s3"
+      ],
+      "balanced": [
+        "rhaenyra",
+        "aemond",
+        "alicent"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "дом дракона",
+        "house of the dragon",
+        "hotd",
+        "hotd s3"
+      ],
+      "balanced": [
+        "рейнира",
+        "эймонд",
+        "алисента"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "ejderha hanedanı",
+        "house of the dragon",
+        "hotd",
+        "hotd s3"
+      ],
+      "balanced": [
+        "rhaenyra",
+        "aemond",
+        "alicent"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "дім дракона",
+        "house of the dragon",
+        "hotd",
+        "hotd s3"
+      ],
+      "balanced": [
+        "рейніра",
+        "еймонд",
+        "алісента"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "龙之家族",
+        "house of the dragon",
+        "hotd",
+        "hotd s3"
+      ],
+      "balanced": [
+        "雷妮拉",
+        "伊蒙德",
+        "阿莉森特"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "house of the dragon",
-    "hotd",
-    "house of the dragon season 3",
-    "hotd s3"
-   ],
-   "balanced": [
-    "rhaenyra",
-    "aemond",
-    "alicent"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "House of the Dragon",
+      "desc": "House of the Dragon is based on George R.R. Martin's Fire & Blood, so book readers already know the war. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The show adapts Fire & Blood, a book written as a history, so readers already know who dies and how the war ends.",
+      "why_h": "The book is a list of what happens",
+      "why": "<p>Fire & Blood reads like a chronicle, so the fate of almost every character is in it, and fans quote it freely under trailers and episode clips. \"Book readers know\" comments are the main source of spoilers between seasons.</p><p>During a season, episodes air weekly and big deaths trend the same night. Mute the title with words like Fire & Blood, episode and who dies, plus the names of the main dragons, which are often in spoiler headlines.</p>"
+    },
+    "ru": {
+      "name": "Дом дракона",
+      "desc": "«Дом дракона» основан на «Пламени и крови» Джорджа Мартина, так что читатели уже знают, чем кончится война. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал экранизирует «Пламя и кровь», книгу в форме хроники, поэтому читатели уже знают, кто умрёт и чем закончится война.",
+      "why_h": "Книга это список того, что случится",
+      "why": "<p>«Пламя и кровь» написана как летопись, так что судьба почти каждого героя там есть, и фанаты спокойно цитируют её под трейлерами и клипами серий. Комментарии «читатели знают» главный источник спойлеров между сезонами.</p><p>Во время сезона серии выходят раз в неделю, и громкие смерти попадают в тренды в ту же ночь. Мьють название вместе со словами «Пламя и кровь», «серия» и «кто умрёт», а также имена главных драконов, они часто стоят в спойлерных заголовках.</p>"
+    },
+    "uk": {
+      "name": "Дім дракона"
+    },
+    "pl": {
+      "name": "Ród smoka",
+      "desc": "Ród smoka opiera się na Ogniu i krwi George'a R.R. Martina, więc czytelnicy znają przebieg wojny. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial adaptuje Ogień i krew, książkę napisaną jak kronika, więc czytelnicy już wiedzą, kto zginie i jak skończy się wojna.",
+      "why_h": "Książka to lista tego, co się wydarzy",
+      "why": "<p>Ogień i krew czyta się jak kronikę, więc jest w niej los prawie każdej postaci, a fani swobodnie cytują ją pod zwiastunami i klipami z odcinków. Komentarze „czytelnicy wiedzą” to główne źródło spoilerów między sezonami.</p><p>W trakcie sezonu odcinki wychodzą co tydzień, a głośne śmierci trafiają do trendów tej samej nocy. Wycisz tytuł razem ze słowami Ogień i krew, odcinek i kto zginie, a także imiona głównych smoków, które często są w spoilerowych nagłówkach.</p>"
+    },
+    "de": {
+      "name": "House of the Dragon"
+    },
+    "fr": {
+      "name": "House of the Dragon"
+    },
+    "es": {
+      "name": "La casa del dragón"
+    },
+    "it": {
+      "name": "House of the Dragon"
+    },
+    "pt-BR": {
+      "name": "A Casa do Dragão",
+      "desc": "A Casa do Dragão é baseada em Fogo & Sangue, de George R.R. Martin, então quem leu já sabe como a guerra termina. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série adapta Fogo & Sangue, um livro escrito como crônica, então os leitores já sabem quem morre e como a guerra acaba.",
+      "why_h": "O livro é uma lista do que vai acontecer",
+      "why": "<p>Fogo & Sangue é escrito como uma crônica, então o destino de quase todo personagem está lá, e os fãs citam o livro à vontade em trailers e clipes de episódios. Comentários de \"quem leu sabe\" são a principal fonte de spoiler entre as temporadas.</p><p>Durante a temporada os episódios saem toda semana, e as grandes mortes viram assunto na mesma noite. Silencie o título com palavras como Fogo & Sangue, episódio e quem morre, além dos nomes dos dragões principais, que aparecem muito em manchetes com spoiler.</p>"
+    },
+    "tr": {
+      "name": "Ejderha Hanedanı"
+    },
+    "ja": {
+      "name": "ハウス・オブ・ザ・ドラゴン"
+    },
+    "ko": {
+      "name": "하우스 오브 드래곤"
+    },
+    "zh-CN": {
+      "name": "龙之家族"
+    }
   },
-  "it": {
-   "basic": [
-    "house of the dragon",
-    "hotd",
-    "house of the dragon season 3",
-    "hotd s3"
-   ],
-   "balanced": [
-    "rhaenyra",
-    "aemond",
-    "alicent"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-house-of-the-dragon-spoilers.html",
+      "block/house-dragon.html",
+      "mute-list/house-dragon.html"
+    ],
+    "de": [
+      "avoid-house-of-the-dragon-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-house-of-the-dragon-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-house-of-the-dragon-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-house-of-the-dragon-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-house-of-the-dragon-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-house-of-the-dragon-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-house-of-the-dragon-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-house-of-the-dragon-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-house-of-the-dragon-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-house-of-the-dragon-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-house-of-the-dragon-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-house-of-the-dragon-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ハウス・オブ・ザ・ドラゴン",
-    "house of the dragon",
-    "hotd",
-    "hotd s3"
-   ],
-   "balanced": [
-    "レイニラ",
-    "エイモンド",
-    "アリセント"
-   ]
+  "legacy": {
+    "page": "avoid-house-of-the-dragon-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "하우스 오브 드래곤",
-    "house of the dragon",
-    "hotd",
-    "hotd s3"
-   ],
-   "balanced": [
-    "라에니라",
-    "에이몬드",
-    "알리센트"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "ród smoka",
-    "house of the dragon",
-    "hotd",
-    "hotd s3"
-   ],
-   "balanced": [
-    "rhaenyra",
-    "aemond",
-    "alicent"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "a casa do dragão",
-    "house of the dragon",
-    "hotd",
-    "hotd s3"
-   ],
-   "balanced": [
-    "rhaenyra",
-    "aemond",
-    "alicent"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "дом дракона",
-    "house of the dragon",
-    "hotd",
-    "hotd s3"
-   ],
-   "balanced": [
-    "рейнира",
-    "эймонд",
-    "алисента"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "ejderha hanedanı",
-    "house of the dragon",
-    "hotd",
-    "hotd s3"
-   ],
-   "balanced": [
-    "rhaenyra",
-    "aemond",
-    "alicent"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "дім дракона",
-    "house of the dragon",
-    "hotd",
-    "hotd s3"
-   ],
-   "balanced": [
-    "рейніра",
-    "еймонд",
-    "алісента"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "龙之家族",
-    "house of the dragon",
-    "hotd",
-    "hotd s3"
-   ],
-   "balanced": [
-    "雷妮拉",
-    "伊蒙德",
-    "阿莉森特"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-08-09",
+        "place": "United States",
+        "note": "Season 3 finale release date on HBO and HBO Max",
+        "sources": [
+          {
+            "host": "ibtimes.co.uk",
+            "url": "https://www.ibtimes.co.uk/house-dragon-season-3-finale-showdown-tumbleton-1812129",
+            "quote": "The highly anticipated House of the Dragon Season 3 Episode 8 release date has been confirmed for Sunday, 9 August, at 9 p.m. ET/PT on HBO and HBO Max in the United States."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-08-10",
+        "place": "United Kingdom",
+        "note": "Season 3 finale release date on Sky Atlantic and NOW TV",
+        "sources": [
+          {
+            "host": "ibtimes.co.uk",
+            "url": "https://www.ibtimes.co.uk/house-dragon-season-3-finale-showdown-tumbleton-1812129",
+            "quote": "UK viewers will be able to watch the season finale the following day on Sky Atlantic and NOW TV"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2028-01-01",
+        "place": "United States",
+        "note": "Season 4 arrives in 2028",
+        "sources": [
+          {
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/178989/house-of-the-dragon-season-4-release-date/",
+            "quote": "House of the Dragon' Season 4 arrives in 2028 with eight final episodes."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "House of the Dragon",
-   "desc": "House of the Dragon is based on George R.R. Martin's Fire & Blood, so book readers already know the war. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The show adapts Fire & Blood, a book written as a history, so readers already know who dies and how the war ends.",
-   "why_h": "The book is a list of what happens",
-   "why": "<p>Fire & Blood reads like a chronicle, so the fate of almost every character is in it, and fans quote it freely under trailers and episode clips. \"Book readers know\" comments are the main source of spoilers between seasons.</p><p>During a season, episodes air weekly and big deaths trend the same night. Mute the title with words like Fire & Blood, episode and who dies, plus the names of the main dragons, which are often in spoiler headlines.</p>"
-  },
-  "ru": {
-   "name": "Дом дракона",
-   "desc": "«Дом дракона» основан на «Пламени и крови» Джорджа Мартина, так что читатели уже знают, чем кончится война. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал экранизирует «Пламя и кровь», книгу в форме хроники, поэтому читатели уже знают, кто умрёт и чем закончится война.",
-   "why_h": "Книга это список того, что случится",
-   "why": "<p>«Пламя и кровь» написана как летопись, так что судьба почти каждого героя там есть, и фанаты спокойно цитируют её под трейлерами и клипами серий. Комментарии «читатели знают» главный источник спойлеров между сезонами.</p><p>Во время сезона серии выходят раз в неделю, и громкие смерти попадают в тренды в ту же ночь. Мьють название вместе со словами «Пламя и кровь», «серия» и «кто умрёт», а также имена главных драконов, они часто стоят в спойлерных заголовках.</p>"
-  },
-  "uk": {
-   "name": "Дім дракона"
-  },
-  "pl": {
-   "name": "Ród smoka",
-   "desc": "Ród smoka opiera się na Ogniu i krwi George'a R.R. Martina, więc czytelnicy znają przebieg wojny. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial adaptuje Ogień i krew, książkę napisaną jak kronika, więc czytelnicy już wiedzą, kto zginie i jak skończy się wojna.",
-   "why_h": "Książka to lista tego, co się wydarzy",
-   "why": "<p>Ogień i krew czyta się jak kronikę, więc jest w niej los prawie każdej postaci, a fani swobodnie cytują ją pod zwiastunami i klipami z odcinków. Komentarze „czytelnicy wiedzą” to główne źródło spoilerów między sezonami.</p><p>W trakcie sezonu odcinki wychodzą co tydzień, a głośne śmierci trafiają do trendów tej samej nocy. Wycisz tytuł razem ze słowami Ogień i krew, odcinek i kto zginie, a także imiona głównych smoków, które często są w spoilerowych nagłówkach.</p>"
-  },
-  "de": {
-   "name": "House of the Dragon"
-  },
-  "fr": {
-   "name": "House of the Dragon"
-  },
-  "es": {
-   "name": "La casa del dragón"
-  },
-  "it": {
-   "name": "House of the Dragon"
-  },
-  "pt-BR": {
-   "name": "A Casa do Dragão",
-   "desc": "A Casa do Dragão é baseada em Fogo & Sangue, de George R.R. Martin, então quem leu já sabe como a guerra termina. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série adapta Fogo & Sangue, um livro escrito como crônica, então os leitores já sabem quem morre e como a guerra acaba.",
-   "why_h": "O livro é uma lista do que vai acontecer",
-   "why": "<p>Fogo & Sangue é escrito como uma crônica, então o destino de quase todo personagem está lá, e os fãs citam o livro à vontade em trailers e clipes de episódios. Comentários de \"quem leu sabe\" são a principal fonte de spoiler entre as temporadas.</p><p>Durante a temporada os episódios saem toda semana, e as grandes mortes viram assunto na mesma noite. Silencie o título com palavras como Fogo & Sangue, episódio e quem morre, além dos nomes dos dragões principais, que aparecem muito em manchetes com spoiler.</p>"
-  },
-  "tr": {
-   "name": "Ejderha Hanedanı"
-  },
-  "ja": {
-   "name": "ハウス・オブ・ザ・ドラゴン"
-  },
-  "ko": {
-   "name": "하우스 오브 드래곤"
-  },
-  "zh-CN": {
-   "name": "龙之家族"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-house-of-the-dragon-spoilers.html",
-   "block/house-dragon.html",
-   "mute-list/house-dragon.html"
-  ],
-  "de": [
-   "avoid-house-of-the-dragon-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-house-of-the-dragon-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-house-of-the-dragon-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-house-of-the-dragon-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-house-of-the-dragon-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-house-of-the-dragon-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-house-of-the-dragon-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-house-of-the-dragon-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-house-of-the-dragon-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-house-of-the-dragon-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-house-of-the-dragon-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-house-of-the-dragon-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-house-of-the-dragon-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

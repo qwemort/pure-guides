@@ -1,316 +1,476 @@
 {
- "id": "exiled-heavy-knight",
- "slug": "exiled-heavy-knight",
- "media": "anime",
- "url": "/anime/exiled-heavy-knight/",
- "names": {
-  "en": "The Exiled Heavy Knight Knows How to Game the System",
-  "ru": "Изгнанный тяжёлый рыцарь",
-  "uk": "Вигнаний важкий лицар",
-  "pl": "The Exiled Heavy Knight Knows How to Game the System",
-  "de": "The Exiled Heavy Knight Knows How to Game the System",
-  "fr": "The Exiled Heavy Knight Knows How to Game the System",
-  "es": "The Exiled Heavy Knight Knows How to Game the System",
-  "it": "The Exiled Heavy Knight Knows How to Game the System",
-  "pt-BR": "The Exiled Heavy Knight Knows How to Game the System",
-  "tr": "The Exiled Heavy Knight Knows How to Game the System",
-  "ja": "追放された重騎士はゲーム知識で無双する",
-  "ko": "추방된 중기사는 게임 지식으로 무쌍한다",
-  "zh-CN": "被放逐的重骑士凭游戏知识无双"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2022-06-06"
- },
- "season": null,
- "wikidata": "Q128758405",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight anime",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "elma edvan",
-    "maris",
-    "edvan"
-   ]
+  "id": "exiled-heavy-knight",
+  "slug": "exiled-heavy-knight",
+  "media": "anime",
+  "url": "/anime/exiled-heavy-knight/",
+  "names": {
+    "en": "The Exiled Heavy Knight Knows How to Game the System",
+    "ru": "Изгнанный тяжёлый рыцарь",
+    "uk": "Вигнаний важкий лицар",
+    "pl": "The Exiled Heavy Knight Knows How to Game the System",
+    "de": "The Exiled Heavy Knight Knows How to Game the System",
+    "fr": "The Exiled Heavy Knight Knows How to Game the System",
+    "es": "The Exiled Heavy Knight Knows How to Game the System",
+    "it": "The Exiled Heavy Knight Knows How to Game the System",
+    "pt-BR": "The Exiled Heavy Knight Knows How to Game the System",
+    "tr": "The Exiled Heavy Knight Knows How to Game the System",
+    "ja": "追放された重騎士はゲーム知識で無双する",
+    "ko": "추방된 중기사는 게임 지식으로 무쌍한다",
+    "zh-CN": "被放逐的重骑士凭游戏知识无双"
   },
-  "de": {
-   "basic": [
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight anime",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "elma edvan",
-    "maris",
-    "edvan"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2022-06-06"
   },
-  "es": {
-   "basic": [
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight anime",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "elma edvan",
-    "maris",
-    "edvan"
-   ]
+  "season": null,
+  "wikidata": "Q128758405",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight anime",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "elma edvan",
+        "maris",
+        "edvan"
+      ]
+    },
+    "de": {
+      "basic": [
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight anime",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "elma edvan",
+        "maris",
+        "edvan"
+      ]
+    },
+    "es": {
+      "basic": [
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight anime",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "elma edvan",
+        "maris",
+        "edvan"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight anime",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "elma edvan",
+        "maris",
+        "edvan"
+      ]
+    },
+    "it": {
+      "basic": [
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight anime",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "elma edvan",
+        "maris",
+        "edvan"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "重騎士 ゲーム知識",
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "エルマ・エドヴァン",
+        "マリス",
+        "エドヴァン"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "추방된 중기사는 게임 지식으로 무쌍한다",
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "엘마 에드반",
+        "마리스",
+        "에드반"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight anime",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "elma edvan",
+        "maris",
+        "edvan"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight anime",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "elma edvan",
+        "maris",
+        "edvan"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "изгнанный тяжёлый рыцарь",
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "эльма эдван",
+        "марис",
+        "эдван"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight anime",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "elma edvan",
+        "maris",
+        "edvan"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "вигнаний важкий лицар",
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "ельма едван",
+        "маріс",
+        "едван"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "被放逐的重骑士凭游戏知识无双",
+        "exiled heavy knight",
+        "the exiled heavy knight knows how to game the system",
+        "heavy knight game the system"
+      ],
+      "balanced": [
+        "艾尔玛·埃德万",
+        "玛莉丝",
+        "埃德万"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight anime",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "elma edvan",
-    "maris",
-    "edvan"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "desc": "The Exiled Heavy Knight adapts a novel series that readers are ahead of. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The anime adapts a Japanese novel series with a manga version, so readers already know where the story goes.",
+      "why_h": "Readers are ahead of the anime",
+      "why": "<p>Stories built like a game, with builds, bosses and hidden routes, are easy to spoil with one screenshot of a later fight or a new ability.</p><p>Mute the title with the main characters' names and words like light novel, manga and spoilers.</p>"
+    },
+    "ru": {
+      "name": "Изгнанный тяжёлый рыцарь",
+      "desc": "«Изгнанный тяжёлый рыцарь» экранизирует серию романов, читатели которой впереди. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Аниме экранизирует японскую серию романов, у которой есть и манга, так что читатели уже знают, куда идёт история.",
+      "why_h": "Читатели впереди аниме",
+      "why": "<p>Истории, устроенные как игра, с билдами, боссами и скрытыми путями, легко заспойлерить одним скрином поздней битвы или новой способности.</p><p>Мьють название вместе с именами главных героев и словами «ранобэ», «манга» и «спойлеры».</p>"
+    },
+    "uk": {
+      "name": "Вигнаний важкий лицар"
+    },
+    "pl": {
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "desc": "The Exiled Heavy Knight adaptuje serię powieści, której czytelnicy są dalej. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Anime adaptuje japońską serię powieści, która ma też mangę, więc czytelnicy wiedzą, dokąd zmierza historia.",
+      "why_h": "Czytelnicy są przed anime",
+      "why": "<p>Historie zbudowane jak gra, z buildami, bossami i ukrytymi ścieżkami, łatwo zaspoilerować jednym zrzutem późnej walki albo nowej umiejętności.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami light novel, manga i spoilery.</p>"
+    },
+    "de": {
+      "name": "The Exiled Heavy Knight Knows How to Game the System"
+    },
+    "fr": {
+      "name": "The Exiled Heavy Knight Knows How to Game the System"
+    },
+    "es": {
+      "name": "The Exiled Heavy Knight Knows How to Game the System"
+    },
+    "it": {
+      "name": "The Exiled Heavy Knight Knows How to Game the System"
+    },
+    "pt-BR": {
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "desc": "The Exiled Heavy Knight adapta uma série de novels em que os leitores estão à frente. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O anime adapta uma série de novels japonesa que também tem mangá, então os leitores já sabem para onde a história vai.",
+      "why_h": "Os leitores estão à frente do anime",
+      "why": "<p>Histórias montadas como jogo, com builds, chefes e rotas escondidas, são fáceis de estragar com um print de uma luta futura ou de uma habilidade nova.</p><p>Silencie o título com os nomes dos protagonistas e palavras como light novel, mangá e spoilers.</p>"
+    },
+    "tr": {
+      "name": "The Exiled Heavy Knight Knows How to Game the System"
+    },
+    "ja": {
+      "name": "追放された重騎士はゲーム知識で無双する"
+    },
+    "ko": {
+      "name": "추방된 중기사는 게임 지식으로 무쌍한다"
+    },
+    "zh-CN": {
+      "name": "被放逐的重骑士凭游戏知识无双"
+    }
   },
-  "it": {
-   "basic": [
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight anime",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "elma edvan",
-    "maris",
-    "edvan"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-exiled-heavy-knight-spoilers.html",
+      "block/exiled-heavy-knight.html",
+      "mute-list/exiled-heavy-knight.html"
+    ],
+    "de": [
+      "avoid-exiled-heavy-knight-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-exiled-heavy-knight-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-exiled-heavy-knight-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-exiled-heavy-knight-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-exiled-heavy-knight-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-exiled-heavy-knight-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-exiled-heavy-knight-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-exiled-heavy-knight-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-exiled-heavy-knight-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-exiled-heavy-knight-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-exiled-heavy-knight-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-exiled-heavy-knight-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "重騎士 ゲーム知識",
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "エルマ・エドヴァン",
-    "マリス",
-    "エドヴァン"
-   ]
+  "legacy": {
+    "page": "avoid-exiled-heavy-knight-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "추방된 중기사는 게임 지식으로 무쌍한다",
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "엘마 에드반",
-    "마리스",
-    "에드반"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight anime",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "elma edvan",
-    "maris",
-    "edvan"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight anime",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "elma edvan",
-    "maris",
-    "edvan"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "изгнанный тяжёлый рыцарь",
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "эльма эдван",
-    "марис",
-    "эдван"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight anime",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "elma edvan",
-    "maris",
-    "edvan"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "вигнаний важкий лицар",
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "ельма едван",
-    "маріс",
-    "едван"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "被放逐的重骑士凭游戏知识无双",
-    "exiled heavy knight",
-    "the exiled heavy knight knows how to game the system",
-    "heavy knight game the system"
-   ],
-   "balanced": [
-    "艾尔玛·埃德万",
-    "玛莉丝",
-    "埃德万"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2022-06-06",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2022-08-19",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2022-11-18",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-02-06",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-04-20",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-07-20",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-10-19",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-12-20",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2024-03-18",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2024-06-19",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2024-09-05",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128758405",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "The Exiled Heavy Knight Knows How to Game the System",
-   "desc": "The Exiled Heavy Knight adapts a novel series that readers are ahead of. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The anime adapts a Japanese novel series with a manga version, so readers already know where the story goes.",
-   "why_h": "Readers are ahead of the anime",
-   "why": "<p>Stories built like a game, with builds, bosses and hidden routes, are easy to spoil with one screenshot of a later fight or a new ability.</p><p>Mute the title with the main characters' names and words like light novel, manga and spoilers.</p>"
-  },
-  "ru": {
-   "name": "Изгнанный тяжёлый рыцарь",
-   "desc": "«Изгнанный тяжёлый рыцарь» экранизирует серию романов, читатели которой впереди. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Аниме экранизирует японскую серию романов, у которой есть и манга, так что читатели уже знают, куда идёт история.",
-   "why_h": "Читатели впереди аниме",
-   "why": "<p>Истории, устроенные как игра, с билдами, боссами и скрытыми путями, легко заспойлерить одним скрином поздней битвы или новой способности.</p><p>Мьють название вместе с именами главных героев и словами «ранобэ», «манга» и «спойлеры».</p>"
-  },
-  "uk": {
-   "name": "Вигнаний важкий лицар"
-  },
-  "pl": {
-   "name": "The Exiled Heavy Knight Knows How to Game the System",
-   "desc": "The Exiled Heavy Knight adaptuje serię powieści, której czytelnicy są dalej. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Anime adaptuje japońską serię powieści, która ma też mangę, więc czytelnicy wiedzą, dokąd zmierza historia.",
-   "why_h": "Czytelnicy są przed anime",
-   "why": "<p>Historie zbudowane jak gra, z buildami, bossami i ukrytymi ścieżkami, łatwo zaspoilerować jednym zrzutem późnej walki albo nowej umiejętności.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami light novel, manga i spoilery.</p>"
-  },
-  "de": {
-   "name": "The Exiled Heavy Knight Knows How to Game the System"
-  },
-  "fr": {
-   "name": "The Exiled Heavy Knight Knows How to Game the System"
-  },
-  "es": {
-   "name": "The Exiled Heavy Knight Knows How to Game the System"
-  },
-  "it": {
-   "name": "The Exiled Heavy Knight Knows How to Game the System"
-  },
-  "pt-BR": {
-   "name": "The Exiled Heavy Knight Knows How to Game the System",
-   "desc": "The Exiled Heavy Knight adapta uma série de novels em que os leitores estão à frente. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O anime adapta uma série de novels japonesa que também tem mangá, então os leitores já sabem para onde a história vai.",
-   "why_h": "Os leitores estão à frente do anime",
-   "why": "<p>Histórias montadas como jogo, com builds, chefes e rotas escondidas, são fáceis de estragar com um print de uma luta futura ou de uma habilidade nova.</p><p>Silencie o título com os nomes dos protagonistas e palavras como light novel, mangá e spoilers.</p>"
-  },
-  "tr": {
-   "name": "The Exiled Heavy Knight Knows How to Game the System"
-  },
-  "ja": {
-   "name": "追放された重騎士はゲーム知識で無双する"
-  },
-  "ko": {
-   "name": "추방된 중기사는 게임 지식으로 무쌍한다"
-  },
-  "zh-CN": {
-   "name": "被放逐的重骑士凭游戏知识无双"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-exiled-heavy-knight-spoilers.html",
-   "block/exiled-heavy-knight.html",
-   "mute-list/exiled-heavy-knight.html"
-  ],
-  "de": [
-   "avoid-exiled-heavy-knight-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-exiled-heavy-knight-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-exiled-heavy-knight-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-exiled-heavy-knight-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-exiled-heavy-knight-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-exiled-heavy-knight-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-exiled-heavy-knight-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-exiled-heavy-knight-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-exiled-heavy-knight-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-exiled-heavy-knight-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-exiled-heavy-knight-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-exiled-heavy-knight-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-exiled-heavy-knight-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }
