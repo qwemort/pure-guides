@@ -42,6 +42,36 @@ else if (AUTO) {
 }
 if (!pick.length) { say('intel: нет тайтлов для разведки'); process.exit(0); }
 
+// ---------- радар: память робота (Антон 28.11: «пусть сам учится на том, что использовал, и расширяет радар»)
+// Живёт в ветке intel-memory (не на сайте). Что помнит:
+//   hosts   — какой сайт сколько раз дал проверенный факт (hit) и сколько раз был пустым (seen) → им отдаём первые места в выборке;
+//   queries — шаблоны запросов ({name}) по типу медиа: сколько раз запускались и сколько проверенных фактов принесли;
+//             пустые после 8 запусков «спят» (пробуем раз в неделю), новые предлагает ИИ по пробелам и держит на испытании;
+//   titles  — ссылки, где по тайтлу уже были проверенные факты: перечитываем их первыми (там чаще всего появляется новое).
+const RADAR_F = path.join(ROOT, 'data', 'intel-radar.json');
+const RADAR = (() => { try { return JSON.parse(fs.readFileSync(RADAR_F, 'utf8')); } catch { return {}; } })();
+RADAR.hosts ||= {}; RADAR.queries ||= {}; RADAR.titles ||= {}; RADAR.log ||= [];
+const kind = (t) => (/^game/.test(t.media || '') ? 'game' : /^(anime|tv)/.test(t.media || '') ? 'series' : 'film');
+const BASE_Q = {
+  game: ['"{name}" release date', '"{name}" leak', '"{name}" review embargo', '"{name}" PC release', '"{name}" early access'],
+  film: ['"{name}" world premiere', '"{name}" review embargo', '"{name}" UK release date', '"{name}" international release', '"{name}" leak', '"{name}" leaked footage', '"{name}" early screenings', '"{name}" LEGO leak'],
+  series: ['"{name}" world premiere', '"{name}" review embargo', '"{name}" international release', '"{name}" leak', '"{name}" episode schedule', '"{name}" manga leaks', '"{name}" chapter spoilers leaks when', '"{name}" new episode release day time'],
+};
+for (const k of Object.keys(BASE_Q)) { RADAR.queries[k] ||= {}; for (const q of BASE_Q[k]) RADAR.queries[k][q] ||= { runs: 0, hits: 0, origin: 'base' }; }
+const hostScore = (h) => { const x = RADAR.hosts[h]; return x ? (x.hit + 1) / (x.seen + 2) : 0.5; };   // новый сайт = 0.5, чтобы ему тоже давали шанс
+const WEEKDAY = new Date(NOW).getUTCDay();
+function queriesFor(t) {
+  const k = kind(t); const pool = RADAR.queries[k];
+  return Object.entries(pool).filter(([, v]) => !(v.runs >= 8 && v.hits === 0) || WEEKDAY === 0)   // уснувшие пробуем по воскресеньям
+    .sort((a, b) => (b[1].hits + 1) / (b[1].runs + 2) - (a[1].hits + 1) / (a[1].runs + 2)).slice(0, 12).map(([q]) => q);
+}
+// сайты, которые чаще других дают проверенные факты по этому типу медиа — отдельный поиск по ним
+function siteQueries(t) {
+  const k = kind(t); const name = t.names?.en || t.slug;
+  return Object.entries(RADAR.hosts).filter(([h, v]) => v.hit >= 2 && (v.kinds || {})[k] && h !== 'wikidata.org').sort((a, b) => hostScore(b[0]) - hostScore(a[0])).slice(0, 3)
+    .map(([h]) => `"${name}" site:${h}`);
+}
+
 // ---------- сеть
 async function get(url, ms = 20000) {
   const r = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*' }, signal: AbortSignal.timeout(ms), redirect: 'follow' });
@@ -120,21 +150,23 @@ const LEAKY = (t) => [...new Set([...(t.spoiler_blocklist || []).map((w) => Stri
 async function intelFor(t) {
   const name = t.names?.en || t.slug;
   say(`\n# ${name} (${t.slug}), релиз ${t.release?.date || '?'}`);
-  const qs = /^game/.test(t.media || '')
-    ? [`"${name}" release date`, `"${name}" leak`, `"${name}" review embargo`, `"${name}" PC release`, `"${name}" early access`]
-    : [`"${name}" world premiere`, `"${name}" review embargo`, `"${name}" UK release date`, `"${name}" international release`, `"${name}" leak`, `"${name}" leaked footage`, `"${name}" early screenings`, `"${name}" LEGO leak`];
-  if (/^(anime|tv)/.test(t.media || '')) qs.push(`"${name}" episode schedule`, `"${name}" manga leaks`);
+  const tpl = queriesFor(t);
+  const qs = [...tpl.map((q) => q.replaceAll('{name}', name)), ...siteQueries(t)];
   const seen = new Map();
-  for (const q of qs) for (const it of await news(q)) if (!seen.has(it.link) && norm(it.title + ' ' + it.desc).includes(norm(name).split(':')[0])) seen.set(it.link, it);
-  const items = [...seen.values()].slice(0, 24);
-  say(`  новостей: ${seen.size}, берём ${items.length}`);
+  for (const [i, q] of qs.entries()) for (const it of await news(q)) if (!seen.has(it.link) && norm(it.title + ' ' + it.desc).includes(norm(name).split(':')[0])) seen.set(it.link, { ...it, q: tpl[i] || 'site:' });
+  // сначала ссылки, где по тайтлу уже были факты, потом сайты с лучшей историей; 6 мест из 24 — новым сайтам (разведка нового)
+  const known = (RADAR.titles[t.slug]?.urls || []).map((u) => ({ link: u, title: '', desc: '', q: 'memory' }));
+  const ranked = [...seen.values()].sort((a, b) => hostScore(host(b.link)) - hostScore(host(a.link)));
+  const fresh = ranked.filter((x) => !RADAR.hosts[host(x.link)]).slice(0, 6);
+  const items = [...new Map([...known, ...fresh, ...ranked].map((x) => [x.link, x])).values()].slice(0, 24);
+  say(`  запросов: ${qs.length}, новостей: ${seen.size}, берём ${items.length} (из памяти ${known.length}, новых сайтов ${fresh.length})`);
   const docs = [];
   for (const it of items) {
     try {
       const { url, text } = await get(it.link, 15000);
       const body = unhtml(text);
-      if (body.length > 800) docs.push({ url, title: it.title, text: body.slice(0, 9000) });
-    } catch { docs.push({ url: it.link, title: it.title, text: `${it.title}. ${it.desc}` }); }   // нет доступа к статье — работаем по заголовку и анонсу
+      if (body.length > 800) docs.push({ url, title: it.title, text: body.slice(0, 9000), q: it.q });
+    } catch { if (it.title) docs.push({ url: it.link, title: it.title, text: `${it.title}. ${it.desc}`, q: it.q }); }   // нет доступа к статье — работаем по заголовку и анонсу
     if (docs.length >= 16) break;
   }
   const wd = await wikidataDates(t.wikidata?.id || t.wikidata);
@@ -161,6 +193,7 @@ async function intelFor(t) {
     if (hit) { say(`  ✗ спойлер-слово «${hit}» в факте, выброшен`); continue; }
     ok.push({ type: f.type, date: f.date || '', place: (f.place || '').slice(0, 60), note: (f.note || '').slice(0, 120), quote: f.quote.slice(0, 240), url: d.url, host: host(d.url) });
   }
+  learn(t, docs, ok.map((f) => f.url));
   // склейка одинаковых фактов: тип + дата + место
   const groups = new Map();
   // копим факты между запусками: ИИ каждый раз находит не всё; старый факт остаётся, пока его дата не ушла на 30+ дней в прошлое
@@ -184,8 +217,44 @@ async function intelFor(t) {
   say(`  фактов прошло проверку: ${out.length} (отброшено ${facts.length - ok.length})`);
   for (const f of out) say(`  · ${f.date || '—'} ${f.type} ${f.place} — ${f.note} [${f.status}, ${f.sources.map((s) => s.host).join(', ')}]`);
   const weekly = /^(anime|tv)/.test(t.media || '') ? await weeklyFor(t, docs) : null;
+  if (weekly) learn(t, [], weekly.sources.map((s) => s.url), true);
   if (weekly) say(`  неделя: выход ${weekly.official_day} (${weekly.platform}), утечки с ${weekly.leak_day || '—'}, сканы ${weekly.scan_day || '—'}${weekly.break_until ? ', перерыв до ' + weekly.break_until : ''} [${weekly.sources.map((s) => s.host).join(', ')}]`);
   return { checked: TODAY, facts: out, threat: threat(t, out), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})) };
+}
+
+// учёба: каждый прочитанный сайт и каждый запрос получают отметку, принесли ли они проверенный факт
+function learn(t, docs, goodUrls, weeklyOnly = false) {
+  const k = kind(t); const good = new Set(goodUrls);
+  if (!weeklyOnly) {
+    for (const d of docs) { const h = host(d.url); if (!h) continue; const x = (RADAR.hosts[h] ||= { hit: 0, seen: 0, kinds: {} }); x.seen++; if (good.has(d.url)) { x.hit++; x.kinds[k] = (x.kinds[k] || 0) + 1; x.last = TODAY; } }
+    const byQ = new Map();
+    for (const d of docs) if (d.q && RADAR.queries[k][d.q]) byQ.set(d.q, (byQ.get(d.q) || 0) + (good.has(d.url) ? 1 : 0));
+    for (const q of queriesFor(t)) { const v = RADAR.queries[k][q]; v.runs++; v.hits += byQ.get(q) || 0; }
+  } else for (const u of good) { const h = host(u); const x = (RADAR.hosts[h] ||= { hit: 0, seen: 0, kinds: {} }); x.hit++; x.seen++; x.kinds[k] = (x.kinds[k] || 0) + 1; x.last = TODAY; }
+  const mem = (RADAR.titles[t.slug] ||= { urls: [] });
+  mem.urls = [...new Set([...good, ...mem.urls])].slice(0, 8);
+}
+
+// Расширение радара: раз за запуск ИИ видит, где пробелы (нет расписания недели, мало фактов) и какие запросы работают,
+// и предлагает до 4 новых шаблонов. Они идут на испытание: принесут факты — останутся, нет — уснут сами.
+async function grow(gaps) {
+  if (!gaps.length || !GK) return;
+  const stats = Object.fromEntries(Object.entries(RADAR.queries).map(([k, v]) => [k, Object.entries(v).map(([q, x]) => `${q} — runs ${x.runs}, facts ${x.hits}`)]));
+  const top = Object.entries(RADAR.hosts).filter(([, v]) => v.hit).sort((a, b) => b[1].hit - a[1].hit).slice(0, 12).map(([h, v]) => `${h} (${v.hit})`);
+  let r;
+  try {
+    r = JSON.parse(await gemini(`You improve news search queries for a robot that finds WHEN and WHERE spoilers appear (release dates by country, embargoes, early screenings, leaks, weekly episode/chapter schedules and when leaks start). Return JSON {"queries":[{"kind":"game|film|series","q":"template with {name}, 2-8 words"}]}, at most 4. Never include plot words or character names. Prefer phrasings news sites actually use.`,
+      `Current templates and results:\n${JSON.stringify(stats, null, 1)}\nSites that gave verified facts: ${top.join(', ')}\nGaps this run:\n${gaps.join('\n')}`));
+  } catch (e) { say(`радар: ИИ ${e.message}`); return; }
+  for (const x of (r.queries || []).slice(0, 4)) {
+    const q = String(x.q || '').trim();
+    if (!RADAR.queries[x.kind] || !q.includes('{name}') || q.split(/\s+/).length > 9 || PLOT.some((w) => q.toLowerCase().includes(w.trim())) || RADAR.queries[x.kind][q]) continue;
+    RADAR.queries[x.kind][q] = { runs: 0, hits: 0, origin: `ai ${TODAY}` };
+    RADAR.log.unshift(`${TODAY} + ${x.kind}: ${q}`); say(`радар: новый запрос на испытание (${x.kind}) ${q}`);
+  }
+  // испытанные и пустые новые запросы удаляем, чтобы радар не разрастался мусором
+  for (const k of Object.keys(RADAR.queries)) for (const [q, v] of Object.entries(RADAR.queries[k])) if (v.origin !== 'base' && v.runs >= 10 && v.hits === 0) { delete RADAR.queries[k][q]; RADAR.log.unshift(`${TODAY} − ${k}: ${q}`); }
+  RADAR.log = RADAR.log.slice(0, 60);
 }
 
 // Еженедельное окно (Антон 28.11: вариант 1, неделя в 7 клеток). Только то, что подтверждено цитатой из статьи.
@@ -197,7 +266,8 @@ async function weeklyFor(t, docs) {
   if (!docs.length) return null;
   const name = t.names?.en || t.slug;
   const extra = [];
-  for (const q of [`"${name}" chapter spoilers leaks when`, `"${name}" new episode release day time`]) for (const it of await news(q)) {
+  const wq = [...new Set(['"{name}" chapter spoilers leaks when', '"{name}" new episode release day time', ...Object.entries(RADAR.queries.series).filter(([q, v]) => /week|schedul|day|chapter|episode/i.test(q) && v.origin !== 'base').map(([q]) => q)])].slice(0, 4);
+  for (const q of wq.map((x) => x.replaceAll('{name}', name))) for (const it of await news(q)) {
     if (extra.length >= 6) break;
     try { const { url, text } = await get(it.link, 15000); const b = unhtml(text); if (b.length > 800) extra.push({ url, title: it.title, text: b.slice(0, 8000) }); } catch { /* skip */ }
   }
@@ -237,9 +307,13 @@ function threat(t, facts) {
 
 // ---------- запуск
 const changed = [];
+const gaps = [];
 for (const { f, t } of pick) {
   try {
     const intel = await intelFor(t);
+    if (kind(t) === 'series' && !intel.weekly) gaps.push(`${t.names?.en || t.slug} (${t.media}): weekly schedule not found`);
+    else if (intel.weekly && !intel.weekly.leak_day) gaps.push(`${t.names?.en || t.slug} (${t.media}): leak day unknown`);
+    if (intel.facts.length < 2) gaps.push(`${t.names?.en || t.slug} (${t.media}): only ${intel.facts.length} facts`);
     if (!intel.facts.length && !intel.weekly) { say('  нечего записать'); continue; }
     const before = JSON.stringify([(t.intel || {}).facts || [], t.intel?.threat, t.intel?.weekly]);
     if (before === JSON.stringify([intel.facts, intel.threat, intel.weekly])) { say('  без изменений'); continue; }
@@ -249,6 +323,11 @@ for (const { f, t } of pick) {
   } catch (e) { say(`  сбой: ${e.message}`); }
   await new Promise((r) => setTimeout(r, 4000));   // бережём бесплатную квоту Gemini и новостные ленты
 }
+await grow(gaps.slice(0, 15));
+RADAR.updated = TODAY;
+if (!DRY) fs.writeFileSync(RADAR_F, JSON.stringify(RADAR, null, 1) + '\n');
+const hn = Object.values(RADAR.hosts).filter((v) => v.hit).length;
+say(`\nрадар: сайтов с проверенными фактами ${hn}, запросов ${Object.values(RADAR.queries).reduce((a, v) => a + Object.keys(v).length, 0)}`);
 fs.writeFileSync(path.join(OUT, 'title-intel.md'), log.join('\n') + '\n');
 fs.writeFileSync(path.join(OUT, 'title-intel-changed.txt'), changed.join('\n'));
 say(`\nintel: изменено тайтлов ${changed.length}${DRY ? ' (dry, не записано)' : ''}`);

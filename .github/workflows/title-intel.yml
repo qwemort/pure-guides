@@ -25,11 +25,22 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with: { node-version: '22' }
+      - name: Память радара (ветка intel-memory, не сайт)
+        run: git fetch -q origin intel-memory && git show origin/intel-memory:intel-radar.json > data/intel-radar.json || echo 'память пустая — начинаем с нуля'
       - name: Разведка
         run: |
           if [ -n "${{ github.event.inputs.slugs }}" ]; then ARGS="${{ github.event.inputs.slugs }}"; else ARGS="--auto"; fi
           node tools/title-intel.mjs $ARGS
           cat out/title-intel.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Сохранить память радара
+        if: always()
+        run: |
+          [ -s data/intel-radar.json ] || exit 0
+          git config user.name 'mutespoilers-bot'; git config user.email 'bot@mutespoilers.com'
+          cp data/intel-radar.json /tmp/radar.json
+          git worktree add -q /tmp/mem origin/intel-memory 2>/dev/null || { git worktree add -q --detach /tmp/mem && (cd /tmp/mem && git checkout -q --orphan intel-memory && git rm -rqf .); }
+          cp /tmp/radar.json /tmp/mem/intel-radar.json
+          cd /tmp/mem && git add intel-radar.json && (git diff --cached --quiet || git commit -qm "Радар: память $(date -u +%F)") && git push -q origin HEAD:intel-memory
       - name: Pull Request и Telegram
         env:
           GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
