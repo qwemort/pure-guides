@@ -119,7 +119,8 @@ def inject(main_html, t, lang='en', today=None):
     rest = main_html.replace(top.group(0), '', 1)
     head = top.group(0)
     # старые оценки «спойлеры примерно с …» и «держите фильтры N недель» заменяет прогноз — убираем, чтобы не спорили с ним
-    head = re.sub(r'\s*Spoilers usually start[^.]*\.', '', head)
-    head = re.sub(r'\s*Keep filters on:[^.<]*\.?', '', head)
+    th = t['intel']['threat']
+    head = re.sub(r'Spoilers usually start[^.]*\.', f"Spoilers start around {_fmt(th['leaking_from'])}.", head)
+    head = re.sub(r'Keep filters on:[^.<]*\.?', f"Keep filters on until {_fmt(th['all_clear'])}.", head)
     head = re.sub(r'<p class="ms-checked[\s\S]*?</p>', '', head)
     return rest.replace('<div class="ms-grid">', head + block + '<div class="ms-grid">', 1)
