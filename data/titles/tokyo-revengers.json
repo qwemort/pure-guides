@@ -324,67 +324,6 @@
           }
         ],
         "status": "reported"
-      },
-      {
-        "type": "world_premiere",
-        "date": "2026-10-02",
-        "place": "Japan",
-        "note": "War of the Three Titans Arc premieres in October 2026",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/tv/articles/tokyo-revengers-sets-october-premiere-171022997.html",
-            "quote": "The new arc of \"Tokyo Revengers,\" titled \"War of the Three Titans,\" is set to premiere in October 2026"
-          },
-          {
-            "host": "hypebeast.com",
-            "url": "https://hypebeast.com/2026/8/tokyo-revengers-season-4-war-of-the-three-titans-arc-anime-trailer-theme-song-reveal-release-info",
-            "quote": "A new official trailer for Tokyo Revengers : War of the Three Titans Arc has been officially unveiled, confirming that the new anime season will premiere in Japan on October 2, 2026."
-          }
-        ],
-        "status": "confirmed"
-      },
-      {
-        "type": "world_premiere",
-        "date": "2026-10-02",
-        "place": "",
-        "note": "Will air on Disney+ starting October 2, 2026",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/tv/articles/tokyo-revengers-sets-october-premiere-171022997.html",
-            "quote": "\"The Tokyo Revengers: War of the Three Titans Arc\" will air on Disney+ starting October 2, 2026, streaming every Friday at 2 a.m. Japan time."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "world_premiere",
-        "date": "2026-10-02",
-        "place": "United States",
-        "note": "Episode 1 makes debut on October 2nd on Hulu and Disney+",
-        "sources": [
-          {
-            "host": "comicbook.com",
-            "url": "https://comicbook.com/anime/news/tokyo-revengers-season-4-drops-first-look-synopsis-for-premiere-ahead-of-october-debut/",
-            "quote": "Tokyo Revengers: War of the Three Titans Arc Episode 1 is titled \"Break up,\" and will be making its debut on October 2nd with Hulu and Hulu on Disney+ in the United States, and Disney+ in international territories."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "world_premiere",
-        "date": "2026-10-04",
-        "place": "",
-        "note": "Season 4 episode 10 release date",
-        "sources": [
-          {
-            "host": "fictionhorizon.com",
-            "url": "https://fictionhorizon.com/tokyo-revengers-season-4-episode-10-release-date-time-where-to-watch-and-preview/",
-            "quote": "the tenth episode of 'Tokyo Revengers' is set for Friday, December 4."
-          }
-        ],
-        "status": "reported"
       }
     ],
     "threat": null

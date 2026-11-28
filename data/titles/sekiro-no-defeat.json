@@ -304,20 +304,6 @@
     "checked": "2026-11-28",
     "facts": [
       {
-        "type": "release_country",
-        "date": "2026-09-04",
-        "place": "Japan",
-        "note": "Theatrical release in Japan",
-        "sources": [
-          {
-            "host": "polygon.com",
-            "url": "https://www.polygon.com/sekiro-anime-no-defeat-release-date-crunchyroll/",
-            "quote": "The theatrically released version of the Sekiro anime was presented as a 107-minute film, but when No Defeat comes to streaming, it will offer an extended version of the adaptation."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "platform_later",
         "date": "2027-01-01",
         "place": "Crunchyroll",
@@ -327,9 +313,14 @@
             "host": "polygon.com",
             "url": "https://www.polygon.com/sekiro-anime-no-defeat-release-date-crunchyroll/",
             "quote": "Crunchyroll announced Thursday that Sekiro: No Defeat will begin streaming on the anime platform in January 2027, but it will arrive on streaming in a substantially different form: as an eight-episode series, not a film."
+          },
+          {
+            "host": "kitguru.net",
+            "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/sekiro-no-defeat-anime-premieres-january-2027/",
+            "quote": "Sekiro: No Defeat will be officially arriving early next year; premiering some time in January of 2027 and comprising 8 episodes in total."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": null

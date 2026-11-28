@@ -319,6 +319,20 @@
         "status": "reported"
       },
       {
+        "type": "world_premiere",
+        "date": "2026-11-20",
+        "place": "Paramount+ Premium",
+        "note": "Season 4 premieres on Paramount+ Premium",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/09/yellowjackets-season-4-release-date-cast-plot-details.html",
+            "quote": "The final season will premiere on November 20, 2026, on Paramount+ Premium, with new episodes released every Friday."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-11-21",
         "place": "India",
@@ -333,6 +347,19 @@
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "friday",
+      "platform": "Paramount+ Premium",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "theweek.in",
+          "url": "https://www.theweek.in/news/entertainment/2026/11/09/yellowjackets-season-4-release-date-cast-plot-details.html"
+        }
+      ]
+    }
   }
 }
