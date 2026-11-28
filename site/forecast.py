@@ -33,7 +33,7 @@ def _items(t, facts, today):
         dt, ty, pl = f.get('date', ''), f['type'], f.get('place', '')
         if dt and _d(dt) and _d(dt) < today:
             continue
-        when = _fmt(dt) if dt else 'Now'
+        when = _fmt(dt) if dt else 'Announced'
         if ty == 'world_premiere':
             out.append((dt or '0', f"{when} · world premiere" + (f" in {escape(pl)}" if pl else ''), 'first social reactions can land that night'))
         elif ty == 'review_embargo':
@@ -41,6 +41,8 @@ def _items(t, facts, today):
         elif ty == 'social_embargo':
             out.append((dt or '0', f"{when} · first reactions allowed", 'posts from the premiere crowd start that day'))
         elif ty == 'early_screening':
+            if dt and rel and _d(dt) and _d(rel) and (_d(rel) - _d(dt)).days > 10:
+                continue   # ранний показ дальше 10 дней до выхода — узкий зал, не волна (Dune, 28.11)
             out.append((dt or '0', f"{when} · early screenings" + (f" ({escape(pl)})" if pl else ''), 'people who saw it start posting'))
         elif ty == 'platform_later':
             out.append((dt or '0', f"{when} · {escape(pl or 'later platform')}", escape(f.get('note', ''))))
@@ -60,7 +62,11 @@ def _items(t, facts, today):
 def render(t, chips, cta_href, lang='en', today=None):
     intel = t.get('intel') or {}
     th, facts = intel.get('threat'), intel.get('facts') or []
-    if lang != 'en' or not th or not facts or th.get('level') == 'archive':
+    if lang != 'en':
+        return ''
+    if not th and not t['release'].get('date'):
+        return nodate_html(t, facts, chips, cta_href, intel, today or date.today())
+    if not th or not facts or th.get('level') == 'archive':
         return ''
     today = today or date.today()
     rel = t['release'].get('date')
@@ -104,6 +110,58 @@ def render(t, chips, cta_href, lang='en', today=None):
 <div class="fc-pc"><p class="fc-label">On your computer · 1 click</p><p>Pure Spoiler Blocker has a ready list for this title. It blurs matching videos, posts and comments on YouTube, Reddit and X.</p>
 <a class="cta" href="{escape(cta_href)}">Add to Chrome, free</a><small>Also for Firefox. No account, nothing leaves your browser.</small></div>
 </section>'''
+
+
+def nodate_html(t, facts, chips, cta_href, intel, today):
+    """Тайтл без даты выхода (28.11, Антон: «почему остальные не обновились»): честно — даты нет, угроза по фактам, план на 2 минуты."""
+    w = intel.get('weekly')
+    leaks = [f for f in facts if f['type'] in ('leak', 'merch_leak')]
+    lvl = 'whispers' if leaks else 'quiet'
+    if w and w.get('official_day') in WD:
+        why = f"New {'chapters' if 'manga' in (w.get('platform') or '').lower() else 'episodes'} come out every {w['official_day'].capitalize()}. The weekly window is below."
+    elif leaks:
+        why = 'Leaks are already out: ' + '; '.join(escape(f['note'].rstrip('.')) for f in leaks[:2]) + '.'
+    else:
+        why = 'No release date is announced, and nothing has leaked that we could confirm.'
+    items = _items(t, facts, today)
+    lis = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for _, a, b in items) or '<li><b>No date announced yet</b><span>the forecast starts 14 days before release</span></li>'
+    scale = ''.join(f'<li{" class=\"on\"" if k == lvl else ""}>{"<i>now</i>" if k == lvl else ""}<b>{n}</b><span>{"" if k != lvl else "now"}</span></li>' for k, n in LEVELS)
+    chk = _fmt(intel.get('checked', '')) if intel.get('checked') else ''
+    chips_html = ''.join(f'<button class="chip q" type="button">{escape(c)}</button>' for c in chips[:6])
+    return f'''<section class="fc" aria-label="Spoiler forecast">
+<div class="fc-now"><p class="fc-label">Threat now</p><p class="fc-level">{dict(LEVELS)[lvl]}</p>
+<ol class="fc-scale" aria-label="Threat scale">{scale}</ol><p class="fc-why">{why}</p></div>
+<div class="fc-from"><p class="fc-label">Where it comes from</p><ul>{lis}</ul></div>
+<div class="fc-clear"><p class="fc-label">Release date</p><p class="fc-date">Not set</p>
+<p class="fc-note">When a date is announced, this page shows when spoilers start and when it is all clear.</p>
+<dl class="fc-facts"><div><dt>Checked</dt><dd>{chk or 'weekly'}</dd></div></dl></div>
+</section>
+<section class="fc-plan" aria-label="2-minute plan">
+<div class="fc-phone"><p class="fc-label">On your phone · 1 minute</p><p>Copy these into muted words. Full lists per app below.</p>
+<div class="chips">{chips_html}</div><a class="fc-link" href="#where">X, Instagram, TikTok, Bluesky: step by step</a></div>
+<div class="fc-pc"><p class="fc-label">On your computer · 1 click</p><p>Pure Spoiler Blocker has a ready list for this title. It blurs matching videos, posts and comments on YouTube, Reddit and X.</p>
+<a class="cta" href="{escape(cta_href)}">Add to Chrome, free</a><small>Also for Firefox. No account, nothing leaves your browser.</small></div>
+</section>'''
+
+
+def level_now(t, today=None):
+    """Уровень угрозы на сегодня по датам прогноза (28.11): сайт пересобирается каждый день, уровень растёт сам, без мержа."""
+    th = (t.get('intel') or {}).get('threat')
+    if not th:
+        return
+    today = (today or date.today()).isoformat()
+    leak = any(f['type'] in ('leak', 'merch_leak') for f in (t.get('intel') or {}).get('facts', []))
+    if today >= th['all_clear']:
+        lv = 'archive'
+    elif today >= th['everyone_knows_from']:
+        lv = 'everyone_knows'
+    elif today >= th['leaking_from']:
+        lv = 'leaking'
+    elif today >= th['whispers_from'] or leak:
+        lv = 'whispers'
+    else:
+        lv = 'quiet'
+    th['level'] = lv
 
 
 WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
@@ -156,7 +214,7 @@ def inject(main_html, t, lang='en', today=None):
     rest = main_html.replace(top.group(0), '', 1)
     head = top.group(0)
     # старые оценки «спойлеры примерно с …» и «держите фильтры N недель» заменяет прогноз — убираем, чтобы не спорили с ним
-    th = t['intel'].get('threat')
+    th = (t.get('intel') or {}).get('threat')
     if th and render(t, chips, '#', lang, today):
         head = re.sub(r'Spoilers usually start[^.]*\.', f"Spoilers start around {_fmt(th['leaking_from'])}.", head)
         head = re.sub(r'Keep filters on:[^.<]*\.?', f"Keep filters on until {_fmt(th['all_clear'])}.", head)
@@ -185,6 +243,8 @@ def home_rows(titles, href_of, today=None):
             continue
         nxt = None
         for x in sorted([x for x in it.get('facts', []) if x.get('date') and x['type'] in EVN and _d(x['date']) and _d(x['date']) >= today], key=lambda x: x['date']):
+            if x['type'] == 'early_screening' and (rel - _d(x['date'])).days > 10:
+                continue
             if abs((_d(x['date']) - rel).days) <= 30 or x['type'] == 'platform_later':
                 pl = x.get('place', '')
                 if x['type'] == 'platform_later':

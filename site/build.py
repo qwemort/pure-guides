@@ -300,6 +300,8 @@ def main():
     print(f'списков для модераторов и uBlock: {exports.build(titles, DIST, BASE)}')
     sitemap = {}          # lang -> [(loc, lastmod)]
     sitemap.setdefault('en', []).append((BASE + '/s/', None))   # ссылка-спойлер: полезная страница, /bye/ закрыта от поиска
+    for t in titles:
+        forecast.level_now(t)   # уровень угрозы на сегодня (сборка каждый день)
     vocab_en = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']['en']
     st_items = streamers.data(titles, vocab_en, BASE)
     st_slugs = {x['slug'] for x in st_items}
@@ -348,6 +350,16 @@ def main():
     # черновой адрес *.pages.dev закрыт от Google ТОЛЬКО заголовком (в HTML noindex нет)
     (DIST / '_headers').write_text('https://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\n'
                                    'https://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n', encoding='utf-8')
+    # 28.11: у Антона браузер держал старый ms.css — страницы выглядели «голыми». Каждой выкладке свой ?v= по содержимому файлов.
+    import hashlib
+    assets = ['style.css', 'title.css', 'ms.css', 'title.js', 'ms.js', 'ms-home.js', 'ms-streamers.js']
+    ver = {a: hashlib.sha1((DIST / a).read_bytes()).hexdigest()[:8] for a in assets if (DIST / a).exists()}
+    for f in DIST.rglob('*.html'):
+        h = f.read_text(encoding='utf-8'); h2 = h
+        for a, v in ver.items():
+            h2 = h2.replace(f'"/{a}"', f'"/{a}?v={v}"')
+        if h2 != h:
+            f.write_text(h2, encoding='utf-8')
     # 301 со всех старых адресов github.io (шаг 7)
     import redirects
     n301 = redirects.write(DIST, redirects.build(titles, title_langs, prefix, C['wave0']))
