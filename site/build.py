@@ -101,7 +101,7 @@ def service_pages(titles, sitemap):
              buttons=[{'cls': 'ms-ghost', 'href': l['href'], 'label': l['label']} for l in glinks], small='',
              side_h=U['lists'], side_links=lists, side_note=U['ext'], side_btn=side_btn)
         E = PAGES['extension'][lang]
-        emit('extension', 'page.html', E['h1'], E['title'], E['lead'], lead=E['lead'], steps=[], notes=[], blocks=E['blocks'],
+        emit('extension', 'page.html', E['h1'], E['title'], E['lead'], lead=E['lead'], steps=[], notes=[], blocks=[[str(x).replace('{ext_n}', str(len(titlepage.EXT)) if titlepage.EXT is not None else '60') for x in b] for b in E['blocks']],
              buttons=[{'cls': 'ms-btn', 'href': CHR, 'label': E['chrome']}, {'cls': 'ms-ghost', 'href': FFX, 'label': E['firefox']},
                       {'cls': 'ms-ghost', 'href': FACTS['links']['source'], 'label': E['source']}],
              small=E['phone'], side_h=U['all_guides'], side_links=glinks, side_note='', side_btn=None,

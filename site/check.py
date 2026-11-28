@@ -126,6 +126,10 @@ def main():
             if not thin and 'noindex' in d.meta_robots: B('R04', f'{u}: свой текст есть, но стоит noindex')
             if thin: W('R04', f'{key}: закрыт от индекса, пока нет своего текста')
             if nwords < 12: B('R04', f'{u}: слов {nwords} (<12)')
+            # R16 честность про расширение (28.11): у тайтла, которого нет во встроенных списках, не писать «готовый список есть»
+            ext = json.loads((R / 'data/extension-lists.json').read_text(encoding='utf-8'))['slugs'] if (R / 'data/extension-lists.json').exists() else None
+            if ext is not None and t['slug'] not in ext and re.search(r'has a ready list for|есть готовый список для|ma gotową listę|tem uma lista pronta', raw):
+                B('R16', f'{u}: пишет «готовый список есть», а в расширении его ещё нет')
             # R07 спойлеры в списках
             chips = ' | '.join(re.findall(r'class="chip[^"]*" type="button">([^<]+)<', raw)).lower()
             for bad in t.get('spoiler_blocklist', []):

@@ -107,7 +107,7 @@ def render(t, chips, cta_href, lang='en', today=None):
 <section class="fc-plan" aria-label="2-minute plan">
 <div class="fc-phone"><p class="fc-label">On your phone · 1 minute</p><p>Copy these into muted words. Full lists per app below.</p>
 <div class="chips">{chips_html}</div><a class="fc-link" href="#where">X, Instagram, TikTok, Bluesky: step by step</a></div>
-<div class="fc-pc"><p class="fc-label">On your computer · 1 click</p><p>Pure Spoiler Blocker has a ready list for this title. It blurs matching videos, posts and comments on YouTube, Reddit and X.</p>
+<div class="fc-pc"><p class="fc-label">On your computer · 1 click</p><p>{_ext_line(t)}</p>
 <a class="cta" href="{escape(cta_href)}">Add to Chrome, free</a><small>Also for Firefox. No account, nothing leaves your browser.</small></div>
 </section>'''
 
@@ -139,7 +139,7 @@ def nodate_html(t, facts, chips, cta_href, intel, today):
 <section class="fc-plan" aria-label="2-minute plan">
 <div class="fc-phone"><p class="fc-label">On your phone · 1 minute</p><p>Copy these into muted words. Full lists per app below.</p>
 <div class="chips">{chips_html}</div><a class="fc-link" href="#where">X, Instagram, TikTok, Bluesky: step by step</a></div>
-<div class="fc-pc"><p class="fc-label">On your computer · 1 click</p><p>Pure Spoiler Blocker has a ready list for this title. It blurs matching videos, posts and comments on YouTube, Reddit and X.</p>
+<div class="fc-pc"><p class="fc-label">On your computer · 1 click</p><p>{_ext_line(t)}</p>
 <a class="cta" href="{escape(cta_href)}">Add to Chrome, free</a><small>Also for Firefox. No account, nothing leaves your browser.</small></div>
 </section>'''
 
@@ -162,6 +162,14 @@ def level_now(t, today=None):
     else:
         lv = 'quiet'
     th['level'] = lv
+
+
+def _ext_line(t):
+    from titlepage import in_ext
+    if in_ext(t['slug']):
+        return 'Pure Spoiler Blocker has a ready list for this title. It blurs matching videos, posts and comments on YouTube, Reddit and X.'
+    return ('The ready list for this title comes with the next update of Pure Spoiler Blocker. Until then, add it yourself in about 10 seconds: '
+            '“+ Add a game, show, film or anime”, then type the title. It blurs matching videos, posts and comments on YouTube, Reddit and X.')
 
 
 WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']

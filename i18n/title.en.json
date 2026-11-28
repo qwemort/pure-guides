@@ -262,5 +262,6 @@
   }
  },
  "nd_now_show": "Every new episode",
- "nd_now_anime": "Every new episode"
+ "nd_now_anime": "Every new episode",
+ "ext_p_new": "{name} is not in the built-in lists yet: it comes with the next update. Until then, open Pure Spoiler Blocker, tap “+ Add a game, show, film or anime” and type the title. It takes about 10 seconds."
 }

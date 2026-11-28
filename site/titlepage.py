@@ -6,6 +6,13 @@ from html import escape as _e
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
+# Тайтлы с готовым списком ВНУТРИ расширения (28.11, Антон: «чтобы синхронизировалось везде»). Новые тайтлы сайта
+# попадают в расширение только со следующей версией — до тех пор страница честно говорит «добавь вручную».
+try:
+    EXT = set(json.loads((R / 'data/extension-lists.json').read_text(encoding='utf-8'))['slugs'])
+except Exception:
+    EXT = None   # файла нет — считаем, что в расширении есть всё (как было до 28.11)
+in_ext = lambda slug: EXT is None or slug in EXT
 MS = json.loads((R / 'i18n/ms-title.json').read_text(encoding='utf-8'))['strings']
 TYPE = {'games': 'VideoGame', 'movies': 'Movie', 'tv': 'TVSeries', 'anime': 'TVSeries'}
 CH = 'https://chromewebstore.google.com/detail/aloilpojkoblacapdlknacjiljgjibng?utm_source=mutespoilers&utm_medium=title&utm_campaign='
@@ -175,7 +182,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
  <div class="t-date ms-dates-card" id="release-timeline">{table}{bar}</div>
  <div class="t-ext ms-ext"><h3>{esc(S["ext_h"])}</h3>
   <div class="t-demo">{esc(u["demo"])}<span class="veil">{S["ext_veil"].format(name=esc(name))}</span></div>
-  <p>{S["ext_p"].format(name=esc(name))}</p>
+  <p>{(S["ext_p"] if in_ext(t["slug"]) or "ext_p_new" not in S else S["ext_p_new"]).format(name=esc(name))}</p>
   <a class="cta" href="{CH}{t["slug"]}">{esc(S["cta"])}</a>
   <small>{S["ext_small"].replace("<a>", f'<a href="{FF}{t["slug"]}">')}</small></div>
  <nav class="t-rel ms-rel" aria-label="{esc(M["more"])}"><p class="t-kicker">{esc(M["more"])}</p>{rel_html}</nav>
