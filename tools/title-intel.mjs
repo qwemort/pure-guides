@@ -171,7 +171,9 @@ async function intelFor(t) {
     if (!g.sources.find((s) => s.host === f.host)) g.sources.push({ host: f.host, url: f.url, quote: f.quote });
     groups.set(k, g);
   }
+  const relMs = Date.parse(t.release?.date || '');
   for (const w of wd) {
+    if (relMs && (relMs - Date.parse(w.date)) / 864e5 > 60) continue;   // старая дата до переноса (GTA 6: май 2026) — не считаем
     const k = `release_country|${w.date}|${place(w.place)}`;
     const g = groups.get(k) || { type: 'release_country', date: w.date, place: w.place, note: `release in ${w.place}`, sources: [] };
     g.sources.push({ host: 'wikidata.org', url: `https://www.wikidata.org/wiki/${t.wikidata?.id || t.wikidata}`, quote: '' });
@@ -189,7 +191,8 @@ function threat(t, facts) {
   const rel = t.release?.date; if (!DAY.test(rel || '')) return null;
   const add = (iso, n) => new Date(Date.parse(iso) + n * 864e5).toISOString().slice(0, 10);
   const dated = facts.filter((f) => f.date);
-  const firstOut = [...dated.filter((f) => ['world_premiere', 'early_screening', 'release_country', 'social_embargo', 'review_embargo'].includes(f.type)).map((f) => f.date), rel].sort()[0];
+  const near = (d) => Math.abs(Date.parse(d) - Date.parse(rel)) / 864e5 <= 30;
+  const firstOut = [...dated.filter((f) => ['world_premiere', 'early_screening', 'release_country', 'social_embargo', 'review_embargo'].includes(f.type) && near(f.date)).map((f) => f.date), rel].sort()[0];
   const leaking = [add(rel, -3), firstOut].sort()[0];
   const whispers = add(rel, -14);
   const clear = add(rel, 21);
