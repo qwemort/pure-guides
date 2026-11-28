@@ -30,7 +30,7 @@ CSS = r'''
 .pl .h3{margin:0;font:700 18px/1.1 var(--font-display)}
 .pl p{margin:0;font-size:14px;color:var(--muted)}
 .pl .btn{margin-top:auto}
-.badge{display:inline-flex;align-items:center;gap:10px;background:rgba(20,22,25,.86);color:#F4F5F3;border-radius:10px;padding:9px 14px;font:600 14px/1 system-ui,sans-serif}
+.badge{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;background:rgba(20,22,25,.86);color:#F4F5F3;border-radius:10px;padding:9px 14px;font:600 14px/1 system-ui,sans-serif}
 .badge .bar{background:#F6D860;width:22px}
 .badge small{font:600 11px/1 ui-monospace,monospace;opacity:.75}
 .peak{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
@@ -45,7 +45,7 @@ CSS = r'''
 .lbl{font:700 14px/1 system-ui,sans-serif;margin:0 0 10px}
 .muted{color:var(--muted)}
 .btn:focus-visible,.chip2:focus-visible,.cp:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-@media(max-width:760px){.plat{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.peak{grid-template-columns:1fr 1fr}.peak div:nth-child(2){border-right:0}.peak div:nth-child(-n+2){border-bottom:1px solid var(--line)}.st{padding:16px 16px 48px}}
+@media(max-width:760px){.plat{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr!important}.sthero>div:first-child{order:2}.peak{grid-template-columns:1fr 1fr}.peak div:nth-child(2){border-right:0}.peak div:nth-child(-n+2){border-bottom:1px solid var(--line)}.st{padding:16px 16px 48px}}
 '''
 
 def page(name, body, extra=''):
@@ -90,7 +90,7 @@ page('b', f'''
 chat = [('kxng_w', 'W stream bro'), ('dvd2003', None), ('lilmoe', 'which mission is this'), ('zz_top', None), ('rayy', 'LMAOOO the car'), ('n0va', 'first time playing?'), ('spoilr99', None), ('pat', 'chat is so clean today')]
 lines = ''.join(f'<li><b>{u}</b> ' + (f'{m}' if m else '<span class="bar" style="width:%dpx"></span> <span class="mono" style="color:#9aa">filtered</span>' % (90 + 37 * i % 80)) + '</li>' for i, (u, m) in enumerate(chat))
 page('c', f'''
-<div class="split" style="grid-template-columns:1.25fr 1fr;gap:28px">
+<div class="split sthero" style="grid-template-columns:1.25fr 1fr;gap:28px">
 <div><div class="scr"><div class="game"><span class="mono" style="color:#cfd3cd">YOUR STREAM</span><div style="position:absolute;right:14px;bottom:14px">{BADGE}</div></div><ul class="chat">{lines}</ul></div>
 <p class="muted" style="font-size:14px;margin:10px 2px 0">What your chat looks like with the filter on. Spoilers never reach the screen.</p></div>
 <div><p class="mono">FOR STREAMERS AND MODS</p><h1>Your chat. Zero spoilers.</h1>
@@ -101,6 +101,16 @@ page('c', f'''
 <p style="margin:16px 0 0;font-size:15px"><span class="bar" style="width:10px;background:var(--signal)"></span> Chat is worst now. Keep it on until <b>Dec 10</b>.</p></div>
 <p style="margin:16px 0 0"><a href="#">Add the badge to OBS</a> · <a href="#">Send to my mods</a></p></div></div>
 ''', '.scr{background:#1E2024;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1.5fr 1fr;min-height:430px}.game{position:relative;background:linear-gradient(160deg,#3A3E45,#24272b);padding:14px}.chat{list-style:none;margin:0;padding:14px;display:flex;flex-direction:column;gap:11px;font:14px/1.35 system-ui,sans-serif;color:#E8EAE6;background:#17191C}.chat b{color:#F6D860;font-weight:700}.chat .bar{background:#4a4f57}@media(max-width:760px){.scr{grid-template-columns:1fr;min-height:0}.game{min-height:180px}}')
+
+
+# E. C + A (Антон 28.11: «А и С ахуенные»): первый экран C, ниже из A пик опасности, закреп и плашка
+cbody = open(OUT / 'c.html').read().split('<main class="st">')[1].split('</main>')[0]
+cbody = cbody.replace('<a href="#">Add the badge to OBS</a> · <a href="#">Send to my mods</a>', '<a href="#">Send this page to my mods</a>')
+page('e', cbody + f"""
+<p class="lbl" style="margin:40px 0 10px">When chat gets dangerous</p>{PEAK}
+<div class="split" style="margin-top:24px;grid-template-columns:1fr 1fr"><div class="card"><p class="lbl">Pin this in chat</p>{PIN}<div class="row" style="margin-top:12px"><button class="btn ghost">Copy</button></div></div>
+<div class="card"><p class="lbl">Show it on stream</p><div style="background:#2A2D32;border-radius:10px;padding:28px 18px;display:flex;justify-content:flex-end">{BADGE}</div><p class="muted" style="font-size:14px;margin:10px 0 0">OBS: add Browser Source, paste the link. Optional.</p><button class="btn ghost" style="margin-top:10px">Copy OBS link</button></div></div>
+""", open(OUT / 'c.html').read().split('<style>')[1].split('</style>')[0].replace(CSS, ''))
 
 # D. Табло недели: строки = опасные тайтлы, колонки = площадки (для модов многих каналов)
 rows = [('GTA 6', 'Game', 'now', 'Chat is worst', 'Dec 10', 12), ('Blade Runner 2099', 'TV', 'now', 'Leaking', 'Dec 16', None), ('Professor Layton', 'Game', 'soon', 'From Dec 7', 'Dec 31', 6), ('Dune: Part Three', 'Movie', 'soon', 'From Dec 15', 'Jan 8', None), ('Avengers: Doomsday', 'Movie', 'soon', 'From Dec 14', 'Jan 8', 11)]
