@@ -23,7 +23,9 @@ fs.mkdirSync(OUT, { recursive: true });
 const NOW = Date.now();
 const TODAY = new Date(NOW).toISOString().slice(0, 10);
 const UA = 'Mozilla/5.0 (compatible; mutespoilers-intel/1.0; +https://mutespoilers.com/about/)';
-const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const DAY0 = /^\d{4}-\d{2}-\d{2}$/;
+// «2026-00-00» и «2026-02-31» — не даты (28.11: такое прошло в Chainsaw Man). Проверяем, что дата реально существует.
+const DAY = { test: (x) => DAY0.test(x || '') && !Number.isNaN(Date.parse(x + 'T00:00:00Z')) && new Date(x + 'T00:00:00Z').toISOString().slice(0, 10) === x };
 const days = (iso) => Math.round((Date.parse(iso) - Date.parse(TODAY)) / 864e5);
 const log = [];
 const say = (s) => { console.log(s); log.push(s); };
@@ -71,6 +73,12 @@ function siteQueries(t) {
   return Object.entries(RADAR.hosts).filter(([h, v]) => v.hit >= 2 && (v.kinds || {})[k] && h !== 'wikidata.org').sort((a, b) => hostScore(b[0]) - hostScore(a[0])).slice(0, 3)
     .map(([h]) => `"${name}" site:${h}`);
 }
+
+// Запреты (ветка intel-memory): факты, которые Антон откатил или отклонил кнопкой в Telegram, — больше не предлагаем.
+const BLOCK = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'intel-blocklist.json'), 'utf8')); } catch { return {}; } })();
+BLOCK.facts ||= {}; BLOCK.weekly ||= {};
+const bnorm = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}+]+/gu, ' ').trim();
+const blocked = (slug, f) => Boolean(BLOCK.facts[`${slug}|${f.type}|${f.date || ''}|${bnorm(f.place)}`]);
 
 // ---------- сеть
 async function get(url, ms = 20000) {
@@ -188,16 +196,20 @@ async function intelFor(t) {
     if (!TYPES.includes(f.type)) continue;
     if (!d || !f.quote || flat(f.quote).length < 20) { say(`  ✗ цитаты нет в статье: ${f.type} ${f.note}`); continue; }
     if (f.date && !DAY.test(f.date)) f.date = '';
+    { const ys = [...String(f.note || "").matchAll(/\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|spring|summer|fall|autumn|winter|q[1-4]|h[12]|early|late|mid|in|by|until|of)\.?,?\s+(20\d{2})\b/gi)].map((m) => m[1]);   // «October 2027», «in 2027», но не «Jump Festa 2027»
+      if (f.date && ys.length && !ys.includes(f.date.slice(0, 4))) { say(`  ✗ год в дате ${f.date} не совпадает с текстом (${ys.join(', ')}): ${f.note}`); continue; } }
     const txt = ' ' + norm(`${f.note} ${f.place}`) + ' ';
     const hit = leaky.find((w) => txt.includes(w));
     if (hit) { say(`  ✗ спойлер-слово «${hit}» в факте, выброшен`); continue; }
+    if (blocked(t.slug, f)) { say(`  ✗ Антон уже отклонил этот факт: ${f.type} ${f.date} ${f.place}`); continue; }
     ok.push({ type: f.type, date: f.date || '', place: (f.place || '').slice(0, 60), note: (f.note || '').slice(0, 120), quote: f.quote.slice(0, 240), url: d.url, host: host(d.url) });
   }
   learn(t, docs, ok.map((f) => f.url));
   // склейка одинаковых фактов: тип + дата + место
   const groups = new Map();
   // копим факты между запусками: ИИ каждый раз находит не всё; старый факт остаётся, пока его дата не ушла на 30+ дней в прошлое
-  for (const g of (t.intel?.facts || [])) if (!g.date || days(g.date) > -30) groups.set(`${g.type}|${g.date}|${place(g.place)}`, { ...g, sources: [...(g.sources || [])] });
+  for (const g of (t.intel?.facts || [])) if ((!g.date || days(g.date) > -30) && !blocked(t.slug, g) && (!g.date || DAY.test(g.date)))
+    groups.set(`${g.type}|${g.date}|${place(g.place)}`, { ...g, sources: [...new Map((g.sources || []).map((s) => [s.host, s])).values()] });   // один сайт = один источник
   for (const f of ok) {
     const k = `${f.type}|${f.date}|${place(f.place)}`;
     const g = groups.get(k) || { ...f, sources: [] };
@@ -207,16 +219,19 @@ async function intelFor(t) {
   const relMs = Date.parse(t.release?.date || '');
   for (const w of wd) {
     if (relMs && (relMs - Date.parse(w.date)) / 864e5 > 60) continue;   // старая дата до переноса (GTA 6: май 2026) — не считаем
+    if (!relMs && days(w.date) < -30) continue;   // у тайтла без даты (идущие аниме) Wikidata отдаёт даты всех прошлых серий — это шум, не прогноз
     const k = `release_country|${w.date}|${place(w.place)}`;
     const g = groups.get(k) || { type: 'release_country', date: w.date, place: w.place, note: `release in ${w.place}`, sources: [] };
-    g.sources.push({ host: 'wikidata.org', url: `https://www.wikidata.org/wiki/${t.wikidata?.id || t.wikidata}`, quote: '' });
+    if (blocked(t.slug, g)) continue;
+    if (!g.sources.find((s) => s.host === 'wikidata.org')) g.sources.push({ host: 'wikidata.org', url: `https://www.wikidata.org/wiki/${t.wikidata?.id || t.wikidata}`, quote: '' });
     groups.set(k, g);
   }
-  const out = [...groups.values()].map(({ quote, url, host: h, status, ...g }) => ({ ...g, status: g.sources.length >= 2 ? 'confirmed' : 'reported' }))
+  const out = [...groups.values()].map(({ quote, url, host: h, status, ...g }) => ({ ...g, status: new Set(g.sources.map((x) => x.host)).size >= 2 ? 'confirmed' : 'reported' }))   // «подтверждено» = два разных сайта
     .sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999'));
   say(`  фактов прошло проверку: ${out.length} (отброшено ${facts.length - ok.length})`);
   for (const f of out) say(`  · ${f.date || '—'} ${f.type} ${f.place} — ${f.note} [${f.status}, ${f.sources.map((s) => s.host).join(', ')}]`);
-  const weekly = /^(anime|tv)/.test(t.media || '') ? await weeklyFor(t, docs) : null;
+  let weekly = /^(anime|tv)/.test(t.media || '') ? await weeklyFor(t, docs) : null;
+  if (weekly && BLOCK.weekly[t.slug] === `${weekly.official_day}|${weekly.platform}`) { say('  неделя: это расписание Антон отклонил, не пишем'); weekly = null; }
   if (weekly) learn(t, [], weekly.sources.map((s) => s.url), true);
   if (weekly) say(`  неделя: выход ${weekly.official_day} (${weekly.platform}), утечки с ${weekly.leak_day || '—'}, сканы ${weekly.scan_day || '—'}${weekly.break_until ? ', перерыв до ' + weekly.break_until : ''} [${weekly.sources.map((s) => s.host).join(', ')}]`);
   const safe = await safePlaces(t);

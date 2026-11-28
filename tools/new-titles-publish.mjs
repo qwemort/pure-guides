@@ -1,0 +1,61 @@
+// Робот новых тайтлов, шаг 2: каждый новый тайтл — свой Pull Request и своё сообщение в Telegram с кнопками,
+// чтобы Антон мог взять один и отклонить другой. Ничего не сливает сам.
+//   node tools/new-titles-publish.mjs [адрес предпросмотра, например https://new-titles.mutespoilers.pages.dev]
+// Нужно: out/new-titles.json (от new-titles.mjs), файлы тайтлов в out/new/, GH_TOKEN, секреты Telegram.
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { send } from './tg.mjs';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const OUT = path.join(ROOT, 'out');
+const REPO = process.env.GITHUB_REPOSITORY || 'qwemort/pure-guides';
+const PREVIEW = (process.argv[2] || '').replace(/\/$/, '');
+const sh = (cmd, args) => execFileSync(cmd, args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+const trySh = (cmd, args) => { try { return sh(cmd, args); } catch (e) { console.log(String(e.stderr || e.message).slice(0, 300)); return null; } };
+
+const items = JSON.parse(fs.readFileSync(path.join(OUT, 'new-titles.json'), 'utf8'));
+const report = fs.existsSync(path.join(OUT, 'new-titles.md')) ? fs.readFileSync(path.join(OUT, 'new-titles.md'), 'utf8') : '';
+const skipped = fs.existsSync(path.join(OUT, 'new-titles-skipped.txt')) ? fs.readFileSync(path.join(OUT, 'new-titles-skipped.txt'), 'utf8').trim() : '';
+sh('git', ['config', 'user.name', 'mutespoilers-bot']); sh('git', ['config', 'user.email', 'bot@mutespoilers.com']);
+sh('git', ['fetch', '-q', 'origin', 'main']);
+
+let sent = 0;
+for (const it of items) {
+  const file = path.join(OUT, 'new', `${it.slug}.json`);
+  if (!fs.existsSync(file)) { console.log(`${it.slug}: файла нет (снят проверкой сайта)`); continue; }
+  const t = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const br = `new-title/${it.slug}`;
+  sh('git', ['checkout', '-q', '-B', br, 'origin/main']);
+  fs.copyFileSync(file, path.join(ROOT, 'data', 'titles', `${it.slug}.json`));
+  sh('git', ['add', `data/titles/${it.slug}.json`]);
+  sh('git', ['commit', '-qm', `Новый тайтл: ${it.name}`, '-m', 'Робот новых тайтлов (tools/new-titles.mjs). Слить — кнопка в Telegram.']);
+  if (trySh('git', ['push', '-q', '-f', 'origin', br]) === null) continue;
+  const page = `${PREVIEW}/${t.media}/${t.slug}/`;
+  const en = t.texts.en;
+  const facts = Object.entries(it.facts || {}).filter(([k, v]) => (Array.isArray(v) ? v.length : v) && !['years', 'name', 'media'].includes(k)).map(([k, v]) => `- ${k}: ${Array.isArray(v) ? v.join(', ') : v}`).join('\n');
+  const body = [`**${it.name}** — ${it.tg}`, '',
+    PREVIEW ? `Посмотреть страницу до слияния: ${page} (закрыта от Google)` : 'Предпросмотра нет (нет ключа Cloudflare) — текст ниже.', '',
+    `Проверки: имена только из справки, никакого сюжета, ${it.judge}.`, '',
+    '### Текст (английский)', `**${en.why_h}**`, '', en.desc, '', en.lead, '', en.why.replace(/<\/?p>/g, '\n').replace(/<\/?em>/g, '_').trim(), '',
+    '### Справка, из которой писал ИИ (Wikidata / AniList)', facts, '',
+    `Слова для мьюта (EN): ${t.words.en.basic.join(', ')}`, '',
+    'Кнопки в Telegram: «✅ Замержить» — тайтл появится на сайте; «❌ Отклонить» — робот больше его не предложит.', '',
+    '<details><summary>Отчёт робота за неделю</summary>', '', '```', report.slice(-20000), '```', '</details>', '',
+    `<!--gate ${JSON.stringify({ kind: 'newtitles', keys: [it.key], slugs: [it.slug] })}-->`].join('\n');
+  const url = trySh('gh', ['pr', 'create', '-R', REPO, '--base', 'main', '--head', br, '--title', `Новый тайтл: ${it.name}`, '--body', body]);
+  const n = url ? url.split('/').pop() : '';
+  const text = `🆕 Новый тайтл недели: ${it.tg}\n\n«${en.why_h}»\n${en.lead}\n\n${it.judge}. Имена только из Wikidata/AniList, сюжета нет.`;
+  const rows = [];
+  if (n) rows.push([{ text: '✅ Замержить', callback_data: `mg:${n}` }, { text: '❌ Отклонить', callback_data: `rj:${n}` }]);
+  const links = [];
+  if (PREVIEW) links.push({ text: '👀 Страница', url: page });
+  links.push({ text: '🔎 PR', url: url || `https://github.com/${REPO}/compare/main...${br}?expand=1` });
+  rows.push(links);
+  await send(text + (n ? '' : '\n\nРоботу не дали открыть PR: открой ссылку, «Create pull request», потом Merge.'), rows);
+  sent++;
+}
+if (!sent && items.length === 0) await send(`🆕 Новые тайтлы: на этой неделе ничего достойного не нашёл.${skipped ? `\nНе прошли проверку: ${skipped.split('\n').map((x) => x.split(':')[0]).join(', ')}` : ''}`);
+else if (skipped) await send(`🆕 Ещё нашёл, но не прошли проверку текста (на сайт не пойдут): ${skipped.split('\n').map((x) => x.split(':')[0]).join(', ')}`);
+trySh('git', ['checkout', '-q', '--detach']);
+console.log(`отправлено: ${sent}`);

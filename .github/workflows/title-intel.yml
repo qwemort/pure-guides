@@ -1,5 +1,9 @@
 # Разведка по тайтлам (28.11.2026): когда и откуда прилетят спойлеры — факты с цитатами и ссылками.
-# Изменения идут ТОЛЬКО через Pull Request; Антон мержит сам (первые тайтлы — обязательно он). Telegram: «замержи <ссылка>».
+# Автомерж (Антон 28.11 22:49, «да»): робот выкладывает сам ТОЛЬКО то, что прошло ворота tools/intel-gate.mjs
+# (словарь сюжета, имена героев, незнакомые имена, адреса статей, здравый смысл дат, ИИ-судья, сборка и робот-контролёр сайта).
+# Всё, в чём есть сомнение, уходит в Pull Request, Антону в Telegram — кнопки «✅ Замержить» / «❌ Отклонить».
+# На выложенное само — кнопка «↩️ Откатить» (робот запоминает и больше эти факты не предлагает).
+# Выключить автомерж: переменная репозитория INTEL_AUTOMERGE = off (Settings → Secrets and variables → Actions → Variables).
 name: title-intel
 on:
   schedule:
@@ -7,33 +11,48 @@ on:
   workflow_dispatch:
     inputs:
       slugs:
-        description: 'slug через пробел (пусто = авто: открытые окна каждый день, будущие по понедельникам)'
+        description: 'slug через пробел (пусто = авто: открытые окна каждый день, будущие и без даты по понедельникам)'
         required: false
+      dry:
+        description: 'проба: разведка и ворота, но ничего не выкладывать, не открывать PR и не слать (1 = да)'
+        required: false
+        default: '0'
+  pull_request:   # самопроверка, когда меняют робота или ворота: проба на двух тайтлах, без выкладки и сообщений
+    paths: ['tools/title-intel.mjs', 'tools/intel-gate.mjs', 'tools/lib/spoiler-guard.mjs', '.github/workflows/title-intel.yml']
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 concurrency: { group: title-intel, cancel-in-progress: false }
 jobs:
   intel:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      # проба: PR, ручной запуск с dry=1. Выкладка сама — только по расписанию/вручную с ветки main.
+      DRY: ${{ (github.event_name == 'pull_request' || github.event.inputs.dry == '1') && '1' || '0' }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with: { node-version: '22' }
-      - name: Память радара (ветка intel-memory, не сайт)
-        run: git fetch -q origin intel-memory && git show origin/intel-memory:intel-radar.json > data/intel-radar.json || echo 'память пустая — начинаем с нуля'
+      - name: Словарь английских слов (для проверки имён) и сборщик сайта
+        run: |
+          npm i -q --no-save --no-package-lock word-list@4 >/dev/null 2>&1 || echo 'словарь не поставился — проверка имён будет строже'
+          pip install -q jinja2
+      - name: Память робота (ветка intel-memory, не сайт)
+        run: |
+          git fetch -q origin intel-memory || { echo 'память пустая — начинаем с нуля'; exit 0; }
+          for f in intel-radar.json intel-allow.json intel-blocklist.json; do git show "origin/intel-memory:$f" > "data/$f" 2>/dev/null || rm -f "data/$f"; done
       - name: Разведка
         run: |
-          if [ -n "${{ github.event.inputs.slugs }}" ]; then ARGS="${{ github.event.inputs.slugs }}"; else ARGS="--auto"; fi
+          if [ -n "${{ github.event.inputs.slugs }}" ]; then ARGS="${{ github.event.inputs.slugs }}"; elif [ "$DRY" = 1 ]; then ARGS="dune-part-three frieren"; else ARGS="--auto"; fi
           node tools/title-intel.mjs $ARGS
           cat out/title-intel.md >> "$GITHUB_STEP_SUMMARY"
       - name: Сохранить память радара
-        if: always()
+        if: always() && env.DRY != '1'
         run: |
           [ -s data/intel-radar.json ] || exit 0
           git config user.name 'mutespoilers-bot'; git config user.email 'bot@mutespoilers.com'
@@ -41,18 +60,86 @@ jobs:
           git worktree add -q /tmp/mem origin/intel-memory 2>/dev/null || { git worktree add -q --detach /tmp/mem && (cd /tmp/mem && git checkout -q --orphan intel-memory && git rm -rqf .); }
           cp /tmp/radar.json /tmp/mem/intel-radar.json
           cd /tmp/mem && git add intel-radar.json && (git diff --cached --quiet || git commit -qm "Радар: память $(date -u +%F)") && git push -q origin HEAD:intel-memory
-      - name: Pull Request и Telegram
+      - name: Ворота (что можно выложить самому)
+        id: gate
+        run: |
+          [ -s out/title-intel-changed.txt ] || { echo 'изменений нет'; echo "any=0" >> "$GITHUB_OUTPUT"; exit 0; }
+          echo "any=1" >> "$GITHUB_OUTPUT"
+          if [ "${{ vars.INTEL_AUTOMERGE }}" = "off" ]; then node tools/intel-gate.mjs --hold-all 'автомерж выключен (INTEL_AUTOMERGE=off)'
+          elif [ "${{ github.ref }}" != "refs/heads/main" ] && [ "$DRY" != 1 ]; then node tools/intel-gate.mjs --hold-all 'запуск не с ветки main — сам не выкладываю'
+          else node tools/intel-gate.mjs; fi
+          { echo '### Ворота'; echo '```'; cat out/gate-pass.txt; echo; cat out/gate-hold.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Сборка и робот-контролёр сайта с новыми фактами
+        if: steps.gate.outputs.any == '1'
+        run: |
+          [ -s out/gate-pass-names.txt ] || exit 0
+          if python3 site/build.py > out/build.txt 2>&1 && python3 site/check.py > out/check.txt 2>&1; then echo 'сайт собрался, контролёр доволен'
+          else
+            tail -5 out/check.txt out/build.txt 2>/dev/null
+            node tools/intel-gate.mjs --demote "сайт с этими фактами не собрался или не прошёл робота-контролёра: $(grep -m1 -E '^(R[0-9]+|Traceback|Error)' out/check.txt out/build.txt | head -c 200)"
+          fi
+          rm -rf dist
+      - name: Выложить прошедшее
+        id: pass
+        if: steps.gate.outputs.any == '1' && env.DRY != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name 'mutespoilers-bot'; git config user.email 'bot@mutespoilers.com'
+          [ -s out/gate-pass-names.txt ] || { echo "sha=" >> "$GITHUB_OUTPUT"; exit 0; }
+          git add data/titles
+          git commit -qm "Разведка (сам): $(cat out/gate-pass-names.txt)" -m "$(cat out/gate-pass.txt)" -m "Прошло ворота tools/intel-gate.mjs. Откат: кнопка в Telegram."
+          ok=0
+          for i in 1 2 3 4; do
+            if git push -q origin HEAD:main; then ok=1; break; fi
+            git pull -q --rebase origin main || { git rebase --abort; break; }
+          done
+          if [ "$ok" = 1 ]; then
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+            gh workflow run ms-build.yml --ref main || echo 'сборка сайта запустится по расписанию'
+          else
+            echo "sha=" >> "$GITHUB_OUTPUT"
+            git reset -q --hard origin/main
+            node tools/intel-gate.mjs --demote 'не смог записать на сайт (конфликт с другим роботом)' || true
+          fi
+      - name: Придержанное — в Pull Request
+        id: hold
+        if: steps.gate.outputs.any == '1' && env.DRY != '1'
         env:
           GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         run: |
           git config user.name 'mutespoilers-bot'; git config user.email 'bot@mutespoilers.com'
-          [ -s out/title-intel-changed.txt ] || { echo 'изменений нет'; exit 0; }
-          BR="intel/$(date -u +%F)-${GITHUB_RUN_ID}"
-          git checkout -b "$BR"; git add data/titles; git commit -qm "Разведка: $(paste -sd ', ' out/title-intel-changed.txt)"
-          git push -q origin "$BR"
-          BODY=$(printf 'Робот разведки нашёл новые факты (даты, эмбарго, ранние релизы, утечки без содержания). Каждый факт с цитатой и ссылкой.\n\nПроверь: нет ли спойлеров и странных дат. Потом Merge.\n\n<details><summary>Отчёт</summary>\n\n```\n%s\n```\n</details>' "$(tail -c 60000 out/title-intel.md)")
-          if URL=$(gh pr create --base main --head "$BR" --title "Разведка: $(paste -sd ', ' out/title-intel-changed.txt)" --body "$BODY" 2>/dev/null); then
-            node tools/notify.mjs "🕵️ Разведка: $(paste -sd ', ' out/title-intel-changed.txt). Глянь и замержи: $URL"
-          else   # роботу GitHub не разрешено открывать PR — ссылка на готовую правку, Антон жмёт «Create pull request», потом Merge
-            node tools/notify.mjs "🕵️ Разведка: $(paste -sd ', ' out/title-intel-changed.txt). Открой, нажми «Create pull request», потом Merge: https://github.com/${GITHUB_REPOSITORY}/compare/main...${BR}?expand=1"
+          [ -s out/gate-hold-names.txt ] || { echo "pr=" >> "$GITHUB_OUTPUT"; exit 0; }
+          git fetch -q origin main && git checkout -q -B "intel/$(date -u +%F)-${GITHUB_RUN_ID}" origin/main
+          cp out/held/*.json data/titles/
+          git add data/titles; git commit -qm "Разведка (на проверку): $(cat out/gate-hold-names.txt)"
+          BR=$(git branch --show-current); git push -q origin "$BR"
+          BODY=$(printf 'Робот разведки нашёл новое, но ворота сомневаются. Причины ниже, в каждом тайтле.\n\n```\n%s\n```\n\nКнопки в Telegram: «✅ Замержить» или «❌ Отклонить» (робот запомнит и больше это не предложит).\n\n<details><summary>Полный отчёт разведки</summary>\n\n```\n%s\n```\n</details>\n\n%s' "$(cat out/gate-hold.txt)" "$(tail -c 40000 out/title-intel.md)" "$(cat out/gate-marker.txt)")
+          if URL=$(gh pr create --base main --head "$BR" --title "Разведка на проверку: $(cat out/gate-hold-names.txt)" --body "$BODY"); then
+            echo "pr=${URL##*/}" >> "$GITHUB_OUTPUT"; echo "url=$URL" >> "$GITHUB_OUTPUT"
+          else
+            echo "pr=" >> "$GITHUB_OUTPUT"; echo "url=https://github.com/${GITHUB_REPOSITORY}/compare/main...${BR}?expand=1" >> "$GITHUB_OUTPUT"
           fi
+      - name: Telegram
+        if: steps.gate.outputs.any == '1' && env.DRY != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHA: ${{ steps.pass.outputs.sha }}
+          PR: ${{ steps.hold.outputs.pr }}
+          URL: ${{ steps.hold.outputs.url }}
+        run: |
+          R="https://github.com/${GITHUB_REPOSITORY}"
+          if [ -n "$SHA" ]; then
+            { echo "🕵️ Разведка выложена сама: $(cat out/gate-pass-names.txt)"; echo; cat out/gate-pass.txt; echo; echo "Всё прошло проверку на спойлеры. Сайт обновится через пару минут."; } > out/tg-pass.txt
+            node tools/tg.mjs send out/tg-pass.txt "[[{\"text\":\"↩️ Откатить\",\"callback_data\":\"rv:${SHA:0:12}\"},{\"text\":\"🔎 Что изменилось\",\"url\":\"$R/commit/$SHA\"}]]"
+          fi
+          if [ -s out/gate-hold-names.txt ]; then
+            { echo "🕵️ Разведка ждёт тебя: $(cat out/gate-hold-names.txt)"; echo; cat out/gate-hold.txt; } > out/tg-hold.txt
+            if [ -n "$PR" ]; then
+              node tools/tg.mjs send out/tg-hold.txt "[[{\"text\":\"✅ Замержить\",\"callback_data\":\"mg:$PR\"},{\"text\":\"❌ Отклонить\",\"callback_data\":\"rj:$PR\"}],[{\"text\":\"🔎 Посмотреть\",\"url\":\"$URL\"}]]"
+            else
+              echo; echo "Роботу не дали открыть PR: открой ссылку, нажми «Create pull request», потом Merge." >> out/tg-hold.txt
+              node tools/tg.mjs send out/tg-hold.txt "[[{\"text\":\"🔎 Открыть\",\"url\":\"$URL\"}]]"
+            fi
+          fi
+          gh workflow run tg-inbox.yml -f listen=30 || echo 'кнопки проверятся по расписанию (раз в 10 минут)'

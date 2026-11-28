@@ -1,0 +1,220 @@
+// Ворота автомержа разведки (Антон 28.11.2026: «робот сам выкладывает, мне сводка в Telegram»).
+// Сравнивает то, что робот title-intel записал в data/titles/*.json, с тем, что сейчас на сайте (git HEAD),
+// и делит тайтлы на две кучи:
+//   pass — все проверки пройдены, можно выкладывать без Антона;
+//   hold — хоть одно сомнение: файл возвращается как был, новая версия уходит в Pull Request с кнопкой «замержить».
+// Проверяется только НОВОЕ (новые и изменённые факты): то, что Антон уже одобрил раньше, не держит тайтл вечно.
+//   node tools/intel-gate.mjs            разделить (пишет out/gate.json, out/held/, out/gate-summary.txt)
+//   node tools/intel-gate.mjs --audit    проверить всё, что уже на сайте, ничего не меняя (отчёт в out/gate-audit.md)
+//   node tools/intel-gate.mjs --no-ai    без ИИ-судьи (для проверки; тогда заметки об утечках всегда идут к Антону)
+//   node tools/intel-gate.mjs --hold-all "причина"   всё к Антону (автомерж выключен переменной INTEL_AUTOMERGE=off)
+//   node tools/intel-gate.mjs --demote "причина"     уже разделённое: то, что прошло, тоже к Антону (например, сайт не собрался)
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { checkText, aiJudge, allowFor, hasDictionary, norm } from './lib/spoiler-guard.mjs';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const TDIR = path.join(ROOT, 'data', 'titles');
+const OUT = path.join(ROOT, 'out');
+const AUDIT = process.argv.includes('--audit');
+const NO_AI = process.argv.includes('--no-ai') || !process.env.GEMINI_API_KEY;
+const argOf = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] || 'без причины' : null; };
+const HOLD_ALL = argOf('--hold-all');
+const DEMOTE = argOf('--demote');
+const MAX_TITLES = 20;   // больше — похоже на сбой робота, ничего не выкладываем сами
+fs.mkdirSync(path.join(OUT, 'held'), { recursive: true });
+const TODAY = new Date().toISOString().slice(0, 10);
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const realDay = (x) => DAY.test(x || '') && !Number.isNaN(Date.parse(x + 'T00:00:00Z')) && new Date(x + 'T00:00:00Z').toISOString().slice(0, 10) === x;   // 2026-00-00 не дата
+const days = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5);
+const TYPES = ['world_premiere', 'review_embargo', 'social_embargo', 'early_screening', 'release_country', 'leak', 'merch_leak', 'platform_later'];
+const VISIBLE_NOTE = new Set(['leak', 'merch_leak', 'platform_later']);         // эти заметки сайт показывает словами
+const VISIBLE_PLACE = new Set(['world_premiere', 'early_screening', 'release_country', 'platform_later']);
+const WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'];
+const RU_T = { world_premiere: 'мировая премьера', review_embargo: 'рецензии', social_embargo: 'первые реакции', early_screening: 'ранние показы',
+  release_country: 'выход', leak: 'утечка', merch_leak: 'утечка через мерч/игрушки', platform_later: 'другая платформа' };
+const RU_L = { quiet: 'Тихо', whispers: 'Шёпот', leaking: 'Утекает', everyone_knows: 'Все знают', archive: 'Архив' };
+const MON = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
+const ru = (iso) => (realDay(iso) ? `${+iso.slice(8)} ${MON[+iso.slice(5, 7) - 1]}` : 'без даты');
+const fk = (f) => `${f.type}|${f.date || ''}|${norm(f.place || '')}`;
+
+const git = (...a) => { try { return execFileSync('git', a, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch { return null; } };
+const headJson = (rel) => { const s = git('show', `HEAD:${rel}`); try { return s ? JSON.parse(s) : null; } catch { return null; } };
+
+// ---------- проверка одного тайтла: old (как на сайте) → nu (что принёс робот)
+async function judgeTitle(old, nu) {
+  const reasons = [];   // причины держать
+  const notes = [];     // замечания, которые выкладку не держат
+  const tokens = new Set();   // незнакомые имена (если Антон замержит — запомним как разрешённые)
+  const t = nu;
+  const allow = allowFor(t.slug);
+  const rel = t.release?.date;
+
+  // G0: робот меняет только поле intel
+  if (old) {
+    const strip = (x) => { const { intel, ...r } = x; return JSON.stringify(r); };
+    if (strip(old) !== strip(nu)) reasons.push('робот поменял не только прогноз (другие поля файла)');
+  } else if (!AUDIT) reasons.push('новый файл тайтла — это не работа разведки');
+  const intel = nu.intel || {};
+  const facts = Array.isArray(intel.facts) ? intel.facts : [];
+  const oldFacts = new Map(((old?.intel?.facts) || []).map((f) => [fk(f), f]));
+
+  // что новое: факт с новым ключом, изменённой видимой заметкой или новыми источниками
+  const fresh = AUDIT ? facts : facts.filter((f) => {
+    const o = oldFacts.get(fk(f));
+    if (!o) return true;
+    if (VISIBLE_NOTE.has(f.type) && o.note !== f.note) return true;
+    const ou = new Set((o.sources || []).map((s) => s.url));
+    return (f.sources || []).some((s) => !ou.has(s.url));
+  });
+
+  // G1: устройство (только новое: старое Антон уже видел)
+  for (const f of fresh) {
+    if (!TYPES.includes(f.type)) reasons.push(`неизвестный тип факта «${f.type}»`);
+    if (f.date && !realDay(f.date)) reasons.push(`не дата: «${f.date}» (${RU_T[f.type] || f.type})`);
+    else if (f.date && days(f.date, TODAY) < -365) notes.push(`старая дата ${ru(f.date)} ${f.date.slice(0, 4)} (${RU_T[f.type]}) — на сайте не видна`);
+    const hosts = new Set((f.sources || []).map((s) => s.host));
+    if (!(f.sources || []).length) reasons.push(`факт без источника: ${RU_T[f.type] || f.type} ${ru(f.date)}`);
+    for (const s of (f.sources || [])) {
+      try { const h = new URL(s.url).hostname.replace(/^www\./, ''); if (h !== s.host) reasons.push(`источник не совпадает с адресом: ${s.host}`); } catch { reasons.push('адрес источника не читается'); }
+    }
+    { const ys = [...String(f.note || "").matchAll(/\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|spring|summer|fall|autumn|winter|q[1-4]|h[12]|early|late|mid|in|by|until|of)\.?,?\s+(20\d{2})\b/gi)].map((m) => m[1]); if (realDay(f.date) && ys.length && !ys.includes(f.date.slice(0, 4))) reasons.push(`дата ${ru(f.date)} ${f.date.slice(0, 4)} спорит с заметкой («${f.note}»)`); }
+    if (f.status === 'confirmed' && hosts.size < 2) reasons.push(`«подтверждено», но источник один (${[...hosts].join(', ')}): ${RU_T[f.type]} ${ru(f.date)}`);
+  }
+
+  // G2: тексты, которые увидит посетитель (только новое)
+  const forAi = [];
+  for (const f of fresh) {
+    const kind = (f.type === 'leak' || f.type === 'merch_leak') ? 'leak' : VISIBLE_NOTE.has(f.type) ? 'note' : 'hidden';
+    const probs = [...checkText(f.note, t, kind, allow), ...(VISIBLE_PLACE.has(f.type) ? checkText(f.place, t, 'place', allow) : checkText(f.place, t, 'hidden', allow)),
+      ...(f.sources || []).flatMap((s) => checkText(s.url, t, 'url', allow))];
+    for (const p of probs) { reasons.push(`${RU_T[f.type] || f.type} ${ru(f.date)}: ${p.why}`); for (const x of (p.tokens || [])) tokens.add(x); }
+    if (VISIBLE_NOTE.has(f.type) && f.note) forAi.push(f.note);
+    if (VISIBLE_PLACE.has(f.type) && f.place) forAi.push(`(place) ${f.place}`);
+  }
+  const w = intel.weekly, ow = old?.intel?.weekly;
+  if (w) {
+    if (!WD.includes(w.official_day)) reasons.push('расписание недели: странный день выхода');
+    for (const k of ['leak_day', 'scan_day']) if (w[k] && !WD.includes(w[k])) reasons.push(`расписание недели: странный ${k}`);
+    if (w.break_until && (!DAY.test(w.break_until) || days(w.break_until, TODAY) < 0 || days(w.break_until, TODAY) > 400)) reasons.push(`перерыв до ${w.break_until} — странная дата`);
+    if (!(w.sources || []).length) reasons.push('расписание недели без источника');
+    if (ow?.official_day && ow.official_day !== w.official_day) reasons.push(`день выхода сменился: ${ow.official_day} → ${w.official_day} (проверь глазами)`);
+    if (AUDIT || !ow || ow.platform !== w.platform) {
+      for (const p of checkText(w.platform, t, 'platform', allow)) { reasons.push(`расписание недели: ${p.why}`); for (const x of (p.tokens || [])) tokens.add(x); }
+      if (w.platform) forAi.push(`(weekly platform) ${w.platform}`);
+    }
+    for (const s of (w.sources || [])) for (const p of checkText(s.url, t, 'url', allow)) reasons.push(`источник недели: ${p.why}`);
+  }
+
+  // G3: здравый смысл
+  if (realDay(rel)) for (const f of fresh) {
+    if (!realDay(f.date)) continue;
+    const d = days(f.date, rel);
+    const lim = f.type === 'platform_later' ? 900 : 400;
+    if (d < -180 || d > lim) reasons.push(`${RU_T[f.type]} ${ru(f.date)} слишком далеко от релиза ${ru(rel)}`);
+  }
+  const oldN = (old?.intel?.facts || []).length;
+  if (!AUDIT && oldN >= 3 && facts.length < Math.ceil(oldN / 2)) reasons.push(`фактов стало сильно меньше: было ${oldN}, стало ${facts.length}`);
+  const th = intel.threat;
+  if (th && (AUDIT || JSON.stringify(th) !== JSON.stringify(old?.intel?.threat))) {
+    for (const k of ['whispers_from', 'leaking_from', 'everyone_knows_from', 'all_clear']) if (!DAY.test(th[k] || '')) reasons.push(`прогноз: нет даты ${k}`);
+    if (DAY.test(rel || '') && DAY.test(th.leaking_from || '') && days(th.leaking_from, rel) < -45) reasons.push(`прогноз: «утекает» с ${ru(th.leaking_from)}, за ${-days(th.leaking_from, rel)} дн. до релиза — подозрительно рано`);
+    if (!Object.keys(RU_L).includes(th.level)) reasons.push(`прогноз: странный уровень ${th.level}`);
+  }
+
+  // G4: ИИ-судья — только запрещает
+  let ai = 'не нужен';
+  const needAi = forAi.length > 0;
+  const risky = fresh.some((f) => VISIBLE_NOTE.has(f.type) && f.note) || (w && (!ow || ow.platform !== w.platform));
+  if (needAi && !reasons.length) {
+    const r = NO_AI ? null : await aiJudge(t, forAi);
+    if (!r) {
+      ai = 'недоступен';
+      if (risky) reasons.push('ИИ-судья недоступен, а на странице появится новый текст — пусть посмотрит человек');
+    } else {
+      ai = 'проверил';
+      for (const x of r.items) if (x.spoiler) reasons.push(`ИИ-судья: «${forAi[x.i]}» — ${x.why || 'похоже на спойлер'}`);
+    }
+  }
+
+  // сводка для Telegram по-человечески
+  const lines = [];
+  const nu2 = new Map(facts.map((f) => [fk(f), f]));
+  const added = facts.filter((f) => !oldFacts.has(fk(f)));
+  const gone = [...oldFacts.values()].filter((f) => !nu2.has(fk(f)) && (!f.date || f.date >= TODAY));
+  if ((old?.intel?.threat?.level || '') !== (th?.level || '') && th) lines.push(`угроза: ${RU_L[old?.intel?.threat?.level] || 'нет'} → ${RU_L[th.level] || th.level}`);
+  if (th && old?.intel?.threat && old.intel.threat.leaking_from !== th.leaking_from) lines.push(`«утекает» теперь с ${ru(th.leaking_from)} (было ${ru(old.intel.threat.leaking_from)})`);
+  for (const f of added.slice(0, 6)) lines.push(`+ ${ru(f.date)} · ${RU_T[f.type]}${f.place ? ` (${f.place})` : ''}${VISIBLE_NOTE.has(f.type) ? `: ${f.note}` : ''} [${(f.sources || []).length} ист.]`);
+  if (added.length > 6) lines.push(`+ ещё ${added.length - 6}`);
+  for (const f of gone.slice(0, 3)) lines.push(`− ${ru(f.date)} · ${RU_T[f.type]}${f.place ? ` (${f.place})` : ''}`);
+  if (w && (!ow || ow.official_day !== w.official_day || ow.leak_day !== w.leak_day)) lines.push(`неделя: выход ${w.official_day}${w.leak_day ? `, утечки с ${w.leak_day}` : ''} (${w.platform})`);
+  if (!lines.length) lines.push('уточнены источники');
+  const weeklySig = w && (!ow || ow.official_day !== w.official_day || ow.platform !== w.platform) ? `${w.official_day}|${w.platform}` : '';
+  return { slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai };
+}
+
+// ---------- запуск
+const files = fs.readdirSync(TDIR).filter((f) => f.endsWith('.json'));
+const results = [];
+if (AUDIT) {
+  for (const f of files) {
+    const t = JSON.parse(fs.readFileSync(path.join(TDIR, f), 'utf8'));
+    if (!t.intel) continue;
+    const r = await judgeTitle(null, t);
+    r.reasons = r.reasons.filter((x) => !x.startsWith('новый файл'));
+    if (r.reasons.length) results.push(r);
+  }
+  const md = [`# Проверка того, что уже на сайте (${TODAY})`, `словарь: ${hasDictionary() ? 'есть' : 'НЕТ (строже)'}, ИИ-судья: ${NO_AI ? 'выключен' : 'включён'}`, '',
+    ...results.map((r) => `## ${r.name}\n${r.reasons.map((x) => `- ${x}`).join('\n')}`)].join('\n');
+  fs.writeFileSync(path.join(OUT, 'gate-audit.md'), md + '\n');
+  console.log(md);
+  process.exit(0);
+}
+
+function writeOut(pass, hold) {
+  fs.writeFileSync(path.join(OUT, 'gate.json'), JSON.stringify({ date: TODAY, pass, hold }, null, 1) + '\n');
+  const sum = (arr) => arr.map((r) => `• ${r.name}\n  ${r.lines.join('\n  ')}`).join('\n');
+  fs.writeFileSync(path.join(OUT, 'gate-pass.txt'), sum(pass));
+  fs.writeFileSync(path.join(OUT, 'gate-hold.txt'), hold.map((r) => `• ${r.name}\n  ${r.lines.join('\n  ')}\n  ⚠ ${r.reasons.slice(0, 4).join('\n  ⚠ ')}${r.reasons.length > 4 ? `\n  ⚠ и ещё ${r.reasons.length - 4}` : ''}`).join('\n'));
+  fs.writeFileSync(path.join(OUT, 'gate-pass-names.txt'), pass.map((r) => r.name).join(', '));
+  fs.writeFileSync(path.join(OUT, 'gate-hold-names.txt'), hold.map((r) => r.name).join(', '));
+  // метка для PR: что запомнить при «замержить» (разрешённые имена) и при «отклонить» (запрет фактов и расписания)
+  const marker = { kind: 'intel', allow: Object.fromEntries(hold.filter((r) => r.tokens.length).map((r) => [r.slug, r.tokens])), keys: hold.flatMap((r) => r.keys),
+    weekly: Object.fromEntries(hold.filter((r) => r.weeklySig).map((r) => [r.slug, r.weeklySig])) };
+  fs.writeFileSync(path.join(OUT, 'gate-marker.txt'), `<!--gate ${JSON.stringify(marker)}-->`);
+  console.log(`ворота: выкладываю сам ${pass.length} (${pass.map((r) => r.slug).join(', ') || '—'}), к Антону ${hold.length} (${hold.map((r) => r.slug).join(', ') || '—'})`);
+  for (const r of hold) console.log(`  ${r.slug}: ${r.reasons.join(' | ')}`);
+}
+function park(r) {   // новую версию — в out/held, на месте — как на сайте
+  const abs = path.join(ROOT, r.file);
+  if (fs.existsSync(abs)) fs.copyFileSync(abs, path.join(OUT, 'held', path.basename(r.file)));
+  const before = git('show', `HEAD:${r.file}`);
+  if (before !== null) fs.writeFileSync(abs, before); else if (fs.existsSync(abs)) fs.unlinkSync(abs);
+}
+if (DEMOTE) {
+  const g = JSON.parse(fs.readFileSync(path.join(OUT, 'gate.json'), 'utf8'));
+  for (const r of g.pass) { r.reasons.push(DEMOTE); park(r); }
+  writeOut([], [...g.hold, ...g.pass]);
+  process.exit(0);
+}
+
+const changed = (git('status', '--porcelain', '--', 'data/titles') || '').split('\n').filter(Boolean).map((l) => l.slice(3).trim()).filter((p) => p.endsWith('.json'));
+for (const rel of changed) {
+  const abs = path.join(ROOT, rel);
+  if (!fs.existsSync(abs)) { results.push({ slug: path.basename(rel, '.json'), name: rel, reasons: ['робот удалил файл тайтла'], tokens: [], keys: [], lines: ['файл удалён'], file: rel, removed: true }); continue; }
+  let nu; try { nu = JSON.parse(fs.readFileSync(abs, 'utf8')); } catch { results.push({ slug: path.basename(rel, '.json'), name: rel, reasons: ['файл не читается'], tokens: [], keys: [], lines: [], file: rel }); continue; }
+  const r = await judgeTitle(headJson(rel), nu);
+  results.push({ ...r, file: rel });
+}
+if (results.length > MAX_TITLES) for (const r of results) r.reasons.push(`изменено ${results.length} тайтлов за раз (> ${MAX_TITLES}) — похоже на сбой, держу всё`);
+if (!hasDictionary()) console.log('внимание: нет словаря word-list — проверка имён строже обычного');
+
+if (HOLD_ALL) for (const r of results) r.reasons.push(HOLD_ALL);
+const pass = [], hold = [];
+for (const r of results) {
+  if (!r.reasons.length) { pass.push(r); continue; }
+  hold.push(r);
+  park(r);
+}
+writeOut(pass, hold);
