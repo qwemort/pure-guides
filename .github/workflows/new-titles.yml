@@ -1,0 +1,105 @@
+# Робот новых тайтлов (Антон 28.11.2026, «да»): раз в неделю находит большие релизы, которых нет в каталоге,
+# готовит страницу (тексты EN/PT-BR/PL/RU только из справки Wikidata/AniList, проверка на спойлеры, разведка, сборка сайта)
+# и присылает каждый тайтл отдельным сообщением: «✅ Замержить» / «❌ Отклонить» + ссылка на страницу до слияния.
+# Сам ничего не выкладывает.
+name: new-titles
+on:
+  schedule:
+    - cron: '41 14 * * 0'   # воскресенье, ~15:41 по Варшаве
+  workflow_dispatch:
+    inputs:
+      max:
+        description: 'сколько тайтлов за раз (1–6)'
+        required: false
+        default: '3'
+      dry:
+        description: 'проба: ничего не создавать и не слать (1 = да)'
+        required: false
+        default: '0'
+  pull_request:   # самопроверка, когда меняют робота: проба без PR и сообщений
+    paths: ['tools/new-titles.mjs', 'tools/new-titles-publish.mjs', 'tools/lib/spoiler-guard.mjs', '.github/workflows/new-titles.yml']
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency: { group: new-titles, cancel-in-progress: false }
+jobs:
+  new:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      DRY: ${{ (github.event_name == 'pull_request' || github.event.inputs.dry == '1') && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - name: Словарь и сборщик сайта
+        run: |
+          npm i -q --no-save --no-package-lock word-list@4 >/dev/null 2>&1 || echo 'словарь не поставился — проверка имён строже'
+          pip install -q jinja2
+      - name: Память (ветка intel-memory)
+        run: |
+          git fetch -q origin intel-memory || exit 0
+          for f in new-titles-memory.json intel-radar.json intel-allow.json intel-blocklist.json; do git show "origin/intel-memory:$f" > "data/$f" 2>/dev/null || rm -f "data/$f"; done
+      - name: Найти и написать
+        run: |
+          node tools/new-titles.mjs --max "${{ github.event.inputs.max || '3' }}" $([ "$DRY" = 1 ] && echo --dry)
+          cat out/new-titles.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Разведка по новым тайтлам
+        if: env.DRY != '1'
+        run: |
+          S=$(cat out/new-titles-slugs.txt); [ -n "$S" ] || exit 0
+          node tools/title-intel.mjs $S || echo 'разведка не удалась — страница будет без прогноза'
+          node tools/intel-gate.mjs --audit --no-ai > out/new-intel-audit.md || true
+      - name: Сборка и робот-контролёр (снять тайтлы, на которых сайт ломается)
+        if: env.DRY != '1'
+        run: |
+          S=$(cat out/new-titles-slugs.txt); [ -n "$S" ] || exit 0
+          for round in 1 2 3; do
+            python3 site/build.py > out/build.txt 2>&1 || { echo 'сборка упала'; cat out/build.txt | tail -20; }
+            python3 site/check.py > out/check.txt 2>&1 && break
+            bad=""
+            for s in $S; do grep -q "/$s/" out/check.txt && bad="$bad $s"; done
+            if [ -z "$bad" ]; then echo 'контролёр ругается не на новые тайтлы — останавливаюсь'; tail -20 out/check.txt; S=""; break; fi
+            for s in $bad; do echo "снимаю $s: $(grep -m1 "/$s/" out/check.txt)"; rm -f "data/titles/$s.json"; echo "$s: сайт не прошёл робота-контролёра ($(grep -m1 "/$s/" out/check.txt | head -c 150))" >> out/new-titles-skipped.txt; S=$(echo $S | tr ' ' '\n' | grep -vx "$s" | tr '\n' ' '); done
+          done
+          mkdir -p out/new
+          for s in $S; do cp "data/titles/$s.json" out/new/; done
+          echo "$S" > out/new-titles-slugs.txt
+      - name: Предпросмотр на Cloudflare (закрыт от Google)
+        id: preview
+        if: env.DRY != '1'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 46c19d640541b2912a55b2acacf1a94e
+        run: |
+          [ -n "$(cat out/new-titles-slugs.txt | tr -d ' ')" ] && [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -d dist ] || { echo "url=" >> "$GITHUB_OUTPUT"; exit 0; }
+          if npx -y wrangler@4 pages deploy dist --project-name mutespoilers --branch new-titles --commit-dirty=true > out/preview.txt 2>&1; then
+            echo "url=https://new-titles.mutespoilers.pages.dev" >> "$GITHUB_OUTPUT"
+          else tail -5 out/preview.txt; echo "url=" >> "$GITHUB_OUTPUT"; fi
+      - name: Вернуть рабочую копию как на сайте
+        if: env.DRY != '1'
+        run: |
+          git checkout -q -- data/titles && git clean -fdq data/titles
+      - name: Запомнить предложенное (чтобы не повторять 3 недели)
+        if: env.DRY != '1'
+        run: |
+          [ -s data/new-titles-memory.json ] || exit 0
+          git config user.name 'mutespoilers-bot'; git config user.email 'bot@mutespoilers.com'
+          cp data/new-titles-memory.json /tmp/ntm.json
+          git worktree add -q /tmp/mem origin/intel-memory 2>/dev/null || { git worktree add -q --detach /tmp/mem && (cd /tmp/mem && git checkout -q --orphan intel-memory && git rm -rqf .); }
+          cp /tmp/ntm.json /tmp/mem/new-titles-memory.json
+          cd /tmp/mem && git add new-titles-memory.json && (git diff --cached --quiet || git commit -qm "Новые тайтлы: память $(date -u +%F)") && git push -q origin HEAD:intel-memory
+      - name: Pull Request на каждый тайтл и Telegram
+        if: env.DRY != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+        run: node tools/new-titles-publish.mjs "${{ steps.preview.outputs.url }}"
+      - name: Слушать кнопки 30 минут
+        if: env.DRY != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run tg-inbox.yml -f listen=30 || echo 'кнопки проверятся по расписанию'

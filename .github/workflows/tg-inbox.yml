@@ -1,0 +1,32 @@
+# Кнопки Антона в Telegram (28.11.2026): «↩️ Откатить», «✅ Замержить», «❌ Отклонить».
+# Роботы (разведка, новые тайтлы) после сообщения с кнопками запускают этот workflow слушать 30 минут — нажатие срабатывает сразу.
+# В остальное время проверка раз в 10 минут (бесплатно: репозиторий публичный). Новых чатов не создаёт.
+name: tg-inbox
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      listen:
+        description: 'сколько минут слушать кнопки'
+        required: false
+        default: '30'
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency: { group: tg-inbox, cancel-in-progress: false }
+jobs:
+  inbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - name: Слушать кнопки
+        run: node tools/tg-inbox.mjs "${{ github.event.inputs.listen || '0.9' }}"
