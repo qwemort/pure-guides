@@ -53,7 +53,7 @@ jobs:
           cat out/title-intel.md >> "$GITHUB_STEP_SUMMARY"
       - name: Сохранить память радара
         if: always() && env.DRY != '1'
-        run: bash tools/mem-save.sh data/intel-radar.json 'Радар: память'
+        run: "bash tools/mem-save.sh data/intel-radar.json 'Радар — память'"
       - name: Ворота (что можно выложить самому)
         id: gate
         run: |

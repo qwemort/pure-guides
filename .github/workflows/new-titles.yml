@@ -86,7 +86,7 @@ jobs:
           git checkout -q -- data/titles && git clean -fdq data/titles
       - name: Запомнить предложенное (чтобы не повторять 3 недели)
         if: env.DRY != '1'
-        run: bash tools/mem-save.sh data/new-titles-memory.json 'Новые тайтлы: память'
+        run: "bash tools/mem-save.sh data/new-titles-memory.json 'Новые тайтлы — память'"
       - name: Pull Request на каждый тайтл и Telegram
         if: env.DRY != '1'
         env:
