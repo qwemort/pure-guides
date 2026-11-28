@@ -1,303 +1,603 @@
 {
- "id": "sakamoto-days",
- "slug": "sakamoto-days",
- "media": "anime",
- "url": "/anime/sakamoto-days/",
- "names": {
-  "en": "Sakamoto Days",
-  "ru": "Дни Сакамото",
-  "uk": "Дні Сакамото",
-  "pl": "Sakamoto Days",
-  "de": "Sakamoto Days",
-  "fr": "Sakamoto Days",
-  "es": "Sakamoto Days",
-  "it": "Sakamoto Days",
-  "pt-BR": "Sakamoto Days",
-  "tr": "Sakamoto Days",
-  "ja": "SAKAMOTO DAYS",
-  "ko": "사카모토 데이즈",
-  "zh-CN": "坂本日常"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2021-04-02"
- },
- "season": null,
- "wikidata": "Q105087026",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days season 2",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "taro sakamoto",
-    "nagumo"
-   ]
+  "id": "sakamoto-days",
+  "slug": "sakamoto-days",
+  "media": "anime",
+  "url": "/anime/sakamoto-days/",
+  "names": {
+    "en": "Sakamoto Days",
+    "ru": "Дни Сакамото",
+    "uk": "Дні Сакамото",
+    "pl": "Sakamoto Days",
+    "de": "Sakamoto Days",
+    "fr": "Sakamoto Days",
+    "es": "Sakamoto Days",
+    "it": "Sakamoto Days",
+    "pt-BR": "Sakamoto Days",
+    "tr": "Sakamoto Days",
+    "ja": "SAKAMOTO DAYS",
+    "ko": "사카모토 데이즈",
+    "zh-CN": "坂本日常"
   },
-  "de": {
-   "basic": [
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days season 2",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "taro sakamoto",
-    "nagumo"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2021-04-02"
   },
-  "es": {
-   "basic": [
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days season 2",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "taro sakamoto",
-    "nagumo"
-   ]
+  "season": null,
+  "wikidata": "Q105087026",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days season 2",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "taro sakamoto",
+        "nagumo"
+      ]
+    },
+    "de": {
+      "basic": [
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days season 2",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "taro sakamoto",
+        "nagumo"
+      ]
+    },
+    "es": {
+      "basic": [
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days season 2",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "taro sakamoto",
+        "nagumo"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days season 2",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "taro sakamoto",
+        "nagumo"
+      ]
+    },
+    "it": {
+      "basic": [
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days season 2",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "taro sakamoto",
+        "nagumo"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "サカモトデイズ",
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "坂本太郎",
+        "南雲"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "사카모토 데이즈",
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "사카모토 타로",
+        "나구모"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days season 2",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "taro sakamoto",
+        "nagumo"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days season 2",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "taro sakamoto",
+        "nagumo"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "дни сакамото",
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "таро сакамото",
+        "нагумо"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days season 2",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "taro sakamoto",
+        "nagumo"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "дні сакамото",
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "таро сакамото",
+        "наґумо"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "坂本日常",
+        "sakamoto days",
+        "sakamoto days anime",
+        "sakamoto days netflix"
+      ],
+      "balanced": [
+        "坂本太郎",
+        "南云"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days season 2",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "taro sakamoto",
-    "nagumo"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Sakamoto Days",
+      "desc": "Sakamoto Days runs weekly in Shonen Jump, ahead of the anime, and chapters leak early. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Yuto Suzuki's manga comes out weekly in Shonen Jump and is well ahead of the anime, so new chapters are discussed long before the show gets there.",
+      "why_h": "Weekly chapters, action panels everywhere",
+      "why": "<p>The manga is known for big action pages, and those get shared as art and edits right after a chapter drops, sometimes from leaks before it.</p><p>Fights with the main assassins and character deaths are the main spoilers. Mute the title with Sakamoto, Slur and words like chapter, manga and leaks.</p>"
+    },
+    "ru": {
+      "name": "Дни Сакамото",
+      "desc": "«Дни Сакамото» выходят каждую неделю в Shonen Jump, впереди аниме, и главы сливаются заранее. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Манга Юто Судзуки выходит каждую неделю в Shonen Jump и заметно впереди аниме.",
+      "why_h": "Главы каждую неделю, экшен-страницы повсюду",
+      "why": "<p>Манга славится большими экшен-разворотами, и их выкладывают как арт и эдиты сразу после выхода главы, а иногда по сливам ещё до неё.</p><p>Главные спойлеры — битвы с основными убийцами и смерти героев. Мьють название вместе с «Сакамото», «Слёр» и словами «глава», «манга» и «слив».</p>"
+    },
+    "uk": {
+      "name": "Дні Сакамото"
+    },
+    "pl": {
+      "name": "Sakamoto Days",
+      "desc": "Sakamoto Days wychodzi co tydzień w Shonen Jump, przed anime, a rozdziały wyciekają wcześniej. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Manga Yuto Suzukiego wychodzi co tydzień w Shonen Jump i jest wyraźnie przed anime.",
+      "why_h": "Rozdział co tydzień, strony z akcją wszędzie",
+      "why": "<p>Manga słynie z dużych stron z akcją, które lądują jako art i edity zaraz po premierze rozdziału, a czasem z przecieków jeszcze przed nią.</p><p>Główne spoilery to walki z najważniejszymi zabójcami i śmierci postaci. Wycisz tytuł razem z Sakamoto, Slur i słowami rozdział, manga i przeciek.</p>"
+    },
+    "de": {
+      "name": "Sakamoto Days"
+    },
+    "fr": {
+      "name": "Sakamoto Days"
+    },
+    "es": {
+      "name": "Sakamoto Days"
+    },
+    "it": {
+      "name": "Sakamoto Days"
+    },
+    "pt-BR": {
+      "name": "Sakamoto Days",
+      "desc": "Sakamoto Days sai toda semana na Shonen Jump, à frente do anime, e os capítulos vazam antes. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O mangá de Yuto Suzuki sai toda semana na Shonen Jump e está bem à frente do anime.",
+      "why_h": "Capítulo semanal, páginas de ação em todo lugar",
+      "why": "<p>O mangá é famoso pelas páginas de ação, que são compartilhadas como arte e edit logo depois do capítulo, às vezes por vazamento antes dele.</p><p>Os principais spoilers são as lutas com os assassinos principais e as mortes de personagens. Silencie o título com Sakamoto, Slur e palavras como capítulo, mangá e vazamento.</p>"
+    },
+    "tr": {
+      "name": "Sakamoto Days"
+    },
+    "ja": {
+      "name": "SAKAMOTO DAYS"
+    },
+    "ko": {
+      "name": "사카모토 데이즈"
+    },
+    "zh-CN": {
+      "name": "坂本日常"
+    }
   },
-  "it": {
-   "basic": [
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days season 2",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "taro sakamoto",
-    "nagumo"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-sakamoto-days-spoilers.html",
+      "block/sakamoto-days.html",
+      "mute-list/sakamoto-days.html"
+    ],
+    "de": [
+      "avoid-sakamoto-days-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-sakamoto-days-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-sakamoto-days-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-sakamoto-days-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-sakamoto-days-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-sakamoto-days-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-sakamoto-days-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-sakamoto-days-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-sakamoto-days-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-sakamoto-days-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-sakamoto-days-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-sakamoto-days-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "サカモトデイズ",
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "坂本太郎",
-    "南雲"
-   ]
+  "legacy": {
+    "page": "avoid-sakamoto-days-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "사카모토 데이즈",
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "사카모토 타로",
-    "나구모"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days season 2",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "taro sakamoto",
-    "nagumo"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days season 2",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "taro sakamoto",
-    "nagumo"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "дни сакамото",
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "таро сакамото",
-    "нагумо"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days season 2",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "taro sakamoto",
-    "nagumo"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "дні сакамото",
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "таро сакамото",
-    "наґумо"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "坂本日常",
-    "sakamoto days",
-    "sakamoto days anime",
-    "sakamoto days netflix"
-   ],
-   "balanced": [
-    "坂本太郎",
-    "南云"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2021-04-02",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2021-06-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2021-09-03",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2021-11-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2022-01-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2022-03-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2022-06-03",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2022-08-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2022-11-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-02-03",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-04-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-06-02",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-09-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2023-11-02",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2024-01-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2024-04-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2024-06-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2024-08-02",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2024-11-01",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2025-01-04",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q105087026",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-18",
+        "place": "Japan",
+        "note": "Sakamoto Days Season 2 releases in Japan on January 18th",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/sakamoto-days-season-2-confirms-release-date-ahead-of-shonen-jump-finale-watch-trailer/",
+            "quote": "Sakamoto Days Season 2 will be making its debut on January 18th in Japan as part of the Winter 2027 anime schedule"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Sakamoto Days",
-   "desc": "Sakamoto Days runs weekly in Shonen Jump, ahead of the anime, and chapters leak early. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Yuto Suzuki's manga comes out weekly in Shonen Jump and is well ahead of the anime, so new chapters are discussed long before the show gets there.",
-   "why_h": "Weekly chapters, action panels everywhere",
-   "why": "<p>The manga is known for big action pages, and those get shared as art and edits right after a chapter drops, sometimes from leaks before it.</p><p>Fights with the main assassins and character deaths are the main spoilers. Mute the title with Sakamoto, Slur and words like chapter, manga and leaks.</p>"
-  },
-  "ru": {
-   "name": "Дни Сакамото",
-   "desc": "«Дни Сакамото» выходят каждую неделю в Shonen Jump, впереди аниме, и главы сливаются заранее. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Манга Юто Судзуки выходит каждую неделю в Shonen Jump и заметно впереди аниме.",
-   "why_h": "Главы каждую неделю, экшен-страницы повсюду",
-   "why": "<p>Манга славится большими экшен-разворотами, и их выкладывают как арт и эдиты сразу после выхода главы, а иногда по сливам ещё до неё.</p><p>Главные спойлеры — битвы с основными убийцами и смерти героев. Мьють название вместе с «Сакамото», «Слёр» и словами «глава», «манга» и «слив».</p>"
-  },
-  "uk": {
-   "name": "Дні Сакамото"
-  },
-  "pl": {
-   "name": "Sakamoto Days",
-   "desc": "Sakamoto Days wychodzi co tydzień w Shonen Jump, przed anime, a rozdziały wyciekają wcześniej. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Manga Yuto Suzukiego wychodzi co tydzień w Shonen Jump i jest wyraźnie przed anime.",
-   "why_h": "Rozdział co tydzień, strony z akcją wszędzie",
-   "why": "<p>Manga słynie z dużych stron z akcją, które lądują jako art i edity zaraz po premierze rozdziału, a czasem z przecieków jeszcze przed nią.</p><p>Główne spoilery to walki z najważniejszymi zabójcami i śmierci postaci. Wycisz tytuł razem z Sakamoto, Slur i słowami rozdział, manga i przeciek.</p>"
-  },
-  "de": {
-   "name": "Sakamoto Days"
-  },
-  "fr": {
-   "name": "Sakamoto Days"
-  },
-  "es": {
-   "name": "Sakamoto Days"
-  },
-  "it": {
-   "name": "Sakamoto Days"
-  },
-  "pt-BR": {
-   "name": "Sakamoto Days",
-   "desc": "Sakamoto Days sai toda semana na Shonen Jump, à frente do anime, e os capítulos vazam antes. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O mangá de Yuto Suzuki sai toda semana na Shonen Jump e está bem à frente do anime.",
-   "why_h": "Capítulo semanal, páginas de ação em todo lugar",
-   "why": "<p>O mangá é famoso pelas páginas de ação, que são compartilhadas como arte e edit logo depois do capítulo, às vezes por vazamento antes dele.</p><p>Os principais spoilers são as lutas com os assassinos principais e as mortes de personagens. Silencie o título com Sakamoto, Slur e palavras como capítulo, mangá e vazamento.</p>"
-  },
-  "tr": {
-   "name": "Sakamoto Days"
-  },
-  "ja": {
-   "name": "SAKAMOTO DAYS"
-  },
-  "ko": {
-   "name": "사카모토 데이즈"
-  },
-  "zh-CN": {
-   "name": "坂本日常"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-sakamoto-days-spoilers.html",
-   "block/sakamoto-days.html",
-   "mute-list/sakamoto-days.html"
-  ],
-  "de": [
-   "avoid-sakamoto-days-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-sakamoto-days-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-sakamoto-days-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-sakamoto-days-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-sakamoto-days-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-sakamoto-days-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-sakamoto-days-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-sakamoto-days-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-sakamoto-days-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-sakamoto-days-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-sakamoto-days-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-sakamoto-days-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-sakamoto-days-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

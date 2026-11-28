@@ -1,329 +1,363 @@
 {
- "id": "solo-leveling",
- "slug": "solo-leveling",
- "media": "anime",
- "url": "/anime/solo-leveling/",
- "names": {
-  "en": "Solo Leveling",
-  "ru": "Поднятие уровня в одиночку",
-  "uk": "Підняття рівня наодинці",
-  "pl": "Solo Leveling",
-  "de": "Solo Leveling",
-  "fr": "Solo Leveling",
-  "es": "Solo Leveling",
-  "it": "Solo Leveling",
-  "pt-BR": "Solo Leveling",
-  "tr": "Solo Leveling",
-  "ja": "俺だけレベルアップな件",
-  "ko": "나 혼자만 레벨업",
-  "zh-CN": "我独自升级"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2024-01-07"
- },
- "season": null,
- "wikidata": "Q112898063",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "solo leveling",
-    "solo leveling season 3",
-    "solo leveling anime",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "sung jinwoo",
-    "cha hae-in",
-    "igris",
-    "beru"
-   ]
+  "id": "solo-leveling",
+  "slug": "solo-leveling",
+  "media": "anime",
+  "url": "/anime/solo-leveling/",
+  "names": {
+    "en": "Solo Leveling",
+    "ru": "Поднятие уровня в одиночку",
+    "uk": "Підняття рівня наодинці",
+    "pl": "Solo Leveling",
+    "de": "Solo Leveling",
+    "fr": "Solo Leveling",
+    "es": "Solo Leveling",
+    "it": "Solo Leveling",
+    "pt-BR": "Solo Leveling",
+    "tr": "Solo Leveling",
+    "ja": "俺だけレベルアップな件",
+    "ko": "나 혼자만 레벨업",
+    "zh-CN": "我独自升级"
   },
-  "de": {
-   "basic": [
-    "solo leveling",
-    "solo leveling season 3",
-    "solo leveling anime",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "sung jinwoo",
-    "cha hae-in",
-    "igris",
-    "beru"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2024-01-07"
   },
-  "es": {
-   "basic": [
-    "solo leveling",
-    "solo leveling season 3",
-    "solo leveling anime",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "sung jinwoo",
-    "cha hae-in",
-    "igris",
-    "beru"
-   ]
+  "season": null,
+  "wikidata": "Q112898063",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "solo leveling",
+        "solo leveling season 3",
+        "solo leveling anime",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "sung jinwoo",
+        "cha hae-in",
+        "igris",
+        "beru"
+      ]
+    },
+    "de": {
+      "basic": [
+        "solo leveling",
+        "solo leveling season 3",
+        "solo leveling anime",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "sung jinwoo",
+        "cha hae-in",
+        "igris",
+        "beru"
+      ]
+    },
+    "es": {
+      "basic": [
+        "solo leveling",
+        "solo leveling season 3",
+        "solo leveling anime",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "sung jinwoo",
+        "cha hae-in",
+        "igris",
+        "beru"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "solo leveling",
+        "solo leveling season 3",
+        "solo leveling anime",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "sung jinwoo",
+        "cha hae-in",
+        "igris",
+        "beru"
+      ]
+    },
+    "it": {
+      "basic": [
+        "solo leveling",
+        "solo leveling season 3",
+        "solo leveling anime",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "sung jinwoo",
+        "cha hae-in",
+        "igris",
+        "beru"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "俺だけレベルアップな件",
+        "solo leveling",
+        "solo leveling season 3",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "水篠旬",
+        "向坂雫",
+        "イグリット",
+        "ベル"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "나 혼자만 레벨업",
+        "solo leveling",
+        "solo leveling season 3",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "성진우",
+        "차해인",
+        "이그리트",
+        "베르"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "solo leveling",
+        "solo leveling season 3",
+        "solo leveling anime",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "sung jinwoo",
+        "cha hae-in",
+        "igris",
+        "beru"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "solo leveling",
+        "solo leveling season 3",
+        "solo leveling anime",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "sung jinwoo",
+        "cha hae-in",
+        "igris",
+        "beru"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "поднятие уровня в одиночку",
+        "solo leveling",
+        "solo leveling season 3",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "сон джин ву",
+        "ча хэ ин",
+        "игрис",
+        "беру"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "solo leveling",
+        "solo leveling season 3",
+        "solo leveling anime",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "sung jinwoo",
+        "cha hae-in",
+        "igris",
+        "beru"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "підняття рівня наодинці",
+        "solo leveling",
+        "solo leveling season 3",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "сон джин ву",
+        "ча хе ін",
+        "іґріс",
+        "беру"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "我独自升级",
+        "solo leveling",
+        "solo leveling season 3",
+        "ore dake level up na ken"
+      ],
+      "balanced": [
+        "程肖宇",
+        "车海印",
+        "伊格里斯",
+        "贝尔"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "solo leveling",
-    "solo leveling season 3",
-    "solo leveling anime",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "sung jinwoo",
-    "cha hae-in",
-    "igris",
-    "beru"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Solo Leveling",
+      "desc": "Solo Leveling is based on a finished web novel and webtoon, so the whole story is online. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The anime adapts a Korean web novel and webtoon that are both finished, so the entire story is already online.",
+      "why_h": "The whole story is one search away",
+      "why": "<p>Webtoon readers know every power-up and the final enemy, and webtoon panels are some of the most shared images in anime communities. That makes thumbnails and edits the main risk, not long posts.</p><p>Mute the title together with words like webtoon, manhwa and ending, and also the Korean title, Na Honjaman Level Up, which readers use in discussions.</p>"
+    },
+    "ru": {
+      "name": "Поднятие уровня в одиночку",
+      "desc": "«Поднятие уровня в одиночку» основано на законченной веб-новелле и вебтуне, поэтому вся история в сети. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Аниме экранизирует корейскую веб-новеллу и вебтун, и оба уже закончены, так что вся история давно в сети.",
+      "why_h": "Вся история в одном поиске",
+      "why": "<p>Читатели вебтуна знают каждое усиление героя и последнего врага, а кадры из вебтуна одни из самых популярных картинок в аниме-сообществах. Поэтому главный риск не длинные посты, а превью и эдиты.</p><p>Мьють название вместе со словами «вебтун», «манхва» и «концовка», а заодно корейское название Na Honjaman Level Up, которым пользуются в обсуждениях.</p>"
+    },
+    "uk": {
+      "name": "Підняття рівня наодинці"
+    },
+    "pl": {
+      "name": "Solo Leveling",
+      "desc": "Solo Leveling opiera się na zakończonej web powieści i webtoonie, więc cała historia jest w sieci. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Anime adaptuje koreańską web powieść i webtoon, które są już zakończone, więc cała historia jest w sieci.",
+      "why_h": "Cała historia na jedno wyszukiwanie",
+      "why": "<p>Czytelnicy webtoona znają każde wzmocnienie bohatera i ostatniego wroga, a kadry z webtoona to jedne z najczęściej udostępnianych obrazków w społecznościach anime. Dlatego największe ryzyko to miniaturki i edity, a nie długie posty.</p><p>Wycisz tytuł razem ze słowami webtoon, manhwa i zakończenie, a do tego koreański tytuł Na Honjaman Level Up, którego używają czytelnicy.</p>"
+    },
+    "de": {
+      "name": "Solo Leveling"
+    },
+    "fr": {
+      "name": "Solo Leveling"
+    },
+    "es": {
+      "name": "Solo Leveling"
+    },
+    "it": {
+      "name": "Solo Leveling"
+    },
+    "pt-BR": {
+      "name": "Solo Leveling",
+      "desc": "Solo Leveling é baseado numa web novel e num webtoon já terminados, então a história inteira está na internet. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O anime adapta uma web novel e um webtoon coreanos que já terminaram, então a história inteira está na internet.",
+      "why_h": "A história toda a uma busca de distância",
+      "why": "<p>Quem leu o webtoon conhece cada evolução do protagonista e o inimigo final, e os quadros do webtoon estão entre as imagens mais compartilhadas nas comunidades de anime. Por isso o maior risco são miniaturas e edits, não posts longos.</p><p>Silencie o título junto com palavras como webtoon, manhwa e final, e também o nome coreano, Na Honjaman Level Up, que os leitores usam nas conversas.</p>"
+    },
+    "tr": {
+      "name": "Solo Leveling"
+    },
+    "ja": {
+      "name": "俺だけレベルアップな件"
+    },
+    "ko": {
+      "name": "나 혼자만 레벨업"
+    },
+    "zh-CN": {
+      "name": "我独自升级"
+    }
   },
-  "it": {
-   "basic": [
-    "solo leveling",
-    "solo leveling season 3",
-    "solo leveling anime",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "sung jinwoo",
-    "cha hae-in",
-    "igris",
-    "beru"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-solo-leveling-spoilers.html",
+      "block/solo-leveling.html",
+      "mute-list/solo-leveling.html"
+    ],
+    "de": [
+      "avoid-solo-leveling-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-solo-leveling-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-solo-leveling-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-solo-leveling-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-solo-leveling-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-solo-leveling-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-solo-leveling-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-solo-leveling-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-solo-leveling-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-solo-leveling-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-solo-leveling-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-solo-leveling-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "俺だけレベルアップな件",
-    "solo leveling",
-    "solo leveling season 3",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "水篠旬",
-    "向坂雫",
-    "イグリット",
-    "ベル"
-   ]
+  "legacy": {
+    "page": "avoid-solo-leveling-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "나 혼자만 레벨업",
-    "solo leveling",
-    "solo leveling season 3",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "성진우",
-    "차해인",
-    "이그리트",
-    "베르"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "solo leveling",
-    "solo leveling season 3",
-    "solo leveling anime",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "sung jinwoo",
-    "cha hae-in",
-    "igris",
-    "beru"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "solo leveling",
-    "solo leveling season 3",
-    "solo leveling anime",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "sung jinwoo",
-    "cha hae-in",
-    "igris",
-    "beru"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "поднятие уровня в одиночку",
-    "solo leveling",
-    "solo leveling season 3",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "сон джин ву",
-    "ча хэ ин",
-    "игрис",
-    "беру"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "solo leveling",
-    "solo leveling season 3",
-    "solo leveling anime",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "sung jinwoo",
-    "cha hae-in",
-    "igris",
-    "beru"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "підняття рівня наодинці",
-    "solo leveling",
-    "solo leveling season 3",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "сон джин ву",
-    "ча хе ін",
-    "іґріс",
-    "беру"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "我独自升级",
-    "solo leveling",
-    "solo leveling season 3",
-    "ore dake level up na ken"
-   ],
-   "balanced": [
-    "程肖宇",
-    "车海印",
-    "伊格里斯",
-    "贝尔"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "platform_later",
+        "date": "2027-06-30",
+        "place": "United States",
+        "note": "International version of Solo Leveling: Karma game delayed to mid-2027",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-karma-cancels-release-2026/",
+            "quote": "It seems Solo Leveling: Karma will be released for U.S. fans in mid-2027."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2028-00-00",
+        "place": "South Korea",
+        "note": "Live-action K-Drama series reportedly targeting 2028 release window",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/new-solo-leveling-live-action-series-just-took-a-promising-step-closer-to-release/",
+            "quote": "Netflix's Solo Leveling Live-Action Is Reportedly Targeting a 2028 Release Window"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Solo Leveling",
-   "desc": "Solo Leveling is based on a finished web novel and webtoon, so the whole story is online. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The anime adapts a Korean web novel and webtoon that are both finished, so the entire story is already online.",
-   "why_h": "The whole story is one search away",
-   "why": "<p>Webtoon readers know every power-up and the final enemy, and webtoon panels are some of the most shared images in anime communities. That makes thumbnails and edits the main risk, not long posts.</p><p>Mute the title together with words like webtoon, manhwa and ending, and also the Korean title, Na Honjaman Level Up, which readers use in discussions.</p>"
-  },
-  "ru": {
-   "name": "Поднятие уровня в одиночку",
-   "desc": "«Поднятие уровня в одиночку» основано на законченной веб-новелле и вебтуне, поэтому вся история в сети. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Аниме экранизирует корейскую веб-новеллу и вебтун, и оба уже закончены, так что вся история давно в сети.",
-   "why_h": "Вся история в одном поиске",
-   "why": "<p>Читатели вебтуна знают каждое усиление героя и последнего врага, а кадры из вебтуна одни из самых популярных картинок в аниме-сообществах. Поэтому главный риск не длинные посты, а превью и эдиты.</p><p>Мьють название вместе со словами «вебтун», «манхва» и «концовка», а заодно корейское название Na Honjaman Level Up, которым пользуются в обсуждениях.</p>"
-  },
-  "uk": {
-   "name": "Підняття рівня наодинці"
-  },
-  "pl": {
-   "name": "Solo Leveling",
-   "desc": "Solo Leveling opiera się na zakończonej web powieści i webtoonie, więc cała historia jest w sieci. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Anime adaptuje koreańską web powieść i webtoon, które są już zakończone, więc cała historia jest w sieci.",
-   "why_h": "Cała historia na jedno wyszukiwanie",
-   "why": "<p>Czytelnicy webtoona znają każde wzmocnienie bohatera i ostatniego wroga, a kadry z webtoona to jedne z najczęściej udostępnianych obrazków w społecznościach anime. Dlatego największe ryzyko to miniaturki i edity, a nie długie posty.</p><p>Wycisz tytuł razem ze słowami webtoon, manhwa i zakończenie, a do tego koreański tytuł Na Honjaman Level Up, którego używają czytelnicy.</p>"
-  },
-  "de": {
-   "name": "Solo Leveling"
-  },
-  "fr": {
-   "name": "Solo Leveling"
-  },
-  "es": {
-   "name": "Solo Leveling"
-  },
-  "it": {
-   "name": "Solo Leveling"
-  },
-  "pt-BR": {
-   "name": "Solo Leveling",
-   "desc": "Solo Leveling é baseado numa web novel e num webtoon já terminados, então a história inteira está na internet. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O anime adapta uma web novel e um webtoon coreanos que já terminaram, então a história inteira está na internet.",
-   "why_h": "A história toda a uma busca de distância",
-   "why": "<p>Quem leu o webtoon conhece cada evolução do protagonista e o inimigo final, e os quadros do webtoon estão entre as imagens mais compartilhadas nas comunidades de anime. Por isso o maior risco são miniaturas e edits, não posts longos.</p><p>Silencie o título junto com palavras como webtoon, manhwa e final, e também o nome coreano, Na Honjaman Level Up, que os leitores usam nas conversas.</p>"
-  },
-  "tr": {
-   "name": "Solo Leveling"
-  },
-  "ja": {
-   "name": "俺だけレベルアップな件"
-  },
-  "ko": {
-   "name": "나 혼자만 레벨업"
-  },
-  "zh-CN": {
-   "name": "我独自升级"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-solo-leveling-spoilers.html",
-   "block/solo-leveling.html",
-   "mute-list/solo-leveling.html"
-  ],
-  "de": [
-   "avoid-solo-leveling-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-solo-leveling-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-solo-leveling-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-solo-leveling-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-solo-leveling-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-solo-leveling-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-solo-leveling-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-solo-leveling-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-solo-leveling-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-solo-leveling-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-solo-leveling-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-solo-leveling-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-solo-leveling-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

@@ -1,328 +1,376 @@
 {
- "id": "the-institute",
- "slug": "the-institute",
- "media": "tv",
- "url": "/tv/the-institute/",
- "names": {
-  "en": "The Institute",
-  "ru": "Институт",
-  "uk": "Інститут",
-  "pl": "Instytut",
-  "de": "Das Institut",
-  "fr": "L'Institut",
-  "es": "El instituto",
-  "it": "L'istituto",
-  "pt-BR": "O Instituto",
-  "tr": "Enstitü",
-  "ja": "インスティテュート",
-  "ko": "인스티튜트",
-  "zh-CN": "研究所"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null
- },
- "season": null,
- "wikidata": null,
- "checked": null,
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "the institute",
-    "the institute series",
-    "the institute stephen king",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "luke ellis",
-    "mrs sigsby",
-    "kalisha",
-    "tim jamieson"
-   ]
+  "id": "the-institute",
+  "slug": "the-institute",
+  "media": "tv",
+  "url": "/tv/the-institute/",
+  "names": {
+    "en": "The Institute",
+    "ru": "Институт",
+    "uk": "Інститут",
+    "pl": "Instytut",
+    "de": "Das Institut",
+    "fr": "L'Institut",
+    "es": "El instituto",
+    "it": "L'istituto",
+    "pt-BR": "O Instituto",
+    "tr": "Enstitü",
+    "ja": "インスティテュート",
+    "ko": "인스티튜트",
+    "zh-CN": "研究所"
   },
-  "de": {
-   "basic": [
-    "das institut",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "luke ellis",
-    "mrs sigsby",
-    "kalisha",
-    "tim jamieson"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null
   },
-  "es": {
-   "basic": [
-    "el instituto",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "luke ellis",
-    "mrs sigsby",
-    "kalisha",
-    "tim jamieson"
-   ]
+  "season": null,
+  "wikidata": null,
+  "checked": null,
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "the institute",
+        "the institute series",
+        "the institute stephen king",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "luke ellis",
+        "mrs sigsby",
+        "kalisha",
+        "tim jamieson"
+      ]
+    },
+    "de": {
+      "basic": [
+        "das institut",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "luke ellis",
+        "mrs sigsby",
+        "kalisha",
+        "tim jamieson"
+      ]
+    },
+    "es": {
+      "basic": [
+        "el instituto",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "luke ellis",
+        "mrs sigsby",
+        "kalisha",
+        "tim jamieson"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "l'institut",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "luke ellis",
+        "mrs sigsby",
+        "kalisha",
+        "tim jamieson"
+      ]
+    },
+    "it": {
+      "basic": [
+        "l'istituto",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "luke ellis",
+        "mrs sigsby",
+        "kalisha",
+        "tim jamieson"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "インスティテュート",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "ルーク・エリス",
+        "シグスビー",
+        "カリーシャ",
+        "ティム・ジェイミソン"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "인스티튜트",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "루크 엘리스",
+        "시그스비",
+        "칼리샤",
+        "팀 제이미슨"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "instytut",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "luke ellis",
+        "mrs sigsby",
+        "kalisha",
+        "tim jamieson"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "o instituto",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "luke ellis",
+        "mrs sigsby",
+        "kalisha",
+        "tim jamieson"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "институт",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "люк эллис",
+        "миссис сигсби",
+        "калиша",
+        "тим джеймисон"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "enstitü",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "luke ellis",
+        "mrs sigsby",
+        "kalisha",
+        "tim jamieson"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "інститут",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "люк елліс",
+        "місіс сігсбі",
+        "каліша",
+        "тім джеймісон"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "研究所",
+        "the institute",
+        "the institute series",
+        "the institute mgm+"
+      ],
+      "balanced": [
+        "卢克·埃利斯",
+        "西格斯比",
+        "卡莉莎",
+        "蒂姆·贾米森"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "l'institut",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "luke ellis",
-    "mrs sigsby",
-    "kalisha",
-    "tim jamieson"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "The Institute",
+      "desc": "The Institute adapts Stephen King's 2019 novel, so readers know how the escape and the ending go. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The series adapts Stephen King's 2019 novel about kids held in a secret facility, so readers know who escapes and how it ends.",
+      "why_h": "A Stephen King book is a big spoiler pool",
+      "why": "<p>King's fans are a huge community, and book discussions, reviews and \"book vs show\" videos cover the ending in detail. Weekly episodes keep the risk alive for the whole season.</p><p>Mute the title with Stephen King The Institute, the main characters' names and words like ending and book.</p>"
+    },
+    "ru": {
+      "name": "Институт",
+      "desc": "«Институт» экранизирует роман Стивена Кинга 2019 года, так что читатели знают, чем кончится побег. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал экранизирует роман Стивена Кинга 2019 года о детях в секретном учреждении, и читатели знают, кто сбежит и чем всё кончится.",
+      "why_h": "Книга Кинга — огромный источник спойлеров",
+      "why": "<p>Фанатов Кинга огромное сообщество, и обсуждения книги, рецензии и ролики «книга против сериала» разбирают концовку подробно. Серии раз в неделю держат риск весь сезон.</p><p>Мьють название вместе с «Стивен Кинг Институт», именами главных героев и словами «концовка» и «книга».</p>"
+    },
+    "uk": {
+      "name": "Інститут"
+    },
+    "pl": {
+      "name": "Instytut",
+      "desc": "Instytut adaptuje powieść Stephena Kinga z 2019 roku, więc czytelnicy wiedzą, jak kończy się ucieczka. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial adaptuje powieść Stephena Kinga z 2019 roku o dzieciach w tajnym ośrodku, więc czytelnicy wiedzą, kto ucieknie i jak to się skończy.",
+      "why_h": "Książka Kinga to ogromne źródło spoilerów",
+      "why": "<p>Fani Kinga to ogromna społeczność, a dyskusje o książce, recenzje i filmiki „książka kontra serial” szczegółowo omawiają zakończenie. Odcinki co tydzień utrzymują ryzyko przez cały sezon.</p><p>Wycisz tytuł razem z Stephen King Instytut, imionami głównych bohaterów i słowami zakończenie i książka.</p>"
+    },
+    "de": {
+      "name": "Das Institut"
+    },
+    "fr": {
+      "name": "L'Institut"
+    },
+    "es": {
+      "name": "El instituto"
+    },
+    "it": {
+      "name": "L'istituto"
+    },
+    "pt-BR": {
+      "name": "O Instituto",
+      "desc": "O Instituto adapta o livro de 2019 de Stephen King, então os leitores sabem como terminam a fuga e o final. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série adapta o livro de 2019 de Stephen King sobre crianças presas numa instalação secreta, então os leitores sabem quem escapa e como termina.",
+      "why_h": "Um livro do Stephen King é uma mina de spoiler",
+      "why": "<p>Os fãs de King são uma comunidade enorme, e discussões do livro, resenhas e vídeos de \"livro vs série\" falam do final em detalhes. Episódios semanais mantêm o risco a temporada toda.</p><p>Silencie o título com Stephen King O Instituto, os nomes dos protagonistas e palavras como final e livro.</p>"
+    },
+    "tr": {
+      "name": "Enstitü"
+    },
+    "ja": {
+      "name": "インスティテュート"
+    },
+    "ko": {
+      "name": "인스티튜트"
+    },
+    "zh-CN": {
+      "name": "研究所"
+    }
   },
-  "it": {
-   "basic": [
-    "l'istituto",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "luke ellis",
-    "mrs sigsby",
-    "kalisha",
-    "tim jamieson"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-the-institute-spoilers.html",
+      "block/the-institute.html",
+      "mute-list/the-institute.html"
+    ],
+    "de": [
+      "avoid-the-institute-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-the-institute-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-the-institute-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-the-institute-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-the-institute-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-the-institute-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-the-institute-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-the-institute-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-the-institute-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-the-institute-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-the-institute-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-the-institute-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "インスティテュート",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "ルーク・エリス",
-    "シグスビー",
-    "カリーシャ",
-    "ティム・ジェイミソン"
-   ]
+  "legacy": {
+    "page": "avoid-the-institute-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "인스티튜트",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "루크 엘리스",
-    "시그스비",
-    "칼리샤",
-    "팀 제이미슨"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "instytut",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "luke ellis",
-    "mrs sigsby",
-    "kalisha",
-    "tim jamieson"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "o instituto",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "luke ellis",
-    "mrs sigsby",
-    "kalisha",
-    "tim jamieson"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "институт",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "люк эллис",
-    "миссис сигсби",
-    "калиша",
-    "тим джеймисон"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "enstitü",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "luke ellis",
-    "mrs sigsby",
-    "kalisha",
-    "tim jamieson"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "інститут",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "люк елліс",
-    "місіс сігсбі",
-    "каліша",
-    "тім джеймісон"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "研究所",
-    "the institute",
-    "the institute series",
-    "the institute mgm+"
-   ],
-   "balanced": [
-    "卢克·埃利斯",
-    "西格斯比",
-    "卡莉莎",
-    "蒂姆·贾米森"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-11-08",
+        "place": "United States",
+        "note": "Season 2 premiere on MGM+",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/articles/watch-institute-season-2-online-230000904.html",
+            "quote": "The Institute season 2 premiere: Sunday, November 8 US/CA/UK Stream: MGM+"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-08",
+        "place": "Canada",
+        "note": "Season 2 premiere on MGM+",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/articles/watch-institute-season-2-online-230000904.html",
+            "quote": "The Institute season 2 premiere: Sunday, November 8 US/CA/UK Stream: MGM+"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-08",
+        "place": "United Kingdom",
+        "note": "Season 2 premiere on MGM+",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/articles/watch-institute-season-2-online-230000904.html",
+            "quote": "The Institute season 2 premiere: Sunday, November 8 US/CA/UK Stream: MGM+"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "The Institute",
-   "desc": "The Institute adapts Stephen King's 2019 novel, so readers know how the escape and the ending go. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The series adapts Stephen King's 2019 novel about kids held in a secret facility, so readers know who escapes and how it ends.",
-   "why_h": "A Stephen King book is a big spoiler pool",
-   "why": "<p>King's fans are a huge community, and book discussions, reviews and \"book vs show\" videos cover the ending in detail. Weekly episodes keep the risk alive for the whole season.</p><p>Mute the title with Stephen King The Institute, the main characters' names and words like ending and book.</p>"
-  },
-  "ru": {
-   "name": "Институт",
-   "desc": "«Институт» экранизирует роман Стивена Кинга 2019 года, так что читатели знают, чем кончится побег. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал экранизирует роман Стивена Кинга 2019 года о детях в секретном учреждении, и читатели знают, кто сбежит и чем всё кончится.",
-   "why_h": "Книга Кинга — огромный источник спойлеров",
-   "why": "<p>Фанатов Кинга огромное сообщество, и обсуждения книги, рецензии и ролики «книга против сериала» разбирают концовку подробно. Серии раз в неделю держат риск весь сезон.</p><p>Мьють название вместе с «Стивен Кинг Институт», именами главных героев и словами «концовка» и «книга».</p>"
-  },
-  "uk": {
-   "name": "Інститут"
-  },
-  "pl": {
-   "name": "Instytut",
-   "desc": "Instytut adaptuje powieść Stephena Kinga z 2019 roku, więc czytelnicy wiedzą, jak kończy się ucieczka. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial adaptuje powieść Stephena Kinga z 2019 roku o dzieciach w tajnym ośrodku, więc czytelnicy wiedzą, kto ucieknie i jak to się skończy.",
-   "why_h": "Książka Kinga to ogromne źródło spoilerów",
-   "why": "<p>Fani Kinga to ogromna społeczność, a dyskusje o książce, recenzje i filmiki „książka kontra serial” szczegółowo omawiają zakończenie. Odcinki co tydzień utrzymują ryzyko przez cały sezon.</p><p>Wycisz tytuł razem z Stephen King Instytut, imionami głównych bohaterów i słowami zakończenie i książka.</p>"
-  },
-  "de": {
-   "name": "Das Institut"
-  },
-  "fr": {
-   "name": "L'Institut"
-  },
-  "es": {
-   "name": "El instituto"
-  },
-  "it": {
-   "name": "L'istituto"
-  },
-  "pt-BR": {
-   "name": "O Instituto",
-   "desc": "O Instituto adapta o livro de 2019 de Stephen King, então os leitores sabem como terminam a fuga e o final. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série adapta o livro de 2019 de Stephen King sobre crianças presas numa instalação secreta, então os leitores sabem quem escapa e como termina.",
-   "why_h": "Um livro do Stephen King é uma mina de spoiler",
-   "why": "<p>Os fãs de King são uma comunidade enorme, e discussões do livro, resenhas e vídeos de \"livro vs série\" falam do final em detalhes. Episódios semanais mantêm o risco a temporada toda.</p><p>Silencie o título com Stephen King O Instituto, os nomes dos protagonistas e palavras como final e livro.</p>"
-  },
-  "tr": {
-   "name": "Enstitü"
-  },
-  "ja": {
-   "name": "インスティテュート"
-  },
-  "ko": {
-   "name": "인스티튜트"
-  },
-  "zh-CN": {
-   "name": "研究所"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-the-institute-spoilers.html",
-   "block/the-institute.html",
-   "mute-list/the-institute.html"
-  ],
-  "de": [
-   "avoid-the-institute-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-the-institute-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-the-institute-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-the-institute-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-the-institute-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-the-institute-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-the-institute-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-the-institute-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-the-institute-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-the-institute-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-the-institute-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-the-institute-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-the-institute-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

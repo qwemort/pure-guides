@@ -1,289 +1,380 @@
 {
- "id": "zelda-oot-remake",
- "slug": "zelda-ocarina-of-time-remake",
- "media": "games",
- "url": "/games/zelda-ocarina-of-time-remake/",
- "names": {
-  "en": "Zelda: Ocarina of Time (remake)",
-  "ru": "Zelda: Ocarina of Time (ремейк)",
-  "uk": "Zelda: Ocarina of Time (ремейк)",
-  "pl": "Zelda: Ocarina of Time (remake)",
-  "de": "Zelda: Ocarina of Time (remake)",
-  "fr": "Zelda: Ocarina of Time (remake)",
-  "es": "Zelda: Ocarina of Time (remake)",
-  "it": "Zelda: Ocarina of Time (remake)",
-  "pt-BR": "Zelda: Ocarina of Time (remake)",
-  "tr": "Zelda: Ocarina of Time (remake)",
-  "ja": "ゼルダの伝説 時のオカリナ（リメイク）",
-  "ko": "젤다의 전설 시간의 오카리나 (리메이크)",
-  "zh-CN": "塞尔达传说 时之笛（重制）"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null
- },
- "season": null,
- "wikidata": null,
- "checked": null,
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "ocarina of time remake",
-    "oot remake",
-    "zelda ocarina remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ganondorf"
-   ]
+  "id": "zelda-oot-remake",
+  "slug": "zelda-ocarina-of-time-remake",
+  "media": "games",
+  "url": "/games/zelda-ocarina-of-time-remake/",
+  "names": {
+    "en": "Zelda: Ocarina of Time (remake)",
+    "ru": "Zelda: Ocarina of Time (ремейк)",
+    "uk": "Zelda: Ocarina of Time (ремейк)",
+    "pl": "Zelda: Ocarina of Time (remake)",
+    "de": "Zelda: Ocarina of Time (remake)",
+    "fr": "Zelda: Ocarina of Time (remake)",
+    "es": "Zelda: Ocarina of Time (remake)",
+    "it": "Zelda: Ocarina of Time (remake)",
+    "pt-BR": "Zelda: Ocarina of Time (remake)",
+    "tr": "Zelda: Ocarina of Time (remake)",
+    "ja": "ゼルダの伝説 時のオカリナ（リメイク）",
+    "ko": "젤다의 전설 시간의 오카리나 (리메이크)",
+    "zh-CN": "塞尔达传说 时之笛（重制）"
   },
-  "de": {
-   "basic": [
-    "ocarina of time remake",
-    "oot remake",
-    "zelda ocarina remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ganondorf"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null
   },
-  "es": {
-   "basic": [
-    "ocarina of time remake",
-    "oot remake",
-    "zelda ocarina remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ganondorf"
-   ]
+  "season": null,
+  "wikidata": null,
+  "checked": null,
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "ocarina of time remake",
+        "oot remake",
+        "zelda ocarina remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ganondorf"
+      ]
+    },
+    "de": {
+      "basic": [
+        "ocarina of time remake",
+        "oot remake",
+        "zelda ocarina remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ganondorf"
+      ]
+    },
+    "es": {
+      "basic": [
+        "ocarina of time remake",
+        "oot remake",
+        "zelda ocarina remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ganondorf"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "ocarina of time remake",
+        "oot remake",
+        "zelda ocarina remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ganondorf"
+      ]
+    },
+    "it": {
+      "basic": [
+        "ocarina of time remake",
+        "oot remake",
+        "zelda ocarina remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ganondorf"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "時のオカリナ リメイク",
+        "時オカ リメイク",
+        "ocarina of time remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ガノンドロフ"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "시간의 오카리나 리메이크",
+        "시오카 리메이크",
+        "ocarina of time remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "가논돌프"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "ocarina of time remake",
+        "oot remake",
+        "zelda ocarina remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ganondorf"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "ocarina of time remake",
+        "oot remake",
+        "zelda ocarina remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ganondorf"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "окарина времени ремейк",
+        "ocarina of time remake",
+        "oot remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ганондорф"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "ocarina of time remake",
+        "oot remake",
+        "zelda ocarina remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ganondorf"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "окарина часу ремейк",
+        "ocarina of time remake",
+        "oot remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "ганондорф"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "时之笛 重制",
+        "时之笛 重制版",
+        "ocarina of time remake",
+        "ocarina switch 2"
+      ],
+      "balanced": [
+        "加侬多夫"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "ocarina of time remake",
-    "oot remake",
-    "zelda ocarina remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ganondorf"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Zelda: Ocarina of Time (remake)",
+      "desc": "The original Ocarina of Time story is well known since 1998, so the spoilers here are what a remake changes. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Ocarina of Time came out in 1998 and its story is common knowledge, so with a remake the real spoilers are the changes.",
+      "why_h": "Old story, new surprises",
+      "why": "<p>Players who never played the original can still be spoiled by classic reveals, like who Sheik is. For veterans, the risk is new dungeons, scenes or endings shown in trailers and early footage.</p><p>Mute the title with Ocarina of Time, OoT remake, Sheik and words like ending, new dungeon and leak.</p>"
+    },
+    "ru": {
+      "name": "Zelda: Ocarina of Time (ремейк)",
+      "desc": "Сюжет оригинальной Ocarina of Time известен с 1998 года, так что спойлеры тут — что изменит ремейк. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Ocarina of Time вышла в 1998 году, её сюжет всем известен, поэтому в ремейке настоящие спойлеры — изменения.",
+      "why_h": "Старая история, новые сюрпризы",
+      "why": "<p>Тех, кто не играл в оригинал, всё ещё могут заспойлерить классические раскрытия, например кто такой Шейк. Для ветеранов риск — новые подземелья, сцены или концовки в трейлерах и ранних записях.</p><p>Мьють название вместе с Ocarina of Time, OoT remake, «Шейк» и словами «концовка», «новое подземелье» и «слив».</p>"
+    },
+    "uk": {
+      "name": "Zelda: Ocarina of Time (ремейк)"
+    },
+    "pl": {
+      "name": "Zelda: Ocarina of Time (remake)",
+      "desc": "Historia oryginalnego Ocarina of Time jest znana od 1998 roku, więc spoilerami są tu zmiany w remake'u. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Ocarina of Time wyszło w 1998 roku i jego historię zna każdy, więc w remake'u prawdziwe spoilery to zmiany.",
+      "why_h": "Stara historia, nowe niespodzianki",
+      "why": "<p>Tych, którzy nie grali w oryginał, wciąż mogą zaspoilerować klasyczne odkrycia, na przykład kim jest Sheik. Dla weteranów ryzyko to nowe lochy, sceny albo zakończenia w zwiastunach i wczesnych materiałach.</p><p>Wycisz tytuł razem z Ocarina of Time, OoT remake, Sheik i słowami zakończenie, nowy loch i przeciek.</p>"
+    },
+    "de": {
+      "name": "Zelda: Ocarina of Time (remake)"
+    },
+    "fr": {
+      "name": "Zelda: Ocarina of Time (remake)"
+    },
+    "es": {
+      "name": "Zelda: Ocarina of Time (remake)"
+    },
+    "it": {
+      "name": "Zelda: Ocarina of Time (remake)"
+    },
+    "pt-BR": {
+      "name": "Zelda: Ocarina of Time (remake)",
+      "desc": "A história do Ocarina of Time original é conhecida desde 1998, então os spoilers aqui são o que o remake muda. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "Ocarina of Time saiu em 1998 e a história é bem conhecida, então num remake os verdadeiros spoilers são as mudanças.",
+      "why_h": "História antiga, surpresas novas",
+      "why": "<p>Quem nunca jogou o original ainda pode levar spoiler de revelações clássicas, como quem é Sheik. Para os veteranos, o risco são masmorras, cenas ou finais novos mostrados em trailers e gravações antecipadas.</p><p>Silencie o título com Ocarina of Time, OoT remake, Sheik e palavras como final, nova masmorra e vazamento.</p>"
+    },
+    "tr": {
+      "name": "Zelda: Ocarina of Time (remake)"
+    },
+    "ja": {
+      "name": "ゼルダの伝説 時のオカリナ（リメイク）"
+    },
+    "ko": {
+      "name": "젤다의 전설 시간의 오카리나 (리메이크)"
+    },
+    "zh-CN": {
+      "name": "塞尔达传说 时之笛（重制）"
+    }
   },
-  "it": {
-   "basic": [
-    "ocarina of time remake",
-    "oot remake",
-    "zelda ocarina remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ganondorf"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.html",
+      "block/zelda-oot-remake.html",
+      "mute-list/zelda-oot-remake.html"
+    ],
+    "de": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-zelda-ocarina-of-time-remake-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "時のオカリナ リメイク",
-    "時オカ リメイク",
-    "ocarina of time remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ガノンドロフ"
-   ]
+  "legacy": {
+    "page": "avoid-zelda-ocarina-of-time-remake-spoilers",
+    "kind": "game"
   },
-  "ko": {
-   "basic": [
-    "시간의 오카리나 리메이크",
-    "시오카 리메이크",
-    "ocarina of time remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "가논돌프"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "ocarina of time remake",
-    "oot remake",
-    "zelda ocarina remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ganondorf"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "ocarina of time remake",
-    "oot remake",
-    "zelda ocarina remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ganondorf"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "окарина времени ремейк",
-    "ocarina of time remake",
-    "oot remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ганондорф"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "ocarina of time remake",
-    "oot remake",
-    "zelda ocarina remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ganondorf"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "окарина часу ремейк",
-    "ocarina of time remake",
-    "oot remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "ганондорф"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "时之笛 重制",
-    "时之笛 重制版",
-    "ocarina of time remake",
-    "ocarina switch 2"
-   ],
-   "balanced": [
-    "加侬多夫"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-11-05",
+        "place": "Nintendo Switch 2",
+        "note": "Releases exclusively on Switch 2 on November 5, 2026",
+        "sources": [
+          {
+            "host": "beebom.com",
+            "url": "https://beebom.com/the-legend-of-zelda-ocarina-of-time-remake-release-time-date/",
+            "quote": "The Legend of Zelda: Ocarina of Time releases exclusively on Switch 2 on November 5, 2026, at 12 AM ET."
+          },
+          {
+            "host": "collider.com",
+            "url": "https://collider.com/the-legend-of-zelda-ocarina-of-time-remake-release-date-nintendo/",
+            "quote": "After much speculation, the new and improved Ocarina of Time is now set to arrive on November 5."
+          },
+          {
+            "host": "ign.com",
+            "url": "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-global-release-times",
+            "quote": "Ocarina of Time is expected to launch at midnight local time globally on November 5"
+          },
+          {
+            "host": "gosugamers.net",
+            "url": "https://www.gosugamers.net/entertainment/news/79121-the-legend-of-zelda-ocarina-of-time-remake-reveals-gameplay-release-date-and-pricing",
+            "quote": "Nintendo also revealed a release date and pricing for the remake, which is launching on 5 November, 2026."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-05",
+        "place": "Switch 2",
+        "note": "Launches on Switch 2 on November 5",
+        "sources": [
+          {
+            "host": "forbes.com",
+            "url": "https://www.forbes.com/sites/brianmazique/2026/11/04/you-can-install-zelda-ocarina-of-time-remake-early---heres-the-preload-window/",
+            "quote": "Zelda: Ocarina of Time remake launches Nov. 5 on Switch 2."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "",
+        "place": "",
+        "note": "Preloads began on October 29",
+        "sources": [
+          {
+            "host": "beebom.com",
+            "url": "https://beebom.com/the-legend-of-zelda-ocarina-of-time-remake-release-time-date/",
+            "quote": "Preloads for The Legend of Zelda: Ocarina of Time Remake began on October 29, a week before its November 5 release."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "",
+        "place": "",
+        "note": "Paid Master Quest DLC leaked online by dataminers",
+        "sources": [
+          {
+            "host": "techjuice.pk",
+            "url": "https://www.techjuice.pk/zelda-ocarina-of-time-remake-paid-master-quest-dlc-just-got-leaked/",
+            "quote": "Recently, dataminers leaked a paid Zelda Ocarina of Time remake Master Quest DLC."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "review_embargo",
+        "date": "",
+        "place": "",
+        "note": "Review embargo has lifted",
+        "sources": [
+          {
+            "host": "forbes.com",
+            "url": "https://www.forbes.com/sites/paultassi/2026/11/04/the-legend-of-zelda-ocarina-of-time-remake-metacritic-review-score-is-historic/",
+            "quote": "The review embargo for the new remake has lifted, and it is no great surprise that it is putting up incredible scores"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Zelda: Ocarina of Time (remake)",
-   "desc": "The original Ocarina of Time story is well known since 1998, so the spoilers here are what a remake changes. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Ocarina of Time came out in 1998 and its story is common knowledge, so with a remake the real spoilers are the changes.",
-   "why_h": "Old story, new surprises",
-   "why": "<p>Players who never played the original can still be spoiled by classic reveals, like who Sheik is. For veterans, the risk is new dungeons, scenes or endings shown in trailers and early footage.</p><p>Mute the title with Ocarina of Time, OoT remake, Sheik and words like ending, new dungeon and leak.</p>"
-  },
-  "ru": {
-   "name": "Zelda: Ocarina of Time (ремейк)",
-   "desc": "Сюжет оригинальной Ocarina of Time известен с 1998 года, так что спойлеры тут — что изменит ремейк. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Ocarina of Time вышла в 1998 году, её сюжет всем известен, поэтому в ремейке настоящие спойлеры — изменения.",
-   "why_h": "Старая история, новые сюрпризы",
-   "why": "<p>Тех, кто не играл в оригинал, всё ещё могут заспойлерить классические раскрытия, например кто такой Шейк. Для ветеранов риск — новые подземелья, сцены или концовки в трейлерах и ранних записях.</p><p>Мьють название вместе с Ocarina of Time, OoT remake, «Шейк» и словами «концовка», «новое подземелье» и «слив».</p>"
-  },
-  "uk": {
-   "name": "Zelda: Ocarina of Time (ремейк)"
-  },
-  "pl": {
-   "name": "Zelda: Ocarina of Time (remake)",
-   "desc": "Historia oryginalnego Ocarina of Time jest znana od 1998 roku, więc spoilerami są tu zmiany w remake'u. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Ocarina of Time wyszło w 1998 roku i jego historię zna każdy, więc w remake'u prawdziwe spoilery to zmiany.",
-   "why_h": "Stara historia, nowe niespodzianki",
-   "why": "<p>Tych, którzy nie grali w oryginał, wciąż mogą zaspoilerować klasyczne odkrycia, na przykład kim jest Sheik. Dla weteranów ryzyko to nowe lochy, sceny albo zakończenia w zwiastunach i wczesnych materiałach.</p><p>Wycisz tytuł razem z Ocarina of Time, OoT remake, Sheik i słowami zakończenie, nowy loch i przeciek.</p>"
-  },
-  "de": {
-   "name": "Zelda: Ocarina of Time (remake)"
-  },
-  "fr": {
-   "name": "Zelda: Ocarina of Time (remake)"
-  },
-  "es": {
-   "name": "Zelda: Ocarina of Time (remake)"
-  },
-  "it": {
-   "name": "Zelda: Ocarina of Time (remake)"
-  },
-  "pt-BR": {
-   "name": "Zelda: Ocarina of Time (remake)",
-   "desc": "A história do Ocarina of Time original é conhecida desde 1998, então os spoilers aqui são o que o remake muda. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "Ocarina of Time saiu em 1998 e a história é bem conhecida, então num remake os verdadeiros spoilers são as mudanças.",
-   "why_h": "História antiga, surpresas novas",
-   "why": "<p>Quem nunca jogou o original ainda pode levar spoiler de revelações clássicas, como quem é Sheik. Para os veteranos, o risco são masmorras, cenas ou finais novos mostrados em trailers e gravações antecipadas.</p><p>Silencie o título com Ocarina of Time, OoT remake, Sheik e palavras como final, nova masmorra e vazamento.</p>"
-  },
-  "tr": {
-   "name": "Zelda: Ocarina of Time (remake)"
-  },
-  "ja": {
-   "name": "ゼルダの伝説 時のオカリナ（リメイク）"
-  },
-  "ko": {
-   "name": "젤다의 전설 시간의 오카리나 (리메이크)"
-  },
-  "zh-CN": {
-   "name": "塞尔达传说 时之笛（重制）"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.html",
-   "block/zelda-oot-remake.html",
-   "mute-list/zelda-oot-remake.html"
-  ],
-  "de": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-zelda-ocarina-of-time-remake-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-zelda-ocarina-of-time-remake-spoilers",
-  "kind": "game"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }
