@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block main %}
-<section class="ms-hero">
+<section class="ms-hero{{ ' hm-top' if danger_html else '' }}">
 <div class="ms-hero-main">
  <h1>{{ T.h1 }}</h1>
  <p class="t-lead">{{ T.tag }}</p>
@@ -10,19 +10,19 @@
   <ul id="q-list" role="listbox" hidden></ul>
   <script type="application/json" id="q-data">{{ index | safe }}</script>
  </div>
- <p class="ms-chips">{% for c in chips %}<a href="{{ c.href }}">{{ c.name }}</a>{% endfor %}</p>
+ {% if not danger_html %}<p class="ms-chips">{% for c in chips %}<a href="{{ c.href }}">{{ c.name }}</a>{% endfor %}</p>{% endif %}
 </div>
-<aside class="ms-next" aria-labelledby="next-h">
+{% if not danger_html %}<aside class="ms-next" aria-labelledby="next-h">
  <div class="ms-sec-head"><h2 id="next-h">{{ T.cal_h }}</h2>
   <div class="ms-ftabs" role="group">{% for f in filters %}<button type="button" data-f="{{ f.k }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ f.label }}</button>{% endfor %}</div></div>
  <ol class="ms-cal-list">
  {% for r in cal %}<li data-m="{{ r.f }}"><span class="ms-cal-d"><span class="ms-st{{ ' ok' if r.confirmed else '' }}">{{ r.date }}</span></span><a href="{{ r.href }}">{{ r.name }}</a><span class="ms-cal-k">{{ r.media }}</span></li>
  {% endfor %}</ol>
  <p><a href="{{ cal_href }}">{{ T.cal_all }}</a></p>
-</aside>
+</aside>{% endif %}
 
 </section>
-
+{% if danger_html %}{{ danger_html | safe }}{% else %}
 <section class="ms-radar" aria-labelledby="radar-h">
  <div class="ms-sec-head"><h2 id="radar-h">{{ T.radar_h }}</h2><p class="muted">{{ T.radar_p }}</p></div>
  <ul class="ms-radar-grid">
@@ -32,7 +32,7 @@
   <span class="ms-rfacts"><span>{{ r.window }}</span><span>{{ r.words }}</span></span>
  </a></li>
  {% endfor %}</ul>
-</section>
+</section>{% endif %}
 
 <section class="ms-strip">
  <p class="ms-strip-m"><span>{{ T.strip_m }}</span>{% for g in guides %}<a href="{{ g.href }}">{{ g.label }}</a>{% endfor %}</p>

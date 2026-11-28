@@ -124,3 +124,70 @@ def inject(main_html, t, lang='en', today=None):
     head = re.sub(r'Keep filters on:[^.<]*\.?', f"Keep filters on until {_fmt(th['all_clear'])}.", head)
     head = re.sub(r'<p class="ms-checked[\s\S]*?</p>', '', head)
     return rest.replace('<div class="ms-grid">', head + block + '<div class="ms-grid">', 1)
+
+
+# ---------- главная: «Опасно на этой неделе» (Антон 28.11: A на компьютере, шкала C + список A на телефоне)
+LVN = dict(LEVELS)
+EVN = {'world_premiere': 'world premiere', 'review_embargo': 'reviews go live', 'social_embargo': 'first reactions',
+       'early_screening': 'early screenings', 'release_country': 'out', 'platform_later': 'later platform'}
+MEDIA1 = {'games': 'Game', 'movies': 'Film', 'tv': 'TV show', 'anime': 'Anime'}
+
+
+def home_rows(titles, href_of, today=None):
+    from datetime import timedelta
+    today = today or date.today()
+    rows = []
+    for t in titles:
+        it = t.get('intel') or {}
+        th = it.get('threat')
+        if not th or th.get('level') in (None, 'archive') or not _d(t['release'].get('date') or ''):
+            continue
+        rel = _d(t['release']['date'])
+        if today >= _d(th['all_clear']):
+            continue
+        nxt = None
+        for x in sorted([x for x in it.get('facts', []) if x.get('date') and x['type'] in EVN and _d(x['date']) and _d(x['date']) >= today], key=lambda x: x['date']):
+            if abs((_d(x['date']) - rel).days) <= 30 or x['type'] == 'platform_later':
+                pl = x.get('place', '')
+                if x['type'] == 'platform_later':
+                    lab = f"{pl} release"
+                elif pl and x['type'] in ('release_country', 'world_premiere'):
+                    lab = EVN[x['type']] + (' worldwide' if pl.lower() == 'worldwide' else f' in {pl}')
+                else:
+                    lab = EVN[x['type']]
+                nxt = (_d(x['date']), lab)
+                break
+        rows.append(dict(name=t['names']['en'], href=href_of(t), media=MEDIA1.get(t['media'], t['media']), rel=rel, lv=th['level'],
+                         wh=_d(th['whispers_from']), lk=max(_d(th['leaking_from']), rel - timedelta(days=30)), ek=_d(th['everyone_knows_from']),
+                         clear=_d(th['all_clear']), nxt=nxt, pc=any(x['type'] == 'platform_later' for x in it.get('facts', []))))
+    order = {'leaking': 0, 'whispers': 1, 'quiet': 2, 'everyone_knows': 3}
+    rows.sort(key=lambda r: (order.get(r['lv'], 9), r['rel']))
+    return rows
+
+
+def home_html(rows, today=None):
+    from datetime import timedelta
+    if not rows:
+        return ''
+    today = today or date.today()
+    f = lambda d: f"{d.strftime('%b')} {d.day}"
+    nx = lambda r: f"{f(r['nxt'][0])} · {escape(r['nxt'][1])}" if r['nxt'] else f"all clear {f(r['clear'])}"
+    bar = lambda r: ''.join(f'<i class="b-{k}{" on" if k == r["lv"] else ""}"></i>' for k, _ in LEVELS)
+    tr = ''.join(
+        f'<tr class="lv-{r["lv"]}"><td><a href="{r["href"]}"><b>{escape(r["name"])}</b></a><span class="muted">{r["media"]} · out {f(r["rel"])}</span></td>'
+        f'<td><span class="lvl">{LVN[r["lv"]]}</span><span class="bar">{bar(r)}</span></td><td>{nx(r)}</td>'
+        f'<td><b>{f(r["clear"])}</b>{"<span class=muted>PC players: later</span>" if r["pc"] else ""}</td><td><a class="hm-go" href="{r["href"]}">Mute it</a></td></tr>'
+        for r in rows)
+    start = today - timedelta(days=today.weekday()); span = 49
+    pct = lambda d: max(0.0, min(100.0, (d - start).days / span * 100))
+    axis = ''.join(f'<span style="left:{pct(start + timedelta(days=7 * w)):.2f}%">{f(start + timedelta(days=7 * w))}</span>' for w in range(0, 7, 2))
+    tl = ''.join(
+        f'<li class="lv-{r["lv"]}"><a href="{r["href"]}"><span class="m-top"><b>{escape(r["name"])}</b><span class="lvl">{LVN[r["lv"]]}</span></span>'
+        f'<span class="m-track">' + ''.join(f'<i class="b-{k}" style="left:{pct(a):.2f}%;width:{max(0.0, pct(b) - pct(a)):.2f}%"></i>'
+                                          for k, a, b in (('whispers', r['wh'], r['lk']), ('leaking', r['lk'], r['ek']), ('everyone_knows', r['ek'], r['clear'])))
+        + f'<em style="left:{pct(today):.2f}%"></em></span><span class="m-next">' + (f'Next: {nx(r)} · all clear {f(r["clear"])}' if r['nxt'] else f'All clear {f(r["clear"])}') + '</span></a></li>'
+        for r in rows)
+    return f'''<section class="hm-a" aria-labelledby="danger-h"><div class="hm-h"><h2 id="danger-h">Dangerous this week</h2><p class="muted">Updated daily from news and release dates · {f(today)}</p></div>
+<table class="hm-table"><thead><tr><th>Title</th><th>Threat now</th><th>Next danger</th><th>All clear</th><th></th></tr></thead><tbody>{tr}</tbody></table>
+<div class="hm-m"><p class="m-legend muted"><i class="sw b-whispers"></i>Whispers <i class="sw b-leaking"></i>Leaking <i class="sw b-everyone_knows"></i>Everyone knows</p>
+<div class="m-axis">{axis}</div><ul class="m-list">{tl}</ul></div></section>'''
