@@ -144,6 +144,26 @@ def nodate_html(t, facts, chips, cta_href, intel, today):
 </section>'''
 
 
+def level_now(t, today=None):
+    """Уровень угрозы на сегодня по датам прогноза (28.11): сайт пересобирается каждый день, уровень растёт сам, без мержа."""
+    th = (t.get('intel') or {}).get('threat')
+    if not th:
+        return
+    today = (today or date.today()).isoformat()
+    leak = any(f['type'] in ('leak', 'merch_leak') for f in (t.get('intel') or {}).get('facts', []))
+    if today >= th['all_clear']:
+        lv = 'archive'
+    elif today >= th['everyone_knows_from']:
+        lv = 'everyone_knows'
+    elif today >= th['leaking_from']:
+        lv = 'leaking'
+    elif today >= th['whispers_from'] or leak:
+        lv = 'whispers'
+    else:
+        lv = 'quiet'
+    th['level'] = lv
+
+
 WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
 
 

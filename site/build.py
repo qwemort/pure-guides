@@ -300,6 +300,8 @@ def main():
     print(f'списков для модераторов и uBlock: {exports.build(titles, DIST, BASE)}')
     sitemap = {}          # lang -> [(loc, lastmod)]
     sitemap.setdefault('en', []).append((BASE + '/s/', None))   # ссылка-спойлер: полезная страница, /bye/ закрыта от поиска
+    for t in titles:
+        forecast.level_now(t)   # уровень угрозы на сегодня (сборка каждый день)
     vocab_en = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']['en']
     st_items = streamers.data(titles, vocab_en, BASE)
     st_slugs = {x['slug'] for x in st_items}
