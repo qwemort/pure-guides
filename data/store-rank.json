@@ -5801,12 +5801,6 @@
       "rating": "5.0"
      },
      {
-      "id": "ajbibacfgfmalccemahijcnibimcnckm",
-      "name": "GTA VI Spoiler Shield - Custom Keyword Filter",
-      "users": "",
-      "rating": "0.0"
-     },
-     {
       "id": "gajcifjihldpaegdcnfdcjdjflgkiokc",
       "name": "Spoiler Blocker",
       "users": "",
@@ -5815,6 +5809,12 @@
      {
       "id": "gbiapdhcgkbpficcccjfmhheakmgdlfb",
       "name": "Spoiler Stopper",
+      "users": "",
+      "rating": "0.0"
+     },
+     {
+      "id": "ajbibacfgfmalccemahijcnibimcnckm",
+      "name": "GTA VI Spoiler Shield - Custom Keyword Filter",
       "users": "",
       "rating": "0.0"
      },
@@ -5837,12 +5837,6 @@
     "total": 10,
     "rank": null,
     "top": [
-     {
-      "id": "kfbhhaallccnekmpojknfjblchllocgb",
-      "name": "No Spoilers",
-      "users": "",
-      "rating": "4.7"
-     },
      {
       "id": "gniaabdpaogadlnmdcolpjofhioopgmk",
       "name": "No Spoilers",
@@ -5872,6 +5866,12 @@
       "name": "No YouTube Spoilers",
       "users": "",
       "rating": "4.3"
+     },
+     {
+      "id": "kfbhhaallccnekmpojknfjblchllocgb",
+      "name": "No Spoilers",
+      "users": "",
+      "rating": "4.7"
      },
      {
       "id": "jnbamieaacddlfcoanmbkclnpoafhmie",
@@ -6014,6 +6014,12 @@
       "rating": "3.0"
      },
      {
+      "id": "jeiicdjopelafmfokikmaimcfhdgamem",
+      "name": "GTA 6 Spoiler Blocker",
+      "users": "",
+      "rating": "4.0"
+     },
+     {
       "id": "pdcocbmidjifbikkgfedadbemddmpnek",
       "name": "No YouTube Spoilers",
       "users": "",
@@ -6024,12 +6030,6 @@
       "name": "YouTube Spoiler Comments Blocker",
       "users": "",
       "rating": "0.0"
-     },
-     {
-      "id": "jeiicdjopelafmfokikmaimcfhdgamem",
-      "name": "GTA 6 Spoiler Blocker",
-      "users": "",
-      "rating": "4.0"
      }
     ]
    },
@@ -6148,14 +6148,14 @@
       "rating": "0.0"
      },
      {
-      "id": "biebcephpodngpmklmpelbpmefpgpeea",
-      "name": "YouTube Spoiler Blocker",
+      "id": "cnlhcemloegkfmbidcleflelmcbnckhc",
+      "name": "Hide Football Spoilers for YouTube",
       "users": "",
       "rating": "0.0"
      },
      {
-      "id": "cnlhcemloegkfmbidcleflelmcbnckhc",
-      "name": "Hide Football Spoilers for YouTube",
+      "id": "biebcephpodngpmklmpelbpmefpgpeea",
+      "name": "YouTube Spoiler Blocker",
       "users": "",
       "rating": "0.0"
      },
@@ -6288,14 +6288,14 @@
       "rating": "0.0"
      },
      {
-      "id": "kdfobmiledbcilmbfkkhakifnlgdcjhp",
-      "name": "No Spoiler for GTA VI",
+      "id": "ielpokmhonjhamkandomcpbeddlkhdff",
+      "name": "GTA 6 Anti-Spoiler",
       "users": "",
       "rating": "0.0"
      },
      {
-      "id": "ielpokmhonjhamkandomcpbeddlkhdff",
-      "name": "GTA 6 Anti-Spoiler",
+      "id": "kdfobmiledbcilmbfkkhakifnlgdcjhp",
+      "name": "No Spoiler for GTA VI",
       "users": "",
       "rating": "0.0"
      }
