@@ -678,6 +678,20 @@
     "checked": "2026-11-28",
     "facts": [
       {
+        "type": "merch_leak",
+        "date": "2026-11-27",
+        "place": "",
+        "note": "IMAX merchandise collection reveals a line of script dialogue.",
+        "sources": [
+          {
+            "host": "comingsoon.net",
+            "url": "https://www.comingsoon.net/movies/news/2232755-dune-part-three-imax-exclusive-collection",
+            "quote": "IMAX has unveiled its Dune: Part Three x IMAX merchandise collection, featuring apparel inspired by the upcoming film."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-12-04",
         "place": "India",
@@ -687,6 +701,20 @@
             "host": "bollywoodhungama.com",
             "url": "https://www.bollywoodhungama.com/news/international/dune-part-one-and-dune-part-two-to-re-release-in-india-on-december-4-with-exclusive-preview-of-dune-part-three/",
             "quote": "Dune: Part One and Dune: Part Two are set to return to cinemas across India on December 4 for a one-week re-release. The screenings will also feature an exclusive look at Dune: Part Three"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-15",
+        "place": "United Arab Emirates",
+        "note": "IMAX previews in the UAE begin on December 15, 2026.",
+        "sources": [
+          {
+            "host": "absolutegeeks.com",
+            "url": "https://www.absolutegeeks.com/tv-2/dune-part-three-lands-in-uae-cinemas-before-america-sees-it/",
+            "quote": "IMAX previews are listed for 15 December 2026 at four VOX Cinemas locations."
           }
         ],
         "status": "reported"
@@ -715,14 +743,23 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q124714245",
             "quote": ""
-          },
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q124714245",
-            "quote": ""
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-17",
+        "place": "United Arab Emirates",
+        "note": "The film releases in UAE cinemas on December 17, 2026.",
+        "sources": [
+          {
+            "host": "absolutegeeks.com",
+            "url": "https://www.absolutegeeks.com/tv-2/dune-part-three-lands-in-uae-cinemas-before-america-sees-it/",
+            "quote": "That’s two days before the UAE release on 17 December, and three days before the film opens in the United States."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
@@ -755,9 +792,9 @@
             "quote": ""
           },
           {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q124714245",
-            "quote": ""
+            "host": "piratesandprincesses.net",
+            "url": "https://piratesandprincesses.net/dune-director-calls-avengers-doomsday-a-t-rex-on-his-release-day/",
+            "quote": "Both movies open in theaters on Friday, Dec. 18."
           }
         ],
         "status": "confirmed"
@@ -783,7 +820,7 @@
       "leaking_from": "2026-12-15",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
-      "first_out": "2026-12-16"
+      "first_out": "2026-12-15"
     }
   }
 }
