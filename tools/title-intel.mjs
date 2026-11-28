@@ -214,6 +214,7 @@ for (const { f, t } of pick) {
     if (!DRY) fs.writeFileSync(path.join(TDIR, f), JSON.stringify(t, null, 2) + '\n');
     changed.push(t.names?.en || t.slug);
   } catch (e) { say(`  сбой: ${e.message}`); }
+  await new Promise((r) => setTimeout(r, 4000));   // бережём бесплатную квоту Gemini и новостные ленты
 }
 fs.writeFileSync(path.join(OUT, 'title-intel.md'), log.join('\n') + '\n');
 fs.writeFileSync(path.join(OUT, 'title-intel-changed.txt'), changed.join('\n'));
