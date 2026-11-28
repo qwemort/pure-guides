@@ -1,0 +1,274 @@
+{
+  "id": "you-can-see-everything",
+  "slug": "you-can-see-everything",
+  "media": "movies",
+  "url": "/movies/you-can-see-everything/",
+  "names": {
+    "en": "You Can See Everything",
+    "ru": "Увидеть всё",
+    "uk": "Ти можеш побачити все",
+    "pl": "Zobaczysz wszystko",
+    "de": "You Can See Everything",
+    "fr": "You Can See Everything",
+    "es": "Puedes verlo todo",
+    "it": "You Can See Everything",
+    "pt-BR": "Tudo Pode Ser Visto",
+    "tr": "Her Şey Ortada",
+    "ja": "You Can See Everything",
+    "ko": "유 캔 씨 에브리씽",
+    "zh-CN": "你能看見一切"
+  },
+  "release": {
+    "date": "2026-12-30",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q141336617",
+    "platforms": null,
+    "wikidata_date": "2026-12-30"
+  },
+  "season": null,
+  "wikidata": "Q141336617",
+  "checked": "2026-11-28",
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "words": {
+    "en": {
+      "basic": [
+        "you can see everything",
+        "you can see everything spoilers",
+        "you can see everything ending",
+        "you can see everything leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "tudo pode ser visto",
+        "you can see everything",
+        "tudo pode ser visto spoilers",
+        "tudo pode ser visto final",
+        "tudo pode ser visto vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "zobaczysz wszystko",
+        "you can see everything",
+        "zobaczysz wszystko spoilery",
+        "zobaczysz wszystko zakończenie",
+        "zobaczysz wszystko przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "увидеть всё",
+        "you can see everything",
+        "увидеть всё спойлеры",
+        "увидеть всё концовка",
+        "увидеть всё слив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "You Can See Everything",
+      "desc": "You Can See Everything is out {D}. With a new film the risk is early reviews. Words to mute on X, Threads and TikTok, and what no filter catches.",
+      "lead": "With a new film the risk is not only the ending, it is who appears. Press screenings and festival premieres bring details out early, and captions on social media rarely carry warnings.",
+      "why_h": "Early reviews bring late surprises",
+      "why": "<p>Film spoilers usually start at press screenings and early premieres. Reviewers post impressions, and details about key scenes leak to X, Reddit, and TikTok before the official release. Sometimes plot summaries appear alongside early festival write-ups.</p><p>To lower the risk, mute the full title together with words like ending, spoilers, and leak. Do not mute the bare words \"You Can See Everything\" on their own because it hides unrelated posts from everyday conversation.</p>"
+    },
+    "pt-BR": {
+      "name": "Tudo Pode Ser Visto",
+      "desc": "Tudo Pode Ser Visto já está disponível {D}. Com um filme novo, o risco são as críticas antecipadas. Palavras para silenciar no X, Threads e TikTok, e o que nenhum filtro pega.",
+      "lead": "Com um filme novo, o risco não é apenas o final, mas quem aparece. Exibições para a imprensa e estreias em festivais revelam detalhes cedo, e as legendas nas redes sociais raramente trazem avisos.",
+      "why_h": "Críticas antecipadas trazem surpresas tardias",
+      "why": "<p>Os spoilers de filmes geralmente começam em exibições para a imprensa e estreias antecipadas. Os críticos publicam impressões, and detalhes sobre cenas importantes vazam para o X, Reddit e TikTok antes do lançamento oficial. Às vezes, resumos de enredo aparecem junto com textos iniciais de festivais.</p><p>Para diminuir o risco, silencie o título completo junto com palavras como final, spoilers e vazamento. Não silencie as palavras \"Tudo Pode Ser Visto\" sozinhas, porque isso esconde publicações não relacionadas de conversas cotidianas.</p>"
+    },
+    "pl": {
+      "name": "Zobaczysz wszystko",
+      "desc": "Film Zobaczysz wszystko wchodzi na ekrany {D}. Nowy film niesie ze sobą ryzyko wczesnych recenzji. Słowa do wyciszenia na X, Threads i TikTok oraz to, czego nie wychwytuje żaden filtr.",
+      "lead": "W przypadku nowego filmu ryzykiem nie jest tylko zakończenie, ale także to, kto się pojawia. Pokazy prasowe i premiery festiwalowe ujawniają szczegóły wcześniej, a napisy w mediach społecznościowych rzadko zawierają ostrzeżenia.",
+      "why_h": "Wczesne recenzje przynoszą późne niespodzianki",
+      "why": "<p>Spoilery filmowe zazwyczaj zaczynają się na pokazach prasowych i wczesnych premierach. Recenzenci publikują wrażenia, a szczegóły kluczowych scen wyciekają do serwisów X, Reddit i TikTok przed oficjalną premierą. Czasami streszczenia fabuły pojawiają się obok wczesnych tekstów festiwalowych.</p><p>Aby zmniejszyć ryzyko, wycisz pełny tytuł razem ze słowami takimi jak zakończenie, spoilery i wyciek. Nie wyciszaj samych słów \"Zobaczysz wszystko\", ponieważ ukryje to niezwiązane posty z codziennych rozmów.</p>"
+    },
+    "ru": {
+      "name": "Увидеть всё",
+      "desc": "Увидеть всё выходит {D}. С новым фильмом риск заключается в ранних рецензиях. Слова для отключения в X, Threads и TikTok, и то, что не улавливает ни один фильтр.",
+      "lead": "С новым фильмом риск заключается не только в концовке, но и в том, кто появляется на экране. Пресс-показы и фестивальные премьеры раскрывают детали заранее, а подписи в соцсетях редко сопровождаются предупреждениями.",
+      "why_h": "Ранние рецензии приносят запоздалые сюрпризы",
+      "why": "<p>Спойлеры к фильмам обычно появляются на пресс-показах и ранних премьерах. Рецензенты публикуют впечатления, и детали ключевых сцен утекают в X, Reddit и TikTok до официального релиза. Иногда краткое содержание сюжета появляется вместе с ранними фестивальными отзывами.</p><p>Чтобы снизить риск, отключите полное название вместе со словами вроде концовка, спойлеры и утечка. Не отключайте сами по себе голые слова \"Увидеть всё\", потому что это скроет не относящиеся к делу посты из повседневного общения.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "film"
+  },
+  "changelog": [
+    {
+      "date": "2026-11-28",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-11-06",
+        "place": "Poland",
+        "note": "release in Poland",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-12",
+        "place": "Australia",
+        "note": "release in Australia",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-20",
+        "place": "United Kingdom",
+        "note": "Released in the United Kingdom",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
+            "quote": "A24’s “ You Can See Everything ” has become one of the year’s biggest box office surprises, opening to a staggering $15.6 million in the U.S. and generating a frenzy of headlines, spoilers, memes and online chatter. But for audiences outsid"
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-20",
+        "place": "Australia",
+        "note": "Released in Australia",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
+            "quote": "Despite the film’s blockbuster debut — the second-biggest opening weekend ever for a documentary, behind “Fahrenheit 9/11” — A24 isn’t releasing it in the U.K. and Australia until Nov. 20, more than a month after its U.S. bow."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-20",
+        "place": "Ireland",
+        "note": "release in Ireland",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-27",
+        "place": "Italy",
+        "note": "release in Italy",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-01",
+        "place": "France",
+        "note": "release in France",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-03",
+        "place": "Germany",
+        "note": "release in Germany",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-30",
+        "place": "France",
+        "note": "release in France",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-07",
+        "place": "Hungary",
+        "note": "release in Hungary",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2026-12-16",
+      "leaking_from": "2026-12-01",
+      "everyone_knows_from": "2027-01-07",
+      "all_clear": "2027-01-20",
+      "first_out": "2026-12-01"
+    }
+  }
+}
