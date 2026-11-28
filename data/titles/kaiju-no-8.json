@@ -334,12 +334,12 @@
         "type": "release_country",
         "date": "2026-09-05",
         "place": "Japan",
-        "note": "Short anime series premieres in Japan on YouTube",
+        "note": "Releases in Japan on YouTube channel",
         "sources": [
           {
             "host": "polygon.com",
             "url": "https://www.polygon.com/kaiju-no-8-new-season-narumis-week-at-work/",
-            "quote": "In Japan, the episodes will premiere on Saturdays at 8 p.m. JST on TOHO animation's YouTube channel ."
+            "quote": "In Japan, the episodes will premiere on Saturdays at 8 p.m. JST on TOHO animation's YouTube channel"
           }
         ],
         "status": "reported"
