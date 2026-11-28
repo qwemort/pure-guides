@@ -86,13 +86,7 @@ jobs:
           git checkout -q -- data/titles && git clean -fdq data/titles
       - name: Запомнить предложенное (чтобы не повторять 3 недели)
         if: env.DRY != '1'
-        run: |
-          [ -s data/new-titles-memory.json ] || exit 0
-          git config user.name 'mutespoilers-bot'; git config user.email 'bot@mutespoilers.com'
-          cp data/new-titles-memory.json /tmp/ntm.json
-          git worktree add -q /tmp/mem origin/intel-memory 2>/dev/null || { git worktree add -q --detach /tmp/mem && (cd /tmp/mem && git checkout -q --orphan intel-memory && git rm -rqf .); }
-          cp /tmp/ntm.json /tmp/mem/new-titles-memory.json
-          cd /tmp/mem && git add new-titles-memory.json && (git diff --cached --quiet || git commit -qm "Новые тайтлы: память $(date -u +%F)") && git push -q origin HEAD:intel-memory
+        run: bash tools/mem-save.sh data/new-titles-memory.json 'Новые тайтлы: память'
       - name: Pull Request на каждый тайтл и Telegram
         if: env.DRY != '1'
         env:

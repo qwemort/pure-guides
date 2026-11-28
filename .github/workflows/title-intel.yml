@@ -53,13 +53,7 @@ jobs:
           cat out/title-intel.md >> "$GITHUB_STEP_SUMMARY"
       - name: Сохранить память радара
         if: always() && env.DRY != '1'
-        run: |
-          [ -s data/intel-radar.json ] || exit 0
-          git config user.name 'mutespoilers-bot'; git config user.email 'bot@mutespoilers.com'
-          cp data/intel-radar.json /tmp/radar.json
-          git worktree add -q /tmp/mem origin/intel-memory 2>/dev/null || { git worktree add -q --detach /tmp/mem && (cd /tmp/mem && git checkout -q --orphan intel-memory && git rm -rqf .); }
-          cp /tmp/radar.json /tmp/mem/intel-radar.json
-          cd /tmp/mem && git add intel-radar.json && (git diff --cached --quiet || git commit -qm "Радар: память $(date -u +%F)") && git push -q origin HEAD:intel-memory
+        run: bash tools/mem-save.sh data/intel-radar.json 'Радар: память'
       - name: Ворота (что можно выложить самому)
         id: gate
         run: |
