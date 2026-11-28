@@ -35,7 +35,7 @@ if (ARGS.length) pick = all.filter(({ t }) => ARGS.includes(t.slug) || ARGS.incl
 else if (AUTO) {
   const monday = new Date(NOW).getUTCDay() === 1;
   pick = all.filter(({ t }) => {
-    const d = t.release?.date; if (!DAY.test(d || '')) return false;
+    const d = t.release?.date; if (!DAY.test(d || '')) return monday;   // без даты (идущие сериалы, аниме, анонсы) — раз в неделю: ищем дату, расписание, утечки
     const n = days(d);
     return (n <= 45 && n >= -21) || (monday && n > 45 && n <= 400);
   });
@@ -323,7 +323,12 @@ async function weeklyFor(t, docs) {
 
 // Уровень угрозы: окно 14 до / 21 после (Антон 28.11) + поправки по реальным событиям
 function threat(t, facts) {
-  const rel = t.release?.date; if (!DAY.test(rel || '')) return null;
+  let rel = t.release?.date;
+  if (!DAY.test(rel || '')) {   // даты в карточке нет — подтверждённая роботом дата выхода (2+ источника), если есть
+    const c = facts.filter((f) => ['release_country', 'world_premiere'].includes(f.type) && f.status === 'confirmed' && DAY.test(f.date || '') && f.date >= TODAY).map((f) => f.date).sort()[0];
+    if (!c) return null;
+    rel = c;
+  }
   const add = (iso, n) => new Date(Date.parse(iso) + n * 864e5).toISOString().slice(0, 10);
   const dated = facts.filter((f) => f.date);
   const near = (d) => Math.abs(Date.parse(d) - Date.parse(rel)) / 864e5 <= 30;
