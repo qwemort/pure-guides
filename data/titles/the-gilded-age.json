@@ -339,11 +339,71 @@
             "host": "collider.com",
             "url": "https://collider.com/the-gilded-age-season-4-premiere-date-november-2026/",
             "quote": "The new season will premiere on Sunday, November 1, on HBO and HBO Max."
+          },
+          {
+            "host": "techloy.com",
+            "url": "https://www.techloy.com/the-gilded-age-season-4-release-schedule/",
+            "quote": "Its opening episode, “Ring the Bells”, premiered in the US on November 1, with the UK broadcast following on Sky Atlantic on November 2."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-11-01",
+        "place": "HBO and HBO Max",
+        "note": "Season 4 premiered on November 1, 2026",
+        "sources": [
+          {
+            "host": "deadline.com",
+            "url": "https://deadline.com/2026/10/the-gilded-age-season-4-release-schedule-new-episodes-1237201748/",
+            "quote": "Season 4 of the period drama premieres Sunday, November 1."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-02",
+        "place": "United Kingdom",
+        "note": "UK broadcast followed on Sky Atlantic on November 2",
+        "sources": [
+          {
+            "host": "techloy.com",
+            "url": "https://www.techloy.com/the-gilded-age-season-4-release-schedule/",
+            "quote": "Its opening episode, “Ring the Bells”, premiered in the US on November 1, with the UK broadcast following on Sky Atlantic on November 2."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-11-19",
+        "place": "",
+        "note": "HBO ordered Season 5 on Thursday, November 19, 2026",
+        "sources": [
+          {
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/190152/the-gilded-age-scores-early-season-5-renewal-with-only-3-episodes-of-season-4-aired/",
+            "quote": "The network ordered The Gilded Age Season 5 on Thursday, November 19, 2026, with three of Season 4's eight episodes aired and five still to come."
           }
         ],
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "sunday",
+      "platform": "HBO Max",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "techloy.com",
+          "url": "https://www.techloy.com/the-gilded-age-season-4-release-schedule/"
+        }
+      ]
+    }
   }
 }

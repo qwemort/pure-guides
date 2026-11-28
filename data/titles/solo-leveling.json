@@ -344,6 +344,34 @@
         "status": "reported"
       },
       {
+        "type": "world_premiere",
+        "date": "2027-01-01",
+        "place": "",
+        "note": "Movie scheduled for 2027 release",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-season-3-release-update/",
+            "quote": "All we know from the trailer and key visual is that Aniplex and A-1 Pictures have set a 2027 release date for the movie."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2027-01-01",
+        "place": "South Korea",
+        "note": "Game Karma release delayed to first half of 2027 in South Korea and Japan",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-karma-cancels-release-2026/",
+            "quote": "For Solo Leveling: Karma, it is noted that, for Korea and Japan, the game is coming out in the first half of 2027."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "platform_later",
         "date": "2027-06-30",
         "place": "United States",
@@ -373,17 +401,27 @@
       },
       {
         "type": "world_premiere",
-        "date": "2028-00-00",
-        "place": "Netflix",
-        "note": "Live-action adaptation reported for a 2028 release on Netflix",
+        "date": "2028-01-01",
+        "place": "",
+        "note": "Season 3 targeted between 2027 and 2028",
         "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-season-3-release-update/",
+            "quote": "In the investment report released in June 2026, it was stated that the target release date for Solo Leveling Season 3 would be between 2027 and 2028."
+          },
           {
             "host": "fandomwire.com",
             "url": "https://fandomwire.com/netflix-solo-leveling-live-action-release-date-update-2028/",
-            "quote": "The popular streaming service is coming up with an adaptation starring Byeon Woo-seok and Han So-hee. The series has now received an official release window of 2028."
+            "quote": "The series has now received an official release window of 2028."
+          },
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/new-solo-leveling-live-action-series-just-took-a-promising-step-closer-to-release/",
+            "quote": "A report from Financial News , however, may have just confirmed a 2028 release window for the series."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "platform_later",
@@ -414,10 +452,17 @@
         "status": "reported"
       }
     ],
-    "threat": null,
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2027-12-18",
+      "leaking_from": "2027-12-29",
+      "everyone_knows_from": "2028-01-09",
+      "all_clear": "2028-01-22",
+      "first_out": "2028-01-01"
+    },
     "weekly": {
       "official_day": "wednesday",
-      "platform": "Tapas",
+      "platform": "Manga Plus (manga)",
       "leak_day": "tuesday",
       "scan_day": "",
       "break_until": "",

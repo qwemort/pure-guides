@@ -292,6 +292,34 @@
     "facts": [
       {
         "type": "platform_later",
+        "date": "2026-11-15",
+        "place": "Prime Video",
+        "note": "Season 6 premieres Sunday, Nov. 15, exclusively on Prime Video",
+        "sources": [
+          {
+            "host": "movieguide.org",
+            "url": "https://www.movieguide.org/news-articles/the-chosen-season-6-release-date-schedule-how-to-watch.html",
+            "quote": "THE CHOSEN Season 6 premieres Sunday, Nov. 15, exclusively on Prime Video, with three episodes dropping at once and new ..."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-12-14",
+        "place": "FOX",
+        "note": "Christmas special premieres December 14, 2026 on FOX",
+        "sources": [
+          {
+            "host": "collider.com",
+            "url": "https://collider.com/the-chosen-the-three-kings-release-date-fox-december-2026/",
+            "quote": "The Christmas special premieres December 14, 2026, at 8/7c on FOX , then streams the next day on Hulu ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
         "date": "2026-12-15",
         "place": "Hulu",
         "note": "Christmas special streams on Hulu after FOX broadcast",
@@ -303,8 +331,40 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2027-03-12",
+        "place": "United States",
+        "note": "Season 6 theatrical finale hits theaters on March 12, 2027",
+        "sources": [
+          {
+            "host": "decider.com",
+            "url": "https://decider.com/2026/11/14/the-chosen-season-6-release-date-what-time-new-episodes-chosen-come-out-watch-free/",
+            "quote": "The upcoming season will be followed by a special stand-alone film in March 2027."
+          },
+          {
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/185196/the-chosen-season-6/",
+            "quote": "The Chosen' Season 6 hits Prime Video Nov. 15, 2026, and its crucifixion finale opens in theaters March 12, 2027."
+          }
+        ],
+        "status": "confirmed"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "sunday",
+      "platform": "Prime Video",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "decider.com",
+          "url": "https://decider.com/2026/11/14/the-chosen-season-6-release-date-what-time-new-episodes-chosen-come-out-watch-free/"
+        }
+      ]
+    }
   }
 }
