@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spoiler filters for streamers and mods | mutespoilers</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/ms.css"><style>
+.st{--font-display:Archivo,"Arial Narrow",sans-serif;max-width:1180px;margin:0 auto;padding:24px 24px 64px}
+.st h1{font:700 clamp(30px,4vw,46px)/1.05 var(--font-display);margin:8px 0 10px;letter-spacing:-.01em}
+.st .lede{font-size:18px;color:var(--muted);margin:0 0 24px;max-width:640px}
+.mono{font:600 12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--signal);color:var(--on-signal);font:700 15px/1 system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip2{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font:600 14px/40px system-ui,sans-serif;color:var(--text);white-space:nowrap}
+.chip2.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.chip2 i{font-style:normal;display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--signal);margin-right:6px}
+.seg{display:inline-flex;background:var(--code);border-radius:10px;padding:3px}
+.seg b{padding:9px 14px;border-radius:8px;font:600 14px/1 system-ui,sans-serif;color:var(--muted)}
+.seg b.on{background:var(--card);color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.bar{display:inline-block;height:.9em;border-radius:4px;background:var(--accent);vertical-align:-1px}
+.plat{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.pl .h3{margin:0;font:700 18px/1.1 var(--font-display)}
+.pl p{margin:0;font-size:14px;color:var(--muted)}
+.pl .btn{margin-top:auto}
+.badge{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;background:rgba(20,22,25,.86);color:#F4F5F3;border-radius:10px;padding:9px 14px;font:600 14px/1 system-ui,sans-serif}
+.badge .bar{background:#F6D860;width:22px}
+.badge small{font:600 11px/1 ui-monospace,monospace;opacity:.75}
+.peak{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.peak div{padding:12px 14px;background:var(--card);border-right:1px solid var(--line)}
+.peak div:last-child{border-right:0}
+.peak div.now{background:var(--signal);color:var(--on-signal)}
+.peak b{display:block;font:700 16px/1.2 var(--font-display)}
+.peak span{font-size:13px}
+.pin{background:var(--code);border-radius:10px;padding:12px 14px;font:14px/1.5 ui-monospace,monospace}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.split{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:start}
+.lbl{font:700 14px/1 system-ui,sans-serif;margin:0 0 10px}
+.muted{color:var(--muted)}
+.btn:focus-visible,.chip2:focus-visible,.cp:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:760px){.plat{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr!important}.sthero>div:first-child{order:2}.peak{grid-template-columns:1fr 1fr}.peak div:nth-child(2){border-right:0}.peak div:nth-child(-n+2){border-bottom:1px solid var(--line)}.st{padding:16px 16px 48px}}
+.scr{background:#1E2024;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1.5fr 1fr;min-height:430px}.game{position:relative;background:linear-gradient(160deg,#3A3E45,#24272b);padding:14px}.chat{list-style:none;margin:0;padding:14px;display:flex;flex-direction:column;gap:11px;font:14px/1.35 system-ui,sans-serif;color:#E8EAE6;background:#17191C}.chat b{color:#F6D860;font-weight:700}.chat .bar{background:#4a4f57}@media(max-width:760px){.scr{grid-template-columns:1fr;min-height:0}.game{min-height:180px}}.fcol{display:flex;flex-direction:column}.fcol .scr{flex:1}.live{display:inline-block;background:#F6D860;color:#2A2D32;font:700 11px/1 ui-monospace,monospace;padding:4px 7px;border-radius:5px;margin-right:6px}.pk{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}.pk div{padding:12px 14px;border-right:1px solid var(--line)}.pk div:last-child{border-right:0}.pk .now{background:var(--signal);color:var(--on-signal)}.pk b{display:block;font:700 16px/1.2 var(--font-display);margin-top:4px}@media(max-width:760px){.pk{grid-template-columns:1fr 1fr}.pk div:nth-child(2){border-right:0}.pk div:nth-child(-n+2){border-bottom:1px solid var(--line)}}</style></head>
+<body><header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="bar" aria-hidden="true"></span>mutespoilers</a>
+    <nav class="nav" aria-label="Sections"><a href="/games/">Games</a><a href="/movies/">Movies</a><a href="/tv/">TV shows</a><a href="/anime/">Anime</a><a href="/calendar/">Calendar</a></nav>
+  </div>
+</header><main class="st">
+<div class="split sthero" style="grid-template-columns:1.25fr 1fr;gap:28px;align-items:stretch">
+<div class="col fcol"><div class="scr"><div class="game"><span class="live">LIVE</span> <span class="mono" style="color:#cfd3cd">YOUR STREAM · GTA 6</span><div style="position:absolute;right:14px;bottom:14px"><span class="badge"><span class="bar"></span>Spoiler-free chat <small>mutespoilers.com</small></span></div></div><ul class="chat"><li><b>kxng_w</b> W stream bro</li><li><b>dvd2003</b> <span class="bar" style="width:127px"></span> <span class="mono" style="color:#9aa">filtered</span></li><li><b>lilmoe</b> which mission is this</li><li><b>zz_top</b> <span class="bar" style="width:121px"></span> <span class="mono" style="color:#9aa">filtered</span></li><li><b>rayy</b> LMAOOO the car</li><li><b>n0va</b> first time playing?</li><li><b>spoilr99</b> <span class="bar" style="width:152px"></span> <span class="mono" style="color:#9aa">filtered</span></li><li><b>pat</b> chat is so clean today</li><li><b>mika_</b> <span class="bar" style="width:146px"></span> <span class="mono" style="color:#9aa">filtered</span></li><li><b>jojo</b> bro drive faster</li><li><b>t1lt</b> what car is that</li><li><b>xenon</b> <span class="bar" style="width:97px"></span> <span class="mono" style="color:#9aa">filtered</span></li><li><b>ash</b> W mods</li></ul></div>
+<p class="lbl" style="margin:22px 0 10px">When GTA 6 chat gets dangerous</p><div class="pk"><div><span class="mono">NOV 5</span><b>Whispers</b></div><div><span class="mono">NOV 19</span><b>Launch</b></div><div class="now"><span class="mono">NOW</span><b>Chat is worst</b></div><div><span class="mono">DEC 10</span><b>All clear</b></div></div></div>
+<div class="col"><p class="mono">FOR STREAMERS AND MODS</p><h1>Your chat. Zero spoilers.</h1>
+<p class="lede" style="font-size:17px">Copy one filter for the game you stream. The list stays hidden here: it is a spoiler itself.</p>
+<div class="chips" style="margin-bottom:18px"><span class="chip2 on"><i></i>GTA 6</span><span class="chip2"><i></i>Blade Runner 2099</span><span class="chip2">Professor Layton</span><span class="chip2">Dune: Part Three</span><span class="chip2">Avengers: Doomsday</span><span class="chip2 muted">All titles</span></div>
+<div class="card"><div class="row" style="justify-content:space-between"><b>GTA 6</b><span class="mono">12 NAMES · NOV 28</span></div><div style="margin:14px 0"><div class="seg"><b class="on">Spoilers only</b><b>Every mention</b></div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn">Twitch</button><button class="btn ghost">Kick</button><button class="btn ghost">YouTube</button><button class="btn ghost">Discord</button><button class="btn ghost">Reddit</button><button class="btn ghost">Pin text</button></div>
+<p style="margin:16px 0 0;font-size:15px"><span class="bar" style="width:10px;background:var(--signal)"></span> Chat is worst now. Keep it on until <b>Dec 10</b>.</p></div>
+<div class="card row" style="margin-top:12px;justify-content:space-between;padding:14px 16px"><div><b>Badge for OBS</b><br><span class="muted" style="font-size:14px">Optional. Viewers see the chat is clean.</span></div><button class="btn ghost">Copy link</button></div>
+<p style="margin:14px 0 0"><a href="#">Send this page to my mods</a></p></div></div>
+</main><footer class="foot">
+  <div class="wrap">
+<div class="ms-fgrid"><div><p class="fh">Catalog</p><ul><li><a href="/games/">Games</a></li><li><a href="/movies/">Movies</a></li><li><a href="/tv/">TV shows</a></li><li><a href="/anime/">Anime</a></li><li><a href="/upcoming/">Coming soon</a></li><li><a href="/out-now/">Out now</a></li><li><a href="/calendar/">Calendar</a></li></ul></div><div><p class="fh">Apps and tools</p><ul><li><a href="/guides/x/">X</a></li><li><a href="/guides/tiktok/">TikTok</a></li><li><a href="/guides/instagram/">Instagram</a></li><li><a href="/guides/threads/">Threads</a></li><li><a href="/guides/bluesky/">Bluesky</a></li><li><a href="/guides/youtube/">YouTube</a></li><li><a href="/guides/">All app guides</a></li><li><a href="/extension/">Pure Spoiler Blocker</a></li></ul></div><div><p class="fh">About</p><ul><li><a href="/about/">About</a></li><li><a href="/methodology/">How we check</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/request/">Request a title</a></li></ul></div></div>    <nav class="ms-langs" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="page">English</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></nav>
+  </div>
+</footer></body></html>

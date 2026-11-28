@@ -87,7 +87,7 @@ page('b', f'''
 ''', '.steps{}@media(max-width:760px){.steps{grid-template-columns:1fr!important}}')
 
 # C. «Экран стрима»: демо — чат, где спойлеры закрыты графитом, плашка в углу; справа пульт
-chat = [('kxng_w', 'W stream bro'), ('dvd2003', None), ('lilmoe', 'which mission is this'), ('zz_top', None), ('rayy', 'LMAOOO the car'), ('n0va', 'first time playing?'), ('spoilr99', None), ('pat', 'chat is so clean today')]
+chat = [('kxng_w', 'W stream bro'), ('dvd2003', None), ('lilmoe', 'which mission is this'), ('zz_top', None), ('rayy', 'LMAOOO the car'), ('n0va', 'first time playing?'), ('spoilr99', None), ('pat', 'chat is so clean today'), ('mika_', None), ('jojo', 'bro drive faster'), ('t1lt', 'what car is that'), ('xenon', None), ('ash', 'W mods')]
 lines = ''.join(f'<li><b>{u}</b> ' + (f'{m}' if m else '<span class="bar" style="width:%dpx"></span> <span class="mono" style="color:#9aa">filtered</span>' % (90 + 37 * i % 80)) + '</li>' for i, (u, m) in enumerate(chat))
 page('c', f'''
 <div class="split sthero" style="grid-template-columns:1.25fr 1fr;gap:28px">
@@ -111,6 +111,23 @@ page('e', cbody + f"""
 <div class="split" style="margin-top:24px;grid-template-columns:1fr 1fr"><div class="card"><p class="lbl">Pin this in chat</p>{PIN}<div class="row" style="margin-top:12px"><button class="btn ghost">Copy</button></div></div>
 <div class="card"><p class="lbl">Show it on stream</p><div style="background:#2A2D32;border-radius:10px;padding:28px 18px;display:flex;justify-content:flex-end">{BADGE}</div><p class="muted" style="font-size:14px;margin:10px 0 0">OBS: add Browser Source, paste the link. Optional.</p><button class="btn ghost" style="margin-top:10px">Copy OBS link</button></div></div>
 """, open(OUT / 'c.html').read().split('<style>')[1].split('</style>')[0].replace(CSS, ''))
+
+
+# F. Чистый C без пустот (Антон 28.11: «гибрид не надо, заполнить пустоту»): под экраном стрима — шкала опасности, под пультом — плашка OBS
+peak_s = """<div class="pk"><div><span class="mono">NOV 5</span><b>Whispers</b></div><div><span class="mono">NOV 19</span><b>Launch</b></div><div class="now"><span class="mono">NOW</span><b>Chat is worst</b></div><div><span class="mono">DEC 10</span><b>All clear</b></div></div>"""
+page('f', f"""
+<div class="split sthero" style="grid-template-columns:1.25fr 1fr;gap:28px;align-items:stretch">
+<div class="col fcol"><div class="scr"><div class="game"><span class="live">LIVE</span> <span class="mono" style="color:#cfd3cd">YOUR STREAM · GTA 6</span><div style="position:absolute;right:14px;bottom:14px">{BADGE}</div></div><ul class="chat">{lines}</ul></div>
+<p class="lbl" style="margin:22px 0 10px">When GTA 6 chat gets dangerous</p>{peak_s}</div>
+<div class="col"><p class="mono">FOR STREAMERS AND MODS</p><h1>Your chat. Zero spoilers.</h1>
+<p class="lede" style="font-size:17px">Copy one filter for the game you stream. The list stays hidden here: it is a spoiler itself.</p>
+<div class="chips" style="margin-bottom:18px">{TITLES}</div>
+<div class="card"><div class="row" style="justify-content:space-between"><b>GTA 6</b><span class="mono">12 NAMES · NOV 28</span></div><div style="margin:14px 0">{MODE}</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">{''.join(f'<button class="btn{" ghost" if i else ""}">{p}</button>' for i, (p, _) in enumerate(PLATS))}<button class="btn ghost">Pin text</button></div>
+<p style="margin:16px 0 0;font-size:15px"><span class="bar" style="width:10px;background:var(--signal)"></span> Chat is worst now. Keep it on until <b>Dec 10</b>.</p></div>
+<div class="card row" style="margin-top:12px;justify-content:space-between;padding:14px 16px"><div><b>Badge for OBS</b><br><span class="muted" style="font-size:14px">Optional. Viewers see the chat is clean.</span></div><button class="btn ghost">Copy link</button></div>
+<p style="margin:14px 0 0"><a href="#">Send this page to my mods</a></p></div></div>
+""", open(OUT / 'c.html').read().split('<style>')[1].split('</style>')[0].replace(CSS, '') + '.fcol{display:flex;flex-direction:column}.fcol .scr{flex:1}.live{display:inline-block;background:#F6D860;color:#2A2D32;font:700 11px/1 ui-monospace,monospace;padding:4px 7px;border-radius:5px;margin-right:6px}.pk{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}.pk div{padding:12px 14px;border-right:1px solid var(--line)}.pk div:last-child{border-right:0}.pk .now{background:var(--signal);color:var(--on-signal)}.pk b{display:block;font:700 16px/1.2 var(--font-display);margin-top:4px}@media(max-width:760px){.pk{grid-template-columns:1fr 1fr}.pk div:nth-child(2){border-right:0}.pk div:nth-child(-n+2){border-bottom:1px solid var(--line)}}')
 
 # D. Табло недели: строки = опасные тайтлы, колонки = площадки (для модов многих каналов)
 rows = [('GTA 6', 'Game', 'now', 'Chat is worst', 'Dec 10', 12), ('Blade Runner 2099', 'TV', 'now', 'Leaking', 'Dec 16', None), ('Professor Layton', 'Game', 'soon', 'From Dec 7', 'Dec 31', 6), ('Dune: Part Three', 'Movie', 'soon', 'From Dec 15', 'Jan 8', None), ('Avengers: Doomsday', 'Movie', 'soon', 'From Dec 14', 'Jan 8', 11)]
