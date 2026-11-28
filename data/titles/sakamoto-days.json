@@ -596,8 +596,35 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-01-18",
+        "place": "worldwide",
+        "note": "Season 2 streaming worldwide on Netflix",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/sakamoto-days-season-2-confirms-release-date-ahead-of-shonen-jump-finale-watch-trailer/",
+            "quote": "and will be streaming worldwide with Netflix when it hits ."
+          }
+        ],
+        "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "sunday",
+      "platform": "Netflix",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "comicbook.com",
+          "url": "https://comicbook.com/anime/news/sakamoto-days-season-2-confirms-release-date-ahead-of-shonen-jump-finale-watch-trailer/"
+        }
+      ]
+    }
   }
 }

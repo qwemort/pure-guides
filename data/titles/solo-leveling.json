@@ -330,6 +330,20 @@
     "checked": "2026-11-28",
     "facts": [
       {
+        "type": "release_country",
+        "date": "2026-12-31",
+        "place": "Japan",
+        "note": "Solo Leveling: Karma game releasing in Japan and South Korea in 2026",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-karma-delayed/",
+            "quote": "Solo Leveling Karma Is Releasing In Japan And Korea In 2026"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "platform_later",
         "date": "2027-06-30",
         "place": "United States",
@@ -344,10 +358,24 @@
         "status": "reported"
       },
       {
-        "type": "world_premiere",
-        "date": "2028-00-00",
+        "type": "release_country",
+        "date": "2027-06-30",
         "place": "South Korea",
-        "note": "Live-action K-Drama series reportedly targeting 2028 release window",
+        "note": "Solo Leveling: Karma set for first half of 2027 in Korea and Japan",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-karma-cancels-release-2026/",
+            "quote": "For Solo Leveling: Karma, it is noted that, for Korea and Japan, the game is coming out in the first half of 2027."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "",
+        "place": "South Korea",
+        "note": "Live-action series reportedly targeting a 2028 release window",
         "sources": [
           {
             "host": "comicbook.com",

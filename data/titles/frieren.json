@@ -514,6 +514,19 @@
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "wednesday",
+      "platform": "Weekly Shonen Sunday (manga)",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "comicbook.com",
+          "url": "https://comicbook.com/anime/news/frieren-beyond-journeys-end-to-officially-return-with-new-spinoff-amid-hiatus/"
+        }
+      ]
+    }
   }
 }
