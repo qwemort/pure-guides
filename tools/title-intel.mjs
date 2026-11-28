@@ -292,7 +292,9 @@ function threat(t, facts) {
   const add = (iso, n) => new Date(Date.parse(iso) + n * 864e5).toISOString().slice(0, 10);
   const dated = facts.filter((f) => f.date);
   const near = (d) => Math.abs(Date.parse(d) - Date.parse(rel)) / 864e5 <= 30;
-  const firstOut = [...dated.filter((f) => ['world_premiere', 'early_screening', 'release_country', 'social_embargo', 'review_embargo'].includes(f.type) && near(f.date)).map((f) => f.date), rel].sort()[0];
+  // ранний показ (IMAX-превью, фан-показ) — только если не раньше чем за 10 дней: дальше это узкий зал, а не волна (Dune, 28.11)
+  const counts = (f) => f.type === 'early_screening' ? (Date.parse(rel) - Date.parse(f.date)) / 864e5 <= 10 : near(f.date);
+  const firstOut = [...dated.filter((f) => ['world_premiere', 'early_screening', 'release_country', 'social_embargo', 'review_embargo'].includes(f.type) && counts(f)).map((f) => f.date), rel].sort()[0];
   const leaking = [add(rel, -3), firstOut].sort()[0];
   const whispers = add(rel, -14);
   const clear = add(rel, 21);
