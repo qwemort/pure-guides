@@ -331,33 +331,60 @@
     "facts": [
       {
         "type": "world_premiere",
-        "date": "2026-10-08",
-        "place": "New York Comic Con",
-        "note": "World premiere screening at New York Comic Con",
+        "date": "2026-10-11",
+        "place": "Japan",
+        "note": "Japan premiere on Fuji TV",
         "sources": [
           {
-            "host": "ibtimes.co.uk",
-            "url": "https://www.ibtimes.co.uk/dragon-ball-super-beerus-new-threats-frieza-return-1817832",
-            "quote": "The episode will receive a world-premiere screening during the 'Dragon Ball Super: Beerus' SPECIAL PANEL on Thursday, 8 October, at the Javits Center in New York, several days before the Japanese television premiere."
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/news/696782-dragon-ball-super-beerus-netflix-usa-october-17",
+            "quote": "Japan will get the remake first on Oct. 11, creating a six-day gap between the two releases."
           }
         ],
         "status": "reported"
       },
       {
         "type": "release_country",
-        "date": "2026-10-11",
-        "place": "Japan",
-        "note": "Premieres on Fuji TV and its affiliates in Japan",
+        "date": "2026-10-17",
+        "place": "United States",
+        "note": "Netflix US release",
         "sources": [
           {
-            "host": "ibtimes.co.uk",
-            "url": "https://www.ibtimes.co.uk/dragon-ball-super-beerus-new-threats-frieza-return-1817832",
-            "quote": "'Dragon Ball Super: Beerus' premieres in Japan on Sunday, 11 October 2026, at 11:15pm JST on Fuji TV and its affiliates."
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/news/696782-dragon-ball-super-beerus-netflix-usa-october-17",
+            "quote": "Netflix will add Dragon Ball Super: Beerus to its U.S. lineup on Oct. 17 ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-11-12",
+        "place": "United States",
+        "note": "English dub release on Crunchyroll",
+        "sources": [
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/tv/704388-dragon-ball-super-beerus-english-dub-crunchyroll-release-date",
+            "quote": "Toei Animation and Crunchyroll have announced that the English, Spanish, and Portuguese dubs of Dragon Ball Super: Beerus will stream exclusively on Crunchyroll beginning Thursday, November 12, 2026."
           }
         ],
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "sunday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "fandomwire.com",
+          "url": "https://fandomwire.com/dragon-ball-super-beerus-episode-7-release-date/"
+        }
+      ]
+    }
   }
 }

@@ -1,316 +1,334 @@
 {
- "id": "firefly-wedding",
- "slug": "firefly-wedding",
- "media": "anime",
- "url": "/anime/firefly-wedding/",
- "names": {
-  "en": "Firefly Wedding",
-  "ru": "Светлячковая свадьба",
-  "uk": "Весілля світлячка",
-  "pl": "Firefly Wedding",
-  "de": "Firefly Wedding",
-  "fr": "Firefly Wedding",
-  "es": "Firefly Wedding",
-  "it": "Firefly Wedding",
-  "pt-BR": "Firefly Wedding",
-  "tr": "Firefly Wedding",
-  "ja": "ホタルの嫁入り",
-  "ko": "반딧불이의 시집가기",
-  "zh-CN": "萤火之嫁"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2023-01-01"
- },
- "season": null,
- "wikidata": "Q123858009",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "firefly wedding",
-    "firefly wedding anime",
-    "hotaru no yomeiri",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "satoko kirigaya",
-    "shinpei goto",
-    "kentaro ogawa"
-   ]
+  "id": "firefly-wedding",
+  "slug": "firefly-wedding",
+  "media": "anime",
+  "url": "/anime/firefly-wedding/",
+  "names": {
+    "en": "Firefly Wedding",
+    "ru": "Светлячковая свадьба",
+    "uk": "Весілля світлячка",
+    "pl": "Firefly Wedding",
+    "de": "Firefly Wedding",
+    "fr": "Firefly Wedding",
+    "es": "Firefly Wedding",
+    "it": "Firefly Wedding",
+    "pt-BR": "Firefly Wedding",
+    "tr": "Firefly Wedding",
+    "ja": "ホタルの嫁入り",
+    "ko": "반딧불이의 시집가기",
+    "zh-CN": "萤火之嫁"
   },
-  "de": {
-   "basic": [
-    "firefly wedding",
-    "firefly wedding anime",
-    "hotaru no yomeiri",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "satoko kirigaya",
-    "shinpei goto",
-    "kentaro ogawa"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2023-01-01"
   },
-  "es": {
-   "basic": [
-    "firefly wedding",
-    "firefly wedding anime",
-    "hotaru no yomeiri",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "satoko kirigaya",
-    "shinpei goto",
-    "kentaro ogawa"
-   ]
+  "season": null,
+  "wikidata": "Q123858009",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "firefly wedding",
+        "firefly wedding anime",
+        "hotaru no yomeiri",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "satoko kirigaya",
+        "shinpei goto",
+        "kentaro ogawa"
+      ]
+    },
+    "de": {
+      "basic": [
+        "firefly wedding",
+        "firefly wedding anime",
+        "hotaru no yomeiri",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "satoko kirigaya",
+        "shinpei goto",
+        "kentaro ogawa"
+      ]
+    },
+    "es": {
+      "basic": [
+        "firefly wedding",
+        "firefly wedding anime",
+        "hotaru no yomeiri",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "satoko kirigaya",
+        "shinpei goto",
+        "kentaro ogawa"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "firefly wedding",
+        "firefly wedding anime",
+        "hotaru no yomeiri",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "satoko kirigaya",
+        "shinpei goto",
+        "kentaro ogawa"
+      ]
+    },
+    "it": {
+      "basic": [
+        "firefly wedding",
+        "firefly wedding anime",
+        "hotaru no yomeiri",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "satoko kirigaya",
+        "shinpei goto",
+        "kentaro ogawa"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ホタルの嫁入り",
+        "firefly wedding",
+        "firefly wedding anime",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "桐ヶ谷紗都子",
+        "後藤進平",
+        "小川健太郎"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "반딧불이의 시집가기",
+        "firefly wedding",
+        "firefly wedding anime",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "키리가야 사토코",
+        "고토 신페이",
+        "오가와 켄타로"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "firefly wedding",
+        "firefly wedding anime",
+        "hotaru no yomeiri",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "satoko kirigaya",
+        "shinpei goto",
+        "kentaro ogawa"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "firefly wedding",
+        "firefly wedding anime",
+        "hotaru no yomeiri",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "satoko kirigaya",
+        "shinpei goto",
+        "kentaro ogawa"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "светлячковая свадьба",
+        "firefly wedding",
+        "firefly wedding anime",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "сатоко киригая",
+        "симпэй гото",
+        "кэнтаро огава"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "firefly wedding",
+        "firefly wedding anime",
+        "hotaru no yomeiri",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "satoko kirigaya",
+        "shinpei goto",
+        "kentaro ogawa"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "весілля світлячка",
+        "firefly wedding",
+        "firefly wedding anime",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "сатоко кіріґая",
+        "шімпей ґото",
+        "кентаро оґава"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "萤火之嫁",
+        "firefly wedding",
+        "firefly wedding anime",
+        "firefly wedding manga"
+      ],
+      "balanced": [
+        "桐谷纱都子",
+        "后藤进平",
+        "小川健太郎"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "firefly wedding",
-    "firefly wedding anime",
-    "hotaru no yomeiri",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "satoko kirigaya",
-    "shinpei goto",
-    "kentaro ogawa"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Firefly Wedding",
+      "desc": "Firefly Wedding adapts a manga, so readers already know the twists of the romance. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The anime adapts a manga that is ahead of the show, and this is a story where the relationship twists are the point.",
+      "why_h": "A dark romance lives on its twists",
+      "why": "<p>Who is really who and what each character wants are the core of the story, and manga readers share the key pages as reactions.</p><p>Mute the title with the main characters' names and words like manga, chapter and ending.</p>"
+    },
+    "ru": {
+      "name": "Светлячковая свадьба",
+      "desc": "«Светлячковая свадьба» экранизирует мангу, так что читатели уже знают повороты этой романтической истории. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Аниме экранизирует мангу, которая впереди сериала, а в этой истории весь смысл в поворотах отношений.",
+      "why_h": "Мрачная романтика живёт поворотами",
+      "why": "<p>Кто есть кто на самом деле и чего хочет каждый герой — основа истории, и читатели манги выкладывают ключевые страницы как реакции.</p><p>Мьють название вместе с именами главных героев и словами «манга», «глава» и «концовка».</p>"
+    },
+    "uk": {
+      "name": "Весілля світлячка"
+    },
+    "pl": {
+      "name": "Firefly Wedding",
+      "desc": "Firefly Wedding adaptuje mangę, więc czytelnicy znają zwroty tego romansu. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Anime adaptuje mangę, która jest przed serialem, a w tej historii chodzi właśnie o zwroty w relacji.",
+      "why_h": "Mroczny romans żyje zwrotami",
+      "why": "<p>Kto jest kim naprawdę i czego chce każda postać to rdzeń historii, a czytelnicy mangi wrzucają kluczowe strony jako reakcje.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami manga, rozdział i zakończenie.</p>"
+    },
+    "de": {
+      "name": "Firefly Wedding"
+    },
+    "fr": {
+      "name": "Firefly Wedding"
+    },
+    "es": {
+      "name": "Firefly Wedding"
+    },
+    "it": {
+      "name": "Firefly Wedding"
+    },
+    "pt-BR": {
+      "name": "Firefly Wedding",
+      "desc": "Firefly Wedding adapta um mangá, então os leitores já conhecem as viradas do romance. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O anime adapta um mangá que está à frente da série, e nessa história as viradas do relacionamento são o principal.",
+      "why_h": "Um romance sombrio vive de reviravoltas",
+      "why": "<p>Quem é quem de verdade e o que cada personagem quer são o centro da história, e os leitores do mangá postam as páginas-chave como reação.</p><p>Silencie o título com os nomes dos protagonistas e palavras como mangá, capítulo e final.</p>"
+    },
+    "tr": {
+      "name": "Firefly Wedding"
+    },
+    "ja": {
+      "name": "ホタルの嫁入り"
+    },
+    "ko": {
+      "name": "반딧불이의 시집가기"
+    },
+    "zh-CN": {
+      "name": "萤火之嫁"
+    }
   },
-  "it": {
-   "basic": [
-    "firefly wedding",
-    "firefly wedding anime",
-    "hotaru no yomeiri",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "satoko kirigaya",
-    "shinpei goto",
-    "kentaro ogawa"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-firefly-wedding-spoilers.html",
+      "block/firefly-wedding.html",
+      "mute-list/firefly-wedding.html"
+    ],
+    "de": [
+      "avoid-firefly-wedding-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-firefly-wedding-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-firefly-wedding-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-firefly-wedding-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-firefly-wedding-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-firefly-wedding-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-firefly-wedding-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-firefly-wedding-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-firefly-wedding-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-firefly-wedding-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-firefly-wedding-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-firefly-wedding-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ホタルの嫁入り",
-    "firefly wedding",
-    "firefly wedding anime",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "桐ヶ谷紗都子",
-    "後藤進平",
-    "小川健太郎"
-   ]
+  "legacy": {
+    "page": "avoid-firefly-wedding-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "반딧불이의 시집가기",
-    "firefly wedding",
-    "firefly wedding anime",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "키리가야 사토코",
-    "고토 신페이",
-    "오가와 켄타로"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "firefly wedding",
-    "firefly wedding anime",
-    "hotaru no yomeiri",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "satoko kirigaya",
-    "shinpei goto",
-    "kentaro ogawa"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "firefly wedding",
-    "firefly wedding anime",
-    "hotaru no yomeiri",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "satoko kirigaya",
-    "shinpei goto",
-    "kentaro ogawa"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "светлячковая свадьба",
-    "firefly wedding",
-    "firefly wedding anime",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "сатоко киригая",
-    "симпэй гото",
-    "кэнтаро огава"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "firefly wedding",
-    "firefly wedding anime",
-    "hotaru no yomeiri",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "satoko kirigaya",
-    "shinpei goto",
-    "kentaro ogawa"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "весілля світлячка",
-    "firefly wedding",
-    "firefly wedding anime",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "сатоко кіріґая",
-    "шімпей ґото",
-    "кентаро оґава"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "萤火之嫁",
-    "firefly wedding",
-    "firefly wedding anime",
-    "firefly wedding manga"
-   ],
-   "balanced": [
-    "桐谷纱都子",
-    "后藤进平",
-    "小川健太郎"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [],
+    "threat": null,
+    "weekly": {
+      "official_day": "wednesday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "aol.com",
+          "url": "https://www.aol.com/articles/firefly-wedding-episode-2-release-090000000.html"
+        }
+      ]
+    }
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Firefly Wedding",
-   "desc": "Firefly Wedding adapts a manga, so readers already know the twists of the romance. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The anime adapts a manga that is ahead of the show, and this is a story where the relationship twists are the point.",
-   "why_h": "A dark romance lives on its twists",
-   "why": "<p>Who is really who and what each character wants are the core of the story, and manga readers share the key pages as reactions.</p><p>Mute the title with the main characters' names and words like manga, chapter and ending.</p>"
-  },
-  "ru": {
-   "name": "Светлячковая свадьба",
-   "desc": "«Светлячковая свадьба» экранизирует мангу, так что читатели уже знают повороты этой романтической истории. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Аниме экранизирует мангу, которая впереди сериала, а в этой истории весь смысл в поворотах отношений.",
-   "why_h": "Мрачная романтика живёт поворотами",
-   "why": "<p>Кто есть кто на самом деле и чего хочет каждый герой — основа истории, и читатели манги выкладывают ключевые страницы как реакции.</p><p>Мьють название вместе с именами главных героев и словами «манга», «глава» и «концовка».</p>"
-  },
-  "uk": {
-   "name": "Весілля світлячка"
-  },
-  "pl": {
-   "name": "Firefly Wedding",
-   "desc": "Firefly Wedding adaptuje mangę, więc czytelnicy znają zwroty tego romansu. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Anime adaptuje mangę, która jest przed serialem, a w tej historii chodzi właśnie o zwroty w relacji.",
-   "why_h": "Mroczny romans żyje zwrotami",
-   "why": "<p>Kto jest kim naprawdę i czego chce każda postać to rdzeń historii, a czytelnicy mangi wrzucają kluczowe strony jako reakcje.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami manga, rozdział i zakończenie.</p>"
-  },
-  "de": {
-   "name": "Firefly Wedding"
-  },
-  "fr": {
-   "name": "Firefly Wedding"
-  },
-  "es": {
-   "name": "Firefly Wedding"
-  },
-  "it": {
-   "name": "Firefly Wedding"
-  },
-  "pt-BR": {
-   "name": "Firefly Wedding",
-   "desc": "Firefly Wedding adapta um mangá, então os leitores já conhecem as viradas do romance. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O anime adapta um mangá que está à frente da série, e nessa história as viradas do relacionamento são o principal.",
-   "why_h": "Um romance sombrio vive de reviravoltas",
-   "why": "<p>Quem é quem de verdade e o que cada personagem quer são o centro da história, e os leitores do mangá postam as páginas-chave como reação.</p><p>Silencie o título com os nomes dos protagonistas e palavras como mangá, capítulo e final.</p>"
-  },
-  "tr": {
-   "name": "Firefly Wedding"
-  },
-  "ja": {
-   "name": "ホタルの嫁入り"
-  },
-  "ko": {
-   "name": "반딧불이의 시집가기"
-  },
-  "zh-CN": {
-   "name": "萤火之嫁"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-firefly-wedding-spoilers.html",
-   "block/firefly-wedding.html",
-   "mute-list/firefly-wedding.html"
-  ],
-  "de": [
-   "avoid-firefly-wedding-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-firefly-wedding-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-firefly-wedding-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-firefly-wedding-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-firefly-wedding-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-firefly-wedding-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-firefly-wedding-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-firefly-wedding-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-firefly-wedding-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-firefly-wedding-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-firefly-wedding-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-firefly-wedding-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-firefly-wedding-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

@@ -323,23 +323,23 @@
     "facts": [
       {
         "type": "release_country",
-        "date": "2024-12-01",
+        "date": "2026-11-05",
         "place": "",
-        "note": "Black Doves season 1 premiered on Netflix",
+        "note": "Black Doves season 2 premiered on Netflix",
         "sources": [
           {
-            "host": "elle.com",
-            "url": "https://www.elle.com/uk/life-and-culture/a74356484/black-doves-season-3-news-cat-plot-release-date/",
-            "quote": "Black Doves season 1 premiered on Netflix in December 2024"
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/185611/black-doves-season-2-release-date-cast-everything-we-know/",
+            "quote": "Black Doves' Season 2 premieres Nov. 5 on Netflix."
           }
         ],
         "status": "reported"
       },
       {
-        "type": "release_country",
+        "type": "world_premiere",
         "date": "2026-11-05",
-        "place": "",
-        "note": "Black Doves season 2 premiered on Netflix",
+        "place": "Netflix",
+        "note": "Season 2 premieres on Netflix",
         "sources": [
           {
             "host": "fanbolt.com",

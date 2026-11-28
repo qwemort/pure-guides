@@ -329,10 +329,38 @@
     "checked": "2026-11-28",
     "facts": [
       {
+        "type": "release_country",
+        "date": "2025-07-01",
+        "place": "Japan",
+        "note": "Infinity Castle Part 1 initially debuted in Japan.",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/demon-slayer-release-dvd-record-japan/",
+            "quote": "The movie first debuted in July 2025 in Japan, and it has since become one of the most successful endeavors of Ufotable Studio."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-07-28",
+        "place": "",
+        "note": "Infinity Castle received its streaming release.",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/demon-slayer-release-dvd-record-japan/",
+            "quote": "On July 28, 2026, Demon Slayer: Infinity Castle finally received its streaming release , and one day later, on July 29, the physical DVD dropped."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "platform_later",
         "date": "2026-09-28",
         "place": "United States",
-        "note": "Infinity Castle Part 1 starts streaming on Netflix in the US.",
+        "note": "Infinity Castle Part 1 came to Netflix in the US.",
         "sources": [
           {
             "host": "timesofindia.indiatimes.com",

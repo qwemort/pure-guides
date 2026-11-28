@@ -360,27 +360,13 @@
       {
         "type": "early_screening",
         "date": "2026-09-21",
-        "place": "United States and Canada",
-        "note": "Crunchyroll broadcast Black Clover Season 2 Episode 1 in theaters.",
+        "place": "Canada and the United States",
+        "note": "Premiered theatrically as part of Crunchyroll's Anime Night",
         "sources": [
           {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/black-clover-new-content-season-2/",
-            "quote": "Crunchyroll rolled out Anime Night, which saw the broadcast of Black Clover Season 2 Episode 1 in some theaters across the USA and Canada ."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-03",
-        "place": "Japan",
-        "note": "Black Clover Season 2 begins its run on October 3, 2026.",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/black-clover-new-content-season-2/",
-            "quote": "Black Clover Season 2 would begin its run on October 3, 2026 ."
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
+            "quote": "Black Clover Season 2 Episode 1 premiered theatrically in a limited release in both Canada and the United States on September 21 as part of Crunchyroll's Anime Night."
           }
         ],
         "status": "reported"
@@ -398,8 +384,35 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-11-21",
+        "place": "",
+        "note": "Episode 9 was accidentally released early on Crunchyroll",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/major-crunchyroll-blunder-officially-gives-black-clover-its-biggest-2026-setback/",
+            "quote": "Crunchyroll accidentally made Episode 9 available a week before its scheduled release, allowing some viewers to watch the next installment of the Spade Kingdom Raid early."
+          }
+        ],
+        "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "saturday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "aol.com",
+          "url": "https://www.aol.com/articles/black-clover-season-2-release-183500000.html"
+        }
+      ]
+    }
   }
 }

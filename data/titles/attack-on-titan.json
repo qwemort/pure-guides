@@ -1,329 +1,363 @@
 {
- "id": "attack-on-titan",
- "slug": "attack-on-titan",
- "media": "anime",
- "url": "/anime/attack-on-titan/",
- "names": {
-  "en": "Attack on Titan",
-  "ru": "Атака титанов",
-  "uk": "Атака титанів",
-  "pl": "Attack on Titan",
-  "de": "Attack on Titan",
-  "fr": "Attack on Titan",
-  "es": "Attack on Titan",
-  "it": "Attack on Titan",
-  "pt-BR": "Attack on Titan",
-  "tr": "Attack on Titan",
-  "ja": "進撃の巨人",
-  "ko": "진격의 거인",
-  "zh-CN": "进击的巨人"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2009-09-09"
- },
- "season": null,
- "wikidata": "Q586025",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot",
-    "aot final"
-   ],
-   "balanced": [
-    "eren",
-    "mikasa",
-    "levi",
-    "armin"
-   ]
+  "id": "attack-on-titan",
+  "slug": "attack-on-titan",
+  "media": "anime",
+  "url": "/anime/attack-on-titan/",
+  "names": {
+    "en": "Attack on Titan",
+    "ru": "Атака титанов",
+    "uk": "Атака титанів",
+    "pl": "Attack on Titan",
+    "de": "Attack on Titan",
+    "fr": "Attack on Titan",
+    "es": "Attack on Titan",
+    "it": "Attack on Titan",
+    "pt-BR": "Attack on Titan",
+    "tr": "Attack on Titan",
+    "ja": "進撃の巨人",
+    "ko": "진격의 거인",
+    "zh-CN": "进击的巨人"
   },
-  "de": {
-   "basic": [
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot",
-    "aot final"
-   ],
-   "balanced": [
-    "eren",
-    "mikasa",
-    "levi",
-    "armin"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2009-09-09"
   },
-  "es": {
-   "basic": [
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot",
-    "aot final"
-   ],
-   "balanced": [
-    "eren",
-    "mikasa",
-    "levi",
-    "armin"
-   ]
+  "season": null,
+  "wikidata": "Q586025",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot",
+        "aot final"
+      ],
+      "balanced": [
+        "eren",
+        "mikasa",
+        "levi",
+        "armin"
+      ]
+    },
+    "de": {
+      "basic": [
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot",
+        "aot final"
+      ],
+      "balanced": [
+        "eren",
+        "mikasa",
+        "levi",
+        "armin"
+      ]
+    },
+    "es": {
+      "basic": [
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot",
+        "aot final"
+      ],
+      "balanced": [
+        "eren",
+        "mikasa",
+        "levi",
+        "armin"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot",
+        "aot final"
+      ],
+      "balanced": [
+        "eren",
+        "mikasa",
+        "levi",
+        "armin"
+      ]
+    },
+    "it": {
+      "basic": [
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot",
+        "aot final"
+      ],
+      "balanced": [
+        "eren",
+        "mikasa",
+        "levi",
+        "armin"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "進撃の巨人",
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot final"
+      ],
+      "balanced": [
+        "エレン",
+        "ミカサ",
+        "リヴァイ",
+        "アルミン"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "진격의 거인",
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot final"
+      ],
+      "balanced": [
+        "에렌",
+        "미카사",
+        "리바이",
+        "아르민"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot",
+        "aot final"
+      ],
+      "balanced": [
+        "eren",
+        "mikasa",
+        "levi",
+        "armin"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot",
+        "aot final"
+      ],
+      "balanced": [
+        "eren",
+        "mikasa",
+        "levi",
+        "armin"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "атака титанов",
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot final"
+      ],
+      "balanced": [
+        "эрен",
+        "микаса",
+        "леви",
+        "армин"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot",
+        "aot final"
+      ],
+      "balanced": [
+        "eren",
+        "mikasa",
+        "levi",
+        "armin"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "атака титанів",
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot final"
+      ],
+      "balanced": [
+        "ерен",
+        "мікаса",
+        "леві",
+        "армін"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "进击的巨人",
+        "attack on titan",
+        "shingeki no kyojin",
+        "aot final"
+      ],
+      "balanced": [
+        "艾伦",
+        "三笠",
+        "利威尔",
+        "阿尔敏"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot",
-    "aot final"
-   ],
-   "balanced": [
-    "eren",
-    "mikasa",
-    "levi",
-    "armin"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Attack on Titan",
+      "desc": "Attack on Titan ended years ago and its ending is still argued about everywhere. Words to mute on X, TikTok, Threads and Instagram if you are just starting.",
+      "lead": "Both the manga and the anime are finished, and the ending is still one of the most argued about in anime, so it pops up everywhere.",
+      "why_h": "An old ending that never went away",
+      "why": "<p>If you are starting the show now, you are years behind everyone else. Reveals about the walls, the titans and the main character's choices are in memes, tier lists and \"best anime endings\" videos that have nothing to do with the show itself.</p><p>Mute the title together with its Japanese name, Shingeki no Kyojin, and words like ending and final season. Expect spoilers in general anime content too, not only in posts about this show.</p>"
+    },
+    "ru": {
+      "name": "Атака титанов",
+      "desc": "«Атака титанов» давно закончилась, а её концовку до сих пор обсуждают везде. Слова для мьюта в X, TikTok, Threads и Instagram, если только начинаешь.",
+      "lead": "И манга, и аниме закончены, а концовка до сих пор одна из самых спорных в аниме, поэтому всплывает везде.",
+      "why_h": "Старая концовка, которая никуда не делась",
+      "why": "<p>Если начинаешь смотреть сейчас, ты на годы позади всех. Раскрытия про стены, титанов и выбор главного героя есть в мемах, тир-листах и роликах «лучшие концовки аниме», которые вообще не про этот сериал.</p><p>Мьють название вместе с японским Shingeki no Kyojin и словами «концовка» и «финальный сезон». Жди спойлеров и в общем аниме-контенте, а не только в постах про этот сериал.</p>"
+    },
+    "uk": {
+      "name": "Атака титанів"
+    },
+    "pl": {
+      "name": "Attack on Titan",
+      "desc": "Atak Tytanów skończył się lata temu, a o zakończeniu nadal wszędzie się kłócą. Słowa do wyciszenia na X, TikToku, Threads i Instagramie, jeśli dopiero zaczynasz.",
+      "lead": "Manga i anime są skończone, a zakończenie to wciąż jedno z najbardziej spornych w anime, więc wyskakuje wszędzie.",
+      "why_h": "Stare zakończenie, które nie znika",
+      "why": "<p>Jeśli zaczynasz teraz, jesteś lata za wszystkimi. Odkrycia o murach, tytanach i wyborach głównego bohatera są w memach, tier listach i filmikach „najlepsze zakończenia anime”, które w ogóle nie dotyczą tej serii.</p><p>Wycisz tytuł razem z japońską nazwą Shingeki no Kyojin i słowami zakończenie i ostatni sezon. Spoilerów spodziewaj się też w ogólnych treściach o anime, nie tylko w postach o tej serii.</p>"
+    },
+    "de": {
+      "name": "Attack on Titan"
+    },
+    "fr": {
+      "name": "Attack on Titan"
+    },
+    "es": {
+      "name": "Attack on Titan"
+    },
+    "it": {
+      "name": "Attack on Titan"
+    },
+    "pt-BR": {
+      "name": "Attack on Titan",
+      "desc": "Attack on Titan acabou há anos e o final ainda é discutido em todo lugar. Palavras para silenciar no X, TikTok, Threads e Instagram se você está começando.",
+      "lead": "O mangá e o anime já terminaram, e o final ainda é um dos mais discutidos do anime, então ele aparece em todo lugar.",
+      "why_h": "Um final antigo que nunca sumiu",
+      "why": "<p>Se você está começando agora, está anos atrás de todo mundo. As revelações sobre as muralhas, os titãs e as escolhas do protagonista aparecem em memes, tier lists e vídeos de \"melhores finais de anime\" que nem são sobre a série.</p><p>Silencie o título junto com o nome japonês, Shingeki no Kyojin, e palavras como final e temporada final. Espere spoiler também em conteúdo geral de anime, não só em posts sobre a série.</p>"
+    },
+    "tr": {
+      "name": "Attack on Titan"
+    },
+    "ja": {
+      "name": "進撃の巨人"
+    },
+    "ko": {
+      "name": "진격의 거인"
+    },
+    "zh-CN": {
+      "name": "进击的巨人"
+    }
   },
-  "it": {
-   "basic": [
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot",
-    "aot final"
-   ],
-   "balanced": [
-    "eren",
-    "mikasa",
-    "levi",
-    "armin"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-attack-on-titan-spoilers.html",
+      "block/attack-on-titan.html",
+      "mute-list/attack-on-titan.html"
+    ],
+    "de": [
+      "avoid-attack-on-titan-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-attack-on-titan-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-attack-on-titan-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-attack-on-titan-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-attack-on-titan-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-attack-on-titan-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-attack-on-titan-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-attack-on-titan-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-attack-on-titan-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-attack-on-titan-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-attack-on-titan-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-attack-on-titan-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "進撃の巨人",
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot final"
-   ],
-   "balanced": [
-    "エレン",
-    "ミカサ",
-    "リヴァイ",
-    "アルミン"
-   ]
+  "legacy": {
+    "page": "avoid-attack-on-titan-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "진격의 거인",
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot final"
-   ],
-   "balanced": [
-    "에렌",
-    "미카사",
-    "리바이",
-    "아르민"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot",
-    "aot final"
-   ],
-   "balanced": [
-    "eren",
-    "mikasa",
-    "levi",
-    "armin"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot",
-    "aot final"
-   ],
-   "balanced": [
-    "eren",
-    "mikasa",
-    "levi",
-    "armin"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "атака титанов",
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot final"
-   ],
-   "balanced": [
-    "эрен",
-    "микаса",
-    "леви",
-    "армин"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot",
-    "aot final"
-   ],
-   "balanced": [
-    "eren",
-    "mikasa",
-    "levi",
-    "armin"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "атака титанів",
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot final"
-   ],
-   "balanced": [
-    "ерен",
-    "мікаса",
-    "леві",
-    "армін"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "进击的巨人",
-    "attack on titan",
-    "shingeki no kyojin",
-    "aot final"
-   ],
-   "balanced": [
-    "艾伦",
-    "三笠",
-    "利威尔",
-    "阿尔敏"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-12-09",
+        "place": "PC",
+        "note": "Attack on Titan 3 releases on PC via Steam",
+        "sources": [
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/attack-on-titan-3-gameplay-video-december-10-ps5-181612/",
+            "quote": "Steam shows Attack on Titan 3, written there as A.O.T. 3, with a release date of December 9, 2026, which is one day before the PS5 date given by PlayStation."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-10",
+        "place": "PlayStation 5",
+        "note": "Attack on Titan 3 launches on PlayStation 5",
+        "sources": [
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/attack-on-titan-3-gameplay-video-december-10-ps5-181612/",
+            "quote": "PlayStation has put out a new gameplay video called Explorations Within the Walls ahead of its December 10, 2026 launch on PS5."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Attack on Titan",
-   "desc": "Attack on Titan ended years ago and its ending is still argued about everywhere. Words to mute on X, TikTok, Threads and Instagram if you are just starting.",
-   "lead": "Both the manga and the anime are finished, and the ending is still one of the most argued about in anime, so it pops up everywhere.",
-   "why_h": "An old ending that never went away",
-   "why": "<p>If you are starting the show now, you are years behind everyone else. Reveals about the walls, the titans and the main character's choices are in memes, tier lists and \"best anime endings\" videos that have nothing to do with the show itself.</p><p>Mute the title together with its Japanese name, Shingeki no Kyojin, and words like ending and final season. Expect spoilers in general anime content too, not only in posts about this show.</p>"
-  },
-  "ru": {
-   "name": "Атака титанов",
-   "desc": "«Атака титанов» давно закончилась, а её концовку до сих пор обсуждают везде. Слова для мьюта в X, TikTok, Threads и Instagram, если только начинаешь.",
-   "lead": "И манга, и аниме закончены, а концовка до сих пор одна из самых спорных в аниме, поэтому всплывает везде.",
-   "why_h": "Старая концовка, которая никуда не делась",
-   "why": "<p>Если начинаешь смотреть сейчас, ты на годы позади всех. Раскрытия про стены, титанов и выбор главного героя есть в мемах, тир-листах и роликах «лучшие концовки аниме», которые вообще не про этот сериал.</p><p>Мьють название вместе с японским Shingeki no Kyojin и словами «концовка» и «финальный сезон». Жди спойлеров и в общем аниме-контенте, а не только в постах про этот сериал.</p>"
-  },
-  "uk": {
-   "name": "Атака титанів"
-  },
-  "pl": {
-   "name": "Attack on Titan",
-   "desc": "Atak Tytanów skończył się lata temu, a o zakończeniu nadal wszędzie się kłócą. Słowa do wyciszenia na X, TikToku, Threads i Instagramie, jeśli dopiero zaczynasz.",
-   "lead": "Manga i anime są skończone, a zakończenie to wciąż jedno z najbardziej spornych w anime, więc wyskakuje wszędzie.",
-   "why_h": "Stare zakończenie, które nie znika",
-   "why": "<p>Jeśli zaczynasz teraz, jesteś lata za wszystkimi. Odkrycia o murach, tytanach i wyborach głównego bohatera są w memach, tier listach i filmikach „najlepsze zakończenia anime”, które w ogóle nie dotyczą tej serii.</p><p>Wycisz tytuł razem z japońską nazwą Shingeki no Kyojin i słowami zakończenie i ostatni sezon. Spoilerów spodziewaj się też w ogólnych treściach o anime, nie tylko w postach o tej serii.</p>"
-  },
-  "de": {
-   "name": "Attack on Titan"
-  },
-  "fr": {
-   "name": "Attack on Titan"
-  },
-  "es": {
-   "name": "Attack on Titan"
-  },
-  "it": {
-   "name": "Attack on Titan"
-  },
-  "pt-BR": {
-   "name": "Attack on Titan",
-   "desc": "Attack on Titan acabou há anos e o final ainda é discutido em todo lugar. Palavras para silenciar no X, TikTok, Threads e Instagram se você está começando.",
-   "lead": "O mangá e o anime já terminaram, e o final ainda é um dos mais discutidos do anime, então ele aparece em todo lugar.",
-   "why_h": "Um final antigo que nunca sumiu",
-   "why": "<p>Se você está começando agora, está anos atrás de todo mundo. As revelações sobre as muralhas, os titãs e as escolhas do protagonista aparecem em memes, tier lists e vídeos de \"melhores finais de anime\" que nem são sobre a série.</p><p>Silencie o título junto com o nome japonês, Shingeki no Kyojin, e palavras como final e temporada final. Espere spoiler também em conteúdo geral de anime, não só em posts sobre a série.</p>"
-  },
-  "tr": {
-   "name": "Attack on Titan"
-  },
-  "ja": {
-   "name": "進撃の巨人"
-  },
-  "ko": {
-   "name": "진격의 거인"
-  },
-  "zh-CN": {
-   "name": "进击的巨人"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-attack-on-titan-spoilers.html",
-   "block/attack-on-titan.html",
-   "mute-list/attack-on-titan.html"
-  ],
-  "de": [
-   "avoid-attack-on-titan-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-attack-on-titan-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-attack-on-titan-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-attack-on-titan-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-attack-on-titan-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-attack-on-titan-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-attack-on-titan-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-attack-on-titan-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-attack-on-titan-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-attack-on-titan-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-attack-on-titan-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-attack-on-titan-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-attack-on-titan-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }
