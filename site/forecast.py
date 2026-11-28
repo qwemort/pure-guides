@@ -106,11 +106,48 @@ def render(t, chips, cta_href, lang='en', today=None):
 </section>'''
 
 
+WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
+
+
+def weekly_html(t, lang='en', today=None):
+    """Еженедельное окно, вариант 1 (Антон 28.11): 7 клеток текущей недели. Только из intel.weekly (цитаты проверены роботом)."""
+    from datetime import timedelta
+    w = (t.get('intel') or {}).get('weekly')
+    if lang != 'en' or not w or w.get('official_day') not in WD:
+        return ''
+    today = today or date.today()
+    mon = today - timedelta(days=today.weekday())
+    if w.get('break_until') and _d(w['break_until']) and _d(w['break_until']) > today:
+        return (f'<section class="wk1" aria-label="Weekly spoiler window"><p class="fc-label">Weekly · {escape(w.get("platform", ""))}</p>'
+                f'<h2>On a break until {_fmt(w["break_until"])}</h2><p class="muted">No new {"chapters" if "manga" in w.get("platform", "").lower() else "episodes"} until then, so the weekly leak cycle is paused too.</p></section>')
+    off = WD.index(w['official_day'])
+    leak = WD.index(w['leak_day']) if w.get('leak_day') in WD else None
+    scan = WD.index(w['scan_day']) if w.get('scan_day') in WD else None
+    cells = []
+    for i in range(7):
+        d = mon + timedelta(days=i)
+        # опасные дни: от дня утечек до дня официального выхода (по кругу недели)
+        if i == off:
+            st, ev = 'official', f'new one on {escape(w.get("platform") or "release")}'
+        elif leak is not None and ((leak <= i < off) if leak < off else (i >= leak or i < off)):
+            st = 'leaking'
+            ev = 'raw scans leak' if scan is not None and i == scan else ('text summaries leak' if i == leak else 'leaks spread')
+        else:
+            st, ev = 'quiet', 'calm day'
+        now = d == today
+        cells.append(f'<li class="d-{st}{" now" if now else ""}">{"<i>today</i>" if now else ""}<b>{d.strftime("%a")}</b><span class="dt">{_fmt(d.isoformat())}</span>'
+                     f'<span class="st">{ {"official": "Official", "leaking": "Leaking", "quiet": "Quiet"}[st] }</span><span class="ev">{ev}</span></li>')
+    safe = f'Safe to open your feed: <b>after you watch or read it on {w["official_day"].capitalize()}</b>.' + (f' Mute from {w["leak_day"].capitalize()}.' if leak is not None else '')
+    src = ' · '.join(f'<a href="{escape(x["url"])}" rel="nofollow noopener">{escape(x["host"])}</a>' for x in w.get('sources', []))
+    return (f'<section class="wk1" aria-label="Weekly spoiler window"><p class="fc-label">Weekly · {escape(w.get("platform", ""))}</p><h2>This week</h2>'
+            f'<ol class="wk1-days">{"".join(cells)}</ol><p class="wk1-safe">{safe}</p><p class="fc-src muted">Sources: {src}</p></section>')
+
+
 def inject(main_html, t, lang='en', today=None):
     """Ставит прогноз над двумя колонками: заголовок страницы, потом прогноз, потом остальное."""
     chips = re.findall(r'<button class="chip q" type="button">([^<]+)</button>', main_html)
     cta = re.search(r'<a class="cta" href="([^"]+)"', main_html)
-    block = render(t, chips, cta.group(1) if cta else '#', lang, today)
+    block = render(t, chips, cta.group(1) if cta else '#', lang, today) + weekly_html(t, lang, today)
     if not block:
         return main_html
     top = re.search(r'<div class="ms-top">[\s\S]*?</div>\s*', main_html)
@@ -119,9 +156,10 @@ def inject(main_html, t, lang='en', today=None):
     rest = main_html.replace(top.group(0), '', 1)
     head = top.group(0)
     # старые оценки «спойлеры примерно с …» и «держите фильтры N недель» заменяет прогноз — убираем, чтобы не спорили с ним
-    th = t['intel']['threat']
-    head = re.sub(r'Spoilers usually start[^.]*\.', f"Spoilers start around {_fmt(th['leaking_from'])}.", head)
-    head = re.sub(r'Keep filters on:[^.<]*\.?', f"Keep filters on until {_fmt(th['all_clear'])}.", head)
+    th = t['intel'].get('threat')
+    if th and render(t, chips, '#', lang, today):
+        head = re.sub(r'Spoilers usually start[^.]*\.', f"Spoilers start around {_fmt(th['leaking_from'])}.", head)
+        head = re.sub(r'Keep filters on:[^.<]*\.?', f"Keep filters on until {_fmt(th['all_clear'])}.", head)
     head = re.sub(r'<p class="ms-checked[\s\S]*?</p>', '', head)
     return rest.replace('<div class="ms-grid">', head + block + '<div class="ms-grid">', 1)
 
