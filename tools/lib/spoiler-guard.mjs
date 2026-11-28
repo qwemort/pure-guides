@@ -43,7 +43,8 @@ q1 q2 q3 q4 h1 h2 ce bce`.split(/\s+/);
 const PLACES = `los angeles new york london paris tokyo berlin madrid rome milan seoul shanghai beijing sydney melbourne toronto
 mexico city sao paulo são paulo rio de janeiro buenos aires mumbai osaka hollywood cannes venice toronto sundance jersey california texas
 florida atlanta chicago las vegas san diego san francisco miami hong kong taipei singapore dubai warsaw kyiv amsterdam brussels
-hawaii nevada georgia washington leicester square westwood vancouver montreal`.split(/\s+/);
+hawaii nevada georgia washington leicester square westwood vancouver montreal
+inglewood burbank culver santa monica anaheim pasadena glendale brooklyn manhattan queens atlanta orlando toronto berlinale tiff`.split(/\s+/);
 // страны на английском — из самого Node (Intl), чтобы не держать список руками
 const COUNTRY = new Set();
 {
