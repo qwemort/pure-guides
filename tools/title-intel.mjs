@@ -196,7 +196,8 @@ async function intelFor(t) {
     if (!TYPES.includes(f.type)) continue;
     if (!d || !f.quote || flat(f.quote).length < 20) { say(`  ✗ цитаты нет в статье: ${f.type} ${f.note}`); continue; }
     if (f.date && !DAY.test(f.date)) f.date = '';
-    { const ys = (String(f.note || "").match(/\b20\d{2}\b/g) || []); if (f.date && ys.length && !ys.includes(f.date.slice(0, 4))) { say(`  ✗ год в дате ${f.date} не совпадает с текстом (${ys.join(', ')}): ${f.note}`); continue; } }
+    { const ys = [...String(f.note || "").matchAll(/\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|spring|summer|fall|autumn|winter|q[1-4]|h[12]|early|late|mid|in|by|until|of)\.?,?\s+(20\d{2})\b/gi)].map((m) => m[1]);   // «October 2027», «in 2027», но не «Jump Festa 2027»
+      if (f.date && ys.length && !ys.includes(f.date.slice(0, 4))) { say(`  ✗ год в дате ${f.date} не совпадает с текстом (${ys.join(', ')}): ${f.note}`); continue; } }
     const txt = ' ' + norm(`${f.note} ${f.place}`) + ' ';
     const hit = leaky.find((w) => txt.includes(w));
     if (hit) { say(`  ✗ спойлер-слово «${hit}» в факте, выброшен`); continue; }

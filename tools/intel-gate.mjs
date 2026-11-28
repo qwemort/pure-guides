@@ -79,7 +79,7 @@ async function judgeTitle(old, nu) {
     for (const s of (f.sources || [])) {
       try { const h = new URL(s.url).hostname.replace(/^www\./, ''); if (h !== s.host) reasons.push(`источник не совпадает с адресом: ${s.host}`); } catch { reasons.push('адрес источника не читается'); }
     }
-    { const ys = String(f.note || '').match(/\b20\d{2}\b/g) || []; if (realDay(f.date) && ys.length && !ys.includes(f.date.slice(0, 4))) reasons.push(`дата ${ru(f.date)} ${f.date.slice(0, 4)} спорит с заметкой («${f.note}»)`); }
+    { const ys = [...String(f.note || "").matchAll(/\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|spring|summer|fall|autumn|winter|q[1-4]|h[12]|early|late|mid|in|by|until|of)\.?,?\s+(20\d{2})\b/gi)].map((m) => m[1]); if (realDay(f.date) && ys.length && !ys.includes(f.date.slice(0, 4))) reasons.push(`дата ${ru(f.date)} ${f.date.slice(0, 4)} спорит с заметкой («${f.note}»)`); }
     if (f.status === 'confirmed' && hosts.size < 2) reasons.push(`«подтверждено», но источник один (${[...hosts].join(', ')}): ${RU_T[f.type]} ${ru(f.date)}`);
   }
 
