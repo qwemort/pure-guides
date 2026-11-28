@@ -183,7 +183,37 @@ async function intelFor(t) {
     .sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999'));
   say(`  фактов прошло проверку: ${out.length} (отброшено ${facts.length - ok.length})`);
   for (const f of out) say(`  · ${f.date || '—'} ${f.type} ${f.place} — ${f.note} [${f.status}, ${f.sources.map((s) => s.host).join(', ')}]`);
-  return { checked: TODAY, facts: out, threat: threat(t, out) };
+  const weekly = /^(anime|tv)/.test(t.media || '') ? await weeklyFor(t, docs) : null;
+  if (weekly) say(`  неделя: выход ${weekly.official_day} (${weekly.platform}), утечки с ${weekly.leak_day || '—'}, сканы ${weekly.scan_day || '—'}${weekly.break_until ? ', перерыв до ' + weekly.break_until : ''} [${weekly.sources.map((s) => s.host).join(', ')}]`);
+  return { checked: TODAY, facts: out, threat: threat(t, out), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})) };
+}
+
+// Еженедельное окно (Антон 28.11: вариант 1, неделя в 7 клеток). Только то, что подтверждено цитатой из статьи.
+const DAYS = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'];
+const WSYS = `You read news about a weekly anime, TV series or the manga it adapts. Return JSON:
+{"airing":true|false,"official_day":"weekday when the new episode or chapter is officially released (english, lowercase)","platform":"where (e.g. Manga Plus, Crunchyroll, Netflix)","leak_day":"weekday when text spoilers/leaks usually start, or empty","scan_day":"weekday when raw scans/footage usually leak, or empty","break_until":"YYYY-MM-DD if on break, else empty","quote_official":"verbatim 8-30 words from an article supporting official_day","quote_leak":"verbatim 8-30 words supporting leak_day, or empty","url_official":"article url","url_leak":"article url or empty"}
+Rules: only weekly schedules. If the anime is on hiatus but the manga it adapts is weekly and leaks, describe the MANGA schedule and say so in platform (e.g. "Manga Plus (manga)"). Never write plot. If not weekly, return {"airing":false}.`;
+async function weeklyFor(t, docs) {
+  if (!docs.length) return null;
+  const name = t.names?.en || t.slug;
+  const extra = [];
+  for (const q of [`"${name}" chapter spoilers leaks when`, `"${name}" new episode release day time`]) for (const it of await news(q)) {
+    if (extra.length >= 6) break;
+    try { const { url, text } = await get(it.link, 15000); const b = unhtml(text); if (b.length > 800) extra.push({ url, title: it.title, text: b.slice(0, 8000) }); } catch { /* skip */ }
+  }
+  const pool = [...docs, ...extra];
+  let w;
+  try { w = JSON.parse(await gemini(WSYS, `Title: ${name} (${t.media}). Today: ${TODAY}.\n\n` + pool.map((d, i) => `--- ARTICLE ${i + 1}\nurl: ${d.url}\ntitle: ${d.title}\ntext: ${d.text}`).join('\n\n'))); } catch (e) { say(`  неделя, ИИ: ${e.message}`); return null; }
+  if (!w || !w.airing || !DAYS.includes((w.official_day || '').toLowerCase())) return null;
+  const has = (q) => q && flat(q).length >= 20 && pool.find((d) => flat(d.text).includes(flat(q)));
+  const dOff = has(w.quote_official);
+  if (!dOff) { say('  неделя: цитаты про день выхода нет в статье, не пишем'); return null; }
+  const dLeak = has(w.quote_leak);
+  const day = (x) => (DAYS.includes((x || '').toLowerCase()) ? x.toLowerCase() : '');
+  const sources = [{ host: host(dOff.url), url: dOff.url }];
+  if (dLeak && host(dLeak.url) !== sources[0].host) sources.push({ host: host(dLeak.url), url: dLeak.url });
+  return { official_day: day(w.official_day), platform: String(w.platform || '').slice(0, 60), leak_day: dLeak ? day(w.leak_day) : '', scan_day: dLeak ? day(w.scan_day) : '',
+    break_until: DAY.test(w.break_until || '') ? w.break_until : '', sources };
 }
 
 // Уровень угрозы: окно 14 до / 21 после (Антон 28.11) + поправки по реальным событиям
@@ -210,9 +240,9 @@ const changed = [];
 for (const { f, t } of pick) {
   try {
     const intel = await intelFor(t);
-    if (!intel.facts.length) { say('  нечего записать'); continue; }
-    const before = JSON.stringify((t.intel || {}).facts || []);
-    if (before === JSON.stringify(intel.facts) && JSON.stringify(t.intel?.threat) === JSON.stringify(intel.threat)) { say('  без изменений'); continue; }
+    if (!intel.facts.length && !intel.weekly) { say('  нечего записать'); continue; }
+    const before = JSON.stringify([(t.intel || {}).facts || [], t.intel?.threat, t.intel?.weekly]);
+    if (before === JSON.stringify([intel.facts, intel.threat, intel.weekly])) { say('  без изменений'); continue; }
     t.intel = intel;
     if (!DRY) fs.writeFileSync(path.join(TDIR, f), JSON.stringify(t, null, 2) + '\n');
     changed.push(t.names?.en || t.slug);
