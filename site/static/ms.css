@@ -391,3 +391,5 @@ main.ms-strm{max-width:none;padding:0}
 .st-more select{max-width:100%}
 .st-chip{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .st-more{display:block;width:100%}.st-more select{width:100%;min-width:0}
+/* тёмная тема (28.11): экран стрима не сливается с фоном */
+@media (prefers-color-scheme:dark){.st-scr{border:1px solid var(--line)}.st-badge{border:1px solid rgba(255,255,255,.08)}}
