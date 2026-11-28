@@ -1,0 +1,114 @@
+{
+  "id": "neuromancer",
+  "slug": "neuromancer",
+  "media": "tv",
+  "url": "/tv/neuromancer/",
+  "names": {
+    "en": "Neuromancer",
+    "ru": "Нейромант",
+    "uk": "Neuromancer",
+    "pl": "Neuromancer",
+    "de": "Neuromancer",
+    "fr": "Neuromancer",
+    "es": "Neuromancer",
+    "it": "Neuromancer",
+    "pt-BR": "Neuromancer",
+    "tr": "Neuromancer",
+    "ja": "ニューロマンサー",
+    "ko": "Neuromancer",
+    "zh-CN": "神經喚術士 (電視劇)"
+  },
+  "release": {
+    "date": "2027-01-22",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q124692835",
+    "platforms": null,
+    "wikidata_date": "2027-01-22"
+  },
+  "season": null,
+  "wikidata": "Q124692835",
+  "checked": "2026-11-28",
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "words": {
+    "en": {
+      "basic": [
+        "neuromancer",
+        "neuromancer spoilers",
+        "neuromancer ending",
+        "neuromancer leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "neuromancer",
+        "neuromancer spoilers",
+        "neuromancer final",
+        "neuromancer vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "neuromancer",
+        "neuromancer spoilery",
+        "neuromancer zakończenie",
+        "neuromancer przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "нейромант",
+        "neuromancer",
+        "нейромант спойлеры",
+        "нейромант концовка",
+        "нейромант слив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "Neuromancer",
+      "desc": "Neuromancer arrives on Apple TV {D}. Fans of the William Gibson novel know the story, but the adaptation brings new surprises. What to mute and what no filter catches.",
+      "lead": "The adaptation of the 1984 book arrives on Apple TV. Viewers familiar with the novel will still face surprises in the plot, and discussion threads on Reddit and X will surface quickly.",
+      "why_h": "Adapting a famous book brings new surprises",
+      "why": "<p>While the original 1984 book by William Gibson is well known, television adaptations often change plot points, scenes and endings. Reviewers and early viewers will discuss these changes on X, Reddit and TikTok within hours of {D0}.</p><p>Do not mute plain \"Neuromancer\" by itself: it also hides unrelated discussions about the book. Mute the full title combined with words like spoiler or ending instead.</p>"
+    },
+    "pt-BR": {
+      "name": "Neuromancer",
+      "desc": "Neuromancer chega ao Apple TV {D}. Os fãs do livro de William Gibson conhecem a história, mas a adaptação traz novas surpresas. O que silenciar e o que nenhum filtro pega.",
+      "lead": "A adaptação do livro de 1984 chega ao Apple TV. Espectadores familiarizados com o romance ainda enfrentarão surpresas na trama, e as discussões no Reddit e no X vão surgir rapidamente.",
+      "why_h": "Adaptar um livro famoso traz novas surpresas",
+      "why": "<p>Embora o livro original de 1984, de William Gibson, seja muito conhecido, adaptações para a televisão costumam mudar pontos da trama, cenas e finais. Críticos e primeiros espectadores vão discutir essas mudanças no X, no Reddit e no TikTok poucas horas após {D0}.</p><p>Não silencie apenas a palavra \"Neuromancer\" sozinha: isso também esconde discussões não relacionadas sobre o livro. Silencie o título completo combinado com palavras como spoiler ou final.</p>"
+    },
+    "pl": {
+      "name": "Neuromancer",
+      "desc": "Neuromancer pojawia się na Apple TV {D}. Fani powieści Williama Gibsona znają tę historię, ale adaptacja przynosi nowe niespodzianki. Co wyciszyć i czego żaden filtr nie wychwyci.",
+      "lead": "Adaptacja książki z 1984 roku pojawia się na Apple TV. Widzowie znający powieść nadal napotkają niespodzianki w fabule, a wątki dyskusyjne na Reddicie i X pojawią się bardzo szybko.",
+      "why_h": "Adaptacja słynnej książki przynosi nowe niespodzianki",
+      "why": "<p>Choć oryginalna książka Williama Gibsona z 1984 roku jest dobrze znana, adaptacje telewizyjne często zmieniają elementy fabuły, sceny i zakończenia. Recenzenci i pierwsi widzowie będą dyskutować o tych zmianach na X, Reddicie i TikToku w ciągu kilku godzin od {D0}.</p><p>Nie wyciszaj samego słowa \"Neuromancer\": ukrywa ono również powiązane z książką dyskusje. Zamiast tego wycisz pełny tytuł w połączeniu ze słowami takimi jak spoiler lub zakończenie.</p>"
+    },
+    "ru": {
+      "name": "Нейромант",
+      "desc": "Нейромант выходит на Apple TV {D}. Поклонники романа Уильяма Гибсона знают сюжет, но адаптация готовит новые сюрпризы. Что стоит скрыть и чего не улавливают фильтры.",
+      "lead": "Экранизация книги 1984 года выходит на Apple TV. Зрителей, знакомых с романом, все равно ждут сюжетные неожиданности, а обсуждения на Reddit и X появятся очень быстро.",
+      "why_h": "Адаптация известной книги готовит новые сюрпризы",
+      "why": "<p>Хотя оригинальная книга Уильяма Гибсона 1984 года хорошо известна, телевизионные адаптации часто меняют сюжетные повороты, сцены и концовки. Рецензенты и первые зрители будут обсуждать эти изменения на X, Reddit и TikTok в течение нескольких часов после {D0}.</p><p>Не стоит скрывать просто слово \"Нейромант\": оно также скрывает обсуждения книги, не относящиеся к сериалу. Скрывайте полное название в сочетании со словами вроде спойлер или концовка.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "show"
+  },
+  "changelog": [
+    {
+      "date": "2026-11-28",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ]
+}
