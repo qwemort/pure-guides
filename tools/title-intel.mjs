@@ -219,7 +219,9 @@ async function intelFor(t) {
   const weekly = /^(anime|tv)/.test(t.media || '') ? await weeklyFor(t, docs) : null;
   if (weekly) learn(t, [], weekly.sources.map((s) => s.url), true);
   if (weekly) say(`  неделя: выход ${weekly.official_day} (${weekly.platform}), утечки с ${weekly.leak_day || '—'}, сканы ${weekly.scan_day || '—'}${weekly.break_until ? ', перерыв до ' + weekly.break_until : ''} [${weekly.sources.map((s) => s.host).join(', ')}]`);
-  return { checked: TODAY, facts: out, threat: threat(t, out), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})) };
+  const safe = await safePlaces(t);
+  const keepSafe = safe === null ? t.intel?.safe : safe;   // сеть упала — оставляем прошлую проверку
+  return { checked: TODAY, facts: out, threat: threat(t, out), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})), ...(keepSafe?.length ? { safe: keepSafe } : {}) };
 }
 
 // учёба: каждый прочитанный сайт и каждый запрос получают отметку, принесли ли они проверенный факт
@@ -255,6 +257,36 @@ async function grow(gaps) {
   // испытанные и пустые новые запросы удаляем, чтобы радар не разрастался мусором
   for (const k of Object.keys(RADAR.queries)) for (const [q, v] of Object.entries(RADAR.queries[k])) if (v.origin !== 'base' && v.runs >= 10 && v.hits === 0) { delete RADAR.queries[k][q]; RADAR.log.unshift(`${TODAY} − ${k}: ${q}`); }
   RADAR.log = RADAR.log.slice(0, 60);
+}
+
+// Безопасные места (п. 4 SITE-PLAN, Антон 28.11 «го 4»): сабреддиты тайтла из Wikidata (P3984, без устаревших и «leaks»),
+// берём только те, у кого в ПРАВИЛАХ есть правило про спойлеры (проверка кодом по rules.json), без 18+. С датой проверки.
+async function safePlaces(t) {
+  const qid = t.wikidata?.id || t.wikidata; if (!/^Q\d+$/.test(qid || '')) return null;
+  let subs = [];
+  try {
+    const q = `SELECT ?sub WHERE { wd:${qid} p:P3984 ?st . ?st ps:P3984 ?sub ; wikibase:rank ?r . FILTER(?r != wikibase:DeprecatedRank) }`;
+    const { text } = await get(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(q)}`);
+    subs = [...new Set(JSON.parse(text).results.bindings.map((b) => b.sub.value.trim()))].filter((x) => /^[A-Za-z0-9_]{2,21}$/.test(x) && !/leak/i.test(x)).slice(0, 6);
+  } catch (e) { say(`  места, wikidata: ${e.message}`); return null; }
+  if (!subs.length) return null;
+  const out = [];
+  for (const sub of subs) {
+    try {
+      const about = JSON.parse((await get(`https://www.reddit.com/r/${sub}/about.json`, 15000)).text).data || {};
+      if (about.over18 || about.subreddit_type !== 'public') continue;
+      const rules = JSON.parse((await get(`https://www.reddit.com/r/${sub}/about/rules.json`, 15000)).text).rules || [];
+      const r = rules.find((x) => /spoil/i.test(`${x.short_name} ${x.description}`));
+      if (!r) { say(`  места: r/${about.display_name || sub} — правила про спойлеры нет, не берём`); continue; }
+      const line = String(r.description || '').split(/(?<=[.!?])\s/).find((x) => /spoil/i.test(x)) || '';
+      out.push({ name: `r/${about.display_name || sub}`, url: `https://www.reddit.com/r/${about.display_name || sub}/`, rule: String(r.short_name || '').slice(0, 80),
+        quote: line.split(/\s+/).slice(0, 14).join(' '), members: about.subscribers || 0, checked: TODAY });
+    } catch (e) { say(`  места: r/${sub} — ${e.message}`); }
+    await new Promise((r) => setTimeout(r, 1500));
+  }
+  out.sort((a, b) => b.members - a.members);
+  say(`  места: ${out.map((x) => `${x.name} («${x.rule}»)`).join(', ') || 'нет с правилом про спойлеры'}`);
+  return out.slice(0, 4);
 }
 
 // Еженедельное окно (Антон 28.11: вариант 1, неделя в 7 клеток). Только то, что подтверждено цитатой из статьи.
@@ -316,9 +348,10 @@ for (const { f, t } of pick) {
     if (kind(t) === 'series' && !intel.weekly) gaps.push(`${t.names?.en || t.slug} (${t.media}): weekly schedule not found`);
     else if (intel.weekly && !intel.weekly.leak_day) gaps.push(`${t.names?.en || t.slug} (${t.media}): leak day unknown`);
     if (intel.facts.length < 2) gaps.push(`${t.names?.en || t.slug} (${t.media}): only ${intel.facts.length} facts`);
-    if (!intel.facts.length && !intel.weekly) { say('  нечего записать'); continue; }
-    const before = JSON.stringify([(t.intel || {}).facts || [], t.intel?.threat, t.intel?.weekly]);
-    if (before === JSON.stringify([intel.facts, intel.threat, intel.weekly])) { say('  без изменений'); continue; }
+    if (!intel.facts.length && !intel.weekly && !intel.safe) { say('  нечего записать'); continue; }
+    const strip = (x) => (x || []).map(({ checked, members, ...r }) => r);   // дата проверки и число участников сами по себе не повод для PR
+    const before = JSON.stringify([(t.intel || {}).facts || [], t.intel?.threat, t.intel?.weekly, strip(t.intel?.safe)]);
+    if (before === JSON.stringify([intel.facts, intel.threat, intel.weekly, strip(intel.safe)])) { say('  без изменений'); continue; }
     t.intel = intel;
     if (!DRY) fs.writeFileSync(path.join(TDIR, f), JSON.stringify(t, null, 2) + '\n');
     changed.push(t.names?.en || t.slug);
