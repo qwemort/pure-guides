@@ -1,0 +1,313 @@
+{
+ "hosts": {
+  "gamerant.com": {
+   "hit": 6,
+   "seen": 25,
+   "kinds": {
+    "series": 6
+   },
+   "last": "2026-11-28"
+  },
+  "fandomwire.com": {
+   "hit": 6,
+   "seen": 15,
+   "kinds": {
+    "series": 6
+   },
+   "last": "2026-11-28"
+  },
+  "comicbook.com": {
+   "hit": 0,
+   "seen": 3,
+   "kinds": {}
+  },
+  "yahoo.com": {
+   "hit": 0,
+   "seen": 2,
+   "kinds": {}
+  },
+  "polygon.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "hypebeast.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "gamepro.de": {
+   "hit": 0,
+   "seen": 2,
+   "kinds": {}
+  },
+  "superherohype.com": {
+   "hit": 4,
+   "seen": 4,
+   "kinds": {
+    "series": 4
+   },
+   "last": "2026-11-28"
+  },
+  "happygamer.com": {
+   "hit": 2,
+   "seen": 2,
+   "kinds": {
+    "series": 2
+   },
+   "last": "2026-11-28"
+  },
+  "beebom.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "sports.ndtv.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "timesofindia.indiatimes.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "gizmodo.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "complex.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "aol.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "dexerto.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "animenewsnetwork.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "opencritic.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  }
+ },
+ "queries": {
+  "game": {
+   "\"{name}\" release date": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" leak": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" review embargo": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" PC release": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" early access": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   }
+  },
+  "film": {
+   "\"{name}\" world premiere": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" review embargo": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" UK release date": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" international release": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" leak": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" leaked footage": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" early screenings": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" LEGO leak": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "base"
+   }
+  },
+  "series": {
+   "\"{name}\" world premiere": {
+    "runs": 7,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" review embargo": {
+    "runs": 7,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" international release": {
+    "runs": 7,
+    "hits": 2,
+    "origin": "base"
+   },
+   "\"{name}\" leak": {
+    "runs": 7,
+    "hits": 6,
+    "origin": "base"
+   },
+   "\"{name}\" episode schedule": {
+    "runs": 7,
+    "hits": 3,
+    "origin": "base"
+   },
+   "\"{name}\" manga leaks": {
+    "runs": 7,
+    "hits": 2,
+    "origin": "base"
+   },
+   "\"{name}\" chapter spoilers leaks when": {
+    "runs": 7,
+    "hits": 1,
+    "origin": "base"
+   },
+   "\"{name}\" new episode release day time": {
+    "runs": 7,
+    "hits": 0,
+    "origin": "base"
+   },
+   "\"{name}\" raw leaks release day": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-11-28"
+   },
+   "\"{name}\" chapter leak schedule": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-11-28"
+   },
+   "\"{name}\" manga release schedule day time": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-11-28"
+   },
+   "\"{name}\" weekly release date": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-11-28"
+   }
+  }
+ },
+ "titles": {
+  "boruto-two-blue-vortex": {
+   "urls": [
+    "https://gamerant.com/boruto-two-blue-vortex-chapter-40-release-date-time/",
+    "https://gamerant.com/boruto-two-blue-vortex-chapter-39-spoilers-release-date/"
+   ]
+  },
+  "frieren": {
+   "urls": [
+    "https://fandomwire.com/frieren-beyond-journeys-end-confirms-final-2026-return-in-new-manga-series/"
+   ]
+  },
+  "jujutsu-kaisen": {
+   "urls": [
+    "https://fandomwire.com/jujutsu-kaisen-new-yuji-itadori-figure-release/",
+    "https://fandomwire.com/jujutsu-kaisen-yuta-maki-hakari-return-zone-energy-collab/",
+    "https://fandomwire.com/mahito-nanami-rejoin-jujutsu-kaisen-2027/"
+   ]
+  },
+  "kaiju-no-8": {
+   "urls": [
+    "https://www.polygon.com/kaiju-no-8-new-season-narumis-week-at-work/"
+   ]
+  },
+  "one-piece": {
+   "urls": [
+    "https://gamerant.com/one-piece-chapter-1200-release-date-spoilers-preview/",
+    "https://www.superherohype.com/news/708916-one-piece-chapter-1200-spoilers-manga-plot-leaks",
+    "https://happygamer.com/fortnite-ishowspeed-one-piece-skin-ishowflip-emote-leak-173730/",
+    "https://happygamer.com/fortnite-one-piece-collab-skins-leak-luffy-ace-buggy-170302/",
+    "https://beebom.com/next-fortnite-season-release-date-theme-leaks/",
+    "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-x-one-piece-collaboration-release-date-skins-and-more/articleshow/134219369.cms",
+    "https://www.complex.com/pop-culture/a/treyalston/one-piece-anime-2027-return-episode-1181",
+    "https://www.aol.com/articles/crunchyroll-announces-one-piece-elbaph-090000000.html"
+   ]
+  },
+  "sakamoto-days": {
+   "urls": [
+    "https://www.superherohype.com/tv/707177-sakamoto-days-season-2-release-date-netflix-january"
+   ]
+  },
+  "solo-leveling": {
+   "urls": [
+    "https://gamerant.com/solo-leveling-ragnarok-chapter-74-release-date-time/",
+    "https://gamerant.com/solo-leveling-season-3-release-update/",
+    "https://fandomwire.com/netflix-solo-leveling-live-action-release-date-update-2028/"
+   ]
+  }
+ },
+ "log": [
+  "2026-11-28 + series: \"{name}\" weekly release date",
+  "2026-11-28 + series: \"{name}\" manga release schedule day time",
+  "2026-11-28 + series: \"{name}\" chapter leak schedule",
+  "2026-11-28 + series: \"{name}\" raw leaks release day"
+ ],
+ "updated": "2026-11-28"
+}
