@@ -261,7 +261,10 @@ async function grow(gaps) {
 
 // Безопасные места (п. 4 SITE-PLAN, Антон 28.11 «го 4»): сабреддиты тайтла из Wikidata (P3984, без устаревших и «leaks»),
 // берём только те, у кого в ПРАВИЛАХ есть правило про спойлеры (проверка кодом по rules.json), без 18+. С датой проверки.
+// 28.11: Reddit отвечает 403 серверам GitHub — выключено, пока нет официального доступа к API (решает Антон).
+const SAFE_ON = process.env.SAFE_PLACES === '1';
 async function safePlaces(t) {
+  if (!SAFE_ON) return null;
   const qid = t.wikidata?.id || t.wikidata; if (!/^Q\d+$/.test(qid || '')) return null;
   let subs = [];
   try {
