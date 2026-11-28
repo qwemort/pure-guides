@@ -330,10 +330,66 @@
     "checked": "2026-11-28",
     "facts": [
       {
+        "type": "leak",
+        "date": "2026-09-14",
+        "place": "",
+        "note": "Fortnite x One Piece collaboration files leaked",
+        "sources": [
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-x-one-piece-collaboration-release-date-skins-and-more/articleshow/134219369.cms",
+            "quote": "The Fortnite x One Piece collaboration has been leaked"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-10-20",
+        "place": "Crunchyroll",
+        "note": "Elbaph arc English dub premiere date",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/crunchyroll-announces-one-piece-elbaph-090000000.html",
+            "quote": "according to official sources, it has been confirmed that the English dub of the anime will start airing on October 20, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-10-26",
+        "place": "",
+        "note": "Fortnite x One Piece posters and skins leaked",
+        "sources": [
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/fortnite-one-piece-collab-skins-leak-luffy-ace-buggy-170302/",
+            "quote": "Leaker HYPEX shared One Piece x Fortnite posters on X on Monday, October 26."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-11-01",
         "place": "United States",
         "note": "Fortnite Chapter 7 Mini Season starts November 1, 2026",
+        "sources": [
+          {
+            "host": "beebom.com",
+            "url": "https://beebom.com/next-fortnite-season-release-date-theme-leaks/",
+            "quote": "Fortnite Chapter 7 Mini Season starts on November 1, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-11-01",
+        "place": "",
+        "note": "Fortnite Chapter 7 Mini Season starts",
         "sources": [
           {
             "host": "beebom.com",
@@ -367,9 +423,14 @@
             "host": "gameblog.fr",
             "url": "https://www.gameblog.fr/geek/ed/news/one-piece-1198-leak-726086",
             "quote": "One Piece 1198 : le prochain chapitre a leaké avec une énorme surprise qui promet du très lourd"
+          },
+          {
+            "host": "dexerto.com",
+            "url": "https://www.dexerto.com/anime/one-piece-chapter-1199-release-date-major-spoilers-3429308/",
+            "quote": "One Piece Chapter 1199 will be released on Sunday, November 22, 2026, at 7 am PT ."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "leak",
@@ -381,9 +442,14 @@
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/tv/articles/one-piece-chapter-1200-spoilers-103411768.html",
             "quote": "One Piece Chapter 1200 spoilers are now available online."
+          },
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/news/708916-one-piece-chapter-1200-spoilers-manga-plot-leaks",
+            "quote": "One Piece Chapter 1200 spoilers are now available online."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "platform_later",
@@ -395,9 +461,14 @@
             "host": "hypebeast.com",
             "url": "https://hypebeast.com/2026/9/toei-animation-one-piece-anime-hiatus-return-2027-confirmed",
             "quote": "the debut of Wit Studio's THE ONE PIECE remake dropping seven episodes on Netflix in February"
+          },
+          {
+            "host": "complex.com",
+            "url": "https://www.complex.com/pop-culture/a/treyalston/one-piece-anime-2027-return-episode-1181",
+            "quote": "Wit Studio's THE ONE PIECE debuting all seven episodes on Netflix in February"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -428,6 +499,23 @@
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "sunday",
+      "platform": "Manga Plus (manga)",
+      "leak_day": "wednesday",
+      "scan_day": "thursday",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "gamerant.com",
+          "url": "https://gamerant.com/one-piece-chapter-1200-release-date-spoilers-preview/"
+        },
+        {
+          "host": "superherohype.com",
+          "url": "https://www.superherohype.com/news/708916-one-piece-chapter-1200-spoilers-manga-plot-leaks"
+        }
+      ]
+    }
   }
 }

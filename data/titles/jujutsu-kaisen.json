@@ -344,6 +344,34 @@
         "status": "reported"
       },
       {
+        "type": "merch_leak",
+        "date": "2026-11-13",
+        "place": "Japan",
+        "note": "Yuji Itadori S.H.Figuarts figure released in Japan.",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/jujutsu-kaisen-new-yuji-itadori-figure-release/",
+            "quote": "Titled “ YUJI ITADORI -120% of Potential- ,” the collectible was released in Japan on November 13, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2026-12-01",
+        "place": "Japan",
+        "note": "ZONe ENERGY collaboration cans launching in stores across Japan.",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/jujutsu-kaisen-yuta-maki-hakari-return-zone-energy-collab/",
+            "quote": "2026年12月1日(火)より、 「ZONe ENERGY（ゾーン エナジー）」 とのコラボレーションが決定!!"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-12-19",
         "place": "Japan",
@@ -353,6 +381,34 @@
             "host": "gamerant.com",
             "url": "https://gamerant.com/jujutsu-kaisen-season-4-new-illustrations-jump-festa-2027/",
             "quote": "As far as Jujutsu Kaisen goes, its stage is going to be on December 19, 2026, alongside other hits like Kagurabachi, Sakamoto Days, My Hero Academia, Naruto, World Trigger, and many more."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2027-04-01",
+        "place": "Japan",
+        "note": "Mahito S.H.Figuarts figure scheduled for release.",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/mahito-nanami-rejoin-jujutsu-kaisen-2027/",
+            "quote": "TAMASHII NATIONS has announced S.H.Figuarts figures of Kento Nanami and Mahito, with the former Grade 1 sorcerer scheduled to arrive in May and the special-grade cursed spirit following in April"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2027-05-01",
+        "place": "Japan",
+        "note": "Kento Nanami S.H.Figuarts figure scheduled for release.",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/mahito-nanami-rejoin-jujutsu-kaisen-2027/",
+            "quote": "TAMASHII NATIONS has announced S.H.Figuarts figures of Kento Nanami and Mahito, with the former Grade 1 sorcerer scheduled to arrive in May and the special-grade cursed spirit following in April"
           }
         ],
         "status": "reported"

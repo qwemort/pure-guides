@@ -372,6 +372,20 @@
         "status": "reported"
       },
       {
+        "type": "world_premiere",
+        "date": "2028-00-00",
+        "place": "Netflix",
+        "note": "Live-action adaptation reported for a 2028 release on Netflix",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/netflix-solo-leveling-live-action-release-date-update-2028/",
+            "quote": "The popular streaming service is coming up with an adaptation starring Byeon Woo-seok and Han So-hee. The series has now received an official release window of 2028."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "platform_later",
         "date": "",
         "place": "South Korea",
@@ -384,8 +398,35 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "",
+        "place": "theaters",
+        "note": "Solo Leveling: Beyond the System movie slated for 2027 release",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-season-3-release-update/",
+            "quote": "In July 2026, it was officially announced that Solo Leveling would continue the journey through a theatrical movie release instead of a third season."
+          }
+        ],
+        "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "wednesday",
+      "platform": "Tapas",
+      "leak_day": "tuesday",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "gamerant.com",
+          "url": "https://gamerant.com/solo-leveling-ragnarok-chapter-74-release-date-time/"
+        }
+      ]
+    }
   }
 }

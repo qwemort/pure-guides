@@ -593,9 +593,14 @@
             "host": "comicbook.com",
             "url": "https://comicbook.com/anime/news/sakamoto-days-season-2-confirms-release-date-ahead-of-shonen-jump-finale-watch-trailer/",
             "quote": "Sakamoto Days Season 2 will be making its debut on January 18th in Japan as part of the Winter 2027 anime schedule"
+          },
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/tv/707177-sakamoto-days-season-2-release-date-netflix-january",
+            "quote": "Netflix will kick off the anime’s second season on Jan. 18, 2027, in line with its Japanese launch."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "platform_later",
@@ -610,6 +615,48 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-01-18",
+        "place": "",
+        "note": "Subscribers get early access before Japanese TV broadcast",
+        "sources": [
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/tv/707177-sakamoto-days-season-2-release-date-netflix-january",
+            "quote": "The streaming platform will drop the opening episode alongside TV Tokyo’s debut, then give subscribers early access to each following installment before it reaches Japanese television."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-19",
+        "place": "Japan",
+        "note": "TV Tokyo will air the premiere",
+        "sources": [
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/tv/707177-sakamoto-days-season-2-release-date-netflix-january",
+            "quote": "TV Tokyo will air the premiere at midnight on Jan. 19, while BS TV Tokyo will join the broadcast schedule on Jan. 24."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-24",
+        "place": "Japan",
+        "note": "BS TV Tokyo joins broadcast schedule",
+        "sources": [
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/tv/707177-sakamoto-days-season-2-release-date-netflix-january",
+            "quote": "TV Tokyo will air the premiere at midnight on Jan. 19, while BS TV Tokyo will join the broadcast schedule on Jan. 24."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": null,
@@ -618,11 +665,11 @@
       "platform": "Netflix",
       "leak_day": "",
       "scan_day": "",
-      "break_until": "",
+      "break_until": "2027-01-18",
       "sources": [
         {
-          "host": "comicbook.com",
-          "url": "https://comicbook.com/anime/news/sakamoto-days-season-2-confirms-release-date-ahead-of-shonen-jump-finale-watch-trailer/"
+          "host": "superherohype.com",
+          "url": "https://www.superherohype.com/tv/707177-sakamoto-days-season-2-release-date-netflix-january"
         }
       ]
     }
