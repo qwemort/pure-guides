@@ -713,6 +713,20 @@
     "facts": [
       {
         "type": "release_country",
+        "date": "2026-11-24",
+        "place": "United States",
+        "note": "Releases early in the US on November 24",
+        "sources": [
+          {
+            "host": "thetab.com",
+            "url": "https://thetab.com/filmshrine/2026/11/24/blade-runner-2099-release-date-time-prime-video-details-earlier/",
+            "quote": "However, if you’re in the US, you can expect it a little earlier – Tuesday, November 24 at 6pm PT / 9pm ET."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
         "date": "2026-11-25",
         "place": "United States",
         "note": "Released on Prime Video on November 25",
@@ -735,9 +749,14 @@
             "host": "broadwayworld.com",
             "url": "https://www.broadwayworld.com/bwwtv/article/BLADE-RUNNER-2099-Trailer-Released-Ahead-of-Prime-Video-Premiere-20261109",
             "quote": "All eight episodes of the limited series, from Amazon MGM Studios and Alcon Television Group, will premiere on November 25, 2026, exclusively on Prime Video in more than 240 countries and territories worldwide."
+          },
+          {
+            "host": "thetab.com",
+            "url": "https://thetab.com/filmshrine/2026/11/24/blade-runner-2099-release-date-time-prime-video-details-earlier/",
+            "quote": "So, while Blade Runner 2099 is technically dropping on Wednesday, November 25 in the UK and much of Europe, the time difference means those in the US can get stuck in on Tuesday evening."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": {
@@ -746,7 +765,7 @@
       "leaking_from": "2026-11-22",
       "everyone_knows_from": "2026-12-03",
       "all_clear": "2026-12-16",
-      "first_out": "2026-11-25"
+      "first_out": "2026-11-24"
     }
   }
 }

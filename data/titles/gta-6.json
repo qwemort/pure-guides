@@ -1023,6 +1023,25 @@
             "host": "happygamer.com",
             "url": "https://happygamer.com/gta-6-review-embargo-date-november-18-174367/",
             "quote": "Grand Theft Auto VI now appears to be following that same script, because Genki_JPN reported on X that the GTA 6 review embargo is apparently set for November 18."
+          },
+          {
+            "host": "kotaku.com",
+            "url": "https://kotaku.com/gta-6-review-scores-99-metacritic-rockstar-grand-theft-auto-vi-2000757999",
+            "quote": "Grand Theft Auto 6’s reviews went live at 6 am ET today, and exactly 145 review scores have combined to result in a Metacritic score of 99 out of 100 ."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "social_embargo",
+        "date": "2026-11-18",
+        "place": "",
+        "note": "Genki_JPN reported on X that review embargo is set for November 18",
+        "sources": [
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/gta-6-review-embargo-date-november-18-174367/",
+            "quote": "Genki_JPN reported on X that the GTA 6 review embargo is apparently set for November 18."
           }
         ],
         "status": "reported"
@@ -1051,14 +1070,23 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q23648408",
             "quote": ""
-          },
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q23648408",
-            "quote": ""
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-11-28",
+        "place": "",
+        "note": "Xbox build executable leaked online",
+        "sources": [
+          {
+            "host": "dsogaming.com",
+            "url": "https://www.dsogaming.com/news/cyberleek-just-leaked-gta-6-xbox-series-x-build-executable/",
+            "quote": "CyberLeek has just released the .EXE executable file for the leaked Xbox Series X build of Grand Theft Auto 6."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "platform_later",

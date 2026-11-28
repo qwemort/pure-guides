@@ -702,6 +702,20 @@
         "status": "reported"
       },
       {
+        "type": "world_premiere",
+        "date": "2026-11-16",
+        "place": "New York City",
+        "note": "World premiere held at Alice Tully Hall",
+        "sources": [
+          {
+            "host": "theqgentleman.com",
+            "url": "https://www.theqgentleman.com/post/2026-11-kelvin-harrison-jr-billy-porter-and-percy-daggs-iv-join-the-hunger-games-cast-at-the-sunrise-on-the-reaping-world-premiere/",
+            "quote": "Kelvin Harrison Jr. , Billy Porter and Percy Daggs IV joined the cast of The Hunger Games: Sunrise on the Reaping at the film’s world premiere on Monday night at Alice Tully Hall."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "review_embargo",
         "date": "2026-11-17",
         "place": "",
@@ -711,6 +725,20 @@
             "host": "25yearslatersite.com",
             "url": "https://25yearslatersite.com/film/news/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-ahead-of-friday-s-release/",
             "quote": "The review embargo for The Hunger Games: Sunrise on the Reaping lifted on Tuesday, Nov. 17"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-11-18",
+        "place": "United States",
+        "note": "IMAX and premium format early-access screenings",
+        "sources": [
+          {
+            "host": "broadwayworld.com",
+            "url": "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-Tickets-Now-on-Sale-20261028",
+            "quote": "IMAX and premium large format exclusive early-access screenings begin nationwide on Wednesday, November 18 at 6 pm."
           }
         ],
         "status": "reported"
@@ -752,6 +780,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-11-21",
+        "place": "United States",
+        "note": "Early-morning Sunrise Screenings held nationwide",
+        "sources": [
+          {
+            "host": "broadwayworld.com",
+            "url": "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-to-Hold-Early-Morning-Sunrise-Screenings-Nationwide-20261112",
+            "quote": "At over 130 locations nationwide, the studio has worked with AMC, Regal, Cinemark, and select regional exhibitors to schedule special early-morning 'Sunrise Screenings' of The Hunger Games: Sunrise on the Reaping on Saturday, November 21"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {

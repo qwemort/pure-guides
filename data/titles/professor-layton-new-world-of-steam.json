@@ -709,6 +709,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-10",
+        "place": "Japan",
+        "note": "Physical editions available for Switch 2 and Switch in Japan",
+        "sources": [
+          {
+            "host": "gematsu.com",
+            "url": "https://www.gematsu.com/2026/09/professor-layton-and-the-new-world-of-steam-launches-december-10",
+            "quote": "In Japan, physical editions will be available for Switch 2 and Switch."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
