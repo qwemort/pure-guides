@@ -1,290 +1,310 @@
 {
- "id": "the-chosen",
- "slug": "the-chosen",
- "media": "tv",
- "url": "/tv/the-chosen/",
- "names": {
-  "en": "The Chosen",
-  "ru": "Избранные",
-  "uk": "Обрані",
-  "pl": "The Chosen",
-  "de": "The Chosen",
-  "fr": "The Chosen",
-  "es": "The Chosen",
-  "it": "The Chosen",
-  "pt-BR": "The Chosen: Os Escolhidos",
-  "tr": "The Chosen",
-  "ja": "ザ・チョーズン",
-  "ko": "더 초즌",
-  "zh-CN": "拣选"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2017-12-24"
- },
- "season": null,
- "wikidata": "Q60787503",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "the chosen",
-    "the chosen season 6",
-    "the chosen series",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "jonathan roumie"
-   ]
+  "id": "the-chosen",
+  "slug": "the-chosen",
+  "media": "tv",
+  "url": "/tv/the-chosen/",
+  "names": {
+    "en": "The Chosen",
+    "ru": "Избранные",
+    "uk": "Обрані",
+    "pl": "The Chosen",
+    "de": "The Chosen",
+    "fr": "The Chosen",
+    "es": "The Chosen",
+    "it": "The Chosen",
+    "pt-BR": "The Chosen: Os Escolhidos",
+    "tr": "The Chosen",
+    "ja": "ザ・チョーズン",
+    "ko": "더 초즌",
+    "zh-CN": "拣选"
   },
-  "de": {
-   "basic": [
-    "the chosen",
-    "the chosen season 6",
-    "the chosen series",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "jonathan roumie"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2017-12-24"
   },
-  "es": {
-   "basic": [
-    "the chosen",
-    "the chosen season 6",
-    "the chosen series",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "jonathan roumie"
-   ]
+  "season": null,
+  "wikidata": "Q60787503",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "the chosen",
+        "the chosen season 6",
+        "the chosen series",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "jonathan roumie"
+      ]
+    },
+    "de": {
+      "basic": [
+        "the chosen",
+        "the chosen season 6",
+        "the chosen series",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "jonathan roumie"
+      ]
+    },
+    "es": {
+      "basic": [
+        "the chosen",
+        "the chosen season 6",
+        "the chosen series",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "jonathan roumie"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "the chosen",
+        "the chosen season 6",
+        "the chosen series",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "jonathan roumie"
+      ]
+    },
+    "it": {
+      "basic": [
+        "the chosen",
+        "the chosen season 6",
+        "the chosen series",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "jonathan roumie"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ザ・チョーズン",
+        "the chosen",
+        "the chosen season 6",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "ジョナサン・ルーミー"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "더 초즌",
+        "the chosen",
+        "the chosen season 6",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "조너선 루미"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "the chosen",
+        "the chosen season 6",
+        "the chosen series",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "jonathan roumie"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "the chosen: os escolhidos",
+        "the chosen",
+        "the chosen season 6",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "jonathan roumie"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "избранные",
+        "the chosen",
+        "the chosen season 6",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "джонатан руми"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "the chosen",
+        "the chosen season 6",
+        "the chosen series",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "jonathan roumie"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "обрані",
+        "the chosen",
+        "the chosen season 6",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "джонатан румі"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "拣选",
+        "the chosen",
+        "the chosen season 6",
+        "the chosen last supper"
+      ],
+      "balanced": [
+        "乔纳森·鲁米"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "the chosen",
-    "the chosen season 6",
-    "the chosen series",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "jonathan roumie"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "The Chosen",
+      "desc": "The Chosen tells a story many know, but new seasons often reach cinemas before streaming, so scenes spread early. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The series retells the life of Jesus, and new episodes have often come to cinemas before streaming, so scenes circulate before many viewers can watch.",
+      "why_h": "The surprise is in how it is told",
+      "why": "<p>The broad story is known, but fans care about how each scene is shown, especially the most emotional moments. Clips from theatrical releases spread on social media before the episodes stream.</p><p>Mute the title with The Chosen season and words like episode, scene and clip if you want to see it fresh.</p>"
+    },
+    "ru": {
+      "name": "Избранные",
+      "desc": "«Избранные» рассказывают известную историю, но новые сезоны часто сначала идут в кино, и сцены разлетаются раньше. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал пересказывает жизнь Иисуса, и новые серии не раз выходили в кино раньше стриминга, так что сцены расходятся до того, как многие могут их посмотреть.",
+      "why_h": "Сюрприз в том, как это показано",
+      "why": "<p>Общая история известна, но фанатам важно, как показана каждая сцена, особенно самые эмоциональные моменты. Клипы с кинопоказов разлетаются по соцсетям раньше, чем серии выходят на стриминге.</p><p>Мьють название вместе с «Избранные сезон» и словами «серия», «сцена» и «клип», если хочешь увидеть всё впервые.</p>"
+    },
+    "uk": {
+      "name": "Обрані"
+    },
+    "pl": {
+      "name": "The Chosen",
+      "desc": "The Chosen opowiada znaną historię, ale nowe sezony często trafiają do kin przed streamingiem, więc sceny krążą wcześniej. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial opowiada życie Jezusa, a nowe odcinki nieraz trafiały do kin przed streamingiem, więc sceny krążą, zanim wielu może je obejrzeć.",
+      "why_h": "Niespodzianka jest w tym, jak to pokazano",
+      "why": "<p>Ogólna historia jest znana, ale fanom zależy na tym, jak pokazana jest każda scena, zwłaszcza te najbardziej poruszające. Klipy z pokazów kinowych krążą w sieci, zanim odcinki trafią do streamingu.</p><p>Wycisz tytuł razem z The Chosen sezon i słowami odcinek, scena i klip, jeśli chcesz zobaczyć wszystko na świeżo.</p>"
+    },
+    "de": {
+      "name": "The Chosen"
+    },
+    "fr": {
+      "name": "The Chosen"
+    },
+    "es": {
+      "name": "The Chosen"
+    },
+    "it": {
+      "name": "The Chosen"
+    },
+    "pt-BR": {
+      "name": "The Chosen: Os Escolhidos",
+      "desc": "The Chosen conta uma história conhecida, mas as temporadas novas muitas vezes chegam ao cinema antes do streaming, e as cenas circulam antes. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série reconta a vida de Jesus, e episódios novos já chegaram aos cinemas antes do streaming, então as cenas circulam antes de muita gente poder assistir.",
+      "why_h": "A surpresa está em como é contado",
+      "why": "<p>A história geral é conhecida, mas os fãs se importam com como cada cena é mostrada, principalmente os momentos mais emocionantes. Clipes das sessões de cinema circulam nas redes antes dos episódios chegarem ao streaming.</p><p>Silencie o título com The Chosen temporada e palavras como episódio, cena e clipe, se quiser ver tudo pela primeira vez.</p>"
+    },
+    "tr": {
+      "name": "The Chosen"
+    },
+    "ja": {
+      "name": "ザ・チョーズン"
+    },
+    "ko": {
+      "name": "더 초즌"
+    },
+    "zh-CN": {
+      "name": "拣选"
+    }
   },
-  "it": {
-   "basic": [
-    "the chosen",
-    "the chosen season 6",
-    "the chosen series",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "jonathan roumie"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-the-chosen-spoilers.html",
+      "block/the-chosen.html",
+      "mute-list/the-chosen.html"
+    ],
+    "de": [
+      "avoid-the-chosen-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-the-chosen-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-the-chosen-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-the-chosen-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-the-chosen-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-the-chosen-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-the-chosen-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-the-chosen-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-the-chosen-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-the-chosen-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-the-chosen-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-the-chosen-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ザ・チョーズン",
-    "the chosen",
-    "the chosen season 6",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "ジョナサン・ルーミー"
-   ]
+  "legacy": {
+    "page": "avoid-the-chosen-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "더 초즌",
-    "the chosen",
-    "the chosen season 6",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "조너선 루미"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "the chosen",
-    "the chosen season 6",
-    "the chosen series",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "jonathan roumie"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "the chosen: os escolhidos",
-    "the chosen",
-    "the chosen season 6",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "jonathan roumie"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "избранные",
-    "the chosen",
-    "the chosen season 6",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "джонатан руми"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "the chosen",
-    "the chosen season 6",
-    "the chosen series",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "jonathan roumie"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "обрані",
-    "the chosen",
-    "the chosen season 6",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "джонатан румі"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "拣选",
-    "the chosen",
-    "the chosen season 6",
-    "the chosen last supper"
-   ],
-   "balanced": [
-    "乔纳森·鲁米"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "platform_later",
+        "date": "2026-12-15",
+        "place": "Hulu",
+        "note": "Christmas special streams on Hulu after FOX broadcast",
+        "sources": [
+          {
+            "host": "collider.com",
+            "url": "https://collider.com/the-chosen-the-three-kings-release-date-fox-december-2026/",
+            "quote": "The Christmas special premieres December 14, 2026, at 8/7c on FOX , then streams the next day on Hulu ."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "The Chosen",
-   "desc": "The Chosen tells a story many know, but new seasons often reach cinemas before streaming, so scenes spread early. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The series retells the life of Jesus, and new episodes have often come to cinemas before streaming, so scenes circulate before many viewers can watch.",
-   "why_h": "The surprise is in how it is told",
-   "why": "<p>The broad story is known, but fans care about how each scene is shown, especially the most emotional moments. Clips from theatrical releases spread on social media before the episodes stream.</p><p>Mute the title with The Chosen season and words like episode, scene and clip if you want to see it fresh.</p>"
-  },
-  "ru": {
-   "name": "Избранные",
-   "desc": "«Избранные» рассказывают известную историю, но новые сезоны часто сначала идут в кино, и сцены разлетаются раньше. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал пересказывает жизнь Иисуса, и новые серии не раз выходили в кино раньше стриминга, так что сцены расходятся до того, как многие могут их посмотреть.",
-   "why_h": "Сюрприз в том, как это показано",
-   "why": "<p>Общая история известна, но фанатам важно, как показана каждая сцена, особенно самые эмоциональные моменты. Клипы с кинопоказов разлетаются по соцсетям раньше, чем серии выходят на стриминге.</p><p>Мьють название вместе с «Избранные сезон» и словами «серия», «сцена» и «клип», если хочешь увидеть всё впервые.</p>"
-  },
-  "uk": {
-   "name": "Обрані"
-  },
-  "pl": {
-   "name": "The Chosen",
-   "desc": "The Chosen opowiada znaną historię, ale nowe sezony często trafiają do kin przed streamingiem, więc sceny krążą wcześniej. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial opowiada życie Jezusa, a nowe odcinki nieraz trafiały do kin przed streamingiem, więc sceny krążą, zanim wielu może je obejrzeć.",
-   "why_h": "Niespodzianka jest w tym, jak to pokazano",
-   "why": "<p>Ogólna historia jest znana, ale fanom zależy na tym, jak pokazana jest każda scena, zwłaszcza te najbardziej poruszające. Klipy z pokazów kinowych krążą w sieci, zanim odcinki trafią do streamingu.</p><p>Wycisz tytuł razem z The Chosen sezon i słowami odcinek, scena i klip, jeśli chcesz zobaczyć wszystko na świeżo.</p>"
-  },
-  "de": {
-   "name": "The Chosen"
-  },
-  "fr": {
-   "name": "The Chosen"
-  },
-  "es": {
-   "name": "The Chosen"
-  },
-  "it": {
-   "name": "The Chosen"
-  },
-  "pt-BR": {
-   "name": "The Chosen: Os Escolhidos",
-   "desc": "The Chosen conta uma história conhecida, mas as temporadas novas muitas vezes chegam ao cinema antes do streaming, e as cenas circulam antes. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série reconta a vida de Jesus, e episódios novos já chegaram aos cinemas antes do streaming, então as cenas circulam antes de muita gente poder assistir.",
-   "why_h": "A surpresa está em como é contado",
-   "why": "<p>A história geral é conhecida, mas os fãs se importam com como cada cena é mostrada, principalmente os momentos mais emocionantes. Clipes das sessões de cinema circulam nas redes antes dos episódios chegarem ao streaming.</p><p>Silencie o título com The Chosen temporada e palavras como episódio, cena e clipe, se quiser ver tudo pela primeira vez.</p>"
-  },
-  "tr": {
-   "name": "The Chosen"
-  },
-  "ja": {
-   "name": "ザ・チョーズン"
-  },
-  "ko": {
-   "name": "더 초즌"
-  },
-  "zh-CN": {
-   "name": "拣选"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-the-chosen-spoilers.html",
-   "block/the-chosen.html",
-   "mute-list/the-chosen.html"
-  ],
-  "de": [
-   "avoid-the-chosen-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-the-chosen-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-the-chosen-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-the-chosen-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-the-chosen-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-the-chosen-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-the-chosen-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-the-chosen-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-the-chosen-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-the-chosen-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-the-chosen-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-the-chosen-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-the-chosen-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

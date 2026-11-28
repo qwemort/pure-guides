@@ -1,316 +1,336 @@
 {
- "id": "severance",
- "slug": "severance",
- "media": "tv",
- "url": "/tv/severance/",
- "names": {
-  "en": "Severance",
-  "ru": "Разделение",
-  "uk": "Розрив",
-  "pl": "Rozdzielenie",
-  "de": "Severance",
-  "fr": "Severance",
-  "es": "Separación",
-  "it": "Scissione",
-  "pt-BR": "Ruptura",
-  "tr": "Severance",
-  "ja": "セヴェランス",
-  "ko": "세브란스: 단절",
-  "zh-CN": "人生切割术"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2022-02-18"
- },
- "season": null,
- "wikidata": "Q101096725",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "severance",
-    "severance season 3",
-    "severance apple tv",
-    "severance finale"
-   ],
-   "balanced": [
-    "lumon",
-    "helly r",
-    "mark scout"
-   ]
+  "id": "severance",
+  "slug": "severance",
+  "media": "tv",
+  "url": "/tv/severance/",
+  "names": {
+    "en": "Severance",
+    "ru": "Разделение",
+    "uk": "Розрив",
+    "pl": "Rozdzielenie",
+    "de": "Severance",
+    "fr": "Severance",
+    "es": "Separación",
+    "it": "Scissione",
+    "pt-BR": "Ruptura",
+    "tr": "Severance",
+    "ja": "セヴェランス",
+    "ko": "세브란스: 단절",
+    "zh-CN": "人生切割术"
   },
-  "de": {
-   "basic": [
-    "severance",
-    "severance season 3",
-    "severance apple tv",
-    "severance finale"
-   ],
-   "balanced": [
-    "lumon",
-    "helly r",
-    "mark scout"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2022-02-18"
   },
-  "es": {
-   "basic": [
-    "separación",
-    "severance",
-    "severance season 3",
-    "severance finale"
-   ],
-   "balanced": [
-    "lumon",
-    "helly r",
-    "mark scout"
-   ]
+  "season": null,
+  "wikidata": "Q101096725",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "severance",
+        "severance season 3",
+        "severance apple tv",
+        "severance finale"
+      ],
+      "balanced": [
+        "lumon",
+        "helly r",
+        "mark scout"
+      ]
+    },
+    "de": {
+      "basic": [
+        "severance",
+        "severance season 3",
+        "severance apple tv",
+        "severance finale"
+      ],
+      "balanced": [
+        "lumon",
+        "helly r",
+        "mark scout"
+      ]
+    },
+    "es": {
+      "basic": [
+        "separación",
+        "severance",
+        "severance season 3",
+        "severance finale"
+      ],
+      "balanced": [
+        "lumon",
+        "helly r",
+        "mark scout"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "severance",
+        "severance season 3",
+        "severance apple tv",
+        "severance finale"
+      ],
+      "balanced": [
+        "lumon",
+        "helly r",
+        "mark scout"
+      ]
+    },
+    "it": {
+      "basic": [
+        "scissione",
+        "severance",
+        "severance season 3",
+        "severance finale"
+      ],
+      "balanced": [
+        "lumon",
+        "helly r",
+        "mark scout"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "セヴェランス",
+        "severance",
+        "severance season 3",
+        "severance finale"
+      ],
+      "balanced": [
+        "ルーモン",
+        "ヘリー",
+        "マーク・スカウト"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "세브란스: 단절",
+        "severance",
+        "severance season 3",
+        "severance finale"
+      ],
+      "balanced": [
+        "루몬",
+        "헬리",
+        "마크 스카우트"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "rozdzielenie",
+        "severance",
+        "severance season 3",
+        "severance finale"
+      ],
+      "balanced": [
+        "lumon",
+        "helly r",
+        "mark scout"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "ruptura",
+        "severance",
+        "severance season 3",
+        "severance finale"
+      ],
+      "balanced": [
+        "lumon",
+        "helly r",
+        "mark scout"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "разделение",
+        "severance",
+        "severance season 3",
+        "severance finale"
+      ],
+      "balanced": [
+        "люмон",
+        "хелли",
+        "марк скаут"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "severance",
+        "severance season 3",
+        "severance apple tv",
+        "severance finale"
+      ],
+      "balanced": [
+        "lumon",
+        "helly r",
+        "mark scout"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "розрив",
+        "severance",
+        "severance season 3",
+        "severance finale"
+      ],
+      "balanced": [
+        "люмон",
+        "геллі",
+        "марк скаут"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "人生切割术",
+        "severance",
+        "severance season 3",
+        "severance finale"
+      ],
+      "balanced": [
+        "卢蒙",
+        "海莉",
+        "马克·斯考特"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "severance",
-    "severance season 3",
-    "severance apple tv",
-    "severance finale"
-   ],
-   "balanced": [
-    "lumon",
-    "helly r",
-    "mark scout"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Severance",
+      "desc": "Severance airs weekly and its mysteries spark theories that spoil the finale. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The Apple TV+ series is built on mysteries about Lumon, released one episode a week, so every answer trends the night it airs.",
+      "why_h": "A mystery show lives on reveals",
+      "why": "<p>Finale twists in this show are the kind people screenshot and quote, and theory videos often guess right and put it in the thumbnail.</p><p>Mute the title with Lumon, the main characters' names and words like finale, episode and theory.</p>"
+    },
+    "ru": {
+      "name": "Разделение",
+      "desc": "«Разделение» выходит раз в неделю, а его загадки рождают теории, которые спойлерят финал. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал Apple TV+ построен на загадках о «Люмоне» и выходит по серии в неделю, так что каждый ответ в трендах в ночь выхода.",
+      "why_h": "Сериал-загадка живёт раскрытиями",
+      "why": "<p>Повороты финалов здесь такие, что их скриншотят и цитируют, а ролики с теориями часто угадывают и выносят ответ в превью.</p><p>Мьють название вместе с «Люмон», именами главных героев и словами «финал», «серия» и «теория».</p>"
+    },
+    "uk": {
+      "name": "Розрив"
+    },
+    "pl": {
+      "name": "Rozdzielenie",
+      "desc": "Rozdzielenie wychodzi co tydzień, a jego zagadki rodzą teorie, które spoilerują finał. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial Apple TV+ jest zbudowany na zagadkach o Lumonie i wychodzi po odcinku tygodniowo, więc każda odpowiedź jest w trendach w noc premiery.",
+      "why_h": "Serial-zagadka żyje odkryciami",
+      "why": "<p>Zwroty z finałów są tu takie, że ludzie je screenują i cytują, a filmiki z teoriami często trafiają i dają odpowiedź na miniaturkę.</p><p>Wycisz tytuł razem z Lumon, imionami głównych bohaterów i słowami finał, odcinek i teoria.</p>"
+    },
+    "de": {
+      "name": "Severance"
+    },
+    "fr": {
+      "name": "Severance"
+    },
+    "es": {
+      "name": "Separación"
+    },
+    "it": {
+      "name": "Scissione"
+    },
+    "pt-BR": {
+      "name": "Ruptura",
+      "desc": "Ruptura sai toda semana e os mistérios geram teorias que estragam o final. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série da Apple TV+ é feita de mistérios sobre a Lumon e sai um episódio por semana, então cada resposta vira assunto na noite em que passa.",
+      "why_h": "Série de mistério vive de revelações",
+      "why": "<p>As viradas dos finais aqui são do tipo que as pessoas printam e citam, e vídeos de teoria muitas vezes acertam e põem a resposta na miniatura.</p><p>Silencie o título com Lumon, os nomes dos protagonistas e palavras como final, episódio e teoria.</p>"
+    },
+    "tr": {
+      "name": "Severance"
+    },
+    "ja": {
+      "name": "セヴェランス"
+    },
+    "ko": {
+      "name": "세브란스: 단절"
+    },
+    "zh-CN": {
+      "name": "人生切割术"
+    }
   },
-  "it": {
-   "basic": [
-    "scissione",
-    "severance",
-    "severance season 3",
-    "severance finale"
-   ],
-   "balanced": [
-    "lumon",
-    "helly r",
-    "mark scout"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-severance-spoilers.html",
+      "block/severance.html",
+      "mute-list/severance.html"
+    ],
+    "de": [
+      "avoid-severance-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-severance-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-severance-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-severance-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-severance-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-severance-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-severance-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-severance-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-severance-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-severance-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-severance-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-severance-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "セヴェランス",
-    "severance",
-    "severance season 3",
-    "severance finale"
-   ],
-   "balanced": [
-    "ルーモン",
-    "ヘリー",
-    "マーク・スカウト"
-   ]
+  "legacy": {
+    "page": "avoid-severance-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "세브란스: 단절",
-    "severance",
-    "severance season 3",
-    "severance finale"
-   ],
-   "balanced": [
-    "루몬",
-    "헬리",
-    "마크 스카우트"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "rozdzielenie",
-    "severance",
-    "severance season 3",
-    "severance finale"
-   ],
-   "balanced": [
-    "lumon",
-    "helly r",
-    "mark scout"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "ruptura",
-    "severance",
-    "severance season 3",
-    "severance finale"
-   ],
-   "balanced": [
-    "lumon",
-    "helly r",
-    "mark scout"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "разделение",
-    "severance",
-    "severance season 3",
-    "severance finale"
-   ],
-   "balanced": [
-    "люмон",
-    "хелли",
-    "марк скаут"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "severance",
-    "severance season 3",
-    "severance apple tv",
-    "severance finale"
-   ],
-   "balanced": [
-    "lumon",
-    "helly r",
-    "mark scout"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "розрив",
-    "severance",
-    "severance season 3",
-    "severance finale"
-   ],
-   "balanced": [
-    "люмон",
-    "геллі",
-    "марк скаут"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "人生切割术",
-    "severance",
-    "severance season 3",
-    "severance finale"
-   ],
-   "balanced": [
-    "卢蒙",
-    "海莉",
-    "马克·斯考特"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "platform_later",
+        "date": "2026-03-21",
+        "place": "Apple TV",
+        "note": "Apple TV announced a Severance Season 3 renewal",
+        "sources": [
+          {
+            "host": "decider.com",
+            "url": "https://decider.com/2026/11/02/severance-season-3-release-date-info-when-is-season-3-of-severance-coming-out/",
+            "quote": "Apple TV announced a Severance Season 3 renewal on Friday, March 21, one day after Season 2's finale dropped."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Severance",
-   "desc": "Severance airs weekly and its mysteries spark theories that spoil the finale. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The Apple TV+ series is built on mysteries about Lumon, released one episode a week, so every answer trends the night it airs.",
-   "why_h": "A mystery show lives on reveals",
-   "why": "<p>Finale twists in this show are the kind people screenshot and quote, and theory videos often guess right and put it in the thumbnail.</p><p>Mute the title with Lumon, the main characters' names and words like finale, episode and theory.</p>"
-  },
-  "ru": {
-   "name": "Разделение",
-   "desc": "«Разделение» выходит раз в неделю, а его загадки рождают теории, которые спойлерят финал. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал Apple TV+ построен на загадках о «Люмоне» и выходит по серии в неделю, так что каждый ответ в трендах в ночь выхода.",
-   "why_h": "Сериал-загадка живёт раскрытиями",
-   "why": "<p>Повороты финалов здесь такие, что их скриншотят и цитируют, а ролики с теориями часто угадывают и выносят ответ в превью.</p><p>Мьють название вместе с «Люмон», именами главных героев и словами «финал», «серия» и «теория».</p>"
-  },
-  "uk": {
-   "name": "Розрив"
-  },
-  "pl": {
-   "name": "Rozdzielenie",
-   "desc": "Rozdzielenie wychodzi co tydzień, a jego zagadki rodzą teorie, które spoilerują finał. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial Apple TV+ jest zbudowany na zagadkach o Lumonie i wychodzi po odcinku tygodniowo, więc każda odpowiedź jest w trendach w noc premiery.",
-   "why_h": "Serial-zagadka żyje odkryciami",
-   "why": "<p>Zwroty z finałów są tu takie, że ludzie je screenują i cytują, a filmiki z teoriami często trafiają i dają odpowiedź na miniaturkę.</p><p>Wycisz tytuł razem z Lumon, imionami głównych bohaterów i słowami finał, odcinek i teoria.</p>"
-  },
-  "de": {
-   "name": "Severance"
-  },
-  "fr": {
-   "name": "Severance"
-  },
-  "es": {
-   "name": "Separación"
-  },
-  "it": {
-   "name": "Scissione"
-  },
-  "pt-BR": {
-   "name": "Ruptura",
-   "desc": "Ruptura sai toda semana e os mistérios geram teorias que estragam o final. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série da Apple TV+ é feita de mistérios sobre a Lumon e sai um episódio por semana, então cada resposta vira assunto na noite em que passa.",
-   "why_h": "Série de mistério vive de revelações",
-   "why": "<p>As viradas dos finais aqui são do tipo que as pessoas printam e citam, e vídeos de teoria muitas vezes acertam e põem a resposta na miniatura.</p><p>Silencie o título com Lumon, os nomes dos protagonistas e palavras como final, episódio e teoria.</p>"
-  },
-  "tr": {
-   "name": "Severance"
-  },
-  "ja": {
-   "name": "セヴェランス"
-  },
-  "ko": {
-   "name": "세브란스: 단절"
-  },
-  "zh-CN": {
-   "name": "人生切割术"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-severance-spoilers.html",
-   "block/severance.html",
-   "mute-list/severance.html"
-  ],
-  "de": [
-   "avoid-severance-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-severance-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-severance-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-severance-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-severance-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-severance-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-severance-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-severance-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-severance-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-severance-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-severance-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-severance-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-severance-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

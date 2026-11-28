@@ -1,304 +1,338 @@
 {
- "id": "yellowjackets",
- "slug": "yellowjackets",
- "media": "tv",
- "url": "/tv/yellowjackets/",
- "names": {
-  "en": "Yellowjackets",
-  "ru": "Шершни",
-  "uk": "Жовті кофтинки",
-  "pl": "Yellowjackets",
-  "de": "Yellowjackets",
-  "fr": "Yellowjackets",
-  "es": "Yellowjackets",
-  "it": "Yellowjackets",
-  "pt-BR": "Yellowjackets",
-  "tr": "Yellowjackets",
-  "ja": "イエロージャケッツ",
-  "ko": "옐로재킷",
-  "zh-CN": "黄色夹克"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2021-11-14"
- },
- "season": null,
- "wikidata": "Q106830311",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets finale",
-    "yellowjackets showtime"
-   ],
-   "balanced": [
-    "shauna shipman",
-    "misty quigley",
-    "lottie matthews",
-    "natalie scatorccio"
-   ]
+  "id": "yellowjackets",
+  "slug": "yellowjackets",
+  "media": "tv",
+  "url": "/tv/yellowjackets/",
+  "names": {
+    "en": "Yellowjackets",
+    "ru": "Шершни",
+    "uk": "Жовті кофтинки",
+    "pl": "Yellowjackets",
+    "de": "Yellowjackets",
+    "fr": "Yellowjackets",
+    "es": "Yellowjackets",
+    "it": "Yellowjackets",
+    "pt-BR": "Yellowjackets",
+    "tr": "Yellowjackets",
+    "ja": "イエロージャケッツ",
+    "ko": "옐로재킷",
+    "zh-CN": "黄色夹克"
   },
-  "de": {
-   "basic": [
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets finale",
-    "yellowjackets showtime"
-   ],
-   "balanced": [
-    "shauna shipman",
-    "misty quigley",
-    "lottie matthews",
-    "natalie scatorccio"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2021-11-14"
   },
-  "es": {
-   "basic": [
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets finale",
-    "yellowjackets showtime"
-   ],
-   "balanced": [
-    "shauna shipman",
-    "misty quigley",
-    "lottie matthews",
-    "natalie scatorccio"
-   ]
+  "season": null,
+  "wikidata": "Q106830311",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets finale",
+        "yellowjackets showtime"
+      ],
+      "balanced": [
+        "shauna shipman",
+        "misty quigley",
+        "lottie matthews",
+        "natalie scatorccio"
+      ]
+    },
+    "de": {
+      "basic": [
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets finale",
+        "yellowjackets showtime"
+      ],
+      "balanced": [
+        "shauna shipman",
+        "misty quigley",
+        "lottie matthews",
+        "natalie scatorccio"
+      ]
+    },
+    "es": {
+      "basic": [
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets finale",
+        "yellowjackets showtime"
+      ],
+      "balanced": [
+        "shauna shipman",
+        "misty quigley",
+        "lottie matthews",
+        "natalie scatorccio"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets finale",
+        "yellowjackets showtime"
+      ],
+      "balanced": [
+        "shauna shipman",
+        "misty quigley",
+        "lottie matthews",
+        "natalie scatorccio"
+      ]
+    },
+    "it": {
+      "basic": [
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets finale",
+        "yellowjackets showtime"
+      ],
+      "balanced": [
+        "shauna shipman",
+        "misty quigley",
+        "lottie matthews",
+        "natalie scatorccio"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "イエロージャケッツ",
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets showtime"
+      ],
+      "balanced": []
+    },
+    "ko": {
+      "basic": [
+        "옐로재킷",
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets showtime"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets finale",
+        "yellowjackets showtime"
+      ],
+      "balanced": [
+        "shauna shipman",
+        "misty quigley",
+        "lottie matthews",
+        "natalie scatorccio"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets finale",
+        "yellowjackets showtime"
+      ],
+      "balanced": [
+        "shauna shipman",
+        "misty quigley",
+        "lottie matthews",
+        "natalie scatorccio"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "шершни",
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets showtime"
+      ],
+      "balanced": []
+    },
+    "tr": {
+      "basic": [
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets finale",
+        "yellowjackets showtime"
+      ],
+      "balanced": [
+        "shauna shipman",
+        "misty quigley",
+        "lottie matthews",
+        "natalie scatorccio"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "жовті кофтинки",
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets showtime"
+      ],
+      "balanced": []
+    },
+    "zh-CN": {
+      "basic": [
+        "黄色夹克",
+        "yellowjackets",
+        "yellowjackets season 4",
+        "yellowjackets showtime"
+      ],
+      "balanced": []
+    }
   },
-  "fr": {
-   "basic": [
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets finale",
-    "yellowjackets showtime"
-   ],
-   "balanced": [
-    "shauna shipman",
-    "misty quigley",
-    "lottie matthews",
-    "natalie scatorccio"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Yellowjackets",
+      "desc": "Yellowjackets airs weekly and its two timelines and mysteries feed theories that spoil reveals. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The series jumps between the 1996 crash and the survivors as adults, and each weekly episode answers a mystery fans have been guessing at.",
+      "why_h": "Who lives in 1996 is the spoiler",
+      "why": "<p>Every death in the wilderness timeline and every reveal about who ate what is discussed the same night. Fan theories and Reddit threads often put answers in their titles.</p><p>Mute the title with the main characters' names and words like episode, finale and who dies.</p>"
+    },
+    "ru": {
+      "name": "Шершни",
+      "desc": "«Шершни» выходят раз в неделю, а две временные линии и загадки рождают теории, которые спойлерят раскрытия. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал прыгает между крушением 1996 года и выжившими во взрослой жизни, и каждая еженедельная серия отвечает на загадку, которую фанаты угадывали.",
+      "why_h": "Спойлер — кто выживет в 1996-м",
+      "why": "<p>Каждую смерть в линии в лесу и каждое раскрытие обсуждают в ту же ночь. Теории фанатов и треды на Reddit часто выносят ответы в заголовок.</p><p>Мьють название вместе с именами главных героинь и словами «серия», «финал» и «кто умрёт».</p>"
+    },
+    "uk": {
+      "name": "Жовті кофтинки"
+    },
+    "pl": {
+      "name": "Yellowjackets",
+      "desc": "Yellowjackets wychodzi co tydzień, a dwie linie czasu i zagadki rodzą teorie, które spoilerują odkrycia. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial skacze między katastrofą z 1996 roku a dorosłymi ocalałymi, a każdy cotygodniowy odcinek odpowiada na zagadkę, którą fani zgadywali.",
+      "why_h": "Spoiler to kto przeżyje w 1996",
+      "why": "<p>Każdą śmierć w linii w dziczy i każde odkrycie omawia się tej samej nocy. Teorie fanów i wątki na Reddicie często dają odpowiedzi w tytułach.</p><p>Wycisz tytuł razem z imionami głównych bohaterek i słowami odcinek, finał i kto zginie.</p>"
+    },
+    "de": {
+      "name": "Yellowjackets"
+    },
+    "fr": {
+      "name": "Yellowjackets"
+    },
+    "es": {
+      "name": "Yellowjackets"
+    },
+    "it": {
+      "name": "Yellowjackets"
+    },
+    "pt-BR": {
+      "name": "Yellowjackets",
+      "desc": "Yellowjackets sai toda semana, e as duas linhas do tempo e os mistérios geram teorias que estragam as revelações. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série alterna entre o acidente de 1996 e as sobreviventes adultas, e cada episódio semanal responde a um mistério que os fãs vinham chutando.",
+      "why_h": "Quem vive em 1996 é o spoiler",
+      "why": "<p>Cada morte na linha da floresta e cada revelação são discutidas na mesma noite. Teorias de fãs e tópicos no Reddit muitas vezes colocam a resposta no título.</p><p>Silencie o título com os nomes das protagonistas e palavras como episódio, final e quem morre.</p>"
+    },
+    "tr": {
+      "name": "Yellowjackets"
+    },
+    "ja": {
+      "name": "イエロージャケッツ"
+    },
+    "ko": {
+      "name": "옐로재킷"
+    },
+    "zh-CN": {
+      "name": "黄色夹克"
+    }
   },
-  "it": {
-   "basic": [
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets finale",
-    "yellowjackets showtime"
-   ],
-   "balanced": [
-    "shauna shipman",
-    "misty quigley",
-    "lottie matthews",
-    "natalie scatorccio"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-yellowjackets-spoilers.html",
+      "block/yellowjackets.html",
+      "mute-list/yellowjackets.html"
+    ],
+    "de": [
+      "avoid-yellowjackets-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-yellowjackets-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-yellowjackets-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-yellowjackets-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-yellowjackets-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-yellowjackets-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-yellowjackets-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-yellowjackets-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-yellowjackets-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-yellowjackets-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-yellowjackets-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-yellowjackets-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "イエロージャケッツ",
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets showtime"
-   ],
-   "balanced": []
+  "legacy": {
+    "page": "avoid-yellowjackets-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "옐로재킷",
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets showtime"
-   ],
-   "balanced": []
-  },
-  "pl": {
-   "basic": [
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets finale",
-    "yellowjackets showtime"
-   ],
-   "balanced": [
-    "shauna shipman",
-    "misty quigley",
-    "lottie matthews",
-    "natalie scatorccio"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets finale",
-    "yellowjackets showtime"
-   ],
-   "balanced": [
-    "shauna shipman",
-    "misty quigley",
-    "lottie matthews",
-    "natalie scatorccio"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "шершни",
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets showtime"
-   ],
-   "balanced": []
-  },
-  "tr": {
-   "basic": [
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets finale",
-    "yellowjackets showtime"
-   ],
-   "balanced": [
-    "shauna shipman",
-    "misty quigley",
-    "lottie matthews",
-    "natalie scatorccio"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "жовті кофтинки",
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets showtime"
-   ],
-   "balanced": []
-  },
-  "zh-CN": {
-   "basic": [
-    "黄色夹克",
-    "yellowjackets",
-    "yellowjackets season 4",
-    "yellowjackets showtime"
-   ],
-   "balanced": []
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-11-20",
+        "place": "United States",
+        "note": "Yellowjackets Season 4 premieres on Paramount+ on November 20.",
+        "sources": [
+          {
+            "host": "forbes.com",
+            "url": "https://www.forbes.com/sites/erikkain/2026/11/18/yellowjackets-season-4-release-time-schedule-premiere-recap/",
+            "quote": "Yellowjackets' Season 4 premieres November 20 on Paramount+."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-21",
+        "place": "India",
+        "note": "Viewers in India will be able to stream the new episodes on JioHotstar starting November 21, 2026.",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/09/yellowjackets-season-4-release-date-cast-plot-details.html",
+            "quote": "Viewers in India will be able to stream the new episodes on JioHotstar starting November 21, 2026."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Yellowjackets",
-   "desc": "Yellowjackets airs weekly and its two timelines and mysteries feed theories that spoil reveals. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The series jumps between the 1996 crash and the survivors as adults, and each weekly episode answers a mystery fans have been guessing at.",
-   "why_h": "Who lives in 1996 is the spoiler",
-   "why": "<p>Every death in the wilderness timeline and every reveal about who ate what is discussed the same night. Fan theories and Reddit threads often put answers in their titles.</p><p>Mute the title with the main characters' names and words like episode, finale and who dies.</p>"
-  },
-  "ru": {
-   "name": "Шершни",
-   "desc": "«Шершни» выходят раз в неделю, а две временные линии и загадки рождают теории, которые спойлерят раскрытия. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал прыгает между крушением 1996 года и выжившими во взрослой жизни, и каждая еженедельная серия отвечает на загадку, которую фанаты угадывали.",
-   "why_h": "Спойлер — кто выживет в 1996-м",
-   "why": "<p>Каждую смерть в линии в лесу и каждое раскрытие обсуждают в ту же ночь. Теории фанатов и треды на Reddit часто выносят ответы в заголовок.</p><p>Мьють название вместе с именами главных героинь и словами «серия», «финал» и «кто умрёт».</p>"
-  },
-  "uk": {
-   "name": "Жовті кофтинки"
-  },
-  "pl": {
-   "name": "Yellowjackets",
-   "desc": "Yellowjackets wychodzi co tydzień, a dwie linie czasu i zagadki rodzą teorie, które spoilerują odkrycia. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial skacze między katastrofą z 1996 roku a dorosłymi ocalałymi, a każdy cotygodniowy odcinek odpowiada na zagadkę, którą fani zgadywali.",
-   "why_h": "Spoiler to kto przeżyje w 1996",
-   "why": "<p>Każdą śmierć w linii w dziczy i każde odkrycie omawia się tej samej nocy. Teorie fanów i wątki na Reddicie często dają odpowiedzi w tytułach.</p><p>Wycisz tytuł razem z imionami głównych bohaterek i słowami odcinek, finał i kto zginie.</p>"
-  },
-  "de": {
-   "name": "Yellowjackets"
-  },
-  "fr": {
-   "name": "Yellowjackets"
-  },
-  "es": {
-   "name": "Yellowjackets"
-  },
-  "it": {
-   "name": "Yellowjackets"
-  },
-  "pt-BR": {
-   "name": "Yellowjackets",
-   "desc": "Yellowjackets sai toda semana, e as duas linhas do tempo e os mistérios geram teorias que estragam as revelações. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série alterna entre o acidente de 1996 e as sobreviventes adultas, e cada episódio semanal responde a um mistério que os fãs vinham chutando.",
-   "why_h": "Quem vive em 1996 é o spoiler",
-   "why": "<p>Cada morte na linha da floresta e cada revelação são discutidas na mesma noite. Teorias de fãs e tópicos no Reddit muitas vezes colocam a resposta no título.</p><p>Silencie o título com os nomes das protagonistas e palavras como episódio, final e quem morre.</p>"
-  },
-  "tr": {
-   "name": "Yellowjackets"
-  },
-  "ja": {
-   "name": "イエロージャケッツ"
-  },
-  "ko": {
-   "name": "옐로재킷"
-  },
-  "zh-CN": {
-   "name": "黄色夹克"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-yellowjackets-spoilers.html",
-   "block/yellowjackets.html",
-   "mute-list/yellowjackets.html"
-  ],
-  "de": [
-   "avoid-yellowjackets-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-yellowjackets-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-yellowjackets-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-yellowjackets-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-yellowjackets-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-yellowjackets-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-yellowjackets-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-yellowjackets-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-yellowjackets-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-yellowjackets-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-yellowjackets-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-yellowjackets-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-yellowjackets-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

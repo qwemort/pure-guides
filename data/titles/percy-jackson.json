@@ -1,311 +1,345 @@
 {
- "id": "percy-jackson",
- "slug": "percy-jackson",
- "media": "tv",
- "url": "/tv/percy-jackson/",
- "names": {
-  "en": "Percy Jackson and the Olympians",
-  "ru": "Перси Джексон и олимпийцы",
-  "uk": "Персі Джексон і олімпійці",
-  "pl": "Percy Jackson i bogowie olimpijscy",
-  "de": "Percy Jackson: Die Serie",
-  "fr": "Percy Jackson et les Olympiens",
-  "es": "Percy Jackson y los dioses del Olimpo",
-  "it": "Percy Jackson e gli dei dell'Olimpo",
-  "pt-BR": "Percy Jackson e os Olimpianos",
-  "tr": "Percy Jackson ve Olimposlular",
-  "ja": "パーシー・ジャクソンとオリンポスの神々",
-  "ko": "퍼시 잭슨과 올림포스의 신들",
-  "zh-CN": "波西·杰克逊与奥林匹斯众神"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2023-12-19"
- },
- "season": null,
- "wikidata": "Q96749211",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson season 2",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "annabeth",
-    "luke castellan",
-    "grover underwood"
-   ]
+  "id": "percy-jackson",
+  "slug": "percy-jackson",
+  "media": "tv",
+  "url": "/tv/percy-jackson/",
+  "names": {
+    "en": "Percy Jackson and the Olympians",
+    "ru": "Перси Джексон и олимпийцы",
+    "uk": "Персі Джексон і олімпійці",
+    "pl": "Percy Jackson i bogowie olimpijscy",
+    "de": "Percy Jackson: Die Serie",
+    "fr": "Percy Jackson et les Olympiens",
+    "es": "Percy Jackson y los dioses del Olimpo",
+    "it": "Percy Jackson e gli dei dell'Olimpo",
+    "pt-BR": "Percy Jackson e os Olimpianos",
+    "tr": "Percy Jackson ve Olimposlular",
+    "ja": "パーシー・ジャクソンとオリンポスの神々",
+    "ko": "퍼시 잭슨과 올림포스의 신들",
+    "zh-CN": "波西·杰克逊与奥林匹斯众神"
   },
-  "de": {
-   "basic": [
-    "percy jackson: die serie",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "annabeth",
-    "luke castellan",
-    "grover underwood"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2023-12-19"
   },
-  "es": {
-   "basic": [
-    "percy jackson y los dioses del olimpo",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "annabeth",
-    "luke castellan",
-    "grover underwood"
-   ]
+  "season": null,
+  "wikidata": "Q96749211",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson season 2",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "annabeth",
+        "luke castellan",
+        "grover underwood"
+      ]
+    },
+    "de": {
+      "basic": [
+        "percy jackson: die serie",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "annabeth",
+        "luke castellan",
+        "grover underwood"
+      ]
+    },
+    "es": {
+      "basic": [
+        "percy jackson y los dioses del olimpo",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "annabeth",
+        "luke castellan",
+        "grover underwood"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "percy jackson et les olympiens",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "annabeth",
+        "luke castellan",
+        "grover underwood"
+      ]
+    },
+    "it": {
+      "basic": [
+        "percy jackson e gli dei dell'olimpo",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "annabeth",
+        "luke castellan",
+        "grover underwood"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "パーシー・ジャクソンとオリンポスの神々",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "アナベス",
+        "ルーク・カステラン"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "퍼시 잭슨과 올림포스의 신들",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "애나베스",
+        "루크 카스텔란"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "percy jackson i bogowie olimpijscy",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "annabeth",
+        "luke castellan",
+        "grover underwood"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "percy jackson e os olimpianos",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "annabeth",
+        "luke castellan",
+        "grover underwood"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "перси джексон и олимпийцы",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "аннабет",
+        "люк кастеллан"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "percy jackson ve olimposlular",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "annabeth",
+        "luke castellan",
+        "grover underwood"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "персі джексон і олімпійці",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "аннабет",
+        "люк кастеллан"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "波西·杰克逊与奥林匹斯众神",
+        "percy jackson series",
+        "percy jackson and the olympians",
+        "percy jackson disney+"
+      ],
+      "balanced": [
+        "安娜贝丝",
+        "卢克·卡斯特兰"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "percy jackson et les olympiens",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "annabeth",
-    "luke castellan",
-    "grover underwood"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Percy Jackson and the Olympians",
+      "desc": "Percy Jackson and the Olympians follows Rick Riordan's books, so readers know each season's twists. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The Disney+ series adapts Rick Riordan's books, one book per season, so readers already know the betrayals and reveals.",
+      "why_h": "Each season is a book readers know",
+      "why": "<p>Book fans have known the series' biggest betrayal and prophecy for years and mention them freely under trailers and episode clips. Episodes come out weekly, so the risk lasts the whole season.</p><p>Mute the title with the book's name for the current season and words like book, prophecy and ending.</p>"
+    },
+    "ru": {
+      "name": "Перси Джексон и олимпийцы",
+      "desc": "«Перси Джексон и олимпийцы» идёт по книгам Рика Риордана, так что читатели знают повороты каждого сезона. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал Disney+ экранизирует книги Рика Риордана, по книге на сезон, так что читатели уже знают предательства и раскрытия.",
+      "why_h": "Каждый сезон — книга, которую читатели знают",
+      "why": "<p>Фанаты книг годами знают главное предательство и пророчество серии и спокойно упоминают их под трейлерами и клипами серий. Серии выходят раз в неделю, так что риск держится весь сезон.</p><p>Мьють название вместе с названием книги текущего сезона и словами «книга», «пророчество» и «концовка».</p>"
+    },
+    "uk": {
+      "name": "Персі Джексон і олімпійці"
+    },
+    "pl": {
+      "name": "Percy Jackson i bogowie olimpijscy",
+      "desc": "Percy Jackson i bogowie olimpijscy idzie za książkami Ricka Riordana, więc czytelnicy znają zwroty każdego sezonu. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial Disney+ adaptuje książki Ricka Riordana, książka na sezon, więc czytelnicy znają zdrady i odkrycia.",
+      "why_h": "Każdy sezon to książka, którą czytelnicy znają",
+      "why": "<p>Fani książek od lat znają największą zdradę i przepowiednię serii i swobodnie wspominają je pod zwiastunami i klipami. Odcinki wychodzą co tydzień, więc ryzyko trwa cały sezon.</p><p>Wycisz tytuł razem z tytułem książki z obecnego sezonu i słowami książka, przepowiednia i zakończenie.</p>"
+    },
+    "de": {
+      "name": "Percy Jackson: Die Serie"
+    },
+    "fr": {
+      "name": "Percy Jackson et les Olympiens"
+    },
+    "es": {
+      "name": "Percy Jackson y los dioses del Olimpo"
+    },
+    "it": {
+      "name": "Percy Jackson e gli dei dell'Olimpo"
+    },
+    "pt-BR": {
+      "name": "Percy Jackson e os Olimpianos",
+      "desc": "Percy Jackson e os Olimpianos segue os livros de Rick Riordan, então os leitores conhecem as viradas de cada temporada. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série do Disney+ adapta os livros de Rick Riordan, um livro por temporada, então os leitores já conhecem as traições e revelações.",
+      "why_h": "Cada temporada é um livro que os leitores conhecem",
+      "why": "<p>Os fãs dos livros conhecem há anos a maior traição e a profecia da série e falam disso à vontade em trailers e clipes. Os episódios saem toda semana, então o risco dura a temporada inteira.</p><p>Silencie o título com o nome do livro da temporada atual e palavras como livro, profecia e final.</p>"
+    },
+    "tr": {
+      "name": "Percy Jackson ve Olimposlular"
+    },
+    "ja": {
+      "name": "パーシー・ジャクソンとオリンポスの神々"
+    },
+    "ko": {
+      "name": "퍼시 잭슨과 올림포스의 신들"
+    },
+    "zh-CN": {
+      "name": "波西·杰克逊与奥林匹斯众神"
+    }
   },
-  "it": {
-   "basic": [
-    "percy jackson e gli dei dell'olimpo",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "annabeth",
-    "luke castellan",
-    "grover underwood"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-percy-jackson-spoilers.html",
+      "block/percy-jackson.html",
+      "mute-list/percy-jackson.html"
+    ],
+    "de": [
+      "avoid-percy-jackson-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-percy-jackson-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-percy-jackson-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-percy-jackson-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-percy-jackson-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-percy-jackson-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-percy-jackson-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-percy-jackson-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-percy-jackson-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-percy-jackson-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-percy-jackson-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-percy-jackson-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "パーシー・ジャクソンとオリンポスの神々",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "アナベス",
-    "ルーク・カステラン"
-   ]
+  "legacy": {
+    "page": "avoid-percy-jackson-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "퍼시 잭슨과 올림포스의 신들",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "애나베스",
-    "루크 카스텔란"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "percy jackson i bogowie olimpijscy",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "annabeth",
-    "luke castellan",
-    "grover underwood"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "percy jackson e os olimpianos",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "annabeth",
-    "luke castellan",
-    "grover underwood"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "перси джексон и олимпийцы",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "аннабет",
-    "люк кастеллан"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "percy jackson ve olimposlular",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "annabeth",
-    "luke castellan",
-    "grover underwood"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "персі джексон і олімпійці",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "аннабет",
-    "люк кастеллан"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "波西·杰克逊与奥林匹斯众神",
-    "percy jackson series",
-    "percy jackson and the olympians",
-    "percy jackson disney+"
-   ],
-   "balanced": [
-    "安娜贝丝",
-    "卢克·卡斯特兰"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2026-11-17",
+        "place": "New York City",
+        "note": "World premiere held at the Empire State Building",
+        "sources": [
+          {
+            "host": "bckonline.com",
+            "url": "https://bckonline.com/2026/11/21/leah-sava-jeffries-steps-out-for-percy-jackson-and-the-olympians-season-3-premiere/",
+            "quote": "Leah Sava Jeffries,17, stepped out in style for the world premiere of Percy Jackson and the Olympians Season 3 in New York City on Tuesday, November 17."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-11-20",
+        "place": "United States",
+        "note": "Season 3 released on Disney+ and Hulu",
+        "sources": [
+          {
+            "host": "bckonline.com",
+            "url": "https://bckonline.com/2026/11/21/leah-sava-jeffries-steps-out-for-percy-jackson-and-the-olympians-season-3-premiere/",
+            "quote": "Season 3 premiered on Friday, November 20, with two episodes available to stream on both platforms."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Percy Jackson and the Olympians",
-   "desc": "Percy Jackson and the Olympians follows Rick Riordan's books, so readers know each season's twists. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The Disney+ series adapts Rick Riordan's books, one book per season, so readers already know the betrayals and reveals.",
-   "why_h": "Each season is a book readers know",
-   "why": "<p>Book fans have known the series' biggest betrayal and prophecy for years and mention them freely under trailers and episode clips. Episodes come out weekly, so the risk lasts the whole season.</p><p>Mute the title with the book's name for the current season and words like book, prophecy and ending.</p>"
-  },
-  "ru": {
-   "name": "Перси Джексон и олимпийцы",
-   "desc": "«Перси Джексон и олимпийцы» идёт по книгам Рика Риордана, так что читатели знают повороты каждого сезона. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал Disney+ экранизирует книги Рика Риордана, по книге на сезон, так что читатели уже знают предательства и раскрытия.",
-   "why_h": "Каждый сезон — книга, которую читатели знают",
-   "why": "<p>Фанаты книг годами знают главное предательство и пророчество серии и спокойно упоминают их под трейлерами и клипами серий. Серии выходят раз в неделю, так что риск держится весь сезон.</p><p>Мьють название вместе с названием книги текущего сезона и словами «книга», «пророчество» и «концовка».</p>"
-  },
-  "uk": {
-   "name": "Персі Джексон і олімпійці"
-  },
-  "pl": {
-   "name": "Percy Jackson i bogowie olimpijscy",
-   "desc": "Percy Jackson i bogowie olimpijscy idzie za książkami Ricka Riordana, więc czytelnicy znają zwroty każdego sezonu. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial Disney+ adaptuje książki Ricka Riordana, książka na sezon, więc czytelnicy znają zdrady i odkrycia.",
-   "why_h": "Każdy sezon to książka, którą czytelnicy znają",
-   "why": "<p>Fani książek od lat znają największą zdradę i przepowiednię serii i swobodnie wspominają je pod zwiastunami i klipami. Odcinki wychodzą co tydzień, więc ryzyko trwa cały sezon.</p><p>Wycisz tytuł razem z tytułem książki z obecnego sezonu i słowami książka, przepowiednia i zakończenie.</p>"
-  },
-  "de": {
-   "name": "Percy Jackson: Die Serie"
-  },
-  "fr": {
-   "name": "Percy Jackson et les Olympiens"
-  },
-  "es": {
-   "name": "Percy Jackson y los dioses del Olimpo"
-  },
-  "it": {
-   "name": "Percy Jackson e gli dei dell'Olimpo"
-  },
-  "pt-BR": {
-   "name": "Percy Jackson e os Olimpianos",
-   "desc": "Percy Jackson e os Olimpianos segue os livros de Rick Riordan, então os leitores conhecem as viradas de cada temporada. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série do Disney+ adapta os livros de Rick Riordan, um livro por temporada, então os leitores já conhecem as traições e revelações.",
-   "why_h": "Cada temporada é um livro que os leitores conhecem",
-   "why": "<p>Os fãs dos livros conhecem há anos a maior traição e a profecia da série e falam disso à vontade em trailers e clipes. Os episódios saem toda semana, então o risco dura a temporada inteira.</p><p>Silencie o título com o nome do livro da temporada atual e palavras como livro, profecia e final.</p>"
-  },
-  "tr": {
-   "name": "Percy Jackson ve Olimposlular"
-  },
-  "ja": {
-   "name": "パーシー・ジャクソンとオリンポスの神々"
-  },
-  "ko": {
-   "name": "퍼시 잭슨과 올림포스의 신들"
-  },
-  "zh-CN": {
-   "name": "波西·杰克逊与奥林匹斯众神"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-percy-jackson-spoilers.html",
-   "block/percy-jackson.html",
-   "mute-list/percy-jackson.html"
-  ],
-  "de": [
-   "avoid-percy-jackson-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-percy-jackson-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-percy-jackson-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-percy-jackson-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-percy-jackson-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-percy-jackson-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-percy-jackson-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-percy-jackson-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-percy-jackson-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-percy-jackson-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-percy-jackson-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-percy-jackson-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-percy-jackson-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

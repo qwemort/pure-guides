@@ -1,311 +1,392 @@
 {
- "id": "tokyo-revengers",
- "slug": "tokyo-revengers",
- "media": "anime",
- "url": "/anime/tokyo-revengers/",
- "names": {
-  "en": "Tokyo Revengers",
-  "ru": "Токийские мстители",
-  "uk": "Токійські месники",
-  "pl": "Tokyo Revengers",
-  "de": "Tokyo Revengers",
-  "fr": "Tokyo Revengers",
-  "es": "Tokyo Revengers",
-  "it": "Tokyo Revengers",
-  "pt-BR": "Tokyo Revengers",
-  "tr": "Tokyo Revengers",
-  "ja": "東京リベンジャーズ",
-  "ko": "도쿄 리벤저스",
-  "zh-CN": "东京复仇者"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2017-03-01"
- },
- "season": null,
- "wikidata": "Q63981675",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "tokyo revengers season 4",
-    "toman"
-   ],
-   "balanced": [
-    "takemichi",
-    "draken",
-    "manjiro sano"
-   ]
+  "id": "tokyo-revengers",
+  "slug": "tokyo-revengers",
+  "media": "anime",
+  "url": "/anime/tokyo-revengers/",
+  "names": {
+    "en": "Tokyo Revengers",
+    "ru": "Токийские мстители",
+    "uk": "Токійські месники",
+    "pl": "Tokyo Revengers",
+    "de": "Tokyo Revengers",
+    "fr": "Tokyo Revengers",
+    "es": "Tokyo Revengers",
+    "it": "Tokyo Revengers",
+    "pt-BR": "Tokyo Revengers",
+    "tr": "Tokyo Revengers",
+    "ja": "東京リベンジャーズ",
+    "ko": "도쿄 리벤저스",
+    "zh-CN": "东京复仇者"
   },
-  "de": {
-   "basic": [
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "tokyo revengers season 4",
-    "toman"
-   ],
-   "balanced": [
-    "takemichi",
-    "draken",
-    "manjiro sano"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2017-03-01"
   },
-  "es": {
-   "basic": [
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "tokyo revengers season 4",
-    "toman"
-   ],
-   "balanced": [
-    "takemichi",
-    "draken",
-    "manjiro sano"
-   ]
+  "season": null,
+  "wikidata": "Q63981675",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "tokyo revengers season 4",
+        "toman"
+      ],
+      "balanced": [
+        "takemichi",
+        "draken",
+        "manjiro sano"
+      ]
+    },
+    "de": {
+      "basic": [
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "tokyo revengers season 4",
+        "toman"
+      ],
+      "balanced": [
+        "takemichi",
+        "draken",
+        "manjiro sano"
+      ]
+    },
+    "es": {
+      "basic": [
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "tokyo revengers season 4",
+        "toman"
+      ],
+      "balanced": [
+        "takemichi",
+        "draken",
+        "manjiro sano"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "tokyo revengers season 4",
+        "toman"
+      ],
+      "balanced": [
+        "takemichi",
+        "draken",
+        "manjiro sano"
+      ]
+    },
+    "it": {
+      "basic": [
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "tokyo revengers season 4",
+        "toman"
+      ],
+      "balanced": [
+        "takemichi",
+        "draken",
+        "manjiro sano"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "東京リベンジャーズ",
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "toman"
+      ],
+      "balanced": [
+        "武道",
+        "ドラケン"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "도쿄 리벤저스",
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "toman"
+      ],
+      "balanced": [
+        "타케미치",
+        "드라켄"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "tokyo revengers season 4",
+        "toman"
+      ],
+      "balanced": [
+        "takemichi",
+        "draken",
+        "manjiro sano"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "tokyo revengers season 4",
+        "toman"
+      ],
+      "balanced": [
+        "takemichi",
+        "draken",
+        "manjiro sano"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "токийские мстители",
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "toman"
+      ],
+      "balanced": [
+        "такемичи",
+        "дракен"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "tokyo revengers season 4",
+        "toman"
+      ],
+      "balanced": [
+        "takemichi",
+        "draken",
+        "manjiro sano"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "токійські месники",
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "toman"
+      ],
+      "balanced": [
+        "такемічі",
+        "дракен"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "东京复仇者",
+        "tokyo revengers",
+        "tokyo revengers anime",
+        "toman"
+      ],
+      "balanced": [
+        "武道",
+        "龙宫寺坚"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "tokyo revengers season 4",
-    "toman"
-   ],
-   "balanced": [
-    "takemichi",
-    "draken",
-    "manjiro sano"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Tokyo Revengers",
+      "desc": "The Tokyo Revengers manga ended in 2022 and its ending is still debated. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Ken Wakui's manga finished in 2022, and its time-travel ending split fans, so it is still argued about online.",
+      "why_h": "A divisive ending lives on",
+      "why": "<p>Time travel means every arc changes who lives and who dies, and readers know the final timeline. Debates about the ending and Mikey's fate come up under almost any clip.</p><p>Mute the title with Mikey, Takemichi and words like manga, ending and final timeline.</p>"
+    },
+    "ru": {
+      "name": "Токийские мстители",
+      "desc": "Манга «Токийские мстители» закончилась в 2022 году, а её концовку до сих пор обсуждают. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Манга Кэна Вакуи закончилась в 2022 году, и концовка с путешествиями во времени расколола фанатов, поэтому о ней спорят до сих пор.",
+      "why_h": "Спорная концовка никуда не делась",
+      "why": "<p>Из-за путешествий во времени каждая арка меняет, кто жив, а кто нет, и читатели знают последнюю временную линию. Споры о концовке и судьбе Майки всплывают почти под любым клипом.</p><p>Мьють название вместе с «Майки», «Такэмити» и словами «манга», «концовка» и «финальная линия».</p>"
+    },
+    "uk": {
+      "name": "Токійські месники"
+    },
+    "pl": {
+      "name": "Tokyo Revengers",
+      "desc": "Manga Tokyo Revengers skończyła się w 2022 roku, a o zakończeniu wciąż się dyskutuje. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Manga Kena Wakuiego skończyła się w 2022 roku, a zakończenie z podróżami w czasie podzieliło fanów, więc spory trwają.",
+      "why_h": "Kontrowersyjne zakończenie wciąż żyje",
+      "why": "<p>Przez podróże w czasie każdy arc zmienia, kto żyje, a kto ginie, a czytelnicy znają ostatnią linię czasu. Kłótnie o zakończenie i los Mikeya wracają pod prawie każdym klipem.</p><p>Wycisz tytuł razem z Mikey, Takemichi i słowami manga, zakończenie i ostatnia linia czasu.</p>"
+    },
+    "de": {
+      "name": "Tokyo Revengers"
+    },
+    "fr": {
+      "name": "Tokyo Revengers"
+    },
+    "es": {
+      "name": "Tokyo Revengers"
+    },
+    "it": {
+      "name": "Tokyo Revengers"
+    },
+    "pt-BR": {
+      "name": "Tokyo Revengers",
+      "desc": "O mangá de Tokyo Revengers terminou em 2022 e o final ainda é discutido. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O mangá de Ken Wakui terminou em 2022, e o final com viagem no tempo dividiu os fãs, então ainda gera briga na internet.",
+      "why_h": "Um final polêmico que não some",
+      "why": "<p>Com viagem no tempo, cada arco muda quem vive e quem morre, e os leitores conhecem a linha do tempo final. Discussões sobre o final e o destino de Mikey aparecem em quase todo clipe.</p><p>Silencie o título com Mikey, Takemichi e palavras como mangá, final e linha do tempo final.</p>"
+    },
+    "tr": {
+      "name": "Tokyo Revengers"
+    },
+    "ja": {
+      "name": "東京リベンジャーズ"
+    },
+    "ko": {
+      "name": "도쿄 리벤저스"
+    },
+    "zh-CN": {
+      "name": "东京复仇者"
+    }
   },
-  "it": {
-   "basic": [
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "tokyo revengers season 4",
-    "toman"
-   ],
-   "balanced": [
-    "takemichi",
-    "draken",
-    "manjiro sano"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-tokyo-revengers-spoilers.html",
+      "block/tokyo-revengers.html",
+      "mute-list/tokyo-revengers.html"
+    ],
+    "de": [
+      "avoid-tokyo-revengers-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-tokyo-revengers-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-tokyo-revengers-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-tokyo-revengers-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-tokyo-revengers-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-tokyo-revengers-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-tokyo-revengers-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-tokyo-revengers-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-tokyo-revengers-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-tokyo-revengers-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-tokyo-revengers-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-tokyo-revengers-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "東京リベンジャーズ",
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "toman"
-   ],
-   "balanced": [
-    "武道",
-    "ドラケン"
-   ]
+  "legacy": {
+    "page": "avoid-tokyo-revengers-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "도쿄 리벤저스",
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "toman"
-   ],
-   "balanced": [
-    "타케미치",
-    "드라켄"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "tokyo revengers season 4",
-    "toman"
-   ],
-   "balanced": [
-    "takemichi",
-    "draken",
-    "manjiro sano"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "tokyo revengers season 4",
-    "toman"
-   ],
-   "balanced": [
-    "takemichi",
-    "draken",
-    "manjiro sano"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "токийские мстители",
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "toman"
-   ],
-   "balanced": [
-    "такемичи",
-    "дракен"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "tokyo revengers season 4",
-    "toman"
-   ],
-   "balanced": [
-    "takemichi",
-    "draken",
-    "manjiro sano"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "токійські месники",
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "toman"
-   ],
-   "balanced": [
-    "такемічі",
-    "дракен"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "东京复仇者",
-    "tokyo revengers",
-    "tokyo revengers anime",
-    "toman"
-   ],
-   "balanced": [
-    "武道",
-    "龙宫寺坚"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2017-03-01",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q63981675",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-10-02",
+        "place": "Japan",
+        "note": "War of the Three Titans Arc premieres in October 2026",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/articles/tokyo-revengers-sets-october-premiere-171022997.html",
+            "quote": "The new arc of \"Tokyo Revengers,\" titled \"War of the Three Titans,\" is set to premiere in October 2026"
+          },
+          {
+            "host": "hypebeast.com",
+            "url": "https://hypebeast.com/2026/8/tokyo-revengers-season-4-war-of-the-three-titans-arc-anime-trailer-theme-song-reveal-release-info",
+            "quote": "A new official trailer for Tokyo Revengers : War of the Three Titans Arc has been officially unveiled, confirming that the new anime season will premiere in Japan on October 2, 2026."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-10-02",
+        "place": "",
+        "note": "Will air on Disney+ starting October 2, 2026",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/articles/tokyo-revengers-sets-october-premiere-171022997.html",
+            "quote": "\"The Tokyo Revengers: War of the Three Titans Arc\" will air on Disney+ starting October 2, 2026, streaming every Friday at 2 a.m. Japan time."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-10-02",
+        "place": "United States",
+        "note": "Episode 1 makes debut on October 2nd on Hulu and Disney+",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/tokyo-revengers-season-4-drops-first-look-synopsis-for-premiere-ahead-of-october-debut/",
+            "quote": "Tokyo Revengers: War of the Three Titans Arc Episode 1 is titled \"Break up,\" and will be making its debut on October 2nd with Hulu and Hulu on Disney+ in the United States, and Disney+ in international territories."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-10-04",
+        "place": "",
+        "note": "Season 4 episode 10 release date",
+        "sources": [
+          {
+            "host": "fictionhorizon.com",
+            "url": "https://fictionhorizon.com/tokyo-revengers-season-4-episode-10-release-date-time-where-to-watch-and-preview/",
+            "quote": "the tenth episode of 'Tokyo Revengers' is set for Friday, December 4."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Tokyo Revengers",
-   "desc": "The Tokyo Revengers manga ended in 2022 and its ending is still debated. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Ken Wakui's manga finished in 2022, and its time-travel ending split fans, so it is still argued about online.",
-   "why_h": "A divisive ending lives on",
-   "why": "<p>Time travel means every arc changes who lives and who dies, and readers know the final timeline. Debates about the ending and Mikey's fate come up under almost any clip.</p><p>Mute the title with Mikey, Takemichi and words like manga, ending and final timeline.</p>"
-  },
-  "ru": {
-   "name": "Токийские мстители",
-   "desc": "Манга «Токийские мстители» закончилась в 2022 году, а её концовку до сих пор обсуждают. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Манга Кэна Вакуи закончилась в 2022 году, и концовка с путешествиями во времени расколола фанатов, поэтому о ней спорят до сих пор.",
-   "why_h": "Спорная концовка никуда не делась",
-   "why": "<p>Из-за путешествий во времени каждая арка меняет, кто жив, а кто нет, и читатели знают последнюю временную линию. Споры о концовке и судьбе Майки всплывают почти под любым клипом.</p><p>Мьють название вместе с «Майки», «Такэмити» и словами «манга», «концовка» и «финальная линия».</p>"
-  },
-  "uk": {
-   "name": "Токійські месники"
-  },
-  "pl": {
-   "name": "Tokyo Revengers",
-   "desc": "Manga Tokyo Revengers skończyła się w 2022 roku, a o zakończeniu wciąż się dyskutuje. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Manga Kena Wakuiego skończyła się w 2022 roku, a zakończenie z podróżami w czasie podzieliło fanów, więc spory trwają.",
-   "why_h": "Kontrowersyjne zakończenie wciąż żyje",
-   "why": "<p>Przez podróże w czasie każdy arc zmienia, kto żyje, a kto ginie, a czytelnicy znają ostatnią linię czasu. Kłótnie o zakończenie i los Mikeya wracają pod prawie każdym klipem.</p><p>Wycisz tytuł razem z Mikey, Takemichi i słowami manga, zakończenie i ostatnia linia czasu.</p>"
-  },
-  "de": {
-   "name": "Tokyo Revengers"
-  },
-  "fr": {
-   "name": "Tokyo Revengers"
-  },
-  "es": {
-   "name": "Tokyo Revengers"
-  },
-  "it": {
-   "name": "Tokyo Revengers"
-  },
-  "pt-BR": {
-   "name": "Tokyo Revengers",
-   "desc": "O mangá de Tokyo Revengers terminou em 2022 e o final ainda é discutido. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O mangá de Ken Wakui terminou em 2022, e o final com viagem no tempo dividiu os fãs, então ainda gera briga na internet.",
-   "why_h": "Um final polêmico que não some",
-   "why": "<p>Com viagem no tempo, cada arco muda quem vive e quem morre, e os leitores conhecem a linha do tempo final. Discussões sobre o final e o destino de Mikey aparecem em quase todo clipe.</p><p>Silencie o título com Mikey, Takemichi e palavras como mangá, final e linha do tempo final.</p>"
-  },
-  "tr": {
-   "name": "Tokyo Revengers"
-  },
-  "ja": {
-   "name": "東京リベンジャーズ"
-  },
-  "ko": {
-   "name": "도쿄 리벤저스"
-  },
-  "zh-CN": {
-   "name": "东京复仇者"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-tokyo-revengers-spoilers.html",
-   "block/tokyo-revengers.html",
-   "mute-list/tokyo-revengers.html"
-  ],
-  "de": [
-   "avoid-tokyo-revengers-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-tokyo-revengers-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-tokyo-revengers-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-tokyo-revengers-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-tokyo-revengers-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-tokyo-revengers-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-tokyo-revengers-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-tokyo-revengers-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-tokyo-revengers-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-tokyo-revengers-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-tokyo-revengers-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-tokyo-revengers-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-tokyo-revengers-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

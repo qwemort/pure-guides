@@ -1,303 +1,337 @@
 {
- "id": "sekiro-no-defeat",
- "slug": "sekiro-no-defeat",
- "media": "anime",
- "url": "/anime/sekiro-no-defeat/",
- "names": {
-  "en": "Sekiro: No Defeat",
-  "ru": "Sekiro: Без поражений",
-  "uk": "Sekiro: Без поразок",
-  "pl": "Sekiro: No Defeat",
-  "de": "Sekiro: No Defeat",
-  "fr": "Sekiro: No Defeat",
-  "es": "Sekiro: No Defeat",
-  "it": "Sekiro: No Defeat",
-  "pt-BR": "Sekiro: No Defeat",
-  "tr": "Sekiro: No Defeat",
-  "ja": "SEKIRO: NO DEFEAT",
-  "ko": "세키로: 노 디피트",
-  "zh-CN": "只狼：不败"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": null
- },
- "season": null,
- "wikidata": "Q135909068",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro: no defeat",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "genichiro",
-    "isshin"
-   ]
+  "id": "sekiro-no-defeat",
+  "slug": "sekiro-no-defeat",
+  "media": "anime",
+  "url": "/anime/sekiro-no-defeat/",
+  "names": {
+    "en": "Sekiro: No Defeat",
+    "ru": "Sekiro: Без поражений",
+    "uk": "Sekiro: Без поразок",
+    "pl": "Sekiro: No Defeat",
+    "de": "Sekiro: No Defeat",
+    "fr": "Sekiro: No Defeat",
+    "es": "Sekiro: No Defeat",
+    "it": "Sekiro: No Defeat",
+    "pt-BR": "Sekiro: No Defeat",
+    "tr": "Sekiro: No Defeat",
+    "ja": "SEKIRO: NO DEFEAT",
+    "ko": "세키로: 노 디피트",
+    "zh-CN": "只狼：不败"
   },
-  "de": {
-   "basic": [
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro: no defeat",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "genichiro",
-    "isshin"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": null
   },
-  "es": {
-   "basic": [
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro: no defeat",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "genichiro",
-    "isshin"
-   ]
+  "season": null,
+  "wikidata": "Q135909068",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro: no defeat",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "genichiro",
+        "isshin"
+      ]
+    },
+    "de": {
+      "basic": [
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro: no defeat",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "genichiro",
+        "isshin"
+      ]
+    },
+    "es": {
+      "basic": [
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro: no defeat",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "genichiro",
+        "isshin"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro: no defeat",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "genichiro",
+        "isshin"
+      ]
+    },
+    "it": {
+      "basic": [
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro: no defeat",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "genichiro",
+        "isshin"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "隻狼 アニメ",
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "弦一郎",
+        "一心"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "세키로: 노 디피트",
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "겐이치로",
+        "잇신"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro: no defeat",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "genichiro",
+        "isshin"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro: no defeat",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "genichiro",
+        "isshin"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "sekiro: без поражений",
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "гэнитиро",
+        "иссин"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro: no defeat",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "genichiro",
+        "isshin"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "sekiro: без поразок",
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "ґенічіро",
+        "іссін"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "只狼：不败",
+        "sekiro no defeat",
+        "sekiro anime",
+        "sekiro crunchyroll"
+      ],
+      "balanced": [
+        "弦一郎",
+        "一心"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro: no defeat",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "genichiro",
-    "isshin"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Sekiro: No Defeat",
+      "desc": "Sekiro: No Defeat is an anime based on FromSoftware's 2019 game, whose endings are well known. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "An anime based on FromSoftware's 2019 game Sekiro, so players already know the bosses and the multiple endings.",
+      "why_h": "The game's endings are common knowledge",
+      "why": "<p>Sekiro has several endings and famous boss fights, and players have discussed them for years in guides, lore videos and memes. If the anime follows the game, those videos spoil it.</p><p>Mute the title with Sekiro, Isshin, Genichiro and words like ending, boss and lore.</p>"
+    },
+    "ru": {
+      "name": "Sekiro: Без поражений",
+      "desc": "«Sekiro: Без поражений» — аниме по игре FromSoftware 2019 года, концовки которой хорошо известны. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Аниме по игре FromSoftware Sekiro 2019 года, так что игроки уже знают боссов и несколько концовок.",
+      "why_h": "Концовки игры давно всем известны",
+      "why": "<p>В Sekiro несколько концовок и знаменитые битвы с боссами, и игроки годами разбирают их в гайдах, роликах по лору и мемах. Если аниме идёт за игрой, эти ролики его спойлерят.</p><p>Мьють название вместе с Sekiro, «Иссин», «Гэнъитиро» и словами «концовка», «босс» и «лор».</p>"
+    },
+    "uk": {
+      "name": "Sekiro: Без поразок"
+    },
+    "pl": {
+      "name": "Sekiro: No Defeat",
+      "desc": "Sekiro: No Defeat to anime na podstawie gry FromSoftware z 2019 roku, której zakończenia są dobrze znane. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Anime na podstawie gry Sekiro od FromSoftware z 2019 roku, więc gracze znają bossów i kilka zakończeń.",
+      "why_h": "Zakończenia gry zna każdy",
+      "why": "<p>Sekiro ma kilka zakończeń i słynne walki z bossami, a gracze od lat omawiają je w poradnikach, filmikach o lore i memach. Jeśli anime idzie za grą, te filmiki je spoilerują.</p><p>Wycisz tytuł razem z Sekiro, Isshin, Genichiro i słowami zakończenie, boss i lore.</p>"
+    },
+    "de": {
+      "name": "Sekiro: No Defeat"
+    },
+    "fr": {
+      "name": "Sekiro: No Defeat"
+    },
+    "es": {
+      "name": "Sekiro: No Defeat"
+    },
+    "it": {
+      "name": "Sekiro: No Defeat"
+    },
+    "pt-BR": {
+      "name": "Sekiro: No Defeat",
+      "desc": "Sekiro: No Defeat é um anime baseado no jogo de 2019 da FromSoftware, cujos finais são bem conhecidos. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "Um anime baseado em Sekiro, jogo de 2019 da FromSoftware, então os jogadores já conhecem os chefes e os vários finais.",
+      "why_h": "Os finais do jogo são conhecidos",
+      "why": "<p>Sekiro tem vários finais e lutas de chefe famosas, e os jogadores falam delas há anos em guias, vídeos de lore e memes. Se o anime seguir o jogo, esses vídeos estragam a história.</p><p>Silencie o título com Sekiro, Isshin, Genichiro e palavras como final, chefe e lore.</p>"
+    },
+    "tr": {
+      "name": "Sekiro: No Defeat"
+    },
+    "ja": {
+      "name": "SEKIRO: NO DEFEAT"
+    },
+    "ko": {
+      "name": "세키로: 노 디피트"
+    },
+    "zh-CN": {
+      "name": "只狼：不败"
+    }
   },
-  "it": {
-   "basic": [
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro: no defeat",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "genichiro",
-    "isshin"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-sekiro-no-defeat-spoilers.html",
+      "block/sekiro-no-defeat.html",
+      "mute-list/sekiro-no-defeat.html"
+    ],
+    "de": [
+      "avoid-sekiro-no-defeat-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-sekiro-no-defeat-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-sekiro-no-defeat-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-sekiro-no-defeat-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-sekiro-no-defeat-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-sekiro-no-defeat-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-sekiro-no-defeat-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-sekiro-no-defeat-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-sekiro-no-defeat-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-sekiro-no-defeat-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-sekiro-no-defeat-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-sekiro-no-defeat-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "隻狼 アニメ",
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "弦一郎",
-    "一心"
-   ]
+  "legacy": {
+    "page": "avoid-sekiro-no-defeat-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "세키로: 노 디피트",
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "겐이치로",
-    "잇신"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro: no defeat",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "genichiro",
-    "isshin"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro: no defeat",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "genichiro",
-    "isshin"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "sekiro: без поражений",
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "гэнитиро",
-    "иссин"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro: no defeat",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "genichiro",
-    "isshin"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "sekiro: без поразок",
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "ґенічіро",
-    "іссін"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "只狼：不败",
-    "sekiro no defeat",
-    "sekiro anime",
-    "sekiro crunchyroll"
-   ],
-   "balanced": [
-    "弦一郎",
-    "一心"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-09-04",
+        "place": "Japan",
+        "note": "Theatrical release in Japan",
+        "sources": [
+          {
+            "host": "polygon.com",
+            "url": "https://www.polygon.com/sekiro-anime-no-defeat-release-date-crunchyroll/",
+            "quote": "The theatrically released version of the Sekiro anime was presented as a 107-minute film, but when No Defeat comes to streaming, it will offer an extended version of the adaptation."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-01-01",
+        "place": "Crunchyroll",
+        "note": "Streaming release on Crunchyroll as an 8-episode series",
+        "sources": [
+          {
+            "host": "polygon.com",
+            "url": "https://www.polygon.com/sekiro-anime-no-defeat-release-date-crunchyroll/",
+            "quote": "Crunchyroll announced Thursday that Sekiro: No Defeat will begin streaming on the anime platform in January 2027, but it will arrive on streaming in a substantially different form: as an eight-episode series, not a film."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Sekiro: No Defeat",
-   "desc": "Sekiro: No Defeat is an anime based on FromSoftware's 2019 game, whose endings are well known. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "An anime based on FromSoftware's 2019 game Sekiro, so players already know the bosses and the multiple endings.",
-   "why_h": "The game's endings are common knowledge",
-   "why": "<p>Sekiro has several endings and famous boss fights, and players have discussed them for years in guides, lore videos and memes. If the anime follows the game, those videos spoil it.</p><p>Mute the title with Sekiro, Isshin, Genichiro and words like ending, boss and lore.</p>"
-  },
-  "ru": {
-   "name": "Sekiro: Без поражений",
-   "desc": "«Sekiro: Без поражений» — аниме по игре FromSoftware 2019 года, концовки которой хорошо известны. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Аниме по игре FromSoftware Sekiro 2019 года, так что игроки уже знают боссов и несколько концовок.",
-   "why_h": "Концовки игры давно всем известны",
-   "why": "<p>В Sekiro несколько концовок и знаменитые битвы с боссами, и игроки годами разбирают их в гайдах, роликах по лору и мемах. Если аниме идёт за игрой, эти ролики его спойлерят.</p><p>Мьють название вместе с Sekiro, «Иссин», «Гэнъитиро» и словами «концовка», «босс» и «лор».</p>"
-  },
-  "uk": {
-   "name": "Sekiro: Без поразок"
-  },
-  "pl": {
-   "name": "Sekiro: No Defeat",
-   "desc": "Sekiro: No Defeat to anime na podstawie gry FromSoftware z 2019 roku, której zakończenia są dobrze znane. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Anime na podstawie gry Sekiro od FromSoftware z 2019 roku, więc gracze znają bossów i kilka zakończeń.",
-   "why_h": "Zakończenia gry zna każdy",
-   "why": "<p>Sekiro ma kilka zakończeń i słynne walki z bossami, a gracze od lat omawiają je w poradnikach, filmikach o lore i memach. Jeśli anime idzie za grą, te filmiki je spoilerują.</p><p>Wycisz tytuł razem z Sekiro, Isshin, Genichiro i słowami zakończenie, boss i lore.</p>"
-  },
-  "de": {
-   "name": "Sekiro: No Defeat"
-  },
-  "fr": {
-   "name": "Sekiro: No Defeat"
-  },
-  "es": {
-   "name": "Sekiro: No Defeat"
-  },
-  "it": {
-   "name": "Sekiro: No Defeat"
-  },
-  "pt-BR": {
-   "name": "Sekiro: No Defeat",
-   "desc": "Sekiro: No Defeat é um anime baseado no jogo de 2019 da FromSoftware, cujos finais são bem conhecidos. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "Um anime baseado em Sekiro, jogo de 2019 da FromSoftware, então os jogadores já conhecem os chefes e os vários finais.",
-   "why_h": "Os finais do jogo são conhecidos",
-   "why": "<p>Sekiro tem vários finais e lutas de chefe famosas, e os jogadores falam delas há anos em guias, vídeos de lore e memes. Se o anime seguir o jogo, esses vídeos estragam a história.</p><p>Silencie o título com Sekiro, Isshin, Genichiro e palavras como final, chefe e lore.</p>"
-  },
-  "tr": {
-   "name": "Sekiro: No Defeat"
-  },
-  "ja": {
-   "name": "SEKIRO: NO DEFEAT"
-  },
-  "ko": {
-   "name": "세키로: 노 디피트"
-  },
-  "zh-CN": {
-   "name": "只狼：不败"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-sekiro-no-defeat-spoilers.html",
-   "block/sekiro-no-defeat.html",
-   "mute-list/sekiro-no-defeat.html"
-  ],
-  "de": [
-   "avoid-sekiro-no-defeat-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-sekiro-no-defeat-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-sekiro-no-defeat-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-sekiro-no-defeat-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-sekiro-no-defeat-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-sekiro-no-defeat-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-sekiro-no-defeat-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-sekiro-no-defeat-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-sekiro-no-defeat-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-sekiro-no-defeat-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-sekiro-no-defeat-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-sekiro-no-defeat-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-sekiro-no-defeat-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

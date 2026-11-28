@@ -1,296 +1,316 @@
 {
- "id": "hunting-wives",
- "slug": "the-hunting-wives",
- "media": "tv",
- "url": "/tv/the-hunting-wives/",
- "names": {
-  "en": "The Hunting Wives",
-  "ru": "Жёны-охотницы",
-  "uk": "Дружини-мисливиці",
-  "pl": "The Hunting Wives",
-  "de": "The Hunting Wives",
-  "fr": "The Hunting Wives",
-  "es": "The Hunting Wives",
-  "it": "The Hunting Wives",
-  "pt-BR": "The Hunting Wives",
-  "tr": "The Hunting Wives",
-  "ja": "ハンティング・ワイブス",
-  "ko": "헌팅 와이브스",
-  "zh-CN": "狩猎太太"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2025-07-21"
- },
- "season": null,
- "wikidata": "Q125020382",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives season 2",
-    "hunting wives netflix"
-   ],
-   "balanced": [
-    "sophie o'neil",
-    "margo banks",
-    "jed banks"
-   ]
+  "id": "hunting-wives",
+  "slug": "the-hunting-wives",
+  "media": "tv",
+  "url": "/tv/the-hunting-wives/",
+  "names": {
+    "en": "The Hunting Wives",
+    "ru": "Жёны-охотницы",
+    "uk": "Дружини-мисливиці",
+    "pl": "The Hunting Wives",
+    "de": "The Hunting Wives",
+    "fr": "The Hunting Wives",
+    "es": "The Hunting Wives",
+    "it": "The Hunting Wives",
+    "pt-BR": "The Hunting Wives",
+    "tr": "The Hunting Wives",
+    "ja": "ハンティング・ワイブス",
+    "ko": "헌팅 와이브스",
+    "zh-CN": "狩猎太太"
   },
-  "de": {
-   "basic": [
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives season 2",
-    "hunting wives netflix"
-   ],
-   "balanced": [
-    "sophie o'neil",
-    "margo banks",
-    "jed banks"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2025-07-21"
   },
-  "es": {
-   "basic": [
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives season 2",
-    "hunting wives netflix"
-   ],
-   "balanced": [
-    "sophie o'neil",
-    "margo banks",
-    "jed banks"
-   ]
+  "season": null,
+  "wikidata": "Q125020382",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives season 2",
+        "hunting wives netflix"
+      ],
+      "balanced": [
+        "sophie o'neil",
+        "margo banks",
+        "jed banks"
+      ]
+    },
+    "de": {
+      "basic": [
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives season 2",
+        "hunting wives netflix"
+      ],
+      "balanced": [
+        "sophie o'neil",
+        "margo banks",
+        "jed banks"
+      ]
+    },
+    "es": {
+      "basic": [
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives season 2",
+        "hunting wives netflix"
+      ],
+      "balanced": [
+        "sophie o'neil",
+        "margo banks",
+        "jed banks"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives season 2",
+        "hunting wives netflix"
+      ],
+      "balanced": [
+        "sophie o'neil",
+        "margo banks",
+        "jed banks"
+      ]
+    },
+    "it": {
+      "basic": [
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives season 2",
+        "hunting wives netflix"
+      ],
+      "balanced": [
+        "sophie o'neil",
+        "margo banks",
+        "jed banks"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ハンティング・ワイブス",
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives netflix"
+      ],
+      "balanced": []
+    },
+    "ko": {
+      "basic": [
+        "헌팅 와이브스",
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives netflix"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives season 2",
+        "hunting wives netflix"
+      ],
+      "balanced": [
+        "sophie o'neil",
+        "margo banks",
+        "jed banks"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives season 2",
+        "hunting wives netflix"
+      ],
+      "balanced": [
+        "sophie o'neil",
+        "margo banks",
+        "jed banks"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "жёны-охотницы",
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives netflix"
+      ],
+      "balanced": []
+    },
+    "tr": {
+      "basic": [
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives season 2",
+        "hunting wives netflix"
+      ],
+      "balanced": [
+        "sophie o'neil",
+        "margo banks",
+        "jed banks"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "дружини-мисливиці",
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives netflix"
+      ],
+      "balanced": []
+    },
+    "zh-CN": {
+      "basic": [
+        "狩猎太太",
+        "the hunting wives",
+        "hunting wives",
+        "hunting wives netflix"
+      ],
+      "balanced": []
+    }
   },
-  "fr": {
-   "basic": [
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives season 2",
-    "hunting wives netflix"
-   ],
-   "balanced": [
-    "sophie o'neil",
-    "margo banks",
-    "jed banks"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "The Hunting Wives",
+      "desc": "The Hunting Wives adapts May Cobb's thriller, so readers know the murder twist. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The series adapts May Cobb's 2021 thriller, so readers already know who is behind the death at the center of the story.",
+      "why_h": "A thriller with a known twist",
+      "why": "<p>The book's answer is easy to find, and \"book vs show\" posts compare the endings openly. If the season drops at once, the twist spreads in a weekend.</p><p>Mute the title with the main characters' names and words like killer, ending and book.</p>"
+    },
+    "ru": {
+      "name": "Жёны-охотницы",
+      "desc": "«Жёны-охотницы» экранизируют триллер Мэй Кобб, так что читатели знают поворот с убийством. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал экранизирует триллер Мэй Кобб 2021 года, и читатели уже знают, кто стоит за смертью в центре истории.",
+      "why_h": "Триллер с известным поворотом",
+      "why": "<p>Ответ из книги легко найти, а посты «книга против сериала» открыто сравнивают концовки. Если сезон выходит целиком, поворот разлетается за выходные.</p><p>Мьють название вместе с именами главных героев и словами «убийца», «концовка» и «книга».</p>"
+    },
+    "uk": {
+      "name": "Дружини-мисливиці"
+    },
+    "pl": {
+      "name": "The Hunting Wives",
+      "desc": "The Hunting Wives adaptuje thriller May Cobb, więc czytelnicy znają zwrot z morderstwem. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial adaptuje thriller May Cobb z 2021 roku, więc czytelnicy wiedzą, kto stoi za śmiercią w centrum historii.",
+      "why_h": "Thriller ze znanym zwrotem",
+      "why": "<p>Odpowiedź z książki łatwo znaleźć, a posty „książka kontra serial” otwarcie porównują zakończenia. Jeśli sezon wychodzi w całości, zwrot rozchodzi się w weekend.</p><p>Wycisz tytuł razem z imionami głównych bohaterek i słowami zabójca, zakończenie i książka.</p>"
+    },
+    "de": {
+      "name": "The Hunting Wives"
+    },
+    "fr": {
+      "name": "The Hunting Wives"
+    },
+    "es": {
+      "name": "The Hunting Wives"
+    },
+    "it": {
+      "name": "The Hunting Wives"
+    },
+    "pt-BR": {
+      "name": "The Hunting Wives",
+      "desc": "The Hunting Wives adapta o thriller de May Cobb, então os leitores conhecem a virada do assassinato. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série adapta o thriller de 2021 de May Cobb, então os leitores já sabem quem está por trás da morte no centro da história.",
+      "why_h": "Um thriller com virada conhecida",
+      "why": "<p>A resposta do livro é fácil de achar, e posts de \"livro vs série\" comparam os finais abertamente. Se a temporada sai de uma vez, a virada se espalha num fim de semana.</p><p>Silencie o título com os nomes das protagonistas e palavras como assassino, final e livro.</p>"
+    },
+    "tr": {
+      "name": "The Hunting Wives"
+    },
+    "ja": {
+      "name": "ハンティング・ワイブス"
+    },
+    "ko": {
+      "name": "헌팅 와이브스"
+    },
+    "zh-CN": {
+      "name": "狩猎太太"
+    }
   },
-  "it": {
-   "basic": [
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives season 2",
-    "hunting wives netflix"
-   ],
-   "balanced": [
-    "sophie o'neil",
-    "margo banks",
-    "jed banks"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-the-hunting-wives-spoilers.html",
+      "block/hunting-wives.html",
+      "mute-list/hunting-wives.html"
+    ],
+    "de": [
+      "avoid-the-hunting-wives-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-the-hunting-wives-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-the-hunting-wives-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-the-hunting-wives-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-the-hunting-wives-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-the-hunting-wives-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-the-hunting-wives-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-the-hunting-wives-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-the-hunting-wives-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-the-hunting-wives-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-the-hunting-wives-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-the-hunting-wives-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ハンティング・ワイブス",
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives netflix"
-   ],
-   "balanced": []
+  "legacy": {
+    "page": "avoid-the-hunting-wives-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "헌팅 와이브스",
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives netflix"
-   ],
-   "balanced": []
-  },
-  "pl": {
-   "basic": [
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives season 2",
-    "hunting wives netflix"
-   ],
-   "balanced": [
-    "sophie o'neil",
-    "margo banks",
-    "jed banks"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives season 2",
-    "hunting wives netflix"
-   ],
-   "balanced": [
-    "sophie o'neil",
-    "margo banks",
-    "jed banks"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "жёны-охотницы",
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives netflix"
-   ],
-   "balanced": []
-  },
-  "tr": {
-   "basic": [
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives season 2",
-    "hunting wives netflix"
-   ],
-   "balanced": [
-    "sophie o'neil",
-    "margo banks",
-    "jed banks"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "дружини-мисливиці",
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives netflix"
-   ],
-   "balanced": []
-  },
-  "zh-CN": {
-   "basic": [
-    "狩猎太太",
-    "the hunting wives",
-    "hunting wives",
-    "hunting wives netflix"
-   ],
-   "balanced": []
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2026-11-26",
+        "place": "Netflix",
+        "note": "Season 2 premieres globally on Netflix on November 26",
+        "sources": [
+          {
+            "host": "primetimer.com",
+            "url": "https://www.primetimer.com/features/what-time-does-the-hunting-wives-season-2-release-on-netflix-global-release-time-what-to-expect-and-more",
+            "quote": "The Hunting Wives season 2 arrives on Netflix on November 26."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "The Hunting Wives",
-   "desc": "The Hunting Wives adapts May Cobb's thriller, so readers know the murder twist. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The series adapts May Cobb's 2021 thriller, so readers already know who is behind the death at the center of the story.",
-   "why_h": "A thriller with a known twist",
-   "why": "<p>The book's answer is easy to find, and \"book vs show\" posts compare the endings openly. If the season drops at once, the twist spreads in a weekend.</p><p>Mute the title with the main characters' names and words like killer, ending and book.</p>"
-  },
-  "ru": {
-   "name": "Жёны-охотницы",
-   "desc": "«Жёны-охотницы» экранизируют триллер Мэй Кобб, так что читатели знают поворот с убийством. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал экранизирует триллер Мэй Кобб 2021 года, и читатели уже знают, кто стоит за смертью в центре истории.",
-   "why_h": "Триллер с известным поворотом",
-   "why": "<p>Ответ из книги легко найти, а посты «книга против сериала» открыто сравнивают концовки. Если сезон выходит целиком, поворот разлетается за выходные.</p><p>Мьють название вместе с именами главных героев и словами «убийца», «концовка» и «книга».</p>"
-  },
-  "uk": {
-   "name": "Дружини-мисливиці"
-  },
-  "pl": {
-   "name": "The Hunting Wives",
-   "desc": "The Hunting Wives adaptuje thriller May Cobb, więc czytelnicy znają zwrot z morderstwem. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial adaptuje thriller May Cobb z 2021 roku, więc czytelnicy wiedzą, kto stoi za śmiercią w centrum historii.",
-   "why_h": "Thriller ze znanym zwrotem",
-   "why": "<p>Odpowiedź z książki łatwo znaleźć, a posty „książka kontra serial” otwarcie porównują zakończenia. Jeśli sezon wychodzi w całości, zwrot rozchodzi się w weekend.</p><p>Wycisz tytuł razem z imionami głównych bohaterek i słowami zabójca, zakończenie i książka.</p>"
-  },
-  "de": {
-   "name": "The Hunting Wives"
-  },
-  "fr": {
-   "name": "The Hunting Wives"
-  },
-  "es": {
-   "name": "The Hunting Wives"
-  },
-  "it": {
-   "name": "The Hunting Wives"
-  },
-  "pt-BR": {
-   "name": "The Hunting Wives",
-   "desc": "The Hunting Wives adapta o thriller de May Cobb, então os leitores conhecem a virada do assassinato. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série adapta o thriller de 2021 de May Cobb, então os leitores já sabem quem está por trás da morte no centro da história.",
-   "why_h": "Um thriller com virada conhecida",
-   "why": "<p>A resposta do livro é fácil de achar, e posts de \"livro vs série\" comparam os finais abertamente. Se a temporada sai de uma vez, a virada se espalha num fim de semana.</p><p>Silencie o título com os nomes das protagonistas e palavras como assassino, final e livro.</p>"
-  },
-  "tr": {
-   "name": "The Hunting Wives"
-  },
-  "ja": {
-   "name": "ハンティング・ワイブス"
-  },
-  "ko": {
-   "name": "헌팅 와이브스"
-  },
-  "zh-CN": {
-   "name": "狩猎太太"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-the-hunting-wives-spoilers.html",
-   "block/hunting-wives.html",
-   "mute-list/hunting-wives.html"
-  ],
-  "de": [
-   "avoid-the-hunting-wives-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-the-hunting-wives-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-the-hunting-wives-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-the-hunting-wives-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-the-hunting-wives-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-the-hunting-wives-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-the-hunting-wives-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-the-hunting-wives-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-the-hunting-wives-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-the-hunting-wives-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-the-hunting-wives-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-the-hunting-wives-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-the-hunting-wives-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }
