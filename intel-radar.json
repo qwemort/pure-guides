@@ -1,24 +1,24 @@
 {
  "hosts": {
   "gamerant.com": {
-   "hit": 7,
-   "seen": 28,
+   "hit": 11,
+   "seen": 34,
    "kinds": {
-    "series": 7
+    "series": 11
    },
    "last": "2026-11-28"
   },
   "fandomwire.com": {
-   "hit": 7,
-   "seen": 19,
+   "hit": 11,
+   "seen": 30,
    "kinds": {
-    "series": 7
+    "series": 11
    },
    "last": "2026-11-28"
   },
   "comicbook.com": {
    "hit": 0,
-   "seen": 4,
+   "seen": 5,
    "kinds": {}
   },
   "yahoo.com": {
@@ -28,7 +28,7 @@
   },
   "polygon.com": {
    "hit": 1,
-   "seen": 2,
+   "seen": 4,
    "kinds": {
     "series": 1
    },
@@ -45,18 +45,18 @@
    "kinds": {}
   },
   "superherohype.com": {
-   "hit": 5,
-   "seen": 11,
+   "hit": 7,
+   "seen": 16,
    "kinds": {
-    "series": 5
+    "series": 7
    },
    "last": "2026-11-28"
   },
   "happygamer.com": {
-   "hit": 6,
-   "seen": 7,
+   "hit": 7,
+   "seen": 17,
    "kinds": {
-    "series": 5,
+    "series": 6,
     "game": 1
    },
    "last": "2026-11-28"
@@ -75,10 +75,10 @@
    "kinds": {}
   },
   "timesofindia.indiatimes.com": {
-   "hit": 1,
-   "seen": 3,
+   "hit": 2,
+   "seen": 6,
    "kinds": {
-    "series": 1
+    "series": 2
    },
    "last": "2026-11-28"
   },
@@ -96,10 +96,10 @@
    "last": "2026-11-28"
   },
   "aol.com": {
-   "hit": 2,
-   "seen": 2,
+   "hit": 8,
+   "seen": 21,
    "kinds": {
-    "series": 2
+    "series": 8
    },
    "last": "2026-11-28"
   },
@@ -113,7 +113,7 @@
   },
   "animenewsnetwork.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "opencritic.com": {
@@ -149,12 +149,12 @@
   },
   "collider.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "fictionhorizon.com": {
    "hit": 0,
-   "seen": 2,
+   "seen": 3,
    "kinds": {}
   },
   "gram.pl": {
@@ -175,7 +175,7 @@
   },
   "economictimes.indiatimes.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 3,
    "kinds": {}
   },
   "uk.news.yahoo.com": {
@@ -271,9 +271,79 @@
   },
   "ign.com": {
    "hit": 1,
-   "seen": 1,
+   "seen": 4,
    "kinds": {
     "game": 1
+   },
+   "last": "2026-11-28"
+  },
+  "decider.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "theweek.in": {
+   "hit": 1,
+   "seen": 2,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "fanbolt.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "cosmopolitan.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "firstshowing.net": {
+   "hit": 0,
+   "seen": 2,
+   "kinds": {}
+  },
+  "gadgets360.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "escapistmagazine.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "gamespot.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "nerdist.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "comicbookmovie.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "news.google.com": {
+   "hit": 1,
+   "seen": 9,
+   "kinds": {
+    "series": 1
    },
    "last": "2026-11-28"
   }
@@ -360,27 +430,27 @@
     "origin": "base"
    },
    "\"{name}\" international release": {
-    "runs": 9,
-    "hits": 2,
-    "origin": "base"
-   },
-   "\"{name}\" leak": {
-    "runs": 9,
+    "runs": 25,
     "hits": 6,
     "origin": "base"
    },
+   "\"{name}\" leak": {
+    "runs": 25,
+    "hits": 8,
+    "origin": "base"
+   },
    "\"{name}\" episode schedule": {
-    "runs": 9,
-    "hits": 4,
+    "runs": 25,
+    "hits": 6,
     "origin": "base"
    },
    "\"{name}\" manga leaks": {
-    "runs": 9,
-    "hits": 2,
+    "runs": 25,
+    "hits": 4,
     "origin": "base"
    },
    "\"{name}\" chapter spoilers leaks when": {
-    "runs": 9,
+    "runs": 23,
     "hits": 1,
     "origin": "base"
    },
@@ -390,41 +460,61 @@
     "origin": "base"
    },
    "\"{name}\" raw leaks release day": {
-    "runs": 2,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" chapter leak schedule": {
-    "runs": 2,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" manga release schedule day time": {
-    "runs": 2,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" weekly release date": {
-    "runs": 2,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" manga raw leaks schedule": {
-    "runs": 0,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" chapter spoilers release time": {
-    "runs": 0,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" next chapter leak day": {
-    "runs": 0,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" manga leaks release day": {
+    "runs": 8,
+    "hits": 0,
+    "origin": "ai 2026-11-28"
+   },
+   "\"{name}\" release schedule time": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-11-28"
+   },
+   "\"{name}\" raw scans release day": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-11-28"
+   },
+   "\"{name}\" early spoilers leak time": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-11-28"
+   },
+   "\"{name}\" episode release date international": {
     "runs": 0,
     "hits": 0,
     "origin": "ai 2026-11-28"
@@ -435,7 +525,8 @@
   "boruto-two-blue-vortex": {
    "urls": [
     "https://gamerant.com/boruto-two-blue-vortex-chapter-40-release-date-time/",
-    "https://gamerant.com/boruto-two-blue-vortex-chapter-39-spoilers-release-date/"
+    "https://gamerant.com/boruto-two-blue-vortex-chapter-39-spoilers-release-date/",
+    "https://www.aol.com/articles/boruto-two-blue-vortex-chapter-140000000.html"
    ]
   },
   "frieren": {
@@ -497,9 +588,81 @@
     "https://www.dsogaming.com/news/cyberleek-just-leaked-gta-6-xbox-series-x-build-executable/",
     "https://www.ign.com/articles/gta-6-leak-seemingly-reveals-full-track-list-days-before-launch"
    ]
+  },
+  "apothecary-diaries-movie": {
+   "urls": []
+  },
+  "attack-on-titan": {
+   "urls": [
+    "https://happygamer.com/attack-on-titan-3-gameplay-video-december-10-ps5-181612/"
+   ]
+  },
+  "bad-monkey": {
+   "urls": [
+    "https://www.theweek.in/news/entertainment/2026/11/07/bad-monkey-season-2-release-date-apple-tv.html",
+    "https://decider.com/2026/11/12/bad-monkey-season-2-release-date-cast-apple-tv/"
+   ]
+  },
+  "black-clover": {
+   "urls": [
+    "https://www.aol.com/articles/black-clover-season-2-release-183500000.html",
+    "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
+    "https://fandomwire.com/major-crunchyroll-blunder-officially-gives-black-clover-its-biggest-2026-setback/"
+   ]
+  },
+  "black-doves": {
+   "urls": [
+    "https://www.fanbolt.com/185611/black-doves-season-2-release-date-cast-everything-we-know/"
+   ]
+  },
+  "blue-box": {
+   "urls": [
+    "https://www.aol.com/articles/blue-box-season-2-episode-053000000.html"
+   ]
+  },
+  "chainsaw-man": {
+   "urls": []
+  },
+  "cyberpunk-edgerunners-2": {
+   "urls": [
+    "https://www.escapistmagazine.com/news-cyberpunk-edgerunners-2-release-date-netflix-october-20/"
+   ]
+  },
+  "demon-slayer": {
+   "urls": [
+    "https://timesofindia.indiatimes.com/web-series/news/english/demon-slayer-infinity-castle-part-1-ott-release-japanese-anime-film-set-for-digital-debut-release-date-time-plot-and-other-details-revealed/articleshow/134229939.cms",
+    "https://gamerant.com/demon-slayer-release-dvd-record-japan/"
+   ]
+  },
+  "detective-conan": {
+   "urls": []
+  },
+  "dragon-ball": {
+   "urls": [
+    "https://fandomwire.com/dragon-ball-super-beerus-episode-7-release-date/",
+    "https://www.superherohype.com/news/696782-dragon-ball-super-beerus-netflix-usa-october-17",
+    "https://www.superherohype.com/tv/704388-dragon-ball-super-beerus-english-dub-crunchyroll-release-date"
+   ]
+  },
+  "dune-prophecy": {
+   "urls": []
+  },
+  "exiled-heavy-knight": {
+   "urls": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zZUhkYlFsOTNXS0VjemZDQzg1SWMxVGViNk9KQWpDMThtVEpndnVkOFhiOHEzUHJub3ItcmdPYjc3Q01uNmtnSXVKUmRoUnFKWTZUbkp4QnBONFBXNjRxMUtnTmlVeGtLSzF3RUtPTXFTX2N6?oc=5"
+   ]
+  },
+  "firefly-wedding": {
+   "urls": [
+    "https://www.aol.com/articles/firefly-wedding-episode-2-release-090000000.html"
+   ]
   }
  },
  "log": [
+  "2026-11-28 + series: \"{name}\" episode release date international",
+  "2026-11-28 + series: \"{name}\" early spoilers leak time",
+  "2026-11-28 + series: \"{name}\" raw scans release day",
+  "2026-11-28 + series: \"{name}\" release schedule time",
   "2026-11-28 + series: \"{name}\" manga leaks release day",
   "2026-11-28 + series: \"{name}\" next chapter leak day",
   "2026-11-28 + series: \"{name}\" chapter spoilers release time",
