@@ -76,11 +76,12 @@ async function fromWikidata() {
   const win = `FILTER(?date >= "${WIN[0]}T00:00:00Z"^^xsd:dateTime && ?date <= "${WIN[1]}T00:00:00Z"^^xsd:dateTime)`;
   const tail = `?item wikibase:sitelinks ?links . FILTER(?links >= 6)
     OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
-    OPTIONAL { ?item rdfs:label ?en . FILTER(LANG(?en) = "en") }`;
+    OPTIONAL { ?item rdfs:label ?en . FILTER(LANG(?en) = "en") }
+    OPTIONAL { ?item wdt:P179|wdt:P144|wdt:P155 ?fr . }`;
   const qs = {
-    games: `SELECT DISTINCT ?item ?en ?date ?links ?article WHERE { ?item wdt:P31 wd:Q7889 ; p:P577 ?st . ?st psv:P577 [ wikibase:timeValue ?date ; wikibase:timePrecision 11 ] . ${win} ${tail} } LIMIT 300`,
-    movies: `SELECT DISTINCT ?item ?en ?date ?links ?article WHERE { VALUES ?cls { wd:Q11424 wd:Q24869 wd:Q202866 wd:Q20650540 wd:Q229390 } ?item wdt:P31 ?cls ; p:P577 ?st . ?st psv:P577 [ wikibase:timeValue ?date ; wikibase:timePrecision 11 ] . ${win} ${tail} } LIMIT 300`,
-    tv: `SELECT DISTINCT ?item ?en ?date ?links ?article ?season WHERE {
+    games: `SELECT DISTINCT ?item ?en ?date ?links ?article ?fr WHERE { ?item wdt:P31 wd:Q7889 ; p:P577 ?st . ?st psv:P577 [ wikibase:timeValue ?date ; wikibase:timePrecision 11 ] . ${win} ${tail} } LIMIT 300`,
+    movies: `SELECT DISTINCT ?item ?en ?date ?links ?article ?fr WHERE { VALUES ?cls { wd:Q11424 wd:Q24869 wd:Q202866 wd:Q20650540 wd:Q229390 } ?item wdt:P31 ?cls ; p:P577 ?st . ?st psv:P577 [ wikibase:timeValue ?date ; wikibase:timePrecision 11 ] . ${win} ${tail} } LIMIT 300`,
+    tv: `SELECT DISTINCT ?item ?en ?date ?links ?article ?season ?fr WHERE {
       { ?item wdt:P31 wd:Q5398426 ; p:P580 ?st . ?st psv:P580 [ wikibase:timeValue ?date ; wikibase:timePrecision 11 ] . }
       UNION { ?season wdt:P31 wd:Q3464665 ; wdt:P179 ?item ; p:P580 ?st . ?st psv:P580 [ wikibase:timeValue ?date ; wikibase:timePrecision 11 ] . }
       UNION { ?season wdt:P31 wd:Q3464665 ; wdt:P179 ?item ; p:P577 ?st . ?st psv:P577 [ wikibase:timeValue ?date ; wikibase:timePrecision 11 ] . }
@@ -93,7 +94,8 @@ async function fromWikidata() {
       for (const b of rows) {
         if (!b.en?.value) continue;
         out.push({ src: 'wikidata', media, qid: qidOf(b.item.value), name: b.en.value, date: b.date.value.slice(0, 10), links: +b.links.value,
-          article: b.article ? decodeURIComponent(b.article.value.split('/wiki/')[1] || '') : '', season: b.season ? qidOf(b.season.value) : '' });
+          article: b.article ? decodeURIComponent(b.article.value.split('/wiki/')[1] || '') : '', season: b.season ? qidOf(b.season.value) : '',
+          franchise: Boolean(b.fr || b.season) });   // часть серии, экранизация, продолжение или новый сезон: у таких спойлеры ждут и боятся сильнее
       }
       say(`wikidata ${media}: ${rows.length}`);
     } catch (e) { say(`wikidata ${media}: ${e.message} (пропуск)`); }
@@ -101,7 +103,7 @@ async function fromWikidata() {
   }
   // одна запись на тайтл: самая ранняя дата в окне
   const by = new Map();
-  for (const c of out) { const k = c.qid; if (!by.has(k) || c.date < by.get(k).date) by.set(k, c); }
+  for (const c of out) { const k = c.qid; const o = by.get(k); if (!o || c.date < o.date) by.set(k, { ...c, franchise: c.franchise || Boolean(o?.franchise) }); else if (c.franchise) o.franchise = true; }
   return [...by.values()];
 }
 
@@ -310,13 +312,13 @@ for (const c of pool.filter((x) => x.src === 'wikidata').slice(0, 40)) { c.pv = 
 for (const c of pool) {
   const near = c.date ? Math.max(0, 1 - ((Date.parse(c.date) - NOW) / 864e5) / 80) : 0.3;
   c.asked = asked.has(base(c.name));
-  if (c.src === 'wikidata') c.score = Math.log10((c.pv || 0) + 1) + 0.4 * Math.log10(c.links + 1) + 0.6 * near + (c.asked ? 1 : 0);
+  if (c.src === 'wikidata') c.score = Math.log10((c.pv || 0) + 1) + 0.4 * Math.log10(c.links + 1) + 0.6 * near + (c.asked ? 1 : 0) + (c.franchise ? 0.6 : 0);
   else c.score = Math.log10(c.popularity + 1) + 0.25 * Math.log10(c.trending + 1) + 0.6 * near + (c.asked ? 1 : 0) - 0.2;
   c.ok = c.src === 'wikidata' ? (c.pv || 0) >= 30000 || c.asked : c.popularity >= 20000 || c.asked;
 }
 const ranked = pool.filter((c) => c.ok).sort((a, b) => b.score - a.score);
 say('\n## Лучшие кандидаты');
-for (const c of ranked.slice(0, 12)) say(`- ${c.name} (${c.media}${c.date ? `, ${c.date}` : ', идёт'}) — оценка ${c.score.toFixed(2)}${c.pv ? `, Википедия ${c.pv} за 30 дн.` : ''}${c.popularity ? `, AniList ${c.popularity}` : ''}${c.asked ? ', о спойлерах уже спрашивают' : ''}`);
+for (const c of ranked.slice(0, 12)) say(`- ${c.name} (${c.media}${c.date ? `, ${c.date}` : ', идёт'}) — оценка ${c.score.toFixed(2)}${c.pv ? `, Википедия ${c.pv} за 30 дн. (${c.article})` : ''}${c.franchise ? ', серия/экранизация' : ''}${c.popularity ? `, AniList ${c.popularity}` : ''}${c.asked ? ', о спойлерах уже спрашивают' : ''}`);
 
 const made = [], skipped = [];
 const perMedia = {};
@@ -353,6 +355,7 @@ for (const c of ranked) {
   perMedia[c.media] = (perMedia[c.media] || 0) + 1;
   if (!DRY) fs.writeFileSync(path.join(TDIR, `${slug}.json`), JSON.stringify(t, null, 2) + '\n');
   say(`  ✓ ${slug}: ${page.judge}`);
+  if (DRY) say(`  EN: ${t.texts.en.why_h}\n  ${t.texts.en.desc}\n  ${t.texts.en.lead}\n  ${t.texts.en.why.replace(/<[^>]+>/g, ' ')}\n  RU: ${t.texts.ru.lead}\n  слова: ${t.words.en.basic.join(', ')}\n  справка: ${JSON.stringify(F)}`);
 }
 
 fs.writeFileSync(path.join(OUT, 'new-titles-slugs.txt'), made.map((m) => m.slug).join(' '));

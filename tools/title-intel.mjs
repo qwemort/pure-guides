@@ -196,6 +196,7 @@ async function intelFor(t) {
     if (!TYPES.includes(f.type)) continue;
     if (!d || !f.quote || flat(f.quote).length < 20) { say(`  ✗ цитаты нет в статье: ${f.type} ${f.note}`); continue; }
     if (f.date && !DAY.test(f.date)) f.date = '';
+    { const ys = (String(f.note || "").match(/\b20\d{2}\b/g) || []); if (f.date && ys.length && !ys.includes(f.date.slice(0, 4))) { say(`  ✗ год в дате ${f.date} не совпадает с текстом (${ys.join(', ')}): ${f.note}`); continue; } }
     const txt = ' ' + norm(`${f.note} ${f.place}`) + ' ';
     const hit = leaky.find((w) => txt.includes(w));
     if (hit) { say(`  ✗ спойлер-слово «${hit}» в факте, выброшен`); continue; }
@@ -217,6 +218,7 @@ async function intelFor(t) {
   const relMs = Date.parse(t.release?.date || '');
   for (const w of wd) {
     if (relMs && (relMs - Date.parse(w.date)) / 864e5 > 60) continue;   // старая дата до переноса (GTA 6: май 2026) — не считаем
+    if (!relMs && days(w.date) < -30) continue;   // у тайтла без даты (идущие аниме) Wikidata отдаёт даты всех прошлых серий — это шум, не прогноз
     const k = `release_country|${w.date}|${place(w.place)}`;
     const g = groups.get(k) || { type: 'release_country', date: w.date, place: w.place, note: `release in ${w.place}`, sources: [] };
     if (blocked(t.slug, g)) continue;
