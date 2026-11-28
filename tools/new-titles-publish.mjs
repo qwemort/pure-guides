@@ -25,11 +25,11 @@ for (const it of items) {
   const file = path.join(OUT, 'new', `${it.slug}.json`);
   if (!fs.existsSync(file)) { console.log(`${it.slug}: файла нет (снят проверкой сайта)`); continue; }
   const t = JSON.parse(fs.readFileSync(file, 'utf8'));
-  const br = `new-title/${it.slug}`;
+  const br = `nt/${it.slug.slice(0, 50)}`;
   sh('git', ['checkout', '-q', '-B', br, 'origin/main']);
   fs.copyFileSync(file, path.join(ROOT, 'data', 'titles', `${it.slug}.json`));
   sh('git', ['add', `data/titles/${it.slug}.json`]);
-  sh('git', ['commit', '-qm', `Новый тайтл: ${it.name}`, '-m', 'Робот новых тайтлов (tools/new-titles.mjs). Слить — кнопка в Telegram.']);
+  sh('git', ['commit', '-qm', `Новый тайтл: ${it.name}`, '-m', 'Робот новых тайтлов (tools/new-titles.mjs). Слить — кнопка в Telegram.', '-m', `<!--gate ${JSON.stringify({ kind: 'newtitles', keys: [it.key], slugs: [it.slug] })}-->`]);
   if (trySh('git', ['push', '-q', '-f', 'origin', br]) === null) continue;
   const page = `${PREVIEW}/${t.media}/${t.slug}/`;
   const en = t.texts.en;
@@ -48,11 +48,12 @@ for (const it of items) {
   const text = `🆕 Новый тайтл недели: ${it.tg}\n\n«${en.why_h}»\n${en.lead}\n\n${it.judge}. Имена только из Wikidata/AniList, сюжета нет.`;
   const rows = [];
   if (n) rows.push([{ text: '✅ Замержить', callback_data: `mg:${n}` }, { text: '❌ Отклонить', callback_data: `rj:${n}` }]);
+  else rows.push([{ text: '✅ Замержить', callback_data: `mb:${br}` }, { text: '❌ Отклонить', callback_data: `rb:${br}` }]);   // GitHub не дал открыть PR — сливаем ветку напрямую
   const links = [];
   if (PREVIEW) links.push({ text: '👀 Страница', url: page });
-  links.push({ text: '🔎 PR', url: url || `https://github.com/${REPO}/compare/main...${br}?expand=1` });
+  links.push({ text: n ? '🔎 PR' : '🔎 Изменения', url: url || `https://github.com/${REPO}/compare/main...${br}` });
   rows.push(links);
-  await send(text + (n ? '' : '\n\nРоботу не дали открыть PR: открой ссылку, «Create pull request», потом Merge.'), rows);
+  await send(text, rows);
   sent++;
 }
 if (!sent && items.length === 0) await send(`🆕 Новые тайтлы: на этой неделе ничего достойного не нашёл.${skipped ? `\nНе прошли проверку: ${skipped.split('\n').map((x) => x.split(':')[0]).join(', ')}` : ''}`);

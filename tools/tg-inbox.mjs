@@ -2,6 +2,7 @@
 //   rv:<коммит>  ↩️ Откатить   — отменить то, что робот разведки выложил сам; эти факты робот больше не предложит;
 //   mg:<номер>   ✅ Замержить  — слить Pull Request (разведка, которую ворота придержали, или новые тайтлы недели);
 //   rj:<номер>   ❌ Отклонить  — закрыть Pull Request; робот запоминает и больше это не предлагает.
+//   mb:<ветка> / rb:<ветка> — то же без Pull Request (если GitHub не разрешает роботу открывать PR): слить ветку / удалить ветку.
 // Слушает только хозяина бота (TELEGRAM_CHAT_ID). Чужие нажатия игнорируются.
 //   node tools/tg-inbox.mjs [минут слушать, по умолчанию 1]
 import fs from 'node:fs';
@@ -132,22 +133,51 @@ async function merge(n) {
     ok = trySh('gh', ['pr', 'merge', String(n), '-R', REPO, '--squash', '--delete-branch']);
   }
   if (ok === null) return `не получилось слить сам (конфликт?) — открой: ${pr.url}`;
-  const m = marker(pr.body);
+  learnMerged(marker(pr.body));
+  buildSite();
+  return `✅ Замержено (${nowRu()}). Сайт обновится через пару минут.`;
+}
+// Без Pull Request (GitHub не даёт роботу их открывать): сливаем ветку напрямую, метка — в тексте коммита ветки
+const BR_OK = /^(intel|nt)\/[\w.\-]{1,58}$/;
+function branchMarker(br) {
+  if (trySh('git', ['fetch', '-q', '--depth=1', 'origin', br]) === null) return null;
+  return marker(sh('git', ['log', '-1', '--format=%B', 'FETCH_HEAD']));
+}
+async function mergeBranch(br) {
+  if (!BR_OK.test(br)) return 'не понял ветку';
+  const m = branchMarker(br);
+  if (m === null) return 'этой ветки уже нет (слита или отклонена)';
+  const r = trySh('gh', ['api', '-X', 'POST', `repos/${REPO}/merges`, '-f', 'base=main', '-f', `head=${br}`, '-f', `commit_message=Слито кнопкой в Telegram: ${br}`]);
+  if (r === null) return `не получилось слить сам (конфликт?) — открой: https://github.com/${REPO}/compare/main...${br}`;
+  trySh('gh', ['api', '-X', 'DELETE', `repos/${REPO}/git/refs/heads/${br}`]);
+  learnMerged(m);
+  buildSite();
+  return `✅ Замержено (${nowRu()}). Сайт обновится через пару минут.`;
+}
+async function rejectBranch(br) {
+  if (!BR_OK.test(br)) return 'не понял ветку';
+  const m = branchMarker(br);
+  if (m === null) return 'этой ветки уже нет (слита или отклонена)';
+  trySh('gh', ['api', '-X', 'DELETE', `repos/${REPO}/git/refs/heads/${br}`]);
+  learnRejected(m);
+  return `❌ Отклонено (${nowRu()}). Робот это больше не предложит.`;
+}
+function learnMerged(m) {
   if (m.kind === 'intel' && m.allow && Object.keys(m.allow).length) memUpdate('intel-allow.json', (d) => {
     for (const [slug, words] of Object.entries(m.allow)) d[slug] = [...new Set([...(d[slug] || []), ...words])];
   });
   if (m.kind === 'newtitles') memUpdate('new-titles-memory.json', (d) => { d.accepted ||= {}; for (const k of (m.keys || [])) d.accepted[k] = new Date().toISOString().slice(0, 10); });
-  buildSite();
-  return `✅ Замержено (${nowRu()}). Сайт обновится через пару минут.`;
+}
+function learnRejected(m) {
+  if (m.kind === 'intel') blockFacts(m.keys || [], m.weekly || {}, 'отклонено Антоном');
+  if (m.kind === 'newtitles') memUpdate('new-titles-memory.json', (d) => { d.rejected ||= {}; for (const k of (m.keys || [])) d.rejected[k] = new Date().toISOString().slice(0, 10); });
 }
 async function reject(n) {
   const pr = prInfo(n);
   if (!pr) return `не нашёл PR #${n}`;
   if (pr.state === 'MERGED') return 'уже замержено — отклонять поздно (можно откатить на GitHub)';
   if (pr.state !== 'CLOSED' && trySh('gh', ['pr', 'close', String(n), '-R', REPO, '--delete-branch']) === null) return `не смог закрыть — открой: ${pr.url}`;
-  const m = marker(pr.body);
-  if (m.kind === 'intel') blockFacts(m.keys || [], m.weekly || {}, 'отклонено Антоном');
-  if (m.kind === 'newtitles') memUpdate('new-titles-memory.json', (d) => { d.rejected ||= {}; for (const k of (m.keys || [])) d.rejected[k] = new Date().toISOString().slice(0, 10); });
+  learnRejected(marker(pr.body));
   return `❌ Отклонено (${nowRu()}). Робот это больше не предложит.`;
 }
 
@@ -164,13 +194,15 @@ while (Date.now() < deadline) {
     const q = u.callback_query;
     if (!q) continue;
     if (String(q.from?.id) !== owner() && String(q.message?.chat?.id) !== owner()) { await answer(q.id, 'нет доступа'); continue; }
-    const [act, arg] = String(q.data || '').split(':');
-    await answer(q.id, { rv: 'Откатываю…', mg: 'Сливаю…', rj: 'Закрываю…' }[act] || 'не понял кнопку');
+    const data = String(q.data || ''); const act = data.slice(0, 2); const arg = data.slice(3);
+    await answer(q.id, { rv: 'Откатываю…', mg: 'Сливаю…', rj: 'Закрываю…', mb: 'Сливаю…', rb: 'Удаляю…' }[act] || 'не понял кнопку');
     let res;
     try {
       if (act === 'rv' && /^[0-9a-f]{7,40}$/.test(arg)) res = await revert(arg);
       else if (act === 'mg' && /^\d+$/.test(arg)) res = await merge(+arg);
       else if (act === 'rj' && /^\d+$/.test(arg)) res = await reject(+arg);
+      else if (act === 'mb') res = await mergeBranch(arg);
+      else if (act === 'rb') res = await rejectBranch(arg);
       else res = 'не понял кнопку';
     } catch (e) { res = `сбой: ${String(e.message || e).slice(0, 200)}`; }
     finally { trySh('git', ['checkout', '-q', '--detach']); }
