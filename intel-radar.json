@@ -1,34 +1,40 @@
 {
  "hosts": {
   "gamerant.com": {
-   "hit": 11,
-   "seen": 34,
+   "hit": 14,
+   "seen": 40,
    "kinds": {
-    "series": 11
+    "series": 14
    },
    "last": "2026-11-28"
   },
   "fandomwire.com": {
-   "hit": 11,
-   "seen": 30,
+   "hit": 12,
+   "seen": 33,
    "kinds": {
-    "series": 11
+    "series": 12
    },
    "last": "2026-11-28"
   },
   "comicbook.com": {
-   "hit": 0,
-   "seen": 5,
-   "kinds": {}
+   "hit": 2,
+   "seen": 7,
+   "kinds": {
+    "series": 2
+   },
+   "last": "2026-11-28"
   },
   "yahoo.com": {
-   "hit": 0,
-   "seen": 2,
-   "kinds": {}
+   "hit": 3,
+   "seen": 11,
+   "kinds": {
+    "series": 3
+   },
+   "last": "2026-11-28"
   },
   "polygon.com": {
    "hit": 1,
-   "seen": 4,
+   "seen": 5,
    "kinds": {
     "series": 1
    },
@@ -45,27 +51,28 @@
    "kinds": {}
   },
   "superherohype.com": {
-   "hit": 7,
-   "seen": 16,
+   "hit": 8,
+   "seen": 21,
    "kinds": {
-    "series": 7
+    "series": 8
    },
    "last": "2026-11-28"
   },
   "happygamer.com": {
-   "hit": 7,
-   "seen": 17,
+   "hit": 9,
+   "seen": 24,
    "kinds": {
     "series": 6,
-    "game": 1
+    "game": 3
    },
    "last": "2026-11-28"
   },
   "beebom.com": {
-   "hit": 1,
-   "seen": 5,
+   "hit": 2,
+   "seen": 7,
    "kinds": {
-    "series": 1
+    "series": 1,
+    "game": 1
    },
    "last": "2026-11-28"
   },
@@ -76,7 +83,7 @@
   },
   "timesofindia.indiatimes.com": {
    "hit": 2,
-   "seen": 6,
+   "seen": 8,
    "kinds": {
     "series": 2
    },
@@ -97,7 +104,7 @@
   },
   "aol.com": {
    "hit": 8,
-   "seen": 21,
+   "seen": 23,
    "kinds": {
     "series": 8
    },
@@ -113,12 +120,12 @@
   },
   "animenewsnetwork.com": {
    "hit": 0,
-   "seen": 2,
+   "seen": 4,
    "kinds": {}
   },
   "opencritic.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "en.as.com": {
@@ -148,13 +155,16 @@
    "last": "2026-11-28"
   },
   "collider.com": {
-   "hit": 0,
-   "seen": 2,
-   "kinds": {}
+   "hit": 1,
+   "seen": 5,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
   },
   "fictionhorizon.com": {
    "hit": 0,
-   "seen": 3,
+   "seen": 5,
    "kinds": {}
   },
   "gram.pl": {
@@ -175,7 +185,7 @@
   },
   "economictimes.indiatimes.com": {
    "hit": 0,
-   "seen": 3,
+   "seen": 6,
    "kinds": {}
   },
   "uk.news.yahoo.com": {
@@ -232,9 +242,12 @@
    "kinds": {}
   },
   "justjared.com": {
-   "hit": 0,
-   "seen": 1,
-   "kinds": {}
+   "hit": 1,
+   "seen": 5,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
   },
   "covers.com": {
    "hit": 0,
@@ -242,9 +255,12 @@
    "kinds": {}
   },
   "forbes.com": {
-   "hit": 0,
-   "seen": 2,
-   "kinds": {}
+   "hit": 1,
+   "seen": 8,
+   "kinds": {
+    "game": 1
+   },
+   "last": "2026-11-28"
   },
   "cryptopolitan.com": {
    "hit": 0,
@@ -278,32 +294,32 @@
    "last": "2026-11-28"
   },
   "decider.com": {
-   "hit": 1,
-   "seen": 1,
+   "hit": 3,
+   "seen": 10,
    "kinds": {
-    "series": 1
+    "series": 3
    },
    "last": "2026-11-28"
   },
   "theweek.in": {
-   "hit": 1,
-   "seen": 2,
+   "hit": 3,
+   "seen": 4,
    "kinds": {
-    "series": 1
+    "series": 3
    },
    "last": "2026-11-28"
   },
   "fanbolt.com": {
-   "hit": 1,
-   "seen": 1,
+   "hit": 4,
+   "seen": 13,
    "kinds": {
-    "series": 1
+    "series": 4
    },
    "last": "2026-11-28"
   },
   "cosmopolitan.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "firstshowing.net": {
@@ -346,32 +362,120 @@
     "series": 1
    },
    "last": "2026-11-28"
+  },
+  "kitguru.net": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "movieguide.org": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "techloy.com": {
+   "hit": 2,
+   "seen": 3,
+   "kinds": {
+    "series": 2
+   },
+   "last": "2026-11-28"
+  },
+  "deadline.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-11-28"
+  },
+  "pagesix.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "primetimer.com": {
+   "hit": 0,
+   "seen": 5,
+   "kinds": {}
+  },
+  "horrorgeeklife.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "tvfanatic.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "tech.yahoo.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "techjuice.pk": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "game": 1
+   },
+   "last": "2026-11-28"
+  },
+  "xda-developers.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "thebiglead.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "game": 1
+   },
+   "last": "2026-11-28"
+  },
+  "gosugamers.net": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "wccftech.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
   }
  },
  "queries": {
   "game": {
    "\"{name}\" release date": {
-    "runs": 1,
-    "hits": 1,
+    "runs": 2,
+    "hits": 3,
     "origin": "base"
    },
    "\"{name}\" leak": {
-    "runs": 1,
-    "hits": 2,
+    "runs": 2,
+    "hits": 3,
     "origin": "base"
    },
    "\"{name}\" review embargo": {
-    "runs": 1,
-    "hits": 1,
+    "runs": 2,
+    "hits": 2,
     "origin": "base"
    },
    "\"{name}\" PC release": {
-    "runs": 1,
+    "runs": 2,
     "hits": 0,
     "origin": "base"
    },
    "\"{name}\" early access": {
-    "runs": 1,
+    "runs": 2,
     "hits": 0,
     "origin": "base"
    }
@@ -430,27 +534,27 @@
     "origin": "base"
    },
    "\"{name}\" international release": {
-    "runs": 25,
-    "hits": 6,
+    "runs": 38,
+    "hits": 8,
     "origin": "base"
    },
    "\"{name}\" leak": {
-    "runs": 25,
+    "runs": 38,
     "hits": 8,
     "origin": "base"
    },
    "\"{name}\" episode schedule": {
-    "runs": 25,
-    "hits": 6,
+    "runs": 38,
+    "hits": 10,
     "origin": "base"
    },
    "\"{name}\" manga leaks": {
-    "runs": 25,
+    "runs": 38,
     "hits": 4,
     "origin": "base"
    },
    "\"{name}\" chapter spoilers leaks when": {
-    "runs": 23,
+    "runs": 36,
     "hits": 1,
     "origin": "base"
    },
@@ -500,23 +604,23 @@
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" release schedule time": {
-    "runs": 0,
-    "hits": 0,
+    "runs": 13,
+    "hits": 10,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" raw scans release day": {
-    "runs": 0,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" early spoilers leak time": {
-    "runs": 0,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" episode release date international": {
-    "runs": 0,
-    "hits": 0,
+    "runs": 13,
+    "hits": 1,
     "origin": "ai 2026-11-28"
    }
   }
@@ -560,14 +664,17 @@
   },
   "sakamoto-days": {
    "urls": [
-    "https://www.superherohype.com/tv/707177-sakamoto-days-season-2-release-date-netflix-january"
+    "https://www.superherohype.com/tv/707177-sakamoto-days-season-2-release-date-netflix-january",
+    "https://comicbook.com/anime/news/sakamoto-days-season-2-confirms-release-date-ahead-of-shonen-jump-finale-watch-trailer/"
    ]
   },
   "solo-leveling": {
    "urls": [
     "https://gamerant.com/solo-leveling-ragnarok-chapter-74-release-date-time/",
     "https://gamerant.com/solo-leveling-season-3-release-update/",
-    "https://fandomwire.com/netflix-solo-leveling-live-action-release-date-update-2028/"
+    "https://fandomwire.com/netflix-solo-leveling-live-action-release-date-update-2028/",
+    "https://gamerant.com/solo-leveling-karma-cancels-release-2026/",
+    "https://comicbook.com/anime/news/new-solo-leveling-live-action-series-just-took-a-promising-step-closer-to-release/"
    ]
   },
   "avengers-doomsday": {
@@ -655,6 +762,70 @@
   "firefly-wedding": {
    "urls": [
     "https://www.aol.com/articles/firefly-wedding-episode-2-release-090000000.html"
+   ]
+  },
+  "sekiro-no-defeat": {
+   "urls": [
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/sekiro-no-defeat-anime-premieres-january-2027/"
+   ]
+  },
+  "severance": {
+   "urls": [
+    "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/severance-season-3-release-date-143000541.html"
+   ]
+  },
+  "shangri-la-frontier": {
+   "urls": []
+  },
+  "the-boys": {
+   "urls": []
+  },
+  "the-chosen": {
+   "urls": [
+    "https://decider.com/2026/11/14/the-chosen-season-6-release-date-what-time-new-episodes-chosen-come-out-watch-free/",
+    "https://www.movieguide.org/news-articles/the-chosen-season-6-release-date-schedule-how-to-watch.html",
+    "https://www.fanbolt.com/185196/the-chosen-season-6/",
+    "https://collider.com/the-chosen-the-three-kings-release-date-fox-december-2026/"
+   ]
+  },
+  "the-gilded-age": {
+   "urls": [
+    "https://www.techloy.com/the-gilded-age-season-4-release-schedule/",
+    "https://deadline.com/2026/10/the-gilded-age-season-4-release-schedule-new-episodes-1237201748/",
+    "https://www.fanbolt.com/190152/the-gilded-age-scores-early-season-5-renewal-with-only-3-episodes-of-season-4-aired/"
+   ]
+  },
+  "the-hunting-wives": {
+   "urls": [
+    "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/season-3-hunting-wives-everything-130000570.html"
+   ]
+  },
+  "the-institute": {
+   "urls": [
+    "https://www.justjared.com/2026/11/06/the-institute-season-2-episode-release-schedule-where-to-watch/",
+    "https://www.fanbolt.com/185677/the-institute-season-2-release-date-cast/",
+    "https://www.yahoo.com/entertainment/tv/articles/watch-institute-season-2-online-230000904.html"
+   ]
+  },
+  "the-last-of-us": {
+   "urls": []
+  },
+  "tokyo-revengers": {
+   "urls": []
+  },
+  "yellowjackets": {
+   "urls": [
+    "https://www.theweek.in/news/entertainment/2026/11/09/yellowjackets-season-4-release-date-cast-plot-details.html"
+   ]
+  },
+  "zelda-ocarina-of-time-remake": {
+   "urls": [
+    "https://www.techjuice.pk/zelda-ocarina-of-time-remake-paid-master-quest-dlc-just-got-leaked/",
+    "https://www.thebiglead.com/zelda-ocarina-of-time-switch-2-release-date/",
+    "https://happygamer.com/ocarina-of-time-remake-review-scores-171186/",
+    "https://happygamer.com/ocarina-of-time-switch-2-pre-order-november-5-170721/",
+    "https://beebom.com/the-legend-of-zelda-ocarina-of-time-remake-release-time-date/",
+    "https://www.forbes.com/sites/paultassi/2026/11/04/the-legend-of-zelda-ocarina-of-time-remake-metacritic-review-score-is-historic/"
    ]
   }
  },
