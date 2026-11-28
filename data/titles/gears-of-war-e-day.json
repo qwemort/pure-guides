@@ -1,316 +1,371 @@
 {
- "id": "gears-eday",
- "slug": "gears-of-war-e-day",
- "media": "games",
- "url": "/games/gears-of-war-e-day/",
- "names": {
-  "en": "Gears of War: E-Day",
-  "ru": "Gears of War: E-Day",
-  "uk": "Gears of War: E-Day",
-  "pl": "Gears of War: E-Day",
-  "de": "Gears of War: E-Day",
-  "fr": "Gears of War: E-Day",
-  "es": "Gears of War: E-Day",
-  "it": "Gears of War: E-Day",
-  "pt-BR": "Gears of War: E-Day",
-  "tr": "Gears of War: E-Day",
-  "ja": "Gears of War: E-Day",
-  "ko": "Gears of War: E-Day",
-  "zh-CN": "Gears of War: E-Day"
- },
- "release": {
-  "date": "2026-10-06",
-  "status": "confirmed",
-  "source": "https://www.wikidata.org/wiki/Q125341011",
-  "platforms": null,
-  "wikidata_date": "2026-10-06"
- },
- "season": null,
- "wikidata": "Q125341011",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "marcus fenix",
-    "dom santiago",
-    "emergence day"
-   ]
+  "id": "gears-eday",
+  "slug": "gears-of-war-e-day",
+  "media": "games",
+  "url": "/games/gears-of-war-e-day/",
+  "names": {
+    "en": "Gears of War: E-Day",
+    "ru": "Gears of War: E-Day",
+    "uk": "Gears of War: E-Day",
+    "pl": "Gears of War: E-Day",
+    "de": "Gears of War: E-Day",
+    "fr": "Gears of War: E-Day",
+    "es": "Gears of War: E-Day",
+    "it": "Gears of War: E-Day",
+    "pt-BR": "Gears of War: E-Day",
+    "tr": "Gears of War: E-Day",
+    "ja": "Gears of War: E-Day",
+    "ko": "Gears of War: E-Day",
+    "zh-CN": "Gears of War: E-Day"
   },
-  "de": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "marcus fenix",
-    "dom santiago",
-    "emergence day"
-   ]
+  "release": {
+    "date": "2026-10-06",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q125341011",
+    "platforms": null,
+    "wikidata_date": "2026-10-06"
   },
-  "es": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "marcus fenix",
-    "dom santiago",
-    "emergence day"
-   ]
+  "season": null,
+  "wikidata": "Q125341011",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "marcus fenix",
+        "dom santiago",
+        "emergence day"
+      ]
+    },
+    "de": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "marcus fenix",
+        "dom santiago",
+        "emergence day"
+      ]
+    },
+    "es": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "marcus fenix",
+        "dom santiago",
+        "emergence day"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "marcus fenix",
+        "dom santiago",
+        "emergence day"
+      ]
+    },
+    "it": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "marcus fenix",
+        "dom santiago",
+        "emergence day"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ギアーズ・オブ・ウォー e-day",
+        "gears of war e-day",
+        "gears e-day",
+        "gears 6"
+      ],
+      "balanced": [
+        "マーカス・フェニックス",
+        "ドム・サンチャゴ",
+        "エマージェンス・デイ"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "기어스 오브 워 e-데이",
+        "gears of war e-day",
+        "gears e-day",
+        "gears 6"
+      ],
+      "balanced": [
+        "마커스 피닉스",
+        "돔 산티아고",
+        "이머전스 데이"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "marcus fenix",
+        "dom santiago",
+        "emergence day"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "marcus fenix",
+        "dom santiago",
+        "emergence day"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "маркус феникс",
+        "дом сантьяго",
+        "день появления"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "marcus fenix",
+        "dom santiago",
+        "emergence day"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "gears of war e-day",
+        "gears e-day",
+        "gears of war e day",
+        "gears 6"
+      ],
+      "balanced": [
+        "маркус фенікс",
+        "дом сантьяго",
+        "день появи"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "战争机器 e-day",
+        "gears of war e-day",
+        "gears e-day",
+        "gears 6"
+      ],
+      "balanced": [
+        "马库斯·菲尼克斯",
+        "多姆·桑蒂亚哥",
+        "出现日"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "marcus fenix",
-    "dom santiago",
-    "emergence day"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Gears of War: E-Day",
+      "desc": "Gears of War: E-Day is a prequel about Emergence Day. Campaign spoilers come with early playthroughs and cutscene uploads. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "A prequel set on Emergence Day with a young Marcus Fenix and Dom, so long-time fans already know part of the outcome, but not the details.",
+      "why_h": "Cutscenes go up on day one",
+      "why": "<p>Big campaign games get full playthroughs and \"all cutscenes\" videos on YouTube within a day of release, and early access players post before that. Thumbnails often show the key moment.</p><p>Mute the title with Gears, E-Day, Marcus and Dom and words like ending, campaign and cutscene.</p>"
+    },
+    "ru": {
+      "name": "Gears of War: E-Day",
+      "desc": "Gears of War: E-Day — приквел о Дне Явления. Спойлеры кампании приходят с ранними прохождениями и загрузками катсцен. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Приквел о Дне Явления с молодыми Маркусом Фениксом и Домом, так что давние фанаты знают часть исхода, но не детали.",
+      "why_h": "Катсцены выкладывают в первый же день",
+      "why": "<p>По большим сюжетным играм в течение суток после выхода на YouTube появляются полные прохождения и ролики «все катсцены», а игроки с ранним доступом постят ещё раньше. На превью часто ключевой момент.</p><p>Мьють название вместе с Gears, E-Day, «Маркус», «Дом» и словами «концовка», «кампания» и «катсцена».</p>"
+    },
+    "uk": {
+      "name": "Gears of War: E-Day"
+    },
+    "pl": {
+      "name": "Gears of War: E-Day",
+      "desc": "Gears of War: E-Day to prequel o Dniu Wyłonienia. Spoilery kampanii przychodzą z wczesnymi przejściami i wrzutkami przerywników. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Prequel o Dniu Wyłonienia z młodym Marcusem Fenixem i Domem, więc starzy fani znają część wyniku, ale nie szczegóły.",
+      "why_h": "Przerywniki lądują w sieci pierwszego dnia",
+      "why": "<p>Duże gry z kampanią mają pełne przejścia i filmiki „wszystkie przerywniki” na YouTube w ciągu doby od premiery, a gracze z wczesnym dostępem wrzucają jeszcze wcześniej. Miniaturki często pokazują kluczowy moment.</p><p>Wycisz tytuł razem z Gears, E-Day, Marcus i Dom i słowami zakończenie, kampania i przerywnik.</p>"
+    },
+    "de": {
+      "name": "Gears of War: E-Day"
+    },
+    "fr": {
+      "name": "Gears of War: E-Day"
+    },
+    "es": {
+      "name": "Gears of War: E-Day"
+    },
+    "it": {
+      "name": "Gears of War: E-Day"
+    },
+    "pt-BR": {
+      "name": "Gears of War: E-Day",
+      "desc": "Gears of War: E-Day é um prólogo sobre o Dia da Emergência. Os spoilers da campanha vêm com gameplays antecipadas e cutscenes no YouTube. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "Um prólogo no Dia da Emergência com Marcus Fenix e Dom jovens, então quem é fã há tempos sabe parte do desfecho, mas não os detalhes.",
+      "why_h": "As cutscenes sobem no primeiro dia",
+      "why": "<p>Jogos grandes de campanha ganham gameplays completas e vídeos de \"todas as cutscenes\" no YouTube em um dia, e quem tem acesso antecipado posta antes. As miniaturas muitas vezes mostram o momento-chave.</p><p>Silencie o título com Gears, E-Day, Marcus e Dom e palavras como final, campanha e cutscene.</p>"
+    },
+    "tr": {
+      "name": "Gears of War: E-Day"
+    },
+    "ja": {
+      "name": "Gears of War: E-Day"
+    },
+    "ko": {
+      "name": "Gears of War: E-Day"
+    },
+    "zh-CN": {
+      "name": "Gears of War: E-Day"
+    }
   },
-  "it": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "marcus fenix",
-    "dom santiago",
-    "emergence day"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-gears-of-war-e-day-spoilers.html",
+      "block/gears-eday.html",
+      "mute-list/gears-eday.html"
+    ],
+    "de": [
+      "avoid-gears-of-war-e-day-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-gears-of-war-e-day-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-gears-of-war-e-day-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-gears-of-war-e-day-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-gears-of-war-e-day-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-gears-of-war-e-day-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-gears-of-war-e-day-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-gears-of-war-e-day-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-gears-of-war-e-day-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-gears-of-war-e-day-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-gears-of-war-e-day-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-gears-of-war-e-day-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ギアーズ・オブ・ウォー e-day",
-    "gears of war e-day",
-    "gears e-day",
-    "gears 6"
-   ],
-   "balanced": [
-    "マーカス・フェニックス",
-    "ドム・サンチャゴ",
-    "エマージェンス・デイ"
-   ]
+  "legacy": {
+    "page": "avoid-gears-of-war-e-day-spoilers",
+    "kind": "game"
   },
-  "ko": {
-   "basic": [
-    "기어스 오브 워 e-데이",
-    "gears of war e-day",
-    "gears e-day",
-    "gears 6"
-   ],
-   "balanced": [
-    "마커스 피닉스",
-    "돔 산티아고",
-    "이머전스 데이"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "marcus fenix",
-    "dom santiago",
-    "emergence day"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "marcus fenix",
-    "dom santiago",
-    "emergence day"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "маркус феникс",
-    "дом сантьяго",
-    "день появления"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "marcus fenix",
-    "dom santiago",
-    "emergence day"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "gears of war e-day",
-    "gears e-day",
-    "gears of war e day",
-    "gears 6"
-   ],
-   "balanced": [
-    "маркус фенікс",
-    "дом сантьяго",
-    "день появи"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "战争机器 e-day",
-    "gears of war e-day",
-    "gears e-day",
-    "gears 6"
-   ],
-   "balanced": [
-    "马库斯·菲尼克斯",
-    "多姆·桑蒂亚哥",
-    "出现日"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-08-06",
+        "place": "",
+        "note": "Early access open beta started on August 6",
+        "sources": [
+          {
+            "host": "worthplaying.com",
+            "url": "https://worthplaying.com/article/2026/8/6/news/150660-gears-of-war-e-day-kicks-off-early-access-open-beta-pc-specs-revealed/",
+            "quote": "Early Access runs from August 6th – August 10th"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "review_embargo",
+        "date": "2026-10-01",
+        "place": "",
+        "note": "Review embargo lifted on October 1",
+        "sources": [
+          {
+            "host": "kitguru.net",
+            "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/gears-of-war-e-day-review-embargo-will-be-lifted-this-thursday/",
+            "quote": "As confirmed by multiple reviewers , the official embargo for Microsoft’s upcoming Gears of War: E-Day will be lifted on the 1st of October at 2PM UK Time"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-10-06",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q125341011",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "archive",
+      "whispers_from": "2026-09-22",
+      "leaking_from": "2026-08-06",
+      "everyone_knows_from": "2026-10-14",
+      "all_clear": "2026-10-27",
+      "first_out": "2026-08-06"
+    }
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Gears of War: E-Day",
-   "desc": "Gears of War: E-Day is a prequel about Emergence Day. Campaign spoilers come with early playthroughs and cutscene uploads. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "A prequel set on Emergence Day with a young Marcus Fenix and Dom, so long-time fans already know part of the outcome, but not the details.",
-   "why_h": "Cutscenes go up on day one",
-   "why": "<p>Big campaign games get full playthroughs and \"all cutscenes\" videos on YouTube within a day of release, and early access players post before that. Thumbnails often show the key moment.</p><p>Mute the title with Gears, E-Day, Marcus and Dom and words like ending, campaign and cutscene.</p>"
-  },
-  "ru": {
-   "name": "Gears of War: E-Day",
-   "desc": "Gears of War: E-Day — приквел о Дне Явления. Спойлеры кампании приходят с ранними прохождениями и загрузками катсцен. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Приквел о Дне Явления с молодыми Маркусом Фениксом и Домом, так что давние фанаты знают часть исхода, но не детали.",
-   "why_h": "Катсцены выкладывают в первый же день",
-   "why": "<p>По большим сюжетным играм в течение суток после выхода на YouTube появляются полные прохождения и ролики «все катсцены», а игроки с ранним доступом постят ещё раньше. На превью часто ключевой момент.</p><p>Мьють название вместе с Gears, E-Day, «Маркус», «Дом» и словами «концовка», «кампания» и «катсцена».</p>"
-  },
-  "uk": {
-   "name": "Gears of War: E-Day"
-  },
-  "pl": {
-   "name": "Gears of War: E-Day",
-   "desc": "Gears of War: E-Day to prequel o Dniu Wyłonienia. Spoilery kampanii przychodzą z wczesnymi przejściami i wrzutkami przerywników. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Prequel o Dniu Wyłonienia z młodym Marcusem Fenixem i Domem, więc starzy fani znają część wyniku, ale nie szczegóły.",
-   "why_h": "Przerywniki lądują w sieci pierwszego dnia",
-   "why": "<p>Duże gry z kampanią mają pełne przejścia i filmiki „wszystkie przerywniki” na YouTube w ciągu doby od premiery, a gracze z wczesnym dostępem wrzucają jeszcze wcześniej. Miniaturki często pokazują kluczowy moment.</p><p>Wycisz tytuł razem z Gears, E-Day, Marcus i Dom i słowami zakończenie, kampania i przerywnik.</p>"
-  },
-  "de": {
-   "name": "Gears of War: E-Day"
-  },
-  "fr": {
-   "name": "Gears of War: E-Day"
-  },
-  "es": {
-   "name": "Gears of War: E-Day"
-  },
-  "it": {
-   "name": "Gears of War: E-Day"
-  },
-  "pt-BR": {
-   "name": "Gears of War: E-Day",
-   "desc": "Gears of War: E-Day é um prólogo sobre o Dia da Emergência. Os spoilers da campanha vêm com gameplays antecipadas e cutscenes no YouTube. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "Um prólogo no Dia da Emergência com Marcus Fenix e Dom jovens, então quem é fã há tempos sabe parte do desfecho, mas não os detalhes.",
-   "why_h": "As cutscenes sobem no primeiro dia",
-   "why": "<p>Jogos grandes de campanha ganham gameplays completas e vídeos de \"todas as cutscenes\" no YouTube em um dia, e quem tem acesso antecipado posta antes. As miniaturas muitas vezes mostram o momento-chave.</p><p>Silencie o título com Gears, E-Day, Marcus e Dom e palavras como final, campanha e cutscene.</p>"
-  },
-  "tr": {
-   "name": "Gears of War: E-Day"
-  },
-  "ja": {
-   "name": "Gears of War: E-Day"
-  },
-  "ko": {
-   "name": "Gears of War: E-Day"
-  },
-  "zh-CN": {
-   "name": "Gears of War: E-Day"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-gears-of-war-e-day-spoilers.html",
-   "block/gears-eday.html",
-   "mute-list/gears-eday.html"
-  ],
-  "de": [
-   "avoid-gears-of-war-e-day-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-gears-of-war-e-day-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-gears-of-war-e-day-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-gears-of-war-e-day-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-gears-of-war-e-day-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-gears-of-war-e-day-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-gears-of-war-e-day-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-gears-of-war-e-day-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-gears-of-war-e-day-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-gears-of-war-e-day-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-gears-of-war-e-day-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-gears-of-war-e-day-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-gears-of-war-e-day-spoilers",
-  "kind": "game"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

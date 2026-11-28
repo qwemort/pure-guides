@@ -1,320 +1,991 @@
 {
- "id": "spider-man-bnd",
- "slug": "spider-man-brand-new-day",
- "media": "movies",
- "url": "/movies/spider-man-brand-new-day/",
- "names": {
-  "en": "Spider-Man: Brand New Day",
-  "ru": "Человек-паук: Совершенно новый день",
-  "uk": "Людина-павук: Новий день",
-  "pl": "Spider-Man: Brand New Day",
-  "de": "Spider-Man: Brand New Day",
-  "fr": "Spider-Man: Brand New Day",
-  "es": "Spider-Man: Brand New Day",
-  "it": "Spider-Man: Brand New Day",
-  "pt-BR": "Spider-Man: Brand New Day",
-  "tr": "Spider-Man: Brand New Day",
-  "ja": "スパイダーマン：ブランド・ニュー・デイ",
-  "ko": "스파이더맨: 브랜드 뉴 데이",
-  "zh-CN": "蜘蛛侠：崭新之日"
- },
- "release": {
-  "date": "2026-07-31",
-  "status": "confirmed",
-  "source": "https://www.wikidata.org/wiki/Q113244935",
-  "platforms": null,
-  "wikidata_date": "2026-07-29",
-  "first_anywhere": "2026-07-29",
-  "note": "date = релиз в США; first_anywhere = самый ранний показ в мире (Wikidata), с него начинается окно спойлеров"
- },
- "season": null,
- "wikidata": "Q113244935",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "spider-man 4",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "peter parker",
-    "ned leeds",
-    "punisher"
-   ]
+  "id": "spider-man-bnd",
+  "slug": "spider-man-brand-new-day",
+  "media": "movies",
+  "url": "/movies/spider-man-brand-new-day/",
+  "names": {
+    "en": "Spider-Man: Brand New Day",
+    "ru": "Человек-паук: Совершенно новый день",
+    "uk": "Людина-павук: Новий день",
+    "pl": "Spider-Man: Brand New Day",
+    "de": "Spider-Man: Brand New Day",
+    "fr": "Spider-Man: Brand New Day",
+    "es": "Spider-Man: Brand New Day",
+    "it": "Spider-Man: Brand New Day",
+    "pt-BR": "Spider-Man: Brand New Day",
+    "tr": "Spider-Man: Brand New Day",
+    "ja": "スパイダーマン：ブランド・ニュー・デイ",
+    "ko": "스파이더맨: 브랜드 뉴 데이",
+    "zh-CN": "蜘蛛侠：崭新之日"
   },
-  "de": {
-   "basic": [
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "spider-man 4",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "peter parker",
-    "ned leeds",
-    "punisher"
-   ]
+  "release": {
+    "date": "2026-07-31",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q113244935",
+    "platforms": null,
+    "wikidata_date": "2026-07-29",
+    "first_anywhere": "2026-07-29",
+    "note": "date = релиз в США; first_anywhere = самый ранний показ в мире (Wikidata), с него начинается окно спойлеров"
   },
-  "es": {
-   "basic": [
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "spider-man 4",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "peter parker",
-    "ned leeds",
-    "punisher"
-   ]
+  "season": null,
+  "wikidata": "Q113244935",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "spider-man 4",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "peter parker",
+        "ned leeds",
+        "punisher"
+      ]
+    },
+    "de": {
+      "basic": [
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "spider-man 4",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "peter parker",
+        "ned leeds",
+        "punisher"
+      ]
+    },
+    "es": {
+      "basic": [
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "spider-man 4",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "peter parker",
+        "ned leeds",
+        "punisher"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "spider-man 4",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "peter parker",
+        "ned leeds",
+        "punisher"
+      ]
+    },
+    "it": {
+      "basic": [
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "spider-man 4",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "peter parker",
+        "ned leeds",
+        "punisher"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "スパイダーマン：ブランド・ニュー・デイ",
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "ピーター・パーカー",
+        "ネッド・リーズ",
+        "パニッシャー"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "스파이더맨: 브랜드 뉴 데이",
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "피터 파커",
+        "네드 리즈",
+        "퍼니셔"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "spider-man 4",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "peter parker",
+        "ned leeds",
+        "punisher"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "spider-man 4",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "peter parker",
+        "ned leeds",
+        "punisher"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "человек-паук: совершенно новый день",
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "питер паркер",
+        "эм-джей",
+        "нед лидс",
+        "каратель"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "spider-man 4",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "peter parker",
+        "ned leeds",
+        "punisher"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "людина-павук: новий день",
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "пітер паркер",
+        "ем-джей",
+        "нед лідс",
+        "каратель"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "蜘蛛侠：崭新之日",
+        "spider-man brand new day",
+        "spiderman brand new day",
+        "mcu spider-man 4"
+      ],
+      "balanced": [
+        "彼得·帕克",
+        "内德·利兹",
+        "惩罚者"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "spider-man 4",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "peter parker",
-    "ned leeds",
-    "punisher"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Spider-Man: Brand New Day",
+      "desc": "Spider-Man: Brand New Day came out on {D}. Cameos and post-credit scenes are the spoilers, and streaming brings a second wave. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "With Marvel and Sony films the biggest spoilers are who shows up, and those leak from the first screenings on.",
+      "why_h": "Cameos travel faster than reviews",
+      "why": "<p>The film came out in cinemas on {D}, and cameo and post-credit reveals hit X and TikTok on opening night. Leaked set photos and toy listings can spoil them even earlier.</p><p>When it arrives on digital and streaming, there is a second wave of clips and \"ending explained\" videos. Mute the title with Spider-Man 4, Brand New Day and words like cameo, post credits and ending.</p>"
+    },
+    "ru": {
+      "name": "Человек-паук: Совершенно новый день",
+      "desc": "«Человек-паук: Совершенно новый день» вышел {D}. Спойлеры — камео и сцены после титров, а стриминг принесёт вторую волну. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "В фильмах Marvel и Sony главные спойлеры — кто появится, и они сливаются с первых показов.",
+      "why_h": "Камео летят быстрее рецензий",
+      "why": "<p>Фильм вышел в кино {D}, и раскрытия камео и сцен после титров попали в X и TikTok в ночь премьеры. Слитые фото со съёмок и карточки игрушек могут заспойлерить их ещё раньше.</p><p>Когда фильм выйдет в цифре и на стриминге, придёт вторая волна клипов и роликов «концовка объяснена». Мьють название вместе с «Человек-паук 4», Brand New Day и словами «камео», «после титров» и «концовка».</p>"
+    },
+    "uk": {
+      "name": "Людина-павук: Новий день"
+    },
+    "pl": {
+      "name": "Spider-Man: Brand New Day",
+      "desc": "Spider-Man: Brand New Day wyszedł {D}. Spoilery to cameo i sceny po napisach, a streaming przyniesie drugą falę. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "W filmach Marvela i Sony największe spoilery to, kto się pojawi, a te wyciekają od pierwszych pokazów.",
+      "why_h": "Cameo lecą szybciej niż recenzje",
+      "why": "<p>Film wszedł do kin {D}, a odkrycia cameo i scen po napisach trafiły na X i TikToka w noc premiery. Wycieki zdjęć z planu i oferty zabawek potrafią zaspoilerować je jeszcze wcześniej.</p><p>Gdy film trafi do sklepów cyfrowych i streamingu, przyjdzie druga fala klipów i filmików „zakończenie wyjaśnione”. Wycisz tytuł razem z Spider-Man 4, Brand New Day i słowami cameo, po napisach i zakończenie.</p>"
+    },
+    "de": {
+      "name": "Spider-Man: Brand New Day"
+    },
+    "fr": {
+      "name": "Spider-Man: Brand New Day"
+    },
+    "es": {
+      "name": "Spider-Man: Brand New Day"
+    },
+    "it": {
+      "name": "Spider-Man: Brand New Day"
+    },
+    "pt-BR": {
+      "name": "Spider-Man: Brand New Day",
+      "desc": "Homem-Aranha: Um Novo Dia saiu em {D}. Os spoilers são participações e cenas pós-créditos, e o streaming traz uma segunda onda. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "Nos filmes da Marvel e da Sony os maiores spoilers são quem aparece, e isso vaza desde as primeiras sessões.",
+      "why_h": "Participações correm mais que as críticas",
+      "why": "<p>O filme chegou aos cinemas em {D}, e as participações e cenas pós-créditos foram parar no X e no TikTok na noite de estreia. Fotos vazadas de gravação e anúncios de brinquedos podem estragar até antes.</p><p>Quando chegar ao digital e ao streaming, vem uma segunda onda de clipes e vídeos de \"final explicado\". Silencie o título com Homem-Aranha 4, Brand New Day e palavras como participação, pós-créditos e final.</p>"
+    },
+    "tr": {
+      "name": "Spider-Man: Brand New Day"
+    },
+    "ja": {
+      "name": "スパイダーマン：ブランド・ニュー・デイ"
+    },
+    "ko": {
+      "name": "스파이더맨: 브랜드 뉴 데이"
+    },
+    "zh-CN": {
+      "name": "蜘蛛侠：崭新之日"
+    }
   },
-  "it": {
-   "basic": [
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "spider-man 4",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "peter parker",
-    "ned leeds",
-    "punisher"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-spider-man-brand-new-day-spoilers.html",
+      "block/spider-man-bnd.html",
+      "mute-list/spider-man-bnd.html"
+    ],
+    "de": [
+      "avoid-spider-man-brand-new-day-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-spider-man-brand-new-day-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-spider-man-brand-new-day-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-spider-man-brand-new-day-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-spider-man-brand-new-day-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-spider-man-brand-new-day-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-spider-man-brand-new-day-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-spider-man-brand-new-day-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-spider-man-brand-new-day-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-spider-man-brand-new-day-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-spider-man-brand-new-day-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-spider-man-brand-new-day-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "スパイダーマン：ブランド・ニュー・デイ",
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "ピーター・パーカー",
-    "ネッド・リーズ",
-    "パニッシャー"
-   ]
+  "legacy": {
+    "page": "avoid-spider-man-brand-new-day-spoilers",
+    "kind": "film"
   },
-  "ko": {
-   "basic": [
-    "스파이더맨: 브랜드 뉴 데이",
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "피터 파커",
-    "네드 리즈",
-    "퍼니셔"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "spider-man 4",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "peter parker",
-    "ned leeds",
-    "punisher"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "spider-man 4",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "peter parker",
-    "ned leeds",
-    "punisher"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "человек-паук: совершенно новый день",
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "питер паркер",
-    "эм-джей",
-    "нед лидс",
-    "каратель"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "spider-man 4",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "peter parker",
-    "ned leeds",
-    "punisher"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "людина-павук: новий день",
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "пітер паркер",
-    "ем-джей",
-    "нед лідс",
-    "каратель"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "蜘蛛侠：崭新之日",
-    "spider-man brand new day",
-    "spiderman brand new day",
-    "mcu spider-man 4"
-   ],
-   "balanced": [
-    "彼得·帕克",
-    "内德·利兹",
-    "惩罚者"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Norway",
+        "note": "release in Norway",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Ireland",
+        "note": "release in Ireland",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Hungary",
+        "note": "release in Hungary",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Spain",
+        "note": "release in Spain",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Belgium",
+        "note": "release in Belgium",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Finland",
+        "note": "release in Finland",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Sweden",
+        "note": "release in Sweden",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Italy",
+        "note": "release in Italy",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Switzerland",
+        "note": "release in Switzerland",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Austria",
+        "note": "release in Austria",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Greece",
+        "note": "release in Greece",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Mexico",
+        "note": "release in Mexico",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "France",
+        "note": "release in France",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "United Kingdom",
+        "note": "release in United Kingdom",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "People's Republic of China",
+        "note": "release in People's Republic of China",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Brazil",
+        "note": "release in Brazil",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Germany",
+        "note": "release in Germany",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Ukraine",
+        "note": "release in Ukraine",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Czech Republic",
+        "note": "release in Czech Republic",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Slovenia",
+        "note": "release in Slovenia",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "North Macedonia",
+        "note": "release in North Macedonia",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Indonesia",
+        "note": "release in Indonesia",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Argentina",
+        "note": "release in Argentina",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Peru",
+        "note": "release in Peru",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Venezuela",
+        "note": "release in Venezuela",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Israel",
+        "note": "release in Israel",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Panama",
+        "note": "release in Panama",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Taiwan",
+        "note": "release in Taiwan",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "South Korea",
+        "note": "release in South Korea",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-29",
+        "place": "Philippines",
+        "note": "release in Philippines",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-07-31",
+        "place": "",
+        "note": "Original theatrical premiere date",
+        "sources": [
+          {
+            "host": "ign.com",
+            "url": "https://www.ign.com/articles/spider-man-brand-new-day-re-release-with-new-footage-sets-december-release-date-tickets-on-sale-this-week",
+            "quote": "Spider-Man: Brand New Day premiered July 31, 2026, and was immediately a box office hit."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Canada",
+        "note": "release in Canada",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Japan",
+        "note": "release in Japan",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "United States",
+        "note": "release in United States",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Poland",
+        "note": "release in Poland",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Lithuania",
+        "note": "release in Lithuania",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Turkey",
+        "note": "release in Turkey",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Estonia",
+        "note": "release in Estonia",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Bulgaria",
+        "note": "release in Bulgaria",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "South Africa",
+        "note": "release in South Africa",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Myanmar",
+        "note": "release in Myanmar",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Pakistan",
+        "note": "release in Pakistan",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-07-31",
+        "place": "Vietnam",
+        "note": "release in Vietnam",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-08-06",
+        "place": "Russia",
+        "note": "release in Russia",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-08-06",
+        "place": "Belarus",
+        "note": "release in Belarus",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-08-06",
+        "place": "Kazakhstan",
+        "note": "release in Kazakhstan",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244935",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-04",
+        "place": "",
+        "note": "Re-release with new footage in theaters",
+        "sources": [
+          {
+            "host": "ign.com",
+            "url": "https://www.ign.com/articles/spider-man-brand-new-day-re-release-with-new-footage-sets-december-release-date-tickets-on-sale-this-week",
+            "quote": "when the re-release arrives December 4, 2026."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "archive",
+      "whispers_from": "2026-07-17",
+      "leaking_from": "2026-07-28",
+      "everyone_knows_from": "2026-08-08",
+      "all_clear": "2026-08-21",
+      "first_out": "2026-07-29"
+    }
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Spider-Man: Brand New Day",
-   "desc": "Spider-Man: Brand New Day came out on {D}. Cameos and post-credit scenes are the spoilers, and streaming brings a second wave. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "With Marvel and Sony films the biggest spoilers are who shows up, and those leak from the first screenings on.",
-   "why_h": "Cameos travel faster than reviews",
-   "why": "<p>The film came out in cinemas on {D}, and cameo and post-credit reveals hit X and TikTok on opening night. Leaked set photos and toy listings can spoil them even earlier.</p><p>When it arrives on digital and streaming, there is a second wave of clips and \"ending explained\" videos. Mute the title with Spider-Man 4, Brand New Day and words like cameo, post credits and ending.</p>"
-  },
-  "ru": {
-   "name": "Человек-паук: Совершенно новый день",
-   "desc": "«Человек-паук: Совершенно новый день» вышел {D}. Спойлеры — камео и сцены после титров, а стриминг принесёт вторую волну. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "В фильмах Marvel и Sony главные спойлеры — кто появится, и они сливаются с первых показов.",
-   "why_h": "Камео летят быстрее рецензий",
-   "why": "<p>Фильм вышел в кино {D}, и раскрытия камео и сцен после титров попали в X и TikTok в ночь премьеры. Слитые фото со съёмок и карточки игрушек могут заспойлерить их ещё раньше.</p><p>Когда фильм выйдет в цифре и на стриминге, придёт вторая волна клипов и роликов «концовка объяснена». Мьють название вместе с «Человек-паук 4», Brand New Day и словами «камео», «после титров» и «концовка».</p>"
-  },
-  "uk": {
-   "name": "Людина-павук: Новий день"
-  },
-  "pl": {
-   "name": "Spider-Man: Brand New Day",
-   "desc": "Spider-Man: Brand New Day wyszedł {D}. Spoilery to cameo i sceny po napisach, a streaming przyniesie drugą falę. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "W filmach Marvela i Sony największe spoilery to, kto się pojawi, a te wyciekają od pierwszych pokazów.",
-   "why_h": "Cameo lecą szybciej niż recenzje",
-   "why": "<p>Film wszedł do kin {D}, a odkrycia cameo i scen po napisach trafiły na X i TikToka w noc premiery. Wycieki zdjęć z planu i oferty zabawek potrafią zaspoilerować je jeszcze wcześniej.</p><p>Gdy film trafi do sklepów cyfrowych i streamingu, przyjdzie druga fala klipów i filmików „zakończenie wyjaśnione”. Wycisz tytuł razem z Spider-Man 4, Brand New Day i słowami cameo, po napisach i zakończenie.</p>"
-  },
-  "de": {
-   "name": "Spider-Man: Brand New Day"
-  },
-  "fr": {
-   "name": "Spider-Man: Brand New Day"
-  },
-  "es": {
-   "name": "Spider-Man: Brand New Day"
-  },
-  "it": {
-   "name": "Spider-Man: Brand New Day"
-  },
-  "pt-BR": {
-   "name": "Spider-Man: Brand New Day",
-   "desc": "Homem-Aranha: Um Novo Dia saiu em {D}. Os spoilers são participações e cenas pós-créditos, e o streaming traz uma segunda onda. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "Nos filmes da Marvel e da Sony os maiores spoilers são quem aparece, e isso vaza desde as primeiras sessões.",
-   "why_h": "Participações correm mais que as críticas",
-   "why": "<p>O filme chegou aos cinemas em {D}, e as participações e cenas pós-créditos foram parar no X e no TikTok na noite de estreia. Fotos vazadas de gravação e anúncios de brinquedos podem estragar até antes.</p><p>Quando chegar ao digital e ao streaming, vem uma segunda onda de clipes e vídeos de \"final explicado\". Silencie o título com Homem-Aranha 4, Brand New Day e palavras como participação, pós-créditos e final.</p>"
-  },
-  "tr": {
-   "name": "Spider-Man: Brand New Day"
-  },
-  "ja": {
-   "name": "スパイダーマン：ブランド・ニュー・デイ"
-  },
-  "ko": {
-   "name": "스파이더맨: 브랜드 뉴 데이"
-  },
-  "zh-CN": {
-   "name": "蜘蛛侠：崭新之日"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-spider-man-brand-new-day-spoilers.html",
-   "block/spider-man-bnd.html",
-   "mute-list/spider-man-bnd.html"
-  ],
-  "de": [
-   "avoid-spider-man-brand-new-day-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-spider-man-brand-new-day-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-spider-man-brand-new-day-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-spider-man-brand-new-day-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-spider-man-brand-new-day-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-spider-man-brand-new-day-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-spider-man-brand-new-day-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-spider-man-brand-new-day-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-spider-man-brand-new-day-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-spider-man-brand-new-day-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-spider-man-brand-new-day-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-spider-man-brand-new-day-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-spider-man-brand-new-day-spoilers",
-  "kind": "film"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

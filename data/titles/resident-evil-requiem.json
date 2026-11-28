@@ -1,316 +1,343 @@
 {
- "id": "re-requiem",
- "slug": "resident-evil-requiem",
- "media": "games",
- "url": "/games/resident-evil-requiem/",
- "names": {
-  "en": "Resident Evil Requiem",
-  "ru": "Resident Evil Requiem",
-  "uk": "Resident Evil Requiem",
-  "pl": "Resident Evil Requiem",
-  "de": "Resident Evil Requiem",
-  "fr": "Resident Evil Requiem",
-  "es": "Resident Evil Requiem",
-  "it": "Resident Evil Requiem",
-  "pt-BR": "Resident Evil Requiem",
-  "tr": "Resident Evil Requiem",
-  "ja": "バイオハザード レクイエム",
-  "ko": "바이오하자드 레퀴엠",
-  "zh-CN": "生化危机 安魂曲"
- },
- "release": {
-  "date": "2026-02-27",
-  "status": "confirmed",
-  "source": "https://www.wikidata.org/wiki/Q124983920",
-  "platforms": null,
-  "wikidata_date": "2026-02-27"
- },
- "season": null,
- "wikidata": "Q124983920",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "resident evil requiem",
-    "re requiem",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "grace ashcroft",
-    "leon kennedy",
-    "raccoon city"
-   ]
+  "id": "re-requiem",
+  "slug": "resident-evil-requiem",
+  "media": "games",
+  "url": "/games/resident-evil-requiem/",
+  "names": {
+    "en": "Resident Evil Requiem",
+    "ru": "Resident Evil Requiem",
+    "uk": "Resident Evil Requiem",
+    "pl": "Resident Evil Requiem",
+    "de": "Resident Evil Requiem",
+    "fr": "Resident Evil Requiem",
+    "es": "Resident Evil Requiem",
+    "it": "Resident Evil Requiem",
+    "pt-BR": "Resident Evil Requiem",
+    "tr": "Resident Evil Requiem",
+    "ja": "バイオハザード レクイエム",
+    "ko": "바이오하자드 레퀴엠",
+    "zh-CN": "生化危机 安魂曲"
   },
-  "de": {
-   "basic": [
-    "resident evil requiem",
-    "re requiem",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "grace ashcroft",
-    "leon kennedy",
-    "raccoon city"
-   ]
+  "release": {
+    "date": "2026-02-27",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q124983920",
+    "platforms": null,
+    "wikidata_date": "2026-02-27"
   },
-  "es": {
-   "basic": [
-    "resident evil requiem",
-    "re requiem",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "grace ashcroft",
-    "leon kennedy",
-    "raccoon city"
-   ]
+  "season": null,
+  "wikidata": "Q124983920",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "resident evil requiem",
+        "re requiem",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "grace ashcroft",
+        "leon kennedy",
+        "raccoon city"
+      ]
+    },
+    "de": {
+      "basic": [
+        "resident evil requiem",
+        "re requiem",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "grace ashcroft",
+        "leon kennedy",
+        "raccoon city"
+      ]
+    },
+    "es": {
+      "basic": [
+        "resident evil requiem",
+        "re requiem",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "grace ashcroft",
+        "leon kennedy",
+        "raccoon city"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "resident evil requiem",
+        "re requiem",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "grace ashcroft",
+        "leon kennedy",
+        "raccoon city"
+      ]
+    },
+    "it": {
+      "basic": [
+        "resident evil requiem",
+        "re requiem",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "grace ashcroft",
+        "leon kennedy",
+        "raccoon city"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "バイオハザード レクイエム",
+        "バイオ9",
+        "resident evil requiem",
+        "re9"
+      ],
+      "balanced": [
+        "グレース・アッシュクロフト",
+        "レオン・ケネディ",
+        "ラクーンシティ"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "바이오하자드 레퀴엠",
+        "바하 9",
+        "resident evil requiem",
+        "re9"
+      ],
+      "balanced": [
+        "그레이스 애시크로프트",
+        "레온 케네디",
+        "라쿤 시티"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "resident evil requiem",
+        "re requiem",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "grace ashcroft",
+        "leon kennedy",
+        "raccoon city"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "resident evil requiem",
+        "re requiem",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "grace ashcroft",
+        "leon kennedy",
+        "raccoon city"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "resident evil requiem",
+        "резидент ивел реквием",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "грейс эшкрофт",
+        "леон кеннеди",
+        "раккун-сити"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "resident evil requiem",
+        "re requiem",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "grace ashcroft",
+        "leon kennedy",
+        "raccoon city"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "resident evil requiem",
+        "резидент івел реквієм",
+        "resident evil 9",
+        "re9"
+      ],
+      "balanced": [
+        "ґрейс ешкрофт",
+        "леон кеннеді",
+        "раккун-сіті"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "生化危机 安魂曲",
+        "生化危机9",
+        "resident evil requiem",
+        "re9"
+      ],
+      "balanced": [
+        "格蕾丝·阿什克罗夫特",
+        "里昂·肯尼迪",
+        "浣熊市"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "resident evil requiem",
-    "re requiem",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "grace ashcroft",
-    "leon kennedy",
-    "raccoon city"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Resident Evil Requiem",
+      "desc": "Resident Evil Requiem spoilers come from day-one playthroughs, cutscene uploads and returning character reveals. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Capcom's new Resident Evil follows Grace Ashcroft, and in this series which old faces return and how is the spoiler everyone avoids.",
+      "why_h": "Returning characters are the twist",
+      "why": "<p>Resident Evil fans track every link to earlier games, so cameo and villain reveals spread in thumbnails and titles within hours of release. Full playthroughs appear on day one.</p><p>Mute the title with RE9, Requiem, Grace and words like ending, boss and cameo.</p>"
+    },
+    "ru": {
+      "name": "Resident Evil Requiem",
+      "desc": "Спойлеры Resident Evil Requiem приходят из прохождений первого дня, загрузок катсцен и раскрытия вернувшихся героев. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Новый Resident Evil от Capcom про Грейс Эшкрофт, а в этой серии главный спойлер — какие старые герои вернутся и как.",
+      "why_h": "Вернувшиеся герои и есть поворот",
+      "why": "<p>Фанаты Resident Evil ловят каждую связь с прошлыми играми, поэтому камео и злодеи разлетаются в превью и заголовках за пару часов после выхода. Полные прохождения появляются в первый же день.</p><p>Мьють название вместе с RE9, Requiem, «Грейс» и словами «концовка», «босс» и «камео».</p>"
+    },
+    "uk": {
+      "name": "Resident Evil Requiem"
+    },
+    "pl": {
+      "name": "Resident Evil Requiem",
+      "desc": "Spoilery Resident Evil Requiem płyną z przejść z dnia premiery, wrzutek przerywników i odkryć powracających postaci. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Nowy Resident Evil od Capcomu opowiada o Grace Ashcroft, a w tej serii spoilerem jest to, które stare postacie wrócą i jak.",
+      "why_h": "Powracające postacie to zwrot akcji",
+      "why": "<p>Fani Resident Evil śledzą każde powiązanie z wcześniejszymi grami, więc cameo i złoczyńcy roznoszą się w miniaturkach i tytułach w kilka godzin od premiery. Pełne przejścia są w dniu premiery.</p><p>Wycisz tytuł razem z RE9, Requiem, Grace i słowami zakończenie, boss i cameo.</p>"
+    },
+    "de": {
+      "name": "Resident Evil Requiem"
+    },
+    "fr": {
+      "name": "Resident Evil Requiem"
+    },
+    "es": {
+      "name": "Resident Evil Requiem"
+    },
+    "it": {
+      "name": "Resident Evil Requiem"
+    },
+    "pt-BR": {
+      "name": "Resident Evil Requiem",
+      "desc": "Os spoilers de Resident Evil Requiem vêm de gameplays do primeiro dia, cutscenes no YouTube e revelação de personagens que voltam. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O novo Resident Evil da Capcom acompanha Grace Ashcroft, e nesta série o spoiler que todos evitam é quais rostos antigos voltam e como.",
+      "why_h": "Os personagens que voltam são a reviravolta",
+      "why": "<p>Os fãs de Resident Evil seguem cada ligação com os jogos anteriores, então participações e vilões se espalham em miniaturas e títulos poucas horas depois do lançamento. As gameplays completas saem no primeiro dia.</p><p>Silencie o título com RE9, Requiem, Grace e palavras como final, chefe e participação especial.</p>"
+    },
+    "tr": {
+      "name": "Resident Evil Requiem"
+    },
+    "ja": {
+      "name": "バイオハザード レクイエム"
+    },
+    "ko": {
+      "name": "바이오하자드 레퀴엠"
+    },
+    "zh-CN": {
+      "name": "生化危机 安魂曲"
+    }
   },
-  "it": {
-   "basic": [
-    "resident evil requiem",
-    "re requiem",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "grace ashcroft",
-    "leon kennedy",
-    "raccoon city"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-resident-evil-requiem-spoilers.html",
+      "block/re-requiem.html",
+      "mute-list/re-requiem.html"
+    ],
+    "de": [
+      "avoid-resident-evil-requiem-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-resident-evil-requiem-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-resident-evil-requiem-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-resident-evil-requiem-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-resident-evil-requiem-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-resident-evil-requiem-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-resident-evil-requiem-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-resident-evil-requiem-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-resident-evil-requiem-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-resident-evil-requiem-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-resident-evil-requiem-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-resident-evil-requiem-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "バイオハザード レクイエム",
-    "バイオ9",
-    "resident evil requiem",
-    "re9"
-   ],
-   "balanced": [
-    "グレース・アッシュクロフト",
-    "レオン・ケネディ",
-    "ラクーンシティ"
-   ]
+  "legacy": {
+    "page": "avoid-resident-evil-requiem-spoilers",
+    "kind": "game"
   },
-  "ko": {
-   "basic": [
-    "바이오하자드 레퀴엠",
-    "바하 9",
-    "resident evil requiem",
-    "re9"
-   ],
-   "balanced": [
-    "그레이스 애시크로프트",
-    "레온 케네디",
-    "라쿤 시티"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "resident evil requiem",
-    "re requiem",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "grace ashcroft",
-    "leon kennedy",
-    "raccoon city"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "resident evil requiem",
-    "re requiem",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "grace ashcroft",
-    "leon kennedy",
-    "raccoon city"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "resident evil requiem",
-    "резидент ивел реквием",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "грейс эшкрофт",
-    "леон кеннеди",
-    "раккун-сити"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "resident evil requiem",
-    "re requiem",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "grace ashcroft",
-    "leon kennedy",
-    "raccoon city"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "resident evil requiem",
-    "резидент івел реквієм",
-    "resident evil 9",
-    "re9"
-   ],
-   "balanced": [
-    "ґрейс ешкрофт",
-    "леон кеннеді",
-    "раккун-сіті"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "生化危机 安魂曲",
-    "生化危机9",
-    "resident evil requiem",
-    "re9"
-   ],
-   "balanced": [
-    "格蕾丝·阿什克罗夫特",
-    "里昂·肯尼迪",
-    "浣熊市"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-02-27",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q124983920",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "archive",
+      "whispers_from": "2026-02-13",
+      "leaking_from": "2026-02-24",
+      "everyone_knows_from": "2026-03-07",
+      "all_clear": "2026-03-20",
+      "first_out": "2026-02-27"
+    }
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Resident Evil Requiem",
-   "desc": "Resident Evil Requiem spoilers come from day-one playthroughs, cutscene uploads and returning character reveals. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Capcom's new Resident Evil follows Grace Ashcroft, and in this series which old faces return and how is the spoiler everyone avoids.",
-   "why_h": "Returning characters are the twist",
-   "why": "<p>Resident Evil fans track every link to earlier games, so cameo and villain reveals spread in thumbnails and titles within hours of release. Full playthroughs appear on day one.</p><p>Mute the title with RE9, Requiem, Grace and words like ending, boss and cameo.</p>"
-  },
-  "ru": {
-   "name": "Resident Evil Requiem",
-   "desc": "Спойлеры Resident Evil Requiem приходят из прохождений первого дня, загрузок катсцен и раскрытия вернувшихся героев. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Новый Resident Evil от Capcom про Грейс Эшкрофт, а в этой серии главный спойлер — какие старые герои вернутся и как.",
-   "why_h": "Вернувшиеся герои и есть поворот",
-   "why": "<p>Фанаты Resident Evil ловят каждую связь с прошлыми играми, поэтому камео и злодеи разлетаются в превью и заголовках за пару часов после выхода. Полные прохождения появляются в первый же день.</p><p>Мьють название вместе с RE9, Requiem, «Грейс» и словами «концовка», «босс» и «камео».</p>"
-  },
-  "uk": {
-   "name": "Resident Evil Requiem"
-  },
-  "pl": {
-   "name": "Resident Evil Requiem",
-   "desc": "Spoilery Resident Evil Requiem płyną z przejść z dnia premiery, wrzutek przerywników i odkryć powracających postaci. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Nowy Resident Evil od Capcomu opowiada o Grace Ashcroft, a w tej serii spoilerem jest to, które stare postacie wrócą i jak.",
-   "why_h": "Powracające postacie to zwrot akcji",
-   "why": "<p>Fani Resident Evil śledzą każde powiązanie z wcześniejszymi grami, więc cameo i złoczyńcy roznoszą się w miniaturkach i tytułach w kilka godzin od premiery. Pełne przejścia są w dniu premiery.</p><p>Wycisz tytuł razem z RE9, Requiem, Grace i słowami zakończenie, boss i cameo.</p>"
-  },
-  "de": {
-   "name": "Resident Evil Requiem"
-  },
-  "fr": {
-   "name": "Resident Evil Requiem"
-  },
-  "es": {
-   "name": "Resident Evil Requiem"
-  },
-  "it": {
-   "name": "Resident Evil Requiem"
-  },
-  "pt-BR": {
-   "name": "Resident Evil Requiem",
-   "desc": "Os spoilers de Resident Evil Requiem vêm de gameplays do primeiro dia, cutscenes no YouTube e revelação de personagens que voltam. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O novo Resident Evil da Capcom acompanha Grace Ashcroft, e nesta série o spoiler que todos evitam é quais rostos antigos voltam e como.",
-   "why_h": "Os personagens que voltam são a reviravolta",
-   "why": "<p>Os fãs de Resident Evil seguem cada ligação com os jogos anteriores, então participações e vilões se espalham em miniaturas e títulos poucas horas depois do lançamento. As gameplays completas saem no primeiro dia.</p><p>Silencie o título com RE9, Requiem, Grace e palavras como final, chefe e participação especial.</p>"
-  },
-  "tr": {
-   "name": "Resident Evil Requiem"
-  },
-  "ja": {
-   "name": "バイオハザード レクイエム"
-  },
-  "ko": {
-   "name": "바이오하자드 레퀴엠"
-  },
-  "zh-CN": {
-   "name": "生化危机 安魂曲"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-resident-evil-requiem-spoilers.html",
-   "block/re-requiem.html",
-   "mute-list/re-requiem.html"
-  ],
-  "de": [
-   "avoid-resident-evil-requiem-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-resident-evil-requiem-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-resident-evil-requiem-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-resident-evil-requiem-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-resident-evil-requiem-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-resident-evil-requiem-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-resident-evil-requiem-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-resident-evil-requiem-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-resident-evil-requiem-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-resident-evil-requiem-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-resident-evil-requiem-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-resident-evil-requiem-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-resident-evil-requiem-spoilers",
-  "kind": "game"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

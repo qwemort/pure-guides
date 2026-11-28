@@ -1,329 +1,405 @@
 {
- "id": "boruto",
- "slug": "boruto-two-blue-vortex",
- "media": "anime",
- "url": "/anime/boruto-two-blue-vortex/",
- "names": {
-  "en": "Boruto: Two Blue Vortex",
-  "ru": "Боруто: Два синих вихря",
-  "uk": "Боруто: Два сині вихори",
-  "pl": "Boruto: Two Blue Vortex",
-  "de": "Boruto: Two Blue Vortex",
-  "fr": "Boruto: Two Blue Vortex",
-  "es": "Boruto: Two Blue Vortex",
-  "it": "Boruto: Two Blue Vortex",
-  "pt-BR": "Boruto: Two Blue Vortex",
-  "tr": "Boruto: Two Blue Vortex",
-  "ja": "BORUTO TWO BLUE VORTEX",
-  "ko": "보루토 투 블루 볼텍스",
-  "zh-CN": "博人传 蓝色旋涡"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": null
- },
- "season": null,
- "wikidata": "Q100774936",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "boruto two blue vortex",
-    "boruto",
-    "boruto tbv",
-    "boruto manga"
-   ],
-   "balanced": [
-    "boruto uzumaki",
-    "kawaki",
-    "sarada",
-    "eida"
-   ]
+  "id": "boruto",
+  "slug": "boruto-two-blue-vortex",
+  "media": "anime",
+  "url": "/anime/boruto-two-blue-vortex/",
+  "names": {
+    "en": "Boruto: Two Blue Vortex",
+    "ru": "Боруто: Два синих вихря",
+    "uk": "Боруто: Два сині вихори",
+    "pl": "Boruto: Two Blue Vortex",
+    "de": "Boruto: Two Blue Vortex",
+    "fr": "Boruto: Two Blue Vortex",
+    "es": "Boruto: Two Blue Vortex",
+    "it": "Boruto: Two Blue Vortex",
+    "pt-BR": "Boruto: Two Blue Vortex",
+    "tr": "Boruto: Two Blue Vortex",
+    "ja": "BORUTO TWO BLUE VORTEX",
+    "ko": "보루토 투 블루 볼텍스",
+    "zh-CN": "博人传 蓝色旋涡"
   },
-  "de": {
-   "basic": [
-    "boruto two blue vortex",
-    "boruto",
-    "boruto tbv",
-    "boruto manga"
-   ],
-   "balanced": [
-    "boruto uzumaki",
-    "kawaki",
-    "sarada",
-    "eida"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": null
   },
-  "es": {
-   "basic": [
-    "boruto two blue vortex",
-    "boruto",
-    "boruto tbv",
-    "boruto manga"
-   ],
-   "balanced": [
-    "boruto uzumaki",
-    "kawaki",
-    "sarada",
-    "eida"
-   ]
+  "season": null,
+  "wikidata": "Q100774936",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "boruto two blue vortex",
+        "boruto",
+        "boruto tbv",
+        "boruto manga"
+      ],
+      "balanced": [
+        "boruto uzumaki",
+        "kawaki",
+        "sarada",
+        "eida"
+      ]
+    },
+    "de": {
+      "basic": [
+        "boruto two blue vortex",
+        "boruto",
+        "boruto tbv",
+        "boruto manga"
+      ],
+      "balanced": [
+        "boruto uzumaki",
+        "kawaki",
+        "sarada",
+        "eida"
+      ]
+    },
+    "es": {
+      "basic": [
+        "boruto two blue vortex",
+        "boruto",
+        "boruto tbv",
+        "boruto manga"
+      ],
+      "balanced": [
+        "boruto uzumaki",
+        "kawaki",
+        "sarada",
+        "eida"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "boruto two blue vortex",
+        "boruto",
+        "boruto tbv",
+        "boruto manga"
+      ],
+      "balanced": [
+        "boruto uzumaki",
+        "kawaki",
+        "sarada",
+        "eida"
+      ]
+    },
+    "it": {
+      "basic": [
+        "boruto two blue vortex",
+        "boruto",
+        "boruto tbv",
+        "boruto manga"
+      ],
+      "balanced": [
+        "boruto uzumaki",
+        "kawaki",
+        "sarada",
+        "eida"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ボルト ツーブルーヴォルテックス",
+        "boruto two blue vortex",
+        "boruto",
+        "boruto manga"
+      ],
+      "balanced": [
+        "うずまきボルト",
+        "カワキ",
+        "サラダ",
+        "エイダ"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "보루토 투 블루 볼텍스",
+        "boruto two blue vortex",
+        "boruto",
+        "boruto manga"
+      ],
+      "balanced": [
+        "우즈마키 보루토",
+        "카와키",
+        "사라다",
+        "에이다"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "boruto two blue vortex",
+        "boruto",
+        "boruto tbv",
+        "boruto manga"
+      ],
+      "balanced": [
+        "boruto uzumaki",
+        "kawaki",
+        "sarada",
+        "eida"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "boruto two blue vortex",
+        "boruto",
+        "boruto tbv",
+        "boruto manga"
+      ],
+      "balanced": [
+        "boruto uzumaki",
+        "kawaki",
+        "sarada",
+        "eida"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "боруто: два синих вихря",
+        "boruto two blue vortex",
+        "boruto",
+        "boruto manga"
+      ],
+      "balanced": [
+        "боруто узумаки",
+        "каваки",
+        "сарада",
+        "эйда"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "boruto two blue vortex",
+        "boruto",
+        "boruto tbv",
+        "boruto manga"
+      ],
+      "balanced": [
+        "boruto uzumaki",
+        "kawaki",
+        "sarada",
+        "eida"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "боруто: два сині вихори",
+        "boruto two blue vortex",
+        "boruto",
+        "boruto manga"
+      ],
+      "balanced": [
+        "боруто узумакі",
+        "каваки",
+        "сарада",
+        "ейда"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "博人传 蓝色旋涡",
+        "boruto two blue vortex",
+        "boruto",
+        "boruto manga"
+      ],
+      "balanced": [
+        "漩涡博人",
+        "川木",
+        "佐良娜",
+        "爱达"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "boruto two blue vortex",
-    "boruto",
-    "boruto tbv",
-    "boruto manga"
-   ],
-   "balanced": [
-    "boruto uzumaki",
-    "kawaki",
-    "sarada",
-    "eida"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Boruto: Two Blue Vortex",
+      "desc": "Boruto: Two Blue Vortex comes out monthly and chapters leak days early. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The manga comes out once a month, and each chapter leaks in text and images a few days before release.",
+      "why_h": "Monthly chapters, early leaks",
+      "why": "<p>Because readers wait a whole month, leaks get huge attention and spread across X and Reddit fast. Anime-only fans are even further behind, since the anime has not covered Two Blue Vortex.</p><p>Mute the title with Boruto, the time-skip name Two Blue Vortex and words like leaks and chapter.</p>"
+    },
+    "ru": {
+      "name": "Боруто: Два синих вихря",
+      "desc": "«Боруто: Два синих вихря» выходит раз в месяц, и главы сливаются за несколько дней. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Манга выходит раз в месяц, и каждая глава сливается текстом и картинками за несколько дней до выхода.",
+      "why_h": "Главы раз в месяц, сливы раньше",
+      "why": "<p>Читатели ждут целый месяц, поэтому сливы собирают огромное внимание и быстро расходятся по X и Reddit. Тем, кто смотрит только аниме, ещё опаснее: аниме до «Двух синих вихрей» не дошло.</p><p>Мьють название вместе с «Боруто», Two Blue Vortex и словами «слив» и «глава».</p>"
+    },
+    "uk": {
+      "name": "Боруто: Два сині вихори"
+    },
+    "pl": {
+      "name": "Boruto: Two Blue Vortex",
+      "desc": "Boruto: Two Blue Vortex wychodzi raz w miesiącu, a rozdziały wyciekają kilka dni wcześniej. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Manga wychodzi raz w miesiącu, a każdy rozdział wycieka w tekście i obrazkach kilka dni przed premierą.",
+      "why_h": "Rozdział co miesiąc, przecieki wcześniej",
+      "why": "<p>Czytelnicy czekają cały miesiąc, więc przecieki mają ogromną uwagę i szybko rozchodzą się po X i Reddicie. Ci, którzy oglądają tylko anime, są jeszcze dalej, bo anime nie doszło do Two Blue Vortex.</p><p>Wycisz tytuł razem z Boruto, Two Blue Vortex i słowami przeciek i rozdział.</p>"
+    },
+    "de": {
+      "name": "Boruto: Two Blue Vortex"
+    },
+    "fr": {
+      "name": "Boruto: Two Blue Vortex"
+    },
+    "es": {
+      "name": "Boruto: Two Blue Vortex"
+    },
+    "it": {
+      "name": "Boruto: Two Blue Vortex"
+    },
+    "pt-BR": {
+      "name": "Boruto: Two Blue Vortex",
+      "desc": "Boruto: Two Blue Vortex sai uma vez por mês e os capítulos vazam dias antes. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O mangá sai uma vez por mês, e cada capítulo vaza em texto e imagem alguns dias antes do lançamento.",
+      "why_h": "Capítulo mensal, vazamento antes",
+      "why": "<p>Como os leitores esperam um mês inteiro, os vazamentos chamam muita atenção e se espalham rápido no X e no Reddit. Quem só vê o anime está ainda mais atrás, porque o anime não chegou em Two Blue Vortex.</p><p>Silencie o título com Boruto, Two Blue Vortex e palavras como vazamento e capítulo.</p>"
+    },
+    "tr": {
+      "name": "Boruto: Two Blue Vortex"
+    },
+    "ja": {
+      "name": "BORUTO TWO BLUE VORTEX"
+    },
+    "ko": {
+      "name": "보루토 투 블루 볼텍스"
+    },
+    "zh-CN": {
+      "name": "博人传 蓝色旋涡"
+    }
   },
-  "it": {
-   "basic": [
-    "boruto two blue vortex",
-    "boruto",
-    "boruto tbv",
-    "boruto manga"
-   ],
-   "balanced": [
-    "boruto uzumaki",
-    "kawaki",
-    "sarada",
-    "eida"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-boruto-two-blue-vortex-spoilers.html",
+      "block/boruto.html",
+      "mute-list/boruto.html"
+    ],
+    "de": [
+      "avoid-boruto-two-blue-vortex-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-boruto-two-blue-vortex-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-boruto-two-blue-vortex-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-boruto-two-blue-vortex-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-boruto-two-blue-vortex-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-boruto-two-blue-vortex-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-boruto-two-blue-vortex-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-boruto-two-blue-vortex-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-boruto-two-blue-vortex-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-boruto-two-blue-vortex-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-boruto-two-blue-vortex-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-boruto-two-blue-vortex-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ボルト ツーブルーヴォルテックス",
-    "boruto two blue vortex",
-    "boruto",
-    "boruto manga"
-   ],
-   "balanced": [
-    "うずまきボルト",
-    "カワキ",
-    "サラダ",
-    "エイダ"
-   ]
+  "legacy": {
+    "page": "avoid-boruto-two-blue-vortex-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "보루토 투 블루 볼텍스",
-    "boruto two blue vortex",
-    "boruto",
-    "boruto manga"
-   ],
-   "balanced": [
-    "우즈마키 보루토",
-    "카와키",
-    "사라다",
-    "에이다"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "boruto two blue vortex",
-    "boruto",
-    "boruto tbv",
-    "boruto manga"
-   ],
-   "balanced": [
-    "boruto uzumaki",
-    "kawaki",
-    "sarada",
-    "eida"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "boruto two blue vortex",
-    "boruto",
-    "boruto tbv",
-    "boruto manga"
-   ],
-   "balanced": [
-    "boruto uzumaki",
-    "kawaki",
-    "sarada",
-    "eida"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "боруто: два синих вихря",
-    "boruto two blue vortex",
-    "boruto",
-    "boruto manga"
-   ],
-   "balanced": [
-    "боруто узумаки",
-    "каваки",
-    "сарада",
-    "эйда"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "boruto two blue vortex",
-    "boruto",
-    "boruto tbv",
-    "boruto manga"
-   ],
-   "balanced": [
-    "boruto uzumaki",
-    "kawaki",
-    "sarada",
-    "eida"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "боруто: два сині вихори",
-    "boruto two blue vortex",
-    "boruto",
-    "boruto manga"
-   ],
-   "balanced": [
-    "боруто узумакі",
-    "каваки",
-    "сарада",
-    "ейда"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "博人传 蓝色旋涡",
-    "boruto two blue vortex",
-    "boruto",
-    "boruto manga"
-   ],
-   "balanced": [
-    "漩涡博人",
-    "川木",
-    "佐良娜",
-    "爱达"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-28",
+    "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-11-13",
+        "place": "naruto-official.com",
+        "note": "Official sneak peek for chapter 39 released",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/boruto-two-blue-vortex-chapter-39-spoilers-release-date/",
+            "quote": "This official sneak peek was delivered on November 13, 2026, and gives us our first look at exciting new developments."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "worldwide",
+        "note": "Chapter 39 released worldwide on Manga Plus and Shonen Jump",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/boruto-two-blue-vortex-chapter-39-spoilers-release-date/",
+            "quote": "As things stand, Boruto: Two Blue Vortex Chapter 39 is set to be released on November 19, 2026. The chapter will be available to read at 11 am Eastern Standard Time on apps like Manga Plus and Shonen Jump worldwide."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-14",
+        "place": "naruto-official.com",
+        "note": "First sneak peek for chapter 40",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/boruto-two-blue-vortex-chapter-40-release-date-time/",
+            "quote": "The first sneak peek is set to be released on December 14, 2026, and we'll release the first manga page of the chapter for free."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-18",
+        "place": "naruto-official.com",
+        "note": "Second sneak peek for chapter 40",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/boruto-two-blue-vortex-chapter-40-release-date-time/",
+            "quote": "The second sneak peek will be released on December 18, 2026, which is just 2 days before the chapter"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-20",
+        "place": "worldwide",
+        "note": "Chapter 40 release date announced worldwide",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/boruto-two-blue-vortex-chapter-40-release-date-time/",
+            "quote": "Earlier today, it was officially announced via the Manga Plus and Shonen Jump apps that Boruto: Two Blue Vortex chapter 40 will be officially released on December 20, 2026. As usual, the manga chapter will be available to read throughout th"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Boruto: Two Blue Vortex",
-   "desc": "Boruto: Two Blue Vortex comes out monthly and chapters leak days early. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The manga comes out once a month, and each chapter leaks in text and images a few days before release.",
-   "why_h": "Monthly chapters, early leaks",
-   "why": "<p>Because readers wait a whole month, leaks get huge attention and spread across X and Reddit fast. Anime-only fans are even further behind, since the anime has not covered Two Blue Vortex.</p><p>Mute the title with Boruto, the time-skip name Two Blue Vortex and words like leaks and chapter.</p>"
-  },
-  "ru": {
-   "name": "Боруто: Два синих вихря",
-   "desc": "«Боруто: Два синих вихря» выходит раз в месяц, и главы сливаются за несколько дней. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Манга выходит раз в месяц, и каждая глава сливается текстом и картинками за несколько дней до выхода.",
-   "why_h": "Главы раз в месяц, сливы раньше",
-   "why": "<p>Читатели ждут целый месяц, поэтому сливы собирают огромное внимание и быстро расходятся по X и Reddit. Тем, кто смотрит только аниме, ещё опаснее: аниме до «Двух синих вихрей» не дошло.</p><p>Мьють название вместе с «Боруто», Two Blue Vortex и словами «слив» и «глава».</p>"
-  },
-  "uk": {
-   "name": "Боруто: Два сині вихори"
-  },
-  "pl": {
-   "name": "Boruto: Two Blue Vortex",
-   "desc": "Boruto: Two Blue Vortex wychodzi raz w miesiącu, a rozdziały wyciekają kilka dni wcześniej. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Manga wychodzi raz w miesiącu, a każdy rozdział wycieka w tekście i obrazkach kilka dni przed premierą.",
-   "why_h": "Rozdział co miesiąc, przecieki wcześniej",
-   "why": "<p>Czytelnicy czekają cały miesiąc, więc przecieki mają ogromną uwagę i szybko rozchodzą się po X i Reddicie. Ci, którzy oglądają tylko anime, są jeszcze dalej, bo anime nie doszło do Two Blue Vortex.</p><p>Wycisz tytuł razem z Boruto, Two Blue Vortex i słowami przeciek i rozdział.</p>"
-  },
-  "de": {
-   "name": "Boruto: Two Blue Vortex"
-  },
-  "fr": {
-   "name": "Boruto: Two Blue Vortex"
-  },
-  "es": {
-   "name": "Boruto: Two Blue Vortex"
-  },
-  "it": {
-   "name": "Boruto: Two Blue Vortex"
-  },
-  "pt-BR": {
-   "name": "Boruto: Two Blue Vortex",
-   "desc": "Boruto: Two Blue Vortex sai uma vez por mês e os capítulos vazam dias antes. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O mangá sai uma vez por mês, e cada capítulo vaza em texto e imagem alguns dias antes do lançamento.",
-   "why_h": "Capítulo mensal, vazamento antes",
-   "why": "<p>Como os leitores esperam um mês inteiro, os vazamentos chamam muita atenção e se espalham rápido no X e no Reddit. Quem só vê o anime está ainda mais atrás, porque o anime não chegou em Two Blue Vortex.</p><p>Silencie o título com Boruto, Two Blue Vortex e palavras como vazamento e capítulo.</p>"
-  },
-  "tr": {
-   "name": "Boruto: Two Blue Vortex"
-  },
-  "ja": {
-   "name": "BORUTO TWO BLUE VORTEX"
-  },
-  "ko": {
-   "name": "보루토 투 블루 볼텍스"
-  },
-  "zh-CN": {
-   "name": "博人传 蓝色旋涡"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-boruto-two-blue-vortex-spoilers.html",
-   "block/boruto.html",
-   "mute-list/boruto.html"
-  ],
-  "de": [
-   "avoid-boruto-two-blue-vortex-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-boruto-two-blue-vortex-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-boruto-two-blue-vortex-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-boruto-two-blue-vortex-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-boruto-two-blue-vortex-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-boruto-two-blue-vortex-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-boruto-two-blue-vortex-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-boruto-two-blue-vortex-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-boruto-two-blue-vortex-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-boruto-two-blue-vortex-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-boruto-two-blue-vortex-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-boruto-two-blue-vortex-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-boruto-two-blue-vortex-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }
