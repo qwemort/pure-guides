@@ -406,9 +406,10 @@ for (const { f, t } of pick) {
     else if (intel.weekly && !intel.weekly.leak_day) gaps.push(`${t.names?.en || t.slug} (${t.media}): leak day unknown`);
     if (intel.facts.length < 2) gaps.push(`${t.names?.en || t.slug} (${t.media}): only ${intel.facts.length} facts`);
     if (!intel.facts.length && !intel.weekly && !intel.safe && !intel.credits) { say('  нечего записать'); continue; }
-    const strip = (x) => (x || []).map(({ checked, members, ...r }) => r);   // дата проверки и число участников сами по себе не повод для PR
-    const before = JSON.stringify([(t.intel || {}).facts || [], t.intel?.threat, t.intel?.weekly, strip(t.intel?.safe), strip(t.intel?.credits)]);
-    if (before === JSON.stringify([intel.facts, intel.threat, intel.weekly, strip(intel.safe), strip(intel.credits)])) { say('  без изменений'); continue; }
+    const strip = (x) => (x || []).map(({ checked, members, ...r }) => r);
+    const cred = (c) => (c ? [c.mid, c.post, (c.sources || []).map((x) => x.host).sort()] : null);   // титры: числа и источники, дата проверки не повод   // дата проверки и число участников сами по себе не повод для PR
+    const before = JSON.stringify([(t.intel || {}).facts || [], t.intel?.threat, t.intel?.weekly, strip(t.intel?.safe), cred(t.intel?.credits)]);
+    if (before === JSON.stringify([intel.facts, intel.threat, intel.weekly, strip(intel.safe), cred(intel.credits)])) { say('  без изменений'); continue; }
     t.intel = intel;
     if (!DRY) fs.writeFileSync(path.join(TDIR, f), JSON.stringify(t, null, 2) + '\n');
     changed.push(t.names?.en || t.slug);
