@@ -983,7 +983,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "facts": [
       {
         "type": "leak",
@@ -1076,6 +1076,20 @@
       },
       {
         "type": "leak",
+        "date": "2026-11-20",
+        "place": "",
+        "note": "Xbox build executable leaked online",
+        "sources": [
+          {
+            "host": "dsogaming.com",
+            "url": "https://www.dsogaming.com/news/cyberleek-just-leaked-gta-6-xbox-series-x-build-executable/",
+            "quote": "CyberLeek has just released the .EXE executable file for the leaked Xbox Series X build of Grand Theft Auto 6."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
         "date": "2026-11-28",
         "place": "",
         "note": "Xbox build executable leaked online",
@@ -1098,6 +1112,20 @@
             "host": "mashable.com",
             "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
             "quote": "GamesBeat reports that GTA 6 will get a PC release sometime in Q1 of 2027."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-03-31",
+        "place": "",
+        "note": "Reported potential PC release in early 2027",
+        "sources": [
+          {
+            "host": "mashable.com",
+            "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
+            "quote": "Gamesbeat reveals a potential PC launch in early 2027, which is sooner than we expected."
           }
         ],
         "status": "reported"

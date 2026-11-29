@@ -114,8 +114,22 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-10-16",
+        "place": "United States",
+        "note": "Film was released in US cinemas on October 16",
+        "sources": [
+          {
+            "host": "gram.pl",
+            "url": "https://www.gram.pl/news/to-bedzie-dokument-roku-a24-prezentuje-niepokojaca-historie-upadku-przebojowej-bizneswoman",
+            "quote": "Film trafi do kin 16 października i jest jednym z tytułów, które A24 zamierza mocno promować w kontekście sezonu nagród."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-11-06",
@@ -257,6 +271,34 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "",
+        "place": "Telluride",
+        "note": "Studio did not reveal the film until its premiere in Telluride",
+        "sources": [
+          {
+            "host": "gram.pl",
+            "url": "https://www.gram.pl/news/to-bedzie-dokument-roku-a24-prezentuje-niepokojaca-historie-upadku-przebojowej-bizneswoman",
+            "quote": "Studio nie ujawniało jego istnienia aż do premiery w Telluride."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "",
+        "place": "London",
+        "note": "A special BAFTA screening took place in London",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
+            "quote": "and a special BAFTA screening having taken place that afternoon, many festivalgoers were convinced “You Can See Everything” was heading to the Royal Festival Hall."
           }
         ],
         "status": "reported"

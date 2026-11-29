@@ -113,7 +113,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "facts": [
       {
         "type": "release_country",
@@ -153,6 +153,20 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q134548431",
             "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-12-02",
+        "place": "Netflix",
+        "note": "Streaming release on Netflix",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/box-office-win-la-bola-150000134.html",
+            "quote": "The Spanish drama La Bola Negra is set to make its Netflix debut on December 2, 2026, following a successful theatrical run."
           }
         ],
         "status": "reported"

@@ -685,8 +685,22 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-10-28",
+        "place": "",
+        "note": "Fan screening held in the UK ahead of November release",
+        "sources": [
+          {
+            "host": "digitalspy.com",
+            "url": "https://www.digitalspy.com/movies/a74272954/hunger-games-sunrise-on-the-reaping-first-reactions/",
+            "quote": "Following its fan screening in the UK tonight, those lucky few to have already seen Sunrise on the Reaping have taken to social media to share their first reactions to the movie ahead of its release in cinemas on 20 November."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-10-28",
@@ -697,6 +711,20 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q126390739",
             "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-11-12",
+        "place": "",
+        "note": "Early-morning sunrise screenings held nationwide",
+        "sources": [
+          {
+            "host": "broadwayworld.com",
+            "url": "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-to-Hold-Early-Morning-Sunrise-Screenings-Nationwide-20261112",
+            "quote": "THE HUNGER GAMES: SUNRISE ON THE REAPING to Hold Early-Morning Sunrise Screenings Nationwide."
           }
         ],
         "status": "reported"
@@ -739,6 +767,20 @@
             "host": "broadwayworld.com",
             "url": "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-Tickets-Now-on-Sale-20261028",
             "quote": "IMAX and premium large format exclusive early-access screenings begin nationwide on Wednesday, November 18 at 6 pm."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-11-18",
+        "place": "",
+        "note": "Early premium-format shows began on November 18",
+        "sources": [
+          {
+            "host": "25yearslatersite.com",
+            "url": "https://25yearslatersite.com/film/news/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-ahead-of-friday-s-release/",
+            "quote": "Early premium-format shows began Nov. 18."
           }
         ],
         "status": "reported"
