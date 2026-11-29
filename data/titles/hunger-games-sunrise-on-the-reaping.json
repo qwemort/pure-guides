@@ -690,13 +690,13 @@
       {
         "type": "early_screening",
         "date": "2026-10-28",
-        "place": "",
-        "note": "Fan screening held in the UK ahead of November release",
+        "place": "London",
+        "note": "UK fan screening held in London",
         "sources": [
           {
-            "host": "digitalspy.com",
-            "url": "https://www.digitalspy.com/movies/a74272954/hunger-games-sunrise-on-the-reaping-first-reactions/",
-            "quote": "Following its fan screening in the UK tonight, those lucky few to have already seen Sunrise on the Reaping have taken to social media to share their first reactions to the movie ahead of its release in cinemas on 20 November."
+            "host": "deseret.com",
+            "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
+            "quote": "'The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
           }
         ],
         "status": "reported"
