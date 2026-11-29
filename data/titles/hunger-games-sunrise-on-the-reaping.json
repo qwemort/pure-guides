@@ -696,7 +696,7 @@
           {
             "host": "deseret.com",
             "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
+            "quote": "following an early fan screening in London on Wednesday."
           }
         ],
         "status": "reported"
@@ -858,9 +858,13 @@
         {
           "host": "filmibeat.com",
           "url": "https://www.filmibeat.com/hollywood/news/2026/the-hunger-games-sunrise-on-the-reaping-ending-is-there-any-sunrise-on-the-repaing-post-credit-scene-538719.html"
+        },
+        {
+          "host": "idntimes.com",
+          "url": "https://www.idntimes.com/hype/entertainment/apakah-the-hunger-games-sunrise-on-reaping-punya-post-credit-scene-c1c2-01-65lk3-gtd6dk"
         }
       ],
-      "status": "reported",
+      "status": "confirmed",
       "checked": "2026-11-29"
     }
   }

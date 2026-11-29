@@ -719,7 +719,7 @@
           {
             "host": "film-book.com",
             "url": "https://film-book.com/godzilla-minus-zero-2026-much-anticipated-creature-feature-set-to-have-world-premiere-at-nyff64/",
-            "quote": "Takashi Yamazaki’s 'Godzilla Minus Zero' will have its world premiere at the 64th New York Film Festival"
+            "quote": "will premiere at the New York Film Festival in the Spotlight Gala section of the prestigious event on September 26th."
           }
         ],
         "status": "reported"
@@ -767,6 +767,20 @@
         "status": "reported"
       },
       {
+        "type": "early_screening",
+        "date": "2026-11-03",
+        "place": "IMAX",
+        "note": "IMAX early access screenings on Godzilla Day",
+        "sources": [
+          {
+            "host": "broadwayworld.com",
+            "url": "https://www.broadwayworld.com/bwwtv/article/Godzilla-Minus-Zero-to-Debut-in-IMAX-With-Tickets-Now-Available-20261006",
+            "quote": "attending the 'Godzilla Day IMAX Early Access' screenings on Tuesday, November 3rd — a full three days ahead of the film's theatrical release."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-11-06",
         "place": "United States",
@@ -781,6 +795,11 @@
             "host": "maxblizz.com",
             "url": "https://maxblizz.com/godzilla-minus-zero-first-reactions/",
             "quote": "and in the United States on November 6."
+          },
+          {
+            "host": "film-book.com",
+            "url": "https://film-book.com/godzilla-minus-zero-2026-much-anticipated-creature-feature-set-to-have-world-premiere-at-nyff64/",
+            "quote": "Godzilla Minus Zero opened in theaters nationwide on November 6, 2026 ."
           }
         ],
         "status": "confirmed"
@@ -826,6 +845,20 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-11",
+        "place": "United States",
+        "note": "Black-and-white alternate version theatrical release in the US",
+        "sources": [
+          {
+            "host": "gram.pl",
+            "url": "https://www.gram.pl/news/nowa-godzilla-powroci-do-kin-w-alternatywnej-wersji-widzowie-zobacza-produkcje-w-zupelnie-nowym-stylu",
+            "quote": "Godzilla Minus Zero powróci na amerykańskie ekrany 11 grudnia 2026 roku. W repertuarze pojawiła się produkcja zatytułowana Godzilla Minus Zero/Minus Color"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
@@ -835,6 +868,22 @@
       "everyone_knows_from": "2026-11-14",
       "all_clear": "2026-11-27",
       "first_out": "2026-11-03"
+    },
+    "credits": {
+      "mid": 0,
+      "post": 0,
+      "sources": [
+        {
+          "host": "yahoo.com",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/godzilla-minus-zero-post-credits-222905761.html"
+        },
+        {
+          "host": "fanbolt.com",
+          "url": "https://www.fanbolt.com/188448/godzilla-minus-zero-ending-explained/"
+        }
+      ],
+      "status": "confirmed",
+      "checked": "2026-11-29"
     }
   }
 }
