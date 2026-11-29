@@ -344,7 +344,8 @@ async function weeklyFor(t, docs) {
 // Сцена после титров (Антон 29.11: «о ахуенно»): только ЧИСЛА — сколько сцен в середине титров и после них.
 // Что в сценах — никогда: модель возвращает только числа и цитату, цитата проверяется в статье и НЕ сохраняется.
 // Ссылки на источники на сайте не кликабельны (статьи «post-credits scene explained» сами пересказывают сцену).
-const CSYS = `You read news about one film. Return JSON {"known":true|false,"mid":number|null,"post":number|null,"quote":"verbatim 8-40 words from an article that states how many mid-credits and/or post-credits scenes the film has","url":"that article url"}
+const CSYS = `You read news about one film. Return JSON {"known":true|false,"mid":number|null,"post":number|null,"quotes":[{"quote":"verbatim 8-40 words from ONE article that states how many mid-credits and/or post-credits scenes the film has","url":"that article url"}]}
+Give one quote per article that agrees, up to 4 different articles.
 Rules: mid = scenes during/in the middle of the credits, post = scenes after all the credits. 0 if an article clearly says there is none. If articles disagree, or only guess, or talk about a different film, return {"known":false}. NEVER describe what happens in a scene.`;
 const isFilm = (t) => t.media === 'movies' || t.legacy?.tmpl === 'film';
 async function creditsFor(t) {
@@ -365,9 +366,14 @@ async function creditsFor(t) {
   const n = (x) => (Number.isInteger(x) && x >= 0 && x <= 4 ? x : null);
   const mid = n(c.mid), post = n(c.post);
   if (mid === null && post === null) return null;
-  const d = c.quote && flat(c.quote).length >= 20 && pool.find((x) => flat(x.text).includes(flat(c.quote)));
-  if (!d || !/credit/i.test(c.quote)) { say('  титры: цитаты нет в статье, не пишем'); return null; }
-  return { mid, post, sources: [{ host: host(d.url), url: d.url }] };
+  const qs = Array.isArray(c.quotes) ? c.quotes : (c.quote ? [{ quote: c.quote, url: c.url }] : []);
+  const srcs = new Map();
+  for (const q of qs) {
+    const d = q?.quote && flat(q.quote).length >= 20 && /credit/i.test(q.quote) && pool.find((x) => flat(x.text).includes(flat(q.quote)));
+    if (d && !srcs.has(host(d.url))) srcs.set(host(d.url), { host: host(d.url), url: d.url });
+  }
+  if (!srcs.size) { say('  титры: цитаты нет в статье, не пишем'); return null; }
+  return { mid, post, sources: [...srcs.values()] };
 }
 
 // Уровень угрозы: окно 14 до / 21 после (Антон 28.11) + поправки по реальным событиям
