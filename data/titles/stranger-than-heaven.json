@@ -1,0 +1,158 @@
+{
+  "id": "stranger-than-heaven",
+  "slug": "stranger-than-heaven",
+  "media": "games",
+  "url": "/games/stranger-than-heaven/",
+  "names": {
+    "en": "Stranger Than Heaven",
+    "ru": "Страннее, чем рай",
+    "uk": "Stranger Than Heaven",
+    "pl": "Stranger Than Heaven",
+    "de": "Stranger Than Heaven",
+    "fr": "Stranger Than Heaven",
+    "es": "Stranger Than Heaven",
+    "it": "Stranger Than Heaven",
+    "pt-BR": "Stranger Than Heaven",
+    "tr": "Stranger Than Heaven",
+    "ja": "STRANGER THAN HEAVEN",
+    "ko": "Stranger Than Heaven",
+    "zh-CN": "异于天堂"
+  },
+  "release": {
+    "date": "2027-01-15",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q131436081",
+    "platforms": [
+      "Xbox Series X and Series S",
+      "Microsoft Windows"
+    ],
+    "wikidata_date": "2027-01-15"
+  },
+  "season": null,
+  "wikidata": "Q131436081",
+  "checked": "2026-11-29",
+  "published": "2026-11-29",
+  "modified": "2026-11-29",
+  "words": {
+    "en": {
+      "basic": [
+        "stranger than heaven",
+        "stranger than heaven spoilers",
+        "stranger than heaven ending",
+        "stranger than heaven leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "stranger than heaven",
+        "stranger than heaven spoilers",
+        "stranger than heaven final",
+        "stranger than heaven vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "stranger than heaven",
+        "stranger than heaven spoilery",
+        "stranger than heaven zakończenie",
+        "stranger than heaven przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "страннее чем рай",
+        "stranger than heaven",
+        "страннее чем рай спойлеры",
+        "страннее чем рай концовка",
+        "страннее чем рай слив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "Stranger Than Heaven",
+      "desc": "Stranger Than Heaven is coming on {D}. Early streams and datamining bring leaks. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Ryu ga Gotoku Studio is launching Stranger Than Heaven on Xbox Series X and Series S and Microsoft Windows, bringing fresh story details to light before the release date.",
+      "why_h": "Early copies and streams leak the plot",
+      "why": "<p>Games developed by Ryu ga Gotoku Studio often see early streams, review copies and datamining long before launch. Clips and screenshots spread across YouTube, Reddit and Discord before most players get their hands on the software.</p><p>Mute the full title together with words like ending, spoilers and leak. Since the title uses common words, do not mute just the bare title alone or you will miss normal posts.</p>"
+    },
+    "pt-BR": {
+      "name": "Stranger Than Heaven",
+      "desc": "Stranger Than Heaven chega em {D}. Transmissões antecipadas e mineração de dados trazem vazamentos. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A Ryu ga Gotoku Studio está lançando Stranger Than Heaven para Xbox Series X e Series S e Microsoft Windows, trazendo novos detalhes da história à tona antes da data de lançamento.",
+      "why_h": "Cópias antecipadas e transmissões vazam a história",
+      "why": "<p>Jogos desenvolvidos pela Ryu ga Gotoku Studio frequentemente têm transmissões antecipadas, cópias de análise e mineração de dados muito antes do lançamento. Clipes e capturas de tela se espalham pelo YouTube, Reddit e Discord antes da maioria dos jogadores ter acesso ao software.</p><p>Silencie o título completo junto com palavras como final, spoilers e vazamento. Como o título usa palavras comuns, não silencie apenas o título sozinho ou você perderá postagens normais.</p>"
+    },
+    "pl": {
+      "name": "Stranger Than Heaven",
+      "desc": "Stranger Than Heaven nadchodzi {D}. Wczesne transmisje i datamining przynoszą przecieki. Słowa do wyciszenia na X, TikTok, Threads i Instagramie.",
+      "lead": "Ryu ga Gotoku Studio wydaje Stranger Than Heaven na Xbox Series X i Series S oraz Microsoft Windows, ujawniając świeże szczegóły fabularne przed datą premiery.",
+      "why_h": "Wczesne kopie i transmisje ujawniają fabułę",
+      "why": "<p>Gry rozwijane przez Ryu ga Gotoku Studio często trafiają do wczesnych transmisji, kopii recenzenckich i dataminingu na długo przed premierą. Klipy i zrzuty ekranu rozprzestrzeniają się na YouTube, Reddicie i Discordzie, zanim większość graczy dotrze do oprogramowania.</p><p>Wycisz pełny tytuł razem ze słowami takimi jak zakończenie, spoilery i przeciek. Ponieważ tytuł używa powszechnych słów, nie wyciszaj samego tytułu, w przeciwnym razie ominą Cię normalne wpisy.</p>"
+    },
+    "ru": {
+      "name": "Страннее, чем рай",
+      "desc": "Страннее, чем рай выходит {D}. Ранние трансляции и датамайнинг приносят утечки. Слова для отключения в X, TikTok, Threads и Instagram.",
+      "lead": "Ryu ga Gotoku Studio выпускает Страннее, чем рай на Xbox Series X и Series S и Microsoft Windows, раскрывая новые сюжетные детали до даты выхода.",
+      "why_h": "Ранние копии и стримы сливают сюжет",
+      "why": "<p>В играх, разработанных Ryu ga Gotoku Studio, часто появляются ранние стримы, копии для обзоров и датамайнинг задолго до релиза. Отрывки и скриншоты распространяются по YouTube, Reddit и Discord до того, как большинство игроков получат доступ к программе.</p><p>Отключите полное название вместе со словами вроде концовка, спойлеры и утечка. Поскольку в названии используются обычные слова, не отключайте только одно название, иначе вы пропустите обычные публикации.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "game"
+  },
+  "changelog": [
+    {
+      "date": "2026-11-29",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-29",
+    "facts": [
+      {
+        "type": "platform_later",
+        "date": "2027-01-15",
+        "place": "",
+        "note": "Game will also be available via Game Pass",
+        "sources": [
+          {
+            "host": "gematsu.com",
+            "url": "https://www.gematsu.com/2026/09/stranger-than-heaven-show-business-in-depth-look-gameplay",
+            "quote": "It will also be available via Game Pass."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-15",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q131436081",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2027-01-01",
+      "leaking_from": "2027-01-12",
+      "everyone_knows_from": "2027-01-23",
+      "all_clear": "2027-02-05",
+      "first_out": "2027-01-15"
+    }
+  }
+}
