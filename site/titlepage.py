@@ -96,15 +96,18 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     checked = esc(M['checked'].format(date=fmt(S, dt.date.fromisoformat(t['checked']), False, True))) if t.get('checked') else ''
 
     # Сцена после титров (29.11): только «да/нет и сколько», без содержания; источники — имена сайтов без ссылок
-    credits_html, cr_answer = '', ''
+    credits_html, cr_answer, cr_sure = '', '', False
     if t['media'] == 'movies' or t['legacy'].get('tmpl') == 'film':
-        CS = {k: S.get(k) or EN_S.get(k) for k in ('cr_q', 'cr_yes', 'cr_none', 'cr_out', 'cr_soon', 'cr_src')}
+        CS = {k: S.get(k) or EN_S.get(k) for k in ('cr_q', 'cr_yes', 'cr_none', 'cr_out', 'cr_soon', 'cr_src', 'cr_one')}
         c = (t.get('intel') or {}).get('credits')
         if c and (c.get('mid') or 0) + (c.get('post') or 0) > 0:
             cr_answer = CS['cr_yes'].format(mid=c.get('mid') if c.get('mid') is not None else '?', post=c.get('post') if c.get('post') is not None else '?')
         elif c and c.get('mid') == 0 and c.get('post') == 0:
             cr_answer = CS['cr_none']
-        cr_text = cr_answer or (CS['cr_soon'].format(date=fmt(S, d, False, True)) if d and today < d else CS['cr_out'])
+        cr_sure = bool(cr_answer) and c.get('status') == 'confirmed'   # два разных сайта; с одним — честно говорим и в заголовок не выносим
+        if cr_answer and not cr_sure: cr_answer_shown = cr_answer + ' ' + CS['cr_one']
+        else: cr_answer_shown = cr_answer
+        cr_text = cr_answer_shown or (CS['cr_soon'].format(date=fmt(S, d, False, True)) if d and today < d else CS['cr_out'])
         cr_src = f' <small class="muted">{esc(CS["cr_src"].format(hosts=", ".join(x["host"] for x in c.get("sources", []))))}</small>' if cr_answer else ''
         credits_html = f'<section id="credits" class="ms-credits"><h2>{esc(CS["cr_q"].format(name=name))}</h2><p>{esc(cr_text)}{cr_src}</p></section>'
 
@@ -205,7 +208,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
 </div>'''
     # JSON-LD @graph: крошки + произведение (sameAs Wikidata) + страница. FAQPage только если вопросы свои у тайтла.
     page_title, page_desc, faq_ld = u.get('title', h1), tok(u['desc']), (faq if 'faq' in t['texts'][lang] else [])
-    if cr_answer:   # ответ известен — он в заголовке, описании и вопросах для Google (так ищут: «есть ли сцена после титров»)
+    if cr_answer and cr_sure:   # ответ подтверждён двумя сайтами — он в заголовке, описании и вопросах для Google (так ищут: «есть ли сцена после титров»)
         page_title = (S.get('cr_title') or EN_S['cr_title']).format(name=name)
         page_desc = (S.get('cr_desc') or EN_S['cr_desc']).format(name=name, answer=cr_answer)
         faq_ld = list(faq_ld) + [((S.get('cr_q') or EN_S['cr_q']).format(name=name), cr_answer)]
