@@ -1,0 +1,229 @@
+{
+  "id": "buddy",
+  "slug": "buddy",
+  "media": "movies",
+  "url": "/movies/buddy/",
+  "names": {
+    "en": "Buddy",
+    "ru": "Бадди",
+    "uk": "Бадді",
+    "pl": "Buddy",
+    "de": "Buddy",
+    "fr": "Buddy",
+    "es": "Buddy",
+    "it": "Buddy",
+    "pt-BR": "Buddy",
+    "tr": "Buddy",
+    "ja": "ユニコーンのバディ",
+    "ko": "Buddy",
+    "zh-CN": "巴迪"
+  },
+  "release": {
+    "date": "2026-12-10",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q137356269",
+    "platforms": null,
+    "wikidata_date": "2026-12-10"
+  },
+  "season": null,
+  "wikidata": "Q137356269",
+  "checked": "2026-11-29",
+  "published": "2026-11-29",
+  "modified": "2026-11-29",
+  "words": {
+    "en": {
+      "basic": [
+        "buddy",
+        "buddy 2026",
+        "buddy spoilers",
+        "buddy ending",
+        "buddy leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "buddy",
+        "buddy 2026",
+        "buddy spoilers",
+        "buddy final",
+        "buddy vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "buddy",
+        "buddy 2026",
+        "buddy spoilery",
+        "buddy zakończenie",
+        "buddy przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "бадди",
+        "buddy",
+        "buddy 2026",
+        "бадди спойлеры",
+        "бадди концовка",
+        "бадди слив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "Buddy",
+      "desc": "Buddy is out {D}. Low Spark Films and Casper Kelly bring this film to screens. Words to mute on X, Threads and TikTok, and what no filter catches.",
+      "lead": "Press screenings and early festival reviews mean details will surface before release. One review can reveal major scenes, character fates, and the ending.",
+      "why_h": "Press screenings and early reviews",
+      "why": "<p>For this film, spoilers start at press screenings and festival premieres. Reviewers and attendees often post details a few days before {D0}. On Reddit, X, and YouTube, user clips and plot summaries spread fast once the embargo lifts.</p><p>Mute the title together with words like ending, spoilers and leak on X, Threads, and TikTok. Do not mute the bare word Buddy because it is a common word and hides unrelated posts.</p>"
+    },
+    "pt-BR": {
+      "name": "Buddy",
+      "desc": "Buddy estreia {D}. Low Spark Films e Casper Kelly trazem este filme para as telas. Palavras para silenciar no X, Threads e TikTok, e o que nenhum filtro pega.",
+      "lead": "Exibições para a imprensa e análises antecipadas de festivais significam que detalhes vão surgir antes do lançamento. Uma única análise pode revelar cenas importantes, o destino dos personagens e o final.",
+      "why_h": "Exibições para a imprensa e análises antecipadas",
+      "why": "<p>Para este filme, os spoilers começam em exibições para a imprensa e estreias em festivais. Críticos e participantes costumam publicar detalhes alguns dias antes de {D0}. No Reddit, X e YouTube, clipes de usuários e resumos de enredo se espalham rápido assim que o embargo cai.</p><p>Silencie o título junto com palavras como final, spoilers e vazamento no X, Threads e TikTok. Não silencie a palavra solta Buddy porque é uma palavra comum e esconde publicações sem relação.</p>"
+    },
+    "pl": {
+      "name": "Buddy",
+      "desc": "Buddy wchodzi na ekrany {D}. Low Spark Films i Casper Kelly odpowiadają za ten film. Słowa do wyciszenia na X, Threads i TikTok oraz to, czego nie wychwytuje żaden filtr.",
+      "lead": "Pokazy prasowe i wczesne recenzje z festiwali oznaczają, że szczegóły pojawią się przed premierą. Jedna recenzja może zdradzić ważne sceny, losy bohaterów oraz zakończenie.",
+      "why_h": "Pokazy prasowe i wczesne recenzje",
+      "why": "<p>W przypadku tego filmu spoilers zaczynają się na pokazach prasowych i premierach festiwalowych. Recenzenci i uczestnicy często publikują szczegóły na kilka dni przed {D0}. Na Reddit, X i YouTube klipy użytkowników oraz streszczenia fabuły rozprzestrzeniają się szybko po zniesieniu embargo.</p><p>Wycisz tytuł razem ze słowami takimi jak zakończenie, spoilers i wyciek na X, Threads i TikTok. Nie wyciszaj samego słowa Buddy, ponieważ jest to powszechne słowo i ukryje niepowiązane posty.</p>"
+    },
+    "ru": {
+      "name": "Бадди",
+      "desc": "Фильм Бадди выходит {D}. Компания Low Spark Films и Каспер Келли представляют эту ленту на экранах. Слова для заглушения в X, Threads и TikTok, и то, что не улавливает ни один фильтр.",
+      "lead": "Прессухи и ранние отзывы с фестивалей означают, что детали появятся до релиза. Один отзыв может раскрыть ключевые сцены, судьбы персонажей и концовку.",
+      "why_h": "Пресс-показы и ранние отзывы",
+      "why": "<p>У этого фильма спойлеры появляются с пресс-показов и фестивальных премьер. Рецензенты и зрители часто публикуют детали за несколько дней до {D0}. На Reddit, в X и на YouTube пользовательские клипы и пересказы сюжета распространяются быстро, как только спадает эмбарго.</p><p>Заглушите название вместе со словами концовка, спойлеры и слив в X, Threads и TikTok. Не заглушайте само слово Бадди, потому что оно обычное и скроет несвязанные посты.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "film"
+  },
+  "changelog": [
+    {
+      "date": "2026-11-29",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-29",
+    "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2026-01-22",
+        "place": "Sundance Film Festival",
+        "note": "World premiered at Sundance Film Festival",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/cristin-milioti-26m-blockbuster-horror-120000842.html",
+            "quote": "Buddy first premiered at the Sundance Film Festival on January 22, 2026, before hitting theaters on August 28."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-08-28",
+        "place": "United States",
+        "note": "Released in US theaters",
+        "sources": [
+          {
+            "host": "decider.com",
+            "url": "https://decider.com/2026/08/27/watch-buddy-horror-movie-streaming-netflix-prime-video-peacock/",
+            "quote": "when it opens in theaters in the U.S. on Friday, August 28."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-10-13",
+        "place": "Digital",
+        "note": "Available on digital platforms",
+        "sources": [
+          {
+            "host": "joblo.com",
+            "url": "https://www.joblo.com/buddy-home-video/",
+            "quote": "The movie will be available on Digital October 13, followed by ..."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-11-12",
+        "place": "Trap Door Theatre, Chicago",
+        "note": "World premiere of stage production Oh, Buddy",
+        "sources": [
+          {
+            "host": "broadwayworld.com",
+            "url": "https://www.broadwayworld.com/chicago/article/OH-BUDDY-Will-Open-in-November-at-Trap-Door-Theatre-20261102",
+            "quote": "Trap Door Theatre will continue its 33rd season with a World Premiere of Oh, Buddy, written by Hal Cosentino and directed by Jeremy Ohringer."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2026-11-24",
+        "place": "Witter Entertainment",
+        "note": "VHS edition available for presale",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/buddy-horror-movie-digital-blu-221029172.html",
+            "quote": "Additionally, the VHS edition will be available for presale via Witter Entertainment starting November 24, so it can ship in time for the holiday season."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-12-08",
+        "place": "Blu-ray / DVD",
+        "note": "Released on Blu-ray and DVD",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/cristin-milioti-26m-blockbuster-horror-120000842.html",
+            "quote": "according to a press release from Roadside Attractions and Saban Films. The film follows children trapped inside a sinister 1990s-style children's television series."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-10",
+        "place": "Hungary",
+        "note": "release in Hungary",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q137356269",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "leaking",
+      "whispers_from": "2026-11-26",
+      "leaking_from": "2026-11-12",
+      "everyone_knows_from": "2026-12-18",
+      "all_clear": "2026-12-31",
+      "first_out": "2026-11-12"
+    }
+  }
+}
