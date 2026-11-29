@@ -10,7 +10,7 @@
   },
   "fandomwire.com": {
    "hit": 12,
-   "seen": 37,
+   "seen": 38,
    "kinds": {
     "series": 12
    },
@@ -18,7 +18,7 @@
   },
   "comicbook.com": {
    "hit": 2,
-   "seen": 10,
+   "seen": 11,
    "kinds": {
     "series": 2
    },
@@ -26,7 +26,7 @@
   },
   "yahoo.com": {
    "hit": 5,
-   "seen": 21,
+   "seen": 23,
    "kinds": {
     "series": 3,
     "film": 2
@@ -53,7 +53,7 @@
   },
   "superherohype.com": {
    "hit": 8,
-   "seen": 28,
+   "seen": 29,
    "kinds": {
     "series": 8
    },
@@ -169,16 +169,16 @@
    "kinds": {}
   },
   "gram.pl": {
-   "hit": 8,
-   "seen": 10,
+   "hit": 9,
+   "seen": 12,
    "kinds": {
-    "film": 8
+    "film": 9
    },
    "last": "2026-11-29"
   },
   "digitalspy.com": {
    "hit": 6,
-   "seen": 11,
+   "seen": 12,
    "kinds": {
     "film": 6
    },
@@ -403,7 +403,7 @@
   },
   "deadline.com": {
    "hit": 1,
-   "seen": 5,
+   "seen": 6,
    "kinds": {
     "series": 1
    },
@@ -482,10 +482,10 @@
    "last": "2026-11-29"
   },
   "maxblizz.com": {
-   "hit": 4,
-   "seen": 5,
+   "hit": 5,
+   "seen": 6,
    "kinds": {
-    "film": 4
+    "film": 5
    },
    "last": "2026-11-29"
   },
@@ -507,7 +507,7 @@
   },
   "newsbytesapp.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "hindustantimes.com": {
@@ -568,16 +568,16 @@
    "last": "2026-11-28"
   },
   "theqgentleman.com": {
-   "hit": 4,
-   "seen": 4,
+   "hit": 5,
+   "seen": 5,
    "kinds": {
-    "film": 4
+    "film": 5
    },
    "last": "2026-11-29"
   },
   "nydailynews.com": {
    "hit": 0,
-   "seen": 3,
+   "seen": 4,
    "kinds": {}
   },
   "hollywoodlife.com": {
@@ -586,46 +586,46 @@
    "kinds": {}
   },
   "25yearslatersite.com": {
-   "hit": 4,
-   "seen": 5,
+   "hit": 5,
+   "seen": 6,
    "kinds": {
-    "film": 4
+    "film": 5
    },
    "last": "2026-11-29"
   },
   "hercampus.com": {
    "hit": 0,
-   "seen": 2,
+   "seen": 3,
    "kinds": {}
   },
   "capitalfm.com": {
    "hit": 0,
-   "seen": 2,
+   "seen": 3,
    "kinds": {}
   },
   "koimoi.com": {
    "hit": 0,
-   "seen": 2,
+   "seen": 3,
    "kinds": {}
   },
   "broadwayworld.com": {
-   "hit": 10,
-   "seen": 16,
+   "hit": 13,
+   "seen": 19,
    "kinds": {
-    "film": 10
+    "film": 13
    },
    "last": "2026-11-29"
   },
   "mediaplaynews.com": {
    "hit": 0,
-   "seen": 2,
+   "seen": 3,
    "kinds": {}
   },
   "deseret.com": {
-   "hit": 2,
-   "seen": 3,
+   "hit": 3,
+   "seen": 4,
    "kinds": {
-    "film": 2
+    "film": 3
    },
    "last": "2026-11-29"
   },
@@ -664,7 +664,7 @@
   },
   "variety.com": {
    "hit": 2,
-   "seen": 5,
+   "seen": 6,
    "kinds": {
     "film": 2
    },
@@ -686,10 +686,10 @@
    "kinds": {}
   },
   "film-book.com": {
-   "hit": 2,
-   "seen": 2,
+   "hit": 3,
+   "seen": 3,
    "kinds": {
-    "film": 2
+    "film": 3
    },
    "last": "2026-11-29"
   },
@@ -710,14 +710,14 @@
   },
   "epicstream.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "english.mathrubhumi.com": {
-   "hit": 2,
-   "seen": 2,
+   "hit": 3,
+   "seen": 3,
    "kinds": {
-    "film": 2
+    "film": 3
    },
    "last": "2026-11-29"
   },
@@ -728,12 +728,12 @@
   },
   "indiatoday.in": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "tbsnews.net": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "nbcnews.com": {
@@ -743,7 +743,7 @@
   },
   "aceshowbiz.com": {
    "hit": 1,
-   "seen": 2,
+   "seen": 3,
    "kinds": {
     "film": 1
    },
@@ -759,17 +759,17 @@
   },
   "news18.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "cinemaexpress.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "usnews.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   }
  },
@@ -803,42 +803,42 @@
   },
   "film": {
    "\"{name}\" world premiere": {
-    "runs": 16,
-    "hits": 12,
+    "runs": 18,
+    "hits": 13,
     "origin": "base"
    },
    "\"{name}\" review embargo": {
-    "runs": 16,
-    "hits": 7,
+    "runs": 18,
+    "hits": 8,
     "origin": "base"
    },
    "\"{name}\" UK release date": {
-    "runs": 16,
+    "runs": 18,
     "hits": 6,
     "origin": "base"
    },
    "\"{name}\" international release": {
-    "runs": 16,
-    "hits": 10,
+    "runs": 18,
+    "hits": 11,
     "origin": "base"
    },
    "\"{name}\" leak": {
-    "runs": 16,
+    "runs": 18,
     "hits": 8,
     "origin": "base"
    },
    "\"{name}\" leaked footage": {
-    "runs": 16,
+    "runs": 18,
     "hits": 2,
     "origin": "base"
    },
    "\"{name}\" early screenings": {
-    "runs": 16,
-    "hits": 12,
+    "runs": 18,
+    "hits": 15,
     "origin": "base"
    },
    "\"{name}\" LEGO leak": {
-    "runs": 16,
+    "runs": 18,
     "hits": 0,
     "origin": "base"
    }
