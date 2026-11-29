@@ -696,7 +696,7 @@
           {
             "host": "deseret.com",
             "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "'The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
+            "quote": "The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
           }
         ],
         "status": "reported"
@@ -819,6 +819,11 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q126390739",
             "quote": ""
+          },
+          {
+            "host": "broadwayworld.com",
+            "url": "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-Tickets-Now-on-Sale-20261028",
+            "quote": "The film releases in theaters everywhere on November 20, 2026."
           }
         ],
         "status": "confirmed"
@@ -845,6 +850,18 @@
       "everyone_knows_from": "2026-11-28",
       "all_clear": "2026-12-11",
       "first_out": "2026-10-28"
+    },
+    "credits": {
+      "mid": 0,
+      "post": 0,
+      "sources": [
+        {
+          "host": "filmibeat.com",
+          "url": "https://www.filmibeat.com/hollywood/news/2026/the-hunger-games-sunrise-on-the-reaping-ending-is-there-any-sunrise-on-the-repaing-post-credit-scene-538719.html"
+        }
+      ],
+      "status": "reported",
+      "checked": "2026-11-29"
     }
   }
 }
