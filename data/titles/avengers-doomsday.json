@@ -677,8 +677,22 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "facts": [
+      {
+        "type": "merch_leak",
+        "date": "2026-11-10",
+        "place": "",
+        "note": "Official visual dictionary book on sale date",
+        "sources": [
+          {
+            "host": "piratesandprincesses.net",
+            "url": "https://piratesandprincesses.net/avengers-doomsday-world-tour-names-9-cities-but-no-dates-yet/",
+            "quote": "From Endgame to Doomsday: A Marvel Studios Visual Dictionary: Avengers, Allies, and Foes , an official DK tie-in book... goes on sale Nov. 10"
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "world_premiere",
         "date": "2026-12-14",
@@ -751,6 +765,20 @@
         "status": "confirmed"
       },
       {
+        "type": "early_screening",
+        "date": "2026-12-16",
+        "place": "United Arab Emirates",
+        "note": "UAE release date",
+        "sources": [
+          {
+            "host": "tbreak.com",
+            "url": "https://tbreak.com/avengers-doomsday-uae-release-date-tickets-cast/",
+            "quote": "Avengers: Doomsday opens at VOX UAE on 16 December, two days before the US release."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-12-17",
         "place": "Czech Republic",
@@ -760,14 +788,51 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q113244839",
             "quote": ""
-          },
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q113244839",
-            "quote": ""
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-17",
+        "place": "India",
+        "note": "Indian theatrical release date",
+        "sources": [
+          {
+            "host": "timesnownews.com",
+            "url": "https://www.timesnownews.com/entertainment-news/hollywood/real-or-fake-avengers-doomsday-doctor-doom-warns-thor-steve-rogers-no-miracle-coming-in-leaked-clip-fact-check-article-156560686",
+            "quote": "Scheduled to release in Indian theatres on December 17, 2026"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-17",
+        "place": "Australia",
+        "note": "Australian release date",
+        "sources": [
+          {
+            "host": "piratesandprincesses.net",
+            "url": "https://piratesandprincesses.net/avengers-doomsdays-final-trailer-hit-563m-views-a-disney-record/",
+            "quote": "In Australia, it arrives a day earlier, on Dec. 17."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-17",
+        "place": "United States",
+        "note": "D23 Gold Member fan screening date",
+        "sources": [
+          {
+            "host": "piratesandprincesses.net",
+            "url": "https://piratesandprincesses.net/disney-now-sells-avengers-doomsday-tickets-inside-the-app/",
+            "quote": "Gold Members can, at D23 screenings on Thursday, Dec. 17, at 11 a.m. local time , one day before the movie opens"
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
@@ -789,11 +854,6 @@
             "host": "piratesandprincesses.net",
             "url": "https://piratesandprincesses.net/avengers-doomsday-world-tour-names-9-cities-but-no-dates-yet/",
             "quote": "Avengers: Doomsday opens in U.S. theaters Friday, Dec. 18 ."
-          },
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q113244839",
-            "quote": ""
           }
         ],
         "status": "confirmed"
@@ -811,11 +871,30 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "",
+        "place": "",
+        "note": "Updated plot details leaked online",
+        "sources": [
+          {
+            "host": "maxblizz.com",
+            "url": "https://maxblizz.com/avengers-doomsday-final-trailer-plot-leak/",
+            "quote": "On X, user Blue Minutes has shared updated plot details for Avengers: Doomsday ."
+          },
+          {
+            "host": "timesnownews.com",
+            "url": "https://www.timesnownews.com/entertainment-news/hollywood/real-or-fake-avengers-doomsday-doctor-doom-warns-thor-steve-rogers-no-miracle-coming-in-leaked-clip-fact-check-article-156560686",
+            "quote": "An alleged leaked video from Avengers Doomsday showing Doctor Doom facing Thor, Steve Rogers and other Marvel superheroes has gone viral on social media."
+          }
+        ],
+        "status": "confirmed"
       }
     ],
     "threat": {
-      "level": "quiet",
-      "whispers_from": "2026-12-04",
+      "level": "whispers",
+      "whispers_from": "2026-11-29",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
