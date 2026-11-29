@@ -1,0 +1,217 @@
+{
+  "id": "the-angry-birds-movie-3",
+  "slug": "the-angry-birds-movie-3",
+  "media": "movies",
+  "url": "/movies/the-angry-birds-movie-3/",
+  "names": {
+    "en": "The Angry Birds Movie 3",
+    "ru": "Angry Birds в кино 3",
+    "uk": "Angry Birds у кіно 3",
+    "pl": "Angry Birds Film 3",
+    "de": "Angry Birds 3 – Der Film",
+    "fr": "The Angry Birds Movie 3",
+    "es": "Angry Birds 3: la película",
+    "it": "Angry Birds 3 - Terremoto in famiglia",
+    "pt-BR": "Angry Birds 3: O Filme",
+    "tr": "Angry Birds Filmi 3",
+    "ja": "アングリーバード ムービー3",
+    "ko": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+    "zh-CN": "憤怒鳥玩電影3"
+  },
+  "release": {
+    "date": "2026-12-23",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q128809323",
+    "platforms": null,
+    "wikidata_date": "2026-12-23"
+  },
+  "season": null,
+  "wikidata": "Q128809323",
+  "checked": "2026-11-29",
+  "published": "2026-11-29",
+  "modified": "2026-11-29",
+  "words": {
+    "en": {
+      "basic": [
+        "the angry birds movie 3",
+        "angry birds movie 3",
+        "the angry birds movie 3 spoilers",
+        "the angry birds movie 3 ending",
+        "the angry birds movie 3 leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "angry birds 3 o filme",
+        "the angry birds movie 3",
+        "angry birds movie 3",
+        "angry birds 3 spoilers",
+        "angry birds 3 final",
+        "angry birds 3 vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "angry birds film 3",
+        "the angry birds movie 3",
+        "angry birds movie 3",
+        "angry birds film 3 spoilery",
+        "angry birds film 3 zakończenie",
+        "angry birds film 3 przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "angry birds в кино 3",
+        "the angry birds movie 3",
+        "angry birds movie 3",
+        "angry birds в кино 3 спойлеры",
+        "angry birds в кино 3 концовка",
+        "angry birds в кино 3 слив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "The Angry Birds Movie 3",
+      "desc": "The Angry Birds Movie 3 is out {D}. With a new animated sequel the risk is early reviews. Words to mute on YouTube, Reddit and X, and what no filter catches.",
+      "lead": "With an animated sequel arriving in theatres, the main risk is early reviews from press screenings. Surprise jokes and plot points travel fast online long before opening day.",
+      "why_h": "Early screenings bring leaks",
+      "why": "<p>Animated films and sequels are often shown early to critics and families, which leads to early leaks on YouTube, Reddit and X. Clips, character appearances and final scenes can appear in video thumbnails and user posts days before the general release.</p><p>To lower the risk, mute the full title together with words like ending, spoilers and leak. Do not mute the single word Angry Birds alone, because it hides past films and unrelated posts about the franchise.</p>"
+    },
+    "pt-BR": {
+      "name": "Angry Birds 3: O Filme",
+      "desc": "Angry Birds 3: O Filme já foi lançado {D}. Com uma nova sequência animada, o risco são as análises antecipadas. Palavras para silenciar no YouTube, Reddit e X, e o que nenhum filtro pega.",
+      "lead": "Com a chegada de uma sequência animada aos cinemas, o principal risco são as análises antecipadas de exibições para a imprensa. Piadas surpresa e pontos da trama circulam rapidamente online muito antes da estreia.",
+      "why_h": "Exibições antecipadas trazem vazamentos",
+      "why": "<p>Filmes de animação e sequências costumam ser exibidos cedo para críticos e famílias, o que leva a vazamentos antecipados no YouTube, Reddit e X. Clipes, aparições de personagens e cenas finais podem aparecer em miniaturas de vídeos e postagens de usuários dias antes do lançamento geral.</p><p>Para diminuir o risco, silencie o título completo junto com palavras como final, spoilers e vazamento. Não silencie a palavra isolada Angry Birds sozinha, pois isso oculta filmes anteriores e postagens não relacionadas sobre a franquia.</p>"
+    },
+    "pl": {
+      "name": "Angry Birds Film 3",
+      "desc": "Angry Birds Film 3 już w kinach {D}. Przy nowej animowanej kontynuacji ryzykiem są wczesne recenzje. Słowa do wyciszenia na YouTube, Reddit i X oraz to, czego nie wychwyci żaden filtr.",
+      "lead": "Wraz z pojawieniem się animowanej kontynuacji w kinach głównym ryzykiem są wczesne recenzje z pokazów prasowych. Zaskakujące żarty i punkty fabuły rozchodzą się szybko w sieci na długo przed dniem premiery.",
+      "why_h": "Wczesne pokazy przynoszą wycieki",
+      "why": "<p>Filmy animowane i kontynuacje są często pokazywane wcześniej krytykom i rodzinom, co prowadzi do wczesnych wycieków na YouTube, Reddit i X. Klipy, pojawienie się postaci i końcowe sceny mogą pojawić się w miniaturach filmów oraz postach użytkowników na kilka dni przed ogólną premierą.</p><p>Aby zmniejszyć ryzyko, wycisz pełny tytuł razem ze słowami takimi jak zakończenie, spojlery i wyciek. Nie wyciszaj samego słowa Angry Birds, ponieważ ukrywa to poprzednie filmy oraz powiązane posty o marce.</p>"
+    },
+    "ru": {
+      "name": "Angry Birds в кино 3",
+      "desc": "Фильм Angry Birds в кино 3 выходит {D}. С новым анимационным сиквелом главным риском являются ранние рецензии. Слова для блокировки на YouTube, Reddit и X, а также то, что не улавливает ни один фильтр.",
+      "lead": "С выходом анимационного сиквела в кинотеатрах главная опасность заключается в ранних рецензиях с пресс показов. Неожиданные шутки и сюжетные повороты быстро распространяются в сети задолго до премьеры.",
+      "why_h": "Ранние показы приносят утечки",
+      "why": "<p>Анимационные фильмы и сиквелы часто показывают критикам и семьям заранее, что приводит к ранним утечкам на YouTube, Reddit и X. Фрагменты, появления персонажей и финальные сцены могут появляться на превью видео и в постах пользователей за несколько дней до общего релиза.</p><p>Чтобы снизить риск, заблокируйте полное название вместе с такими словами, как концовка, спойлеры и утечка. Не блокируйте одно слово Angry Birds отдельно, так как это скроет прошлые фильмы и несвязанные посты о франшизе.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "film"
+  },
+  "changelog": [
+    {
+      "date": "2026-11-29",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-29",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-12-23",
+        "place": "Canada",
+        "note": "release in Canada",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128809323",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-23",
+        "place": "Ireland",
+        "note": "release in Ireland",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128809323",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-23",
+        "place": "Hungary",
+        "note": "release in Hungary",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128809323",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-23",
+        "place": "Spain",
+        "note": "release in Spain",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128809323",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-23",
+        "place": "United States",
+        "note": "release in United States",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128809323",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-23",
+        "place": "Belgium",
+        "note": "release in Belgium",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q128809323",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2026-12-09",
+      "leaking_from": "2026-12-20",
+      "everyone_knows_from": "2026-12-31",
+      "all_clear": "2027-01-13",
+      "first_out": "2026-12-23"
+    }
+  }
+}
