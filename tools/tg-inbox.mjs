@@ -209,8 +209,10 @@ while (Date.now() < deadline) {
     console.log(`кнопка ${q.data}: ${res}`);
     handled++;
     const finalOk = /^(↩️|✅|❌)/.test(res) || /^уже/.test(res);
-    const keep = finalOk ? [] : (q.message?.reply_markup?.inline_keyboard || []);   // не вышло — кнопки оставляем, можно нажать ещё раз
-    await edit(q.message?.message_id, `${q.message?.text || ''}\n\n${res}`, keep);
+    const kb = q.message?.reply_markup?.inline_keyboard || [];
+    // готово — убираем только кнопки этого тайтла/PR (в недельном сообщении остальные остаются); не вышло — оставляем всё
+    const keep = finalOk ? kb.filter((row) => !row.some((b) => b.callback_data && b.callback_data.slice(3) === arg)).filter((row) => row.some((b) => b.callback_data)) : kb;
+    await edit(q.message?.message_id, `${q.message?.text || ''}\n\n${res}${data.startsWith('mb') || data.startsWith('rb') ? ` (${arg.replace(/^(nt|intel)\//, '')})` : ''}`, keep);
   }
 }
 if (offset) { try { await updates(offset, 0); } catch { /* подтверждение не прошло — повторится в следующий раз, действия идемпотентны */ } }

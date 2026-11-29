@@ -21,6 +21,7 @@ sh('git', ['config', 'user.name', 'mutespoilers-bot']); sh('git', ['config', 'us
 sh('git', ['fetch', '-q', 'origin', 'main']);
 
 let sent = 0;
+const lines = [], rows = [];   // 29.11, Антон: одно сообщение в неделю со всеми тайтлами, а не по сообщению на тайтл
 for (const it of items) {
   const file = path.join(OUT, 'new', `${it.slug}.json`);
   if (!fs.existsSync(file)) { console.log(`${it.slug}: файла нет (снят проверкой сайта)`); continue; }
@@ -45,18 +46,14 @@ for (const it of items) {
     `<!--gate ${JSON.stringify({ kind: 'newtitles', keys: [it.key], slugs: [it.slug] })}-->`].join('\n');
   const url = trySh('gh', ['pr', 'create', '-R', REPO, '--base', 'main', '--head', br, '--title', `Новый тайтл: ${it.name}`, '--body', body]);
   const n = url ? url.split('/').pop() : '';
-  const text = `🆕 Новый тайтл недели: ${it.tg}\n\n«${en.why_h}»\n${en.lead}\n\n${it.judge}. Имена только из Wikidata/AniList, сюжета нет.`;
-  const rows = [];
-  if (n) rows.push([{ text: '✅ Замержить', callback_data: `mg:${n}` }, { text: '❌ Отклонить', callback_data: `rj:${n}` }]);
-  else rows.push([{ text: '✅ Замержить', callback_data: `mb:${br}` }, { text: '❌ Отклонить', callback_data: `rb:${br}` }]);   // GitHub не дал открыть PR — сливаем ветку напрямую
-  const links = [];
-  if (PREVIEW) links.push({ text: '👀 Страница', url: page });
-  links.push({ text: n ? '🔎 PR' : '🔎 Изменения', url: url || `https://github.com/${REPO}/compare/main...${br}` });
-  rows.push(links);
-  await send(text, rows);
+  const short = it.name.length > 22 ? it.name.slice(0, 21) + '…' : it.name;
+  lines.push(`${lines.length + 1}. ${it.tg}\n   «${en.why_h}»`);
+  const row = n ? [{ text: `✅ ${short}`, callback_data: `mg:${n}` }, { text: '❌', callback_data: `rj:${n}` }] : [{ text: `✅ ${short}`, callback_data: `mb:${br}` }, { text: '❌', callback_data: `rb:${br}` }];
+  row.push(PREVIEW ? { text: '👀', url: page } : { text: '🔎', url: url || `https://github.com/${REPO}/compare/main...${br}` });
+  rows.push(row);
   sent++;
 }
-if (!sent && items.length === 0) await send(`🆕 Новые тайтлы: на этой неделе ничего достойного не нашёл.${skipped ? `\nНе прошли проверку: ${skipped.split('\n').map((x) => x.split(':')[0]).join(', ')}` : ''}`);
-else if (skipped) await send(`🆕 Ещё нашёл, но не прошли проверку текста (на сайт не пойдут): ${skipped.split('\n').map((x) => x.split(':')[0]).join(', ')}`);
+if (sent) await send(`🆕 Новые тайтлы недели (${sent}):\n\n${lines.join('\n\n')}\n\nТексты только из Wikidata/AniList, проверка на спойлеры пройдена. ✅ — на сайт, ❌ — больше не предлагать, 👀 — посмотреть страницу.${skipped ? `\n\nНе прошли проверку: ${skipped.split('\n').map((x) => x.split(':')[0]).join(', ')}` : ''}`, rows);
+else if (items.length === 0) await send(`🆕 Новые тайтлы: на этой неделе ничего достойного не нашёл.${skipped ? `\nНе прошли проверку: ${skipped.split('\n').map((x) => x.split(':')[0]).join(', ')}` : ''}`);
 trySh('git', ['checkout', '-q', '--detach']);
 console.log(`отправлено: ${sent}`);
