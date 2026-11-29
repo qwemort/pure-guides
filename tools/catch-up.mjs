@@ -22,6 +22,7 @@ const JOBS = {
   'dom-canary.yml': {}, 'pain-radar.yml': {}, 'store-rank.yml': {}, 'store-stats.yml': {}, 'threads-stats.yml': {}, 'watchdog.yml': {},
   'anime-radar.yml': {}, 'mutelists.yml': {}, 'news.yml': {}, 'spoiler-danger.yml': {}, 'title-dates.yml': {}, 'weekly-report.yml': {},
   'fp-fuzzer.yml': {}, 'privacy-proof.yml': {},
+  'title-intel.yml': {}, 'new-titles.yml': { inputs: { max: '3', dry: '0' } },   // 29.11: разведка опоздала на 9 ч, воскресные тайтлы GitHub пропустил
 };
 const api = async (p, opt = {}) => {
   const r = await fetch(`https://api.github.com/repos/${REPO}/${p}`, { ...opt, headers: { authorization: `Bearer ${TOKEN}`, accept: 'application/vnd.github+json', 'content-type': 'application/json' } });
