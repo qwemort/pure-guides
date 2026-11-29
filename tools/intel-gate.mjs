@@ -107,6 +107,18 @@ async function judgeTitle(old, nu) {
     for (const s of (w.sources || [])) for (const p of checkText(s.url, t, 'url', allow)) reasons.push(`источник недели: ${p.why}`);
   }
 
+  // G2б: сцена после титров — только числа; новое значение всегда видно Антону, первое — проходит
+  const c = intel.credits, oc = old?.intel?.credits;
+  if (c) {
+    const okN = (x) => x === null || (Number.isInteger(x) && x >= 0 && x <= 4);
+    if (!okN(c.mid) || !okN(c.post) || (c.mid === null && c.post === null)) reasons.push('сцена после титров: странные числа');
+    if (!(c.sources || []).length) reasons.push('сцена после титров без источника');
+    for (const s of (c.sources || [])) { try { if (new URL(s.url).hostname.replace(/^www\./, '') !== s.host) reasons.push('сцена после титров: источник не совпадает с адресом'); } catch { reasons.push('сцена после титров: адрес не читается'); } }
+    const extra = Object.keys(c).filter((k) => !['mid', 'post', 'sources', 'status', 'checked'].includes(k));
+    if (extra.length) reasons.push(`сцена после титров: лишние поля ${extra.join(', ')} (там бывает только число)`);
+    if (oc && (oc.mid !== c.mid || oc.post !== c.post)) reasons.push(`сцена после титров изменилась: было ${oc.mid ?? '?'}/${oc.post ?? '?'}, стало ${c.mid ?? '?'}/${c.post ?? '?'}`);
+  }
+
   // G3: здравый смысл
   if (realDay(rel)) for (const f of fresh) {
     if (!realDay(f.date)) continue;
@@ -149,6 +161,7 @@ async function judgeTitle(old, nu) {
   if (added.length > 6) lines.push(`+ ещё ${added.length - 6}`);
   for (const f of gone.slice(0, 3)) lines.push(`− ${ru(f.date)} · ${RU_T[f.type]}${f.place ? ` (${f.place})` : ''}`);
   if (w && (!ow || ow.official_day !== w.official_day || ow.leak_day !== w.leak_day)) lines.push(`неделя: выход ${w.official_day}${w.leak_day ? `, утечки с ${w.leak_day}` : ''} (${w.platform})`);
+  if (c && (!oc || oc.mid !== c.mid || oc.post !== c.post)) lines.push(`сцена после титров: в середине ${c.mid ?? '?'}, после ${c.post ?? '?'} [${(c.sources || []).map((x) => x.host).join(', ')}]`);
   if (!lines.length) lines.push('уточнены источники');
   const weeklySig = w && (!ow || ow.official_day !== w.official_day || ow.platform !== w.platform) ? `${w.official_day}|${w.platform}` : '';
   return { slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai };

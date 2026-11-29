@@ -13,6 +13,7 @@ try:
 except Exception:
     EXT = None   # файла нет — считаем, что в расширении есть всё (как было до 28.11)
 in_ext = lambda slug: EXT is None or slug in EXT
+EN_S = json.loads((R / 'i18n/title.en.json').read_text(encoding='utf-8'))   # запасные строки для языков без перевода
 MS = json.loads((R / 'i18n/ms-title.json').read_text(encoding='utf-8'))['strings']
 TYPE = {'games': 'VideoGame', 'movies': 'Movie', 'tv': 'TVSeries', 'anime': 'TVSeries'}
 CH = 'https://chromewebstore.google.com/detail/aloilpojkoblacapdlknacjiljgjibng?utm_source=mutespoilers&utm_medium=title&utm_campaign='
@@ -94,6 +95,19 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     src = (f' · <a href="{esc(rel["source"])}" rel="nofollow">{esc(M["src"])}</a>' if rel.get('source') else '') if conf else ' · ' + esc(M['unconf'])
     checked = esc(M['checked'].format(date=fmt(S, dt.date.fromisoformat(t['checked']), False, True))) if t.get('checked') else ''
 
+    # Сцена после титров (29.11): только «да/нет и сколько», без содержания; источники — имена сайтов без ссылок
+    credits_html, cr_answer = '', ''
+    if t['media'] == 'movies' or t['legacy'].get('tmpl') == 'film':
+        CS = {k: S.get(k) or EN_S.get(k) for k in ('cr_q', 'cr_yes', 'cr_none', 'cr_out', 'cr_soon', 'cr_src')}
+        c = (t.get('intel') or {}).get('credits')
+        if c and (c.get('mid') or 0) + (c.get('post') or 0) > 0:
+            cr_answer = CS['cr_yes'].format(mid=c.get('mid') if c.get('mid') is not None else '?', post=c.get('post') if c.get('post') is not None else '?')
+        elif c and c.get('mid') == 0 and c.get('post') == 0:
+            cr_answer = CS['cr_none']
+        cr_text = cr_answer or (CS['cr_soon'].format(date=fmt(S, d, False, True)) if d and today < d else CS['cr_out'])
+        cr_src = f' <small class="muted">{esc(CS["cr_src"].format(hosts=", ".join(x["host"] for x in c.get("sources", []))))}</small>' if cr_answer else ''
+        credits_html = f'<section id="credits" class="ms-credits"><h2>{esc(CS["cr_q"].format(name=name))}</h2><p>{esc(cr_text)}{cr_src}</p></section>'
+
     # слова
     W = t['words'][lang]
     vocab = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab'].get(lang)
@@ -160,6 +174,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
   <p class="t-lead ms-bluf">{u["lead"]} {esc(bluf_tail)}</p>
   <p class="ms-checked muted">{checked}{src}</p>
  </div>
+ {credits_html}
  {where}
  <section id="mute-words" class="ms-words"><h2>{esc(S["words_h"])}</h2><p>{S["words_intro"]}</p>
   {words}
@@ -189,7 +204,12 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
 </aside>
 </div>'''
     # JSON-LD @graph: крошки + произведение (sameAs Wikidata) + страница. FAQPage только если вопросы свои у тайтла.
-    return main, dict(h1=h1, desc=tok(u['desc']), title=u.get('title', h1), faq=faq if 'faq' in t['texts'][lang] else [],
+    page_title, page_desc, faq_ld = u.get('title', h1), tok(u['desc']), (faq if 'faq' in t['texts'][lang] else [])
+    if cr_answer:   # ответ известен — он в заголовке, описании и вопросах для Google (так ищут: «есть ли сцена после титров»)
+        page_title = (S.get('cr_title') or EN_S['cr_title']).format(name=name)
+        page_desc = (S.get('cr_desc') or EN_S['cr_desc']).format(name=name, answer=cr_answer)
+        faq_ld = list(faq_ld) + [((S.get('cr_q') or EN_S['cr_q']).format(name=name), cr_answer)]
+    return main, dict(h1=h1, desc=page_desc, title=page_title, faq=faq_ld,
                       name=name, release=(rel.get('date') if conf else None))
 
 

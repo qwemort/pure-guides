@@ -263,5 +263,13 @@
  },
  "nd_now_show": "Po każdym odcinku",
  "nd_now_anime": "Po każdym odcinku",
- "ext_p_new": "{name} nie ma jeszcze gotowej listy w rozszerzeniu: pojawi się w następnej aktualizacji. Do tego czasu otwórz Pure Spoiler Blocker, kliknij „+ Dodaj grę, serial, film lub anime” i wpisz tytuł. To około 10 sekund."
+ "ext_p_new": "{name} nie ma jeszcze gotowej listy w rozszerzeniu: pojawi się w następnej aktualizacji. Do tego czasu otwórz Pure Spoiler Blocker, kliknij „+ Dodaj grę, serial, film lub anime” i wpisz tytuł. To około 10 sekund.",
+ "cr_q": "Czy w filmie {name} jest scena po napisach?",
+ "cr_yes": "Tak. W trakcie napisów: {mid}. Po wszystkich napisach: {post}. Co w nich jest, nie piszemy.",
+ "cr_none": "Nie: ani w trakcie, ani po napisach. Możesz wyjść, gdy zaczną się napisy.",
+ "cr_out": "Nie ma jeszcze pewnej odpowiedzi. Dodamy ją tylko ze źródłami i nigdy nie napiszemy, co jest w scenie.",
+ "cr_soon": "Będzie wiadomo po pierwszych pokazach (około {date}). Tu pojawi się zwykłe „tak” albo „nie” bez szczegółów, żeby nie trzeba było szukać i trafić na streszczenie.",
+ "cr_src": "Źródła: {hosts}",
+ "cr_title": "{name}: czy jest scena po napisach? Odpowiedź bez spoilerów",
+ "cr_desc": "Scena po napisach w {name}: {answer}"
 }

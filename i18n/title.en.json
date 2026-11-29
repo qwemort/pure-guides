@@ -263,5 +263,13 @@
  },
  "nd_now_show": "Every new episode",
  "nd_now_anime": "Every new episode",
- "ext_p_new": "{name} is not in the built-in lists yet: it comes with the next update. Until then, open Pure Spoiler Blocker, tap “+ Add a game, show, film or anime” and type the title. It takes about 10 seconds."
+ "ext_p_new": "{name} is not in the built-in lists yet: it comes with the next update. Until then, open Pure Spoiler Blocker, tap “+ Add a game, show, film or anime” and type the title. It takes about 10 seconds.",
+ "cr_q": "Is there a post-credits scene in {name}?",
+ "cr_yes": "Yes. Mid-credits scenes: {mid}. After all the credits: {post}. What happens in them, we don't say.",
+ "cr_none": "No: nothing in the middle of the credits and nothing after them. You can leave when the credits start.",
+ "cr_out": "No reliable answer yet. We add it only with sources, and we never say what is in a scene.",
+ "cr_soon": "It becomes known after the first screenings (around {date}). Here you will see a plain yes or no without details, so you don't have to search and run into a recap.",
+ "cr_src": "Sources: {hosts}",
+ "cr_title": "{name}: is there a post-credits scene? Spoiler-free answer",
+ "cr_desc": "Post-credits scene in {name}: {answer}"
 }

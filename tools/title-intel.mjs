@@ -234,9 +234,14 @@ async function intelFor(t) {
   if (weekly && BLOCK.weekly[t.slug] === `${weekly.official_day}|${weekly.platform}`) { say('  неделя: это расписание Антон отклонил, не пишем'); weekly = null; }
   if (weekly) learn(t, [], weekly.sources.map((s) => s.url), true);
   if (weekly) say(`  неделя: выход ${weekly.official_day} (${weekly.platform}), утечки с ${weekly.leak_day || '—'}, сканы ${weekly.scan_day || '—'}${weekly.break_until ? ', перерыв до ' + weekly.break_until : ''} [${weekly.sources.map((s) => s.host).join(', ')}]`);
+  let credits = await creditsFor(t);
+  const oc = t.intel?.credits;
+  if (credits && oc && oc.mid === credits.mid && oc.post === credits.post) credits = { ...credits, sources: [...new Map([...(oc.sources || []), ...credits.sources].map((x) => [x.host, x])).values()] };
+  if (!credits && oc) credits = oc;   // не нашли сегодня — держим прошлое
+  if (credits) { credits.status = new Set(credits.sources.map((x) => x.host)).size >= 2 ? 'confirmed' : 'reported'; credits.checked = credits.checked && oc === credits ? credits.checked : TODAY; say(`  титры: в середине ${credits.mid ?? '?'}, после ${credits.post ?? '?'} [${credits.status}, ${credits.sources.map((x) => x.host).join(', ')}]`); }
   const safe = await safePlaces(t);
   const keepSafe = safe === null ? t.intel?.safe : safe;   // сеть упала — оставляем прошлую проверку
-  return { checked: TODAY, facts: out, threat: threat(t, out), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})), ...(keepSafe?.length ? { safe: keepSafe } : {}) };
+  return { checked: TODAY, facts: out, threat: threat(t, out), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})), ...(keepSafe?.length ? { safe: keepSafe } : {}), ...(credits ? { credits } : {}) };
 }
 
 // учёба: каждый прочитанный сайт и каждый запрос получают отметку, принесли ли они проверенный факт
@@ -336,6 +341,35 @@ async function weeklyFor(t, docs) {
     break_until: DAY.test(w.break_until || '') ? w.break_until : '', sources };
 }
 
+// Сцена после титров (Антон 29.11: «о ахуенно»): только ЧИСЛА — сколько сцен в середине титров и после них.
+// Что в сценах — никогда: модель возвращает только числа и цитату, цитата проверяется в статье и НЕ сохраняется.
+// Ссылки на источники на сайте не кликабельны (статьи «post-credits scene explained» сами пересказывают сцену).
+const CSYS = `You read news about one film. Return JSON {"known":true|false,"mid":number|null,"post":number|null,"quote":"verbatim 8-40 words from an article that states how many mid-credits and/or post-credits scenes the film has","url":"that article url"}
+Rules: mid = scenes during/in the middle of the credits, post = scenes after all the credits. 0 if an article clearly says there is none. If articles disagree, or only guess, or talk about a different film, return {"known":false}. NEVER describe what happens in a scene.`;
+const isFilm = (t) => t.media === 'movies' || t.legacy?.tmpl === 'film';
+async function creditsFor(t) {
+  if (!isFilm(t) || !DAY.test(t.release?.date || '')) return null;
+  const dd = days(t.release.date);
+  if (dd > 10 || dd < -150) return null;   // данные появляются с первых показов; через 5 месяцев искать уже нечего
+  const name = t.names?.en || t.slug;
+  const pool = [];
+  for (const q of [`"${name}" post-credits scene`, `"${name}" mid-credits scene`, `"${name}" end credits scene`]) for (const it of await news(q)) {
+    if (pool.length >= 8) break;
+    if (pool.find((d) => d.url === it.link) || !norm(it.title + ' ' + it.desc).includes(norm(name).split(':')[0])) continue;
+    try { const { url, text } = await get(it.link, 15000); const b = unhtml(text); if (b.length > 800) pool.push({ url, title: it.title, text: b.slice(0, 7000) }); } catch { /* skip */ }
+  }
+  if (!pool.length) return null;
+  let c;
+  try { c = JSON.parse(await gemini(CSYS, `Film: ${name}. Release: ${t.release.date}. Today: ${TODAY}.\n\n` + pool.map((d, i) => `--- ARTICLE ${i + 1}\nurl: ${d.url}\ntitle: ${d.title}\ntext: ${d.text}`).join('\n\n'))); } catch (e) { say(`  титры, ИИ: ${e.message}`); return null; }
+  if (!c || !c.known) { say('  титры: надёжного ответа в статьях нет'); return null; }
+  const n = (x) => (Number.isInteger(x) && x >= 0 && x <= 4 ? x : null);
+  const mid = n(c.mid), post = n(c.post);
+  if (mid === null && post === null) return null;
+  const d = c.quote && flat(c.quote).length >= 20 && pool.find((x) => flat(x.text).includes(flat(c.quote)));
+  if (!d || !/credit/i.test(c.quote)) { say('  титры: цитаты нет в статье, не пишем'); return null; }
+  return { mid, post, sources: [{ host: host(d.url), url: d.url }] };
+}
+
 // Уровень угрозы: окно 14 до / 21 после (Антон 28.11) + поправки по реальным событиям
 function threat(t, facts) {
   let rel = t.release?.date;
@@ -371,10 +405,10 @@ for (const { f, t } of pick) {
     if (kind(t) === 'series' && !intel.weekly) gaps.push(`${t.names?.en || t.slug} (${t.media}): weekly schedule not found`);
     else if (intel.weekly && !intel.weekly.leak_day) gaps.push(`${t.names?.en || t.slug} (${t.media}): leak day unknown`);
     if (intel.facts.length < 2) gaps.push(`${t.names?.en || t.slug} (${t.media}): only ${intel.facts.length} facts`);
-    if (!intel.facts.length && !intel.weekly && !intel.safe) { say('  нечего записать'); continue; }
+    if (!intel.facts.length && !intel.weekly && !intel.safe && !intel.credits) { say('  нечего записать'); continue; }
     const strip = (x) => (x || []).map(({ checked, members, ...r }) => r);   // дата проверки и число участников сами по себе не повод для PR
-    const before = JSON.stringify([(t.intel || {}).facts || [], t.intel?.threat, t.intel?.weekly, strip(t.intel?.safe)]);
-    if (before === JSON.stringify([intel.facts, intel.threat, intel.weekly, strip(intel.safe)])) { say('  без изменений'); continue; }
+    const before = JSON.stringify([(t.intel || {}).facts || [], t.intel?.threat, t.intel?.weekly, strip(t.intel?.safe), strip(t.intel?.credits)]);
+    if (before === JSON.stringify([intel.facts, intel.threat, intel.weekly, strip(intel.safe), strip(intel.credits)])) { say('  без изменений'); continue; }
     t.intel = intel;
     if (!DRY) fs.writeFileSync(path.join(TDIR, f), JSON.stringify(t, null, 2) + '\n');
     changed.push(t.names?.en || t.slug);

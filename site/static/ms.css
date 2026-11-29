@@ -13,6 +13,10 @@
 .ms-st.ok{color:var(--text)}
 .ms-st.ok::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--signal);margin-right:6px;vertical-align:0}
 .ms-where{scroll-margin-top:16px}
+.ms-credits{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 20px;margin:20px 0 0;scroll-margin-top:16px}
+.ms-credits h2{font-size:18px;margin:0 0 6px}
+.ms-credits p{margin:0}
+.ms-credits small{display:block;margin-top:6px}
 .ms-tabs{display:flex;gap:6px;overflow-x:auto;margin:16px 0 0;padding-bottom:4px;scrollbar-width:none}
 .ms-tabs::-webkit-scrollbar{display:none}
 .ms-tabs [role=tab]{flex:0 0 auto;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font:600 15px/1 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer}

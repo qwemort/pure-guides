@@ -263,5 +263,13 @@
  },
  "nd_now_show": "Depois de cada episódio",
  "nd_now_anime": "Depois de cada episódio",
- "ext_p_new": "{name} ainda não tem lista pronta na extensão: ela chega na próxima atualização. Até lá, abra o Pure Spoiler Blocker, toque em “+ Adicionar jogo, série, filme ou anime” e digite o título. Leva uns 10 segundos."
+ "ext_p_new": "{name} ainda não tem lista pronta na extensão: ela chega na próxima atualização. Até lá, abra o Pure Spoiler Blocker, toque em “+ Adicionar jogo, série, filme ou anime” e digite o título. Leva uns 10 segundos.",
+ "cr_q": "{name} tem cena pós-créditos?",
+ "cr_yes": "Sim. No meio dos créditos: {mid}. Depois de todos os créditos: {post}. O que acontece nelas, não contamos.",
+ "cr_none": "Não: nada no meio nem depois dos créditos. Pode sair quando os créditos começarem.",
+ "cr_out": "Ainda não há resposta confiável. Só colocamos com fontes, e nunca dizemos o que acontece na cena.",
+ "cr_soon": "Fica claro depois das primeiras sessões (por volta de {date}). Aqui vai aparecer um simples “sim” ou “não”, sem detalhes, para você não precisar pesquisar e cair num resumo.",
+ "cr_src": "Fontes: {hosts}",
+ "cr_title": "{name}: tem cena pós-créditos? Resposta sem spoilers",
+ "cr_desc": "Cena pós-créditos em {name}: {answer}"
 }
