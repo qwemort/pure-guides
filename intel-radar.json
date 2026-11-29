@@ -10,7 +10,7 @@
   },
   "fandomwire.com": {
    "hit": 12,
-   "seen": 35,
+   "seen": 36,
    "kinds": {
     "series": 12
    },
@@ -18,7 +18,7 @@
   },
   "comicbook.com": {
    "hit": 2,
-   "seen": 8,
+   "seen": 9,
    "kinds": {
     "series": 2
    },
@@ -26,7 +26,7 @@
   },
   "yahoo.com": {
    "hit": 4,
-   "seen": 15,
+   "seen": 18,
    "kinds": {
     "series": 3,
     "film": 1
@@ -169,16 +169,16 @@
    "kinds": {}
   },
   "gram.pl": {
-   "hit": 4,
-   "seen": 4,
+   "hit": 6,
+   "seen": 7,
    "kinds": {
-    "film": 4
+    "film": 6
    },
    "last": "2026-11-29"
   },
   "digitalspy.com": {
    "hit": 6,
-   "seen": 9,
+   "seen": 10,
    "kinds": {
     "film": 6
    },
@@ -296,10 +296,11 @@
    "last": "2026-11-29"
   },
   "ign.com": {
-   "hit": 3,
-   "seen": 6,
+   "hit": 4,
+   "seen": 7,
    "kinds": {
-    "game": 3
+    "game": 3,
+    "film": 1
    },
    "last": "2026-11-29"
   },
@@ -361,9 +362,12 @@
    "kinds": {}
   },
   "comicbookmovie.com": {
-   "hit": 0,
-   "seen": 1,
-   "kinds": {}
+   "hit": 1,
+   "seen": 2,
+   "kinds": {
+    "film": 1
+   },
+   "last": "2026-11-29"
   },
   "news.google.com": {
    "hit": 1,
@@ -399,7 +403,7 @@
   },
   "deadline.com": {
    "hit": 1,
-   "seen": 3,
+   "seen": 4,
    "kinds": {
     "series": 1
    },
@@ -478,10 +482,10 @@
    "last": "2026-11-29"
   },
   "maxblizz.com": {
-   "hit": 2,
-   "seen": 2,
+   "hit": 3,
+   "seen": 4,
    "kinds": {
-    "film": 2
+    "film": 3
    },
    "last": "2026-11-29"
   },
@@ -564,28 +568,28 @@
    "last": "2026-11-28"
   },
   "theqgentleman.com": {
-   "hit": 2,
-   "seen": 2,
+   "hit": 3,
+   "seen": 3,
    "kinds": {
-    "film": 2
+    "film": 3
    },
    "last": "2026-11-29"
   },
   "nydailynews.com": {
    "hit": 0,
-   "seen": 2,
+   "seen": 3,
    "kinds": {}
   },
   "hollywoodlife.com": {
    "hit": 0,
-   "seen": 2,
+   "seen": 3,
    "kinds": {}
   },
   "25yearslatersite.com": {
-   "hit": 2,
-   "seen": 2,
+   "hit": 3,
+   "seen": 4,
    "kinds": {
-    "film": 2
+    "film": 3
    },
    "last": "2026-11-29"
   },
@@ -596,19 +600,19 @@
   },
   "capitalfm.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "koimoi.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "broadwayworld.com": {
-   "hit": 3,
-   "seen": 4,
+   "hit": 6,
+   "seen": 7,
    "kinds": {
-    "film": 3
+    "film": 6
    },
    "last": "2026-11-29"
   },
@@ -618,9 +622,12 @@
    "kinds": {}
   },
   "deseret.com": {
-   "hit": 0,
-   "seen": 1,
-   "kinds": {}
+   "hit": 1,
+   "seen": 2,
+   "kinds": {
+    "film": 1
+   },
+   "last": "2026-11-29"
   },
   "gematsu.com": {
    "hit": 2,
@@ -656,10 +663,10 @@
    "kinds": {}
   },
   "variety.com": {
-   "hit": 1,
-   "seen": 2,
+   "hit": 2,
+   "seen": 3,
    "kinds": {
-    "film": 1
+    "film": 2
    },
    "last": "2026-11-29"
   },
@@ -677,6 +684,78 @@
    "hit": 0,
    "seen": 1,
    "kinds": {}
+  },
+  "film-book.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "film": 1
+   },
+   "last": "2026-11-29"
+  },
+  "digitaltrends.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "pix11.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "newsday.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "epicstream.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "english.mathrubhumi.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "film": 1
+   },
+   "last": "2026-11-29"
+  },
+  "news.abplive.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "indiatoday.in": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "tbsnews.net": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "nbcnews.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "aceshowbiz.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "film": 1
+   },
+   "last": "2026-11-29"
+  },
+  "whats-on-netflix.com": {
+   "hit": 1,
+   "seen": 1,
+   "kinds": {
+    "film": 1
+   },
+   "last": "2026-11-29"
   }
  },
  "queries": {
@@ -709,42 +788,42 @@
   },
   "film": {
    "\"{name}\" world premiere": {
-    "runs": 10,
-    "hits": 8,
+    "runs": 13,
+    "hits": 11,
     "origin": "base"
    },
    "\"{name}\" review embargo": {
-    "runs": 10,
-    "hits": 5,
-    "origin": "base"
-   },
-   "\"{name}\" UK release date": {
-    "runs": 10,
-    "hits": 4,
-    "origin": "base"
-   },
-   "\"{name}\" international release": {
-    "runs": 10,
-    "hits": 5,
-    "origin": "base"
-   },
-   "\"{name}\" leak": {
-    "runs": 10,
+    "runs": 13,
     "hits": 6,
     "origin": "base"
    },
+   "\"{name}\" UK release date": {
+    "runs": 13,
+    "hits": 5,
+    "origin": "base"
+   },
+   "\"{name}\" international release": {
+    "runs": 13,
+    "hits": 7,
+    "origin": "base"
+   },
+   "\"{name}\" leak": {
+    "runs": 13,
+    "hits": 7,
+    "origin": "base"
+   },
    "\"{name}\" leaked footage": {
-    "runs": 10,
+    "runs": 13,
     "hits": 2,
     "origin": "base"
    },
    "\"{name}\" early screenings": {
-    "runs": 10,
-    "hits": 5,
+    "runs": 13,
+    "hits": 9,
     "origin": "base"
    },
    "\"{name}\" LEGO leak": {
-    "runs": 10,
+    "runs": 13,
     "hits": 0,
     "origin": "base"
    }
@@ -1089,9 +1168,10 @@
    "urls": [
     "https://www.theqgentleman.com/post/2026-11-kelvin-harrison-jr-billy-porter-and-percy-daggs-iv-join-the-hunger-games-cast-at-the-sunrise-on-the-reaping-world-premiere/",
     "https://25yearslatersite.com/film/news/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-ahead-of-friday-s-release/",
+    "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-Tickets-Now-on-Sale-20261028",
     "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-to-Hold-Early-Morning-Sunrise-Screenings-Nationwide-20261112",
-    "https://www.digitalspy.com/movies/a74272954/hunger-games-sunrise-on-the-reaping-first-reactions/",
-    "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-Tickets-Now-on-Sale-20261028"
+    "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
+    "https://www.digitalspy.com/movies/a74272954/hunger-games-sunrise-on-the-reaping-first-reactions/"
    ]
   },
   "professor-layton-new-world-of-steam": {
@@ -1108,6 +1188,25 @@
    "urls": [
     "https://www.gram.pl/news/to-bedzie-dokument-roku-a24-prezentuje-niepokojaca-historie-upadku-przebojowej-bizneswoman",
     "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/"
+   ]
+  },
+  "godzilla-minus-zero": {
+   "urls": [
+    "https://variety.com/2026/film/markets-festivals/godzilla-minus-zero-world-premiere-new-york-film-festival-1236827540/",
+    "https://maxblizz.com/godzilla-minus-zero-first-reactions/",
+    "https://film-book.com/godzilla-minus-zero-2026-much-anticipated-creature-feature-set-to-have-world-premiere-at-nyff64/",
+    "https://www.aceshowbiz.com/news/view/00262516.html",
+    "https://english.mathrubhumi.com/movies-music/news/godzilla-minus-zero-to-release-in-india-on-november-20-but-theres-a-catch-for-fans-fwubdet0",
+    "https://www.gram.pl/news/nowa-godzilla-powroci-do-kin-w-alternatywnej-wersji-widzowie-zobacza-produkcje-w-zupelnie-nowym-stylu"
+   ]
+  },
+  "spider-man-brand-new-day": {
+   "urls": [
+    "https://www.ign.com/articles/spider-man-brand-new-day-re-release-with-new-footage-sets-december-release-date-tickets-on-sale-this-week",
+    "https://www.gram.pl/news/spider-man-calkiem-nowy-dzien-z-data-premiery-na-vod-juz-wkrotce-pajaczek-zawita-do-domow",
+    "https://www.broadwayworld.com/bwwtv/article/SPIDER-MAN-BRAND-NEW-DAY-to-Arrive-on-Digital-and-Physical-Media-20260929",
+    "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-international-release-no-us-date/",
+    "https://comicbookmovie.com/spider_man/spider_man-brand-new-day/spider-man-brand-new-day-deleted-scenes-leak-online---and-spoiler-gets-a-mention-a231184"
    ]
   }
  },
