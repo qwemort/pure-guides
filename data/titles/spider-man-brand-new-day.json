@@ -318,7 +318,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-29",
     "facts": [
       {
         "type": "release_country",
@@ -741,20 +741,6 @@
         "status": "reported"
       },
       {
-        "type": "world_premiere",
-        "date": "2026-07-31",
-        "place": "",
-        "note": "Original theatrical premiere date",
-        "sources": [
-          {
-            "host": "ign.com",
-            "url": "https://www.ign.com/articles/spider-man-brand-new-day-re-release-with-new-footage-sets-december-release-date-tickets-on-sale-this-week",
-            "quote": "Spider-Man: Brand New Day premiered July 31, 2026, and was immediately a box office hit."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "release_country",
         "date": "2026-07-31",
         "place": "Canada",
@@ -965,6 +951,76 @@
         "status": "reported"
       },
       {
+        "type": "platform_later",
+        "date": "2026-10-06",
+        "place": "",
+        "note": "Digital release date",
+        "sources": [
+          {
+            "host": "broadwayworld.com",
+            "url": "https://www.broadwayworld.com/bwwtv/article/SPIDER-MAN-BRAND-NEW-DAY-to-Arrive-on-Digital-and-Physical-Media-20260929",
+            "quote": "The film will be available on digital October 6th"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-17",
+        "place": "",
+        "note": "Physical media release date report",
+        "sources": [
+          {
+            "host": "gram.pl",
+            "url": "https://www.gram.pl/news/spider-man-calkiem-nowy-dzien-z-data-premiery-na-vod-juz-wkrotce-pajaczek-zawita-do-domow",
+            "quote": "Spider-Man: Całkiem nowy dzień ma trafić na 4K Ultra HD Blu-ray, Blu-ray oraz DVD 17 listopada 2026 roku."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-11-24",
+        "place": "",
+        "note": "Deleted scenes footage leaked online",
+        "sources": [
+          {
+            "host": "comicbookmovie.com",
+            "url": "https://comicbookmovie.com/spider_man/spider_man-brand-new-day/spider-man-brand-new-day-deleted-scenes-leak-online---and-spoiler-gets-a-mention-a231184",
+            "quote": "A couple of scenes from the upcoming extended cut of Spider-Man: Brand New Day have leaked online"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-11-26",
+        "place": "Multiple countries",
+        "note": "International Netflix release",
+        "sources": [
+          {
+            "host": "whats-on-netflix.com",
+            "url": "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-international-release-no-us-date/",
+            "quote": "Brand New Day began arriving on Netflix on November 26th, just 118 days after it hit theaters"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-11-26",
+        "place": "India, Thailand, Malaysia, South Korea, Denmark, Greece, Ger",
+        "note": "International Netflix release date",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/spider-man-brand-day-sets-121000387.html",
+            "quote": "Spider-Man: Brand New Day will arrive on Netflix on November 26 in several countries."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-12-04",
         "place": "",
@@ -977,6 +1033,20 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-15",
+        "place": "",
+        "note": "Physical media release date",
+        "sources": [
+          {
+            "host": "broadwayworld.com",
+            "url": "https://www.broadwayworld.com/bwwtv/article/SPIDER-MAN-BRAND-NEW-DAY-to-Arrive-on-Digital-and-Physical-Media-20260929",
+            "quote": "and on 4K UHD, Blu-ray and DVD December 15th."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
@@ -986,6 +1056,18 @@
       "everyone_knows_from": "2026-08-08",
       "all_clear": "2026-08-21",
       "first_out": "2026-07-29"
+    },
+    "credits": {
+      "mid": 0,
+      "post": 1,
+      "sources": [
+        {
+          "host": "tvovermind.com",
+          "url": "https://tvovermind.com/what-spider-man-brand-new-days-end-credits-scene-means/"
+        }
+      ],
+      "status": "reported",
+      "checked": "2026-11-29"
     }
   }
 }
