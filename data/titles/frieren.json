@@ -304,6 +304,39 @@
     "checked": "2026-11-30",
     "facts": [
       {
+        "type": "release_country",
+        "date": "2026-12-02",
+        "place": "Japan",
+        "note": "New short manga series arrives through Weekly Shonen Sunday",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/frieren-beyond-journeys-end-confirms-final-2026-return-in-new-manga-series/",
+            "quote": "The new project arrives on December 2, 2026, through Weekly Shoner Sunday."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-10-01",
+        "place": "Japan",
+        "note": "Frieren Season 3 is confirmed for October 2027",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/frieren-beyond-journeys-end-confirms-final-2026-return-in-new-manga-series/",
+            "quote": "Frieren: Beyond Journey's End Season 3 is officially scheduled for October 2027."
+          },
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/frieren-beyond-journeys-end-to-officially-return-with-new-spinoff-amid-hiatus/",
+            "quote": "Frieren: Beyond Journey's End Season 3 is currently scheduled to make its debut sometime in October next year"
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
         "type": "platform_later",
         "date": "",
         "place": "worldwide",
@@ -332,12 +365,19 @@
         "status": "reported"
       }
     ],
-    "threat": null,
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2027-09-17",
+      "leaking_from": "2027-09-28",
+      "everyone_knows_from": "2027-10-09",
+      "all_clear": "2027-10-22",
+      "first_out": "2027-10-01"
+    },
     "weekly": {
       "official_day": "wednesday",
       "platform": "Weekly Shonen Sunday (manga)",
-      "leak_day": "tuesday",
-      "scan_day": "",
+      "leak_day": "friday",
+      "scan_day": "monday",
       "break_until": "",
       "sources": [
         {

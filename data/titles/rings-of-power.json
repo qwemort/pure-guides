@@ -344,6 +344,20 @@
         "status": "reported"
       },
       {
+        "type": "release_country",
+        "date": "2026-11-11",
+        "place": "Prime Video",
+        "note": "Season 3 first four episodes released on Prime Video",
+        "sources": [
+          {
+            "host": "economictimes.indiatimes.com",
+            "url": "https://economictimes.indiatimes.com/magazines/panache/the-rings-of-power-season-3-part-1-episodes-1-4-global-release-timings-complete-schedule-cast-and-where-to-watch/articleshow/135720073.cms",
+            "quote": "The first four episodes of The Rings of Power Season 3 will be released on Prime Video on November 11, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-11-23",
         "place": "United States and United Kingdom",
@@ -367,6 +381,20 @@
             "host": "comicbookmovie.com",
             "url": "https://comicbookmovie.com/fantasy/lord-of-the-rings/the-rings-of-power-season-3-episodes-5-6-teaser-released-sauron-forges-the-one-ring-on-new-poster-a231030",
             "quote": "On Nov 23, experience The Lord of the Rings: The Rings of Power Season 3 Ep 7 early at Cineworld!"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-24",
+        "place": "Prime Video",
+        "note": "Season 3 finale released early",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/rings-power-season-3-finale-192123522.html",
+            "quote": "The Rings of Power season three's two-episode finale will release on Tuesday, November 24 at 6 pm PT/9 pm ET."
           }
         ],
         "status": "reported"

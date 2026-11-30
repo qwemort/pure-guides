@@ -306,6 +306,34 @@
     "facts": [
       {
         "type": "world_premiere",
+        "date": "2025-12-08",
+        "place": "United Kingdom",
+        "note": "Season 6 premieres on Disney+",
+        "sources": [
+          {
+            "host": "standard.co.uk",
+            "url": "https://www.standard.co.uk/showbiz/only-murders-in-the-building-season-6-trailer-london-release-date-b1305091.html",
+            "quote": "The Emmy Award -winning series will return to Disney+ on December 8, with the upcoming episodes marking the first time the much-loved characters have left the States."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2025-12-08",
+        "place": "United States",
+        "note": "Season 6 premieres on Hulu",
+        "sources": [
+          {
+            "host": "abcnews.com",
+            "url": "https://abcnews.com/GMA/Culture/only-murders-building-shows-off-london-set-season-6/story?id=138222376",
+            "quote": "\"Only Murders in the Building\" season 6 premieres Dec. 8 on Hulu."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
         "date": "2026-11-23",
         "place": "London",
         "note": "London premiere held at Odeon Luxe Leicester Square",

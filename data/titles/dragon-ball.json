@@ -333,7 +333,7 @@
         "type": "early_screening",
         "date": "2026-10-08",
         "place": "New York Comic Con",
-        "note": "World-premiere advance screening of first episode at NYCC",
+        "note": "Early screening of episode 1 at New York Comic Con",
         "sources": [
           {
             "host": "outlookindia.com",
@@ -347,12 +347,12 @@
         "type": "release_country",
         "date": "2026-10-11",
         "place": "Japan",
-        "note": "Japanese broadcast release date on Prime Video and U-NEXT",
+        "note": "Japanese television broadcast premiere",
         "sources": [
           {
-            "host": "superherohype.com",
-            "url": "https://www.superherohype.com/news/696782-dragon-ball-super-beerus-netflix-usa-october-17",
-            "quote": "Japan will get the remake first on Oct. 11, creating a six-day gap between the two releases."
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/dragon-ball-super-beerus-english-dub-release-date-announced/",
+            "quote": "Dragon Ball Super: Beerus premiered on October 11, 2026, with absolutely no news of an English dub in production."
           }
         ],
         "status": "reported"
@@ -361,40 +361,12 @@
         "type": "release_country",
         "date": "2026-10-17",
         "place": "United States",
-        "note": "Netflix release date in the United States",
+        "note": "US release on Netflix",
         "sources": [
           {
             "host": "superherohype.com",
             "url": "https://www.superherohype.com/news/696782-dragon-ball-super-beerus-netflix-usa-october-17",
             "quote": "Netflix will add Dragon Ball Super: Beerus to its U.S. lineup on Oct. 17 ."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "2026-10-17",
-        "place": "United States",
-        "note": "Netflix streaming release follows Japanese premiere",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/dragon-ball-super-beerus-episode-113000000.html",
-            "quote": "Netflix would begin its weekly release from October 17 in the US, so it is a few days behind Japan."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-17",
-        "place": "India",
-        "note": "Netflix release date in India",
-        "sources": [
-          {
-            "host": "outlookindia.com",
-            "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
-            "quote": "Netflix India will stream the anime, with episode details still unconfirmed."
           }
         ],
         "status": "reported"
@@ -417,6 +389,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-11-12",
+        "place": "Crunchyroll",
+        "note": "English, Spanish, and Portuguese dubs begin streaming",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/dragon-ball-super-beerus-episode-9-release-date/",
+            "quote": "Toei Animation and Crunchyroll confirmed that the English, Spanish, and Portuguese dubs began streaming exclusively on the platform on November 12, 2026"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": null,

@@ -330,15 +330,15 @@
     "checked": "2026-11-30",
     "facts": [
       {
-        "type": "platform_later",
+        "type": "release_country",
         "date": "2026-10-20",
-        "place": "Shueisha Manga Plus and Viz Media",
+        "place": "",
         "note": "Boruto: Two Blue Vortex Chapter 38 release date",
         "sources": [
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/boruto-two-blue-vortex-chapter-140000000.html",
-            "quote": "it has been confirmed that Boruto: Two Blue Vortex Chapter 38 is going to be released on October 20, 2026 ."
+            "quote": "it has been confirmed that Boruto: Two Blue Vortex Chapter 38 is going to be released on October 20, 2026"
           }
         ],
         "status": "reported"
@@ -381,6 +381,34 @@
             "host": "gamerant.com",
             "url": "https://gamerant.com/boruto-two-blue-vortex-chapter-39-spoilers-release-date/",
             "quote": "Boruto: Two Blue Vortex Chapter 39 is set to be released on November 19, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "",
+        "note": "Boruto: Two Blue Vortex Chapter 39 release date",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/boruto-two-blue-vortex-chapter-39-spoilers-release-date/",
+            "quote": "Boruto: Two Blue Vortex Chapter 39 is set to be released on November 19, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-20",
+        "place": "",
+        "note": "Boruto: Two Blue Vortex Chapter 39 release date",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/boruto-two-blue-vortex-chapter-123000000.html",
+            "quote": "it has been confirmed that Boruto: Two Blue Vortex Chapter 39 is going to be released on November 20, 2026"
           }
         ],
         "status": "reported"
@@ -432,6 +460,20 @@
         "date": "2026-12-20",
         "place": "Manga Plus and Shonen Jump",
         "note": "Boruto: Two Blue Vortex chapter 40 release date",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/boruto-two-blue-vortex-chapter-40-release-date-time/",
+            "quote": "Boruto: Two Blue Vortex chapter 40 will be officially released on December 20, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-20",
+        "place": "",
+        "note": "Boruto: Two Blue Vortex Chapter 40 release date",
         "sources": [
           {
             "host": "gamerant.com",

@@ -134,12 +134,12 @@
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Released in U.S. cinemas on October 16",
+        "note": "Released in cinemas in the United States",
         "sources": [
           {
-            "host": "gram.pl",
-            "url": "https://www.gram.pl/news/to-bedzie-dokument-roku-a24-prezentuje-niepokojaca-historie-upadku-przebojowej-bizneswoman",
-            "quote": "Film trafi do kin 16 października i jest jednym z tytułów, które A24 zamierza mocno promować w kontekście sezonu nagród."
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
+            "quote": "You Can See Everything is releasing on October 16."
           }
         ],
         "status": "reported"
@@ -257,6 +257,20 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-27",
+        "place": "India",
+        "note": "Released in cinemas across India",
+        "sources": [
+          {
+            "host": "bollywoodhungama.com",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-you-cannot-see-everything-in-you-can-see-everything-cbfc-censors-12-seconds-nudity-visual-despite-a-certificate/",
+            "quote": "Yesterday, November 27, saw the release of You Can See Everything in cinemas across India."
           }
         ],
         "status": "reported"

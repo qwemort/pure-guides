@@ -694,6 +694,20 @@
         "status": "reported"
       },
       {
+        "type": "leak",
+        "date": "2026-11-26",
+        "place": "",
+        "note": "Updated plot details leaked online",
+        "sources": [
+          {
+            "host": "maxblizz.com",
+            "url": "https://maxblizz.com/avengers-doomsday-final-trailer-plot-leak/",
+            "quote": "On X, user Blue Minutes has shared updated plot details for Avengers: Doomsday ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "world_premiere",
         "date": "2026-12-14",
         "place": "Los Angeles",
@@ -793,6 +807,20 @@
         "status": "reported"
       },
       {
+        "type": "review_embargo",
+        "date": "2026-12-16",
+        "place": "",
+        "note": "Reported review embargo lift time",
+        "sources": [
+          {
+            "host": "gram.pl",
+            "url": "https://www.gram.pl/news/robert-downey-jr-wraca-do-mcu-kiedy-dowiemy-sie-czy-marvel-podolal-wyzwaniu",
+            "quote": "Embargo na teksty oceniające nową odsłonę Filmowego Uniwersum Marvela ma spaść 15 grudnia o godzinie 15:00 czasu pacyficznego, co w Polsce oznacza północ w nocy z 15 na 16 grudnia ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-12-17",
         "place": "Czech Republic",
@@ -852,6 +880,48 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-17",
+        "place": "Los Angeles",
+        "note": "Reported world premiere date in Los Angeles",
+        "sources": [
+          {
+            "host": "piratesandprincesses.net",
+            "url": "https://piratesandprincesses.net/avengers-doomsday-world-tour-names-9-cities-but-no-dates-yet/",
+            "quote": "Cosmic Book News reported that the world premiere is expected in Los Angeles on Dec. 14, citing other reports."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-17",
+        "place": "India",
+        "note": "Indian theatrical release date",
+        "sources": [
+          {
+            "host": "timesnownews.com",
+            "url": "https://www.timesnownews.com/entertainment-news/hollywood/real-or-fake-avengers-doomsday-doctor-doom-warns-thor-steve-rogers-no-miracle-coming-in-leaked-clip-fact-check-article-156560686",
+            "quote": "Scheduled to release in Indian theatres on December 17, 2026, the film will bring together the Avengers, New Avengers, Fantastic Four, Wakandans and X-Men to face Doctor Doom"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-17",
+        "place": "Australia",
+        "note": "Australian release date a day earlier than the U.S.",
+        "sources": [
+          {
+            "host": "piratesandprincesses.net",
+            "url": "https://piratesandprincesses.net/avengers-doomsdays-final-trailer-hit-563m-views-a-disney-record/",
+            "quote": "In Australia, it arrives a day earlier, on Dec. 17."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",

@@ -358,6 +358,35 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-05",
+        "place": "Netflix",
+        "note": "Black Doves Season 2 premieres on Netflix",
+        "sources": [
+          {
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/185611/black-doves-season-2-release-date-cast-everything-we-know/",
+            "quote": "Black Doves' Season 2 premieres Nov. 5 on Netflix."
+          },
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/10/25/black-doves-season-2-netflix-release.html",
+            "quote": "The hit British spy thriller \"Black Doves\" is returning to Netflix for its second season on Thursday, 5 November 2026."
+          },
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/tv/news/black-doves-season-2-trailer-netflix-keira-knightley-1236874496/",
+            "quote": "All six hour-long episode will release on November 5."
+          },
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/black-doves-season-2-release-date-keira-knightley-and-ben-whishaw-return-with-a-new-conspiracy-know-cast-season-1-ending-and-what-to-expect-291951/",
+            "quote": "Black Doves Season 2 will premiere on Netflix on November 5."
+          }
+        ],
+        "status": "confirmed"
       }
     ],
     "threat": null

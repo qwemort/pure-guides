@@ -315,12 +315,26 @@
         "type": "release_country",
         "date": "2026-10-02",
         "place": "Japan",
-        "note": "Season 4 premiere date in Japan",
+        "note": "Anime premieres in Japan on MBS/TBS network",
         "sources": [
           {
             "host": "hypebeast.com",
             "url": "https://hypebeast.com/2026/8/tokyo-revengers-season-4-war-of-the-three-titans-arc-anime-trailer-theme-song-reveal-release-info",
-            "quote": "A new official trailer for Tokyo Revengers : War of the Three Titans Arc has been officially unveiled, confirming that the new anime season will premiere in Japan on October 2, 2026."
+            "quote": "confirming that the new anime season will premiere in Japan on October 2, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-10-02",
+        "place": "",
+        "note": "Season 4 premieres worldwide streaming exclusively on Disney+",
+        "sources": [
+          {
+            "host": "hypebeast.com",
+            "url": "https://hypebeast.com/2026/8/tokyo-revengers-season-4-war-of-the-three-titans-arc-anime-trailer-theme-song-reveal-release-info",
+            "quote": "Season 4 will premiere this October with worldwide streaming exclusively on Disney+."
           }
         ],
         "status": "reported"

@@ -307,12 +307,12 @@
         "type": "release_country",
         "date": "2026-09-04",
         "place": "Japan",
-        "note": "Theatrical cut released in Japan in September 2026.",
+        "note": "The theatrical cut opened in Japan.",
         "sources": [
           {
             "host": "complex.com",
             "url": "https://www.complex.com/pop-culture/a/treyalston/sekiro-no-defeat-anime-crunchyroll-january-2027",
-            "quote": "It opened in Japanese theaters on September 4 with a planned three-week run"
+            "quote": "A theatrical cut of 'Sekiro: No Defeat' debuted in Japanese theaters last year — and now it's coming to streaming."
           }
         ],
         "status": "reported"
@@ -335,6 +335,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-01-08",
+        "place": "Crunchyroll",
+        "note": "Streaming release on Crunchyroll as an eight-episode series.",
+        "sources": [
+          {
+            "host": "gameblog.fr",
+            "url": "https://www.gameblog.fr/geek/ed/news/sekiro-no-defeat-date-sortie-crunchyroll-annoncee-723805",
+            "quote": "c’est le 8 janvier 2027 que Sekiro No Defeat fera officiellement son arrivée dans le catalogue de Crunchyroll"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": null

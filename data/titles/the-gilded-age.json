@@ -408,6 +408,20 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-11-19",
+        "place": "",
+        "note": "The Gilded Age renewed for Season 5 early",
+        "sources": [
+          {
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/190152/the-gilded-age-scores-early-season-5-renewal-with-only-3-episodes-of-season-4-aired/",
+            "quote": "HBO renewed The Gilded Age for Season 5 on November 19, 2026, three episodes into Season 4"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": null,

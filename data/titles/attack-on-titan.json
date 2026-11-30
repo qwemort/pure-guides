@@ -344,6 +344,20 @@
         "status": "reported"
       },
       {
+        "type": "early_screening",
+        "date": "2026-12-07",
+        "place": "PlayStation 5, Xbox Series X|S, PC via Steam",
+        "note": "72-hour early access for Digital Deluxe Edition buyers on specified platforms",
+        "sources": [
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/322949/20260804/attack-titan-3-locks-dec-10-launch-editions-early-access-switch-2-caveats.htm",
+            "quote": "It includes the base game, a Digital Artbook, a Character Customization Pack, an Original Equipment Pack, a Starter Item Pack, and a 72-hour Early Access Key that grants entry on December 7, priced at $89.99"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-12-09",
         "place": "PC",
@@ -362,6 +376,20 @@
         "date": "2026-12-09",
         "place": "Steam",
         "note": "Steam lists PC version release one day earlier than console launch.",
+        "sources": [
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/attack-on-titan-3-gameplay-video-december-10-ps5-181612/",
+            "quote": "Steam shows Attack on Titan 3, written there as A.O.T. 3, with a release date of December 9, 2026, which is one day before the PS5 date given by PlayStation."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-12-09",
+        "place": "PC via Steam",
+        "note": "PC release on Steam listed one day earlier than console launch",
         "sources": [
           {
             "host": "happygamer.com",
@@ -395,6 +423,34 @@
             "host": "techtimes.com",
             "url": "https://www.techtimes.com/articles/322949/20260804/attack-titan-3-locks-dec-10-launch-editions-early-access-switch-2-caveats.htm",
             "quote": "Attack on Titan 3 launches December 10, 2026, on PlayStation 5, Xbox Series X|S, Nintendo Switch 2, and PC via Steam."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-10",
+        "place": "PlayStation 5, Xbox Series X|S, Nintendo Switch 2, and PC vi",
+        "note": "Attack on Titan 3 general launch date across multiple platforms",
+        "sources": [
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/322949/20260804/attack-titan-3-locks-dec-10-launch-editions-early-access-switch-2-caveats.htm",
+            "quote": "Koei Tecmo and developer Omega Force confirmed today that Attack on Titan 3 will launch December 10, 2026"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2027-04-15",
+        "place": "Singapore",
+        "note": "Attack on Titan: The Musical world tour begins at Marina Bay Sands",
+        "sources": [
+          {
+            "host": "hypebeast.com",
+            "url": "https://hypebeast.com/zh/2026/10/attack-on-titan-musical-world-tour-singapore-april-2027-info",
+            "quote": "《Attack on Titan: The Musical》將於 2027 年 4 月在 Singapore 展開首個世界巡迴演出。 該劇目將於 4 月 15 日至 5 月 2 日在 Marina Bay Sands 上演。"
           }
         ],
         "status": "reported"

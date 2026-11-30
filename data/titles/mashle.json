@@ -344,6 +344,20 @@
         "status": "reported"
       },
       {
+        "type": "world_premiere",
+        "date": "2027-01-09",
+        "place": "",
+        "note": "Season 3 will premiere on January 9, 2027.",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/mashle-muscles-and-magic/276814/mashle-magic-and-muscles-season-3-release-date-revealed-in-new-trailer",
+            "quote": "Mashle: Magic and Muscles Season 3 will premiere on January 9, 2027."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2027-03-19",
         "place": "Japan",

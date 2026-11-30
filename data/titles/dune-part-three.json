@@ -861,6 +861,20 @@
         "status": "reported"
       },
       {
+        "type": "world_premiere",
+        "date": "2026-12-18",
+        "place": "",
+        "note": "Theatrical premiere date",
+        "sources": [
+          {
+            "host": "travel.yahoo.com",
+            "url": "https://travel.yahoo.com/general/articles/em-dune-part-three-em-174903498.html",
+            "quote": "On December 18, 2026, Denis Villeneuve's Dune: Part Three arrives, overcoming the hurdles that had tripped up its predecessors"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "merch_leak",
         "date": "",
         "place": "",

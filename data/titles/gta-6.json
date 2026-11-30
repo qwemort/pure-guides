@@ -1056,9 +1056,14 @@
             "host": "mashable.com",
             "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
             "quote": "Grand Theft Auto VI arrived on PlayStation 5 and Xbox Series X/S on Nov. 19, 2026"
+          },
+          {
+            "host": "techjuice.pk",
+            "url": "https://www.techjuice.pk/gta-6-sales-surge-past-1-65-billion-on-pre-orders-alone/",
+            "quote": "Grand Theft Auto VI (GTA 6) has officially launched today, November 19, after several delays and a 13-year wait."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -1084,9 +1089,14 @@
             "host": "mashable.com",
             "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
             "quote": "Grand Theft Auto VI arrived on PlayStation 5 and Xbox Series X/S on Nov. 19, 2026"
+          },
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/gta-6-review-embargo-date-november-18-174367/",
+            "quote": "GTA 6 is listed for release on November 19 for PlayStation 5 and Xbox Series X|S."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "leak",
@@ -1115,6 +1125,25 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-11",
+        "place": "",
+        "note": "Original score physical release set for December 11",
+        "sources": [
+          {
+            "host": "ign.com",
+            "url": "https://www.ign.com/articles/gta-6-leak-seemingly-reveals-full-track-list-days-before-launch",
+            "quote": "It's also set to get its own release for physical music collectors, with its release date set for December 11, 2026."
+          },
+          {
+            "host": "techjuice.pk",
+            "url": "https://www.techjuice.pk/gta-6-original-score-by-justice-hits-streaming-platforms-soon/",
+            "quote": "Rockstar will release the Grand Theft Auto VI (GTA 6) original score on December 11, 2026."
+          }
+        ],
+        "status": "confirmed"
       },
       {
         "type": "platform_later",

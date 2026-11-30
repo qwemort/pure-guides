@@ -306,7 +306,7 @@
         "type": "early_screening",
         "date": "2026-07-03",
         "place": "Anime Expo",
-        "note": "First episode premiered live at Anime Expo",
+        "note": "First episode shown live at Anime Expo",
         "sources": [
           {
             "host": "aol.com",
@@ -319,13 +319,41 @@
       {
         "type": "release_country",
         "date": "2026-10-20",
-        "place": "Netflix",
-        "note": "Released globally on Netflix",
+        "place": "United States",
+        "note": "Cyberpunk: Edgerunners 2 premieres on Netflix in the US",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
+            "quote": "Cyberpunk: Edgerunners 2 release date confirmed for October 20 on Netflix"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-10-20",
+        "place": "United Arab Emirates",
+        "note": "Cyberpunk: Edgerunners 2 premieres globally on Netflix",
         "sources": [
           {
             "host": "tbreak.com",
             "url": "https://tbreak.com/cyberpunk-edgerunners-2-october-20-release-date/",
-            "quote": "Cyberpunk: Edgerunners 2 premieres globally on Netflix on October 20, 2026"
+            "quote": "Cyberpunk: Edgerunners 2 premieres globally on Netflix on October 20, 2026 — in the UAE, that is 11am GST"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-10-20",
+        "place": "worldwide",
+        "note": "Cyberpunk: Edgerunners 2 premieres worldwide on Netflix",
+        "sources": [
+          {
+            "host": "escapistmagazine.com",
+            "url": "https://www.escapistmagazine.com/news-cyberpunk-edgerunners-2-release-date-netflix-october-20/",
+            "quote": "Cyberpunk: Edgerunners 2 premieres exclusively on Netflix on October 20, 2026."
           }
         ],
         "status": "reported"

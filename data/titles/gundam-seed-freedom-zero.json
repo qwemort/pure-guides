@@ -1,329 +1,349 @@
 {
- "id": "gundam-seed-freedom-zero",
- "slug": "gundam-seed-freedom-zero",
- "media": "anime",
- "url": "/anime/gundam-seed-freedom-zero/",
- "names": {
-  "en": "Gundam SEED Freedom Zero",
-  "ru": "Гандам SEED Freedom Zero",
-  "uk": "Гандам SEED Freedom Zero",
-  "pl": "Gundam SEED Freedom Zero",
-  "de": "Gundam SEED Freedom Zero",
-  "fr": "Gundam SEED Freedom Zero",
-  "es": "Gundam SEED Freedom Zero",
-  "it": "Gundam SEED Freedom Zero",
-  "pt-BR": "Gundam SEED Freedom Zero",
-  "tr": "Gundam SEED Freedom Zero",
-  "ja": "機動戦士ガンダムSEED FREEDOM ZERO",
-  "ko": "기동전사 건담 SEED FREEDOM ZERO",
-  "zh-CN": "机动战士高达SEED FREEDOM ZERO"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": null
- },
- "season": null,
- "wikidata": "Q130755995",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "gundam seed",
-    "freedom zero"
-   ],
-   "balanced": [
-    "kira yamato",
-    "lacus clyne",
-    "athrun zala",
-    "cagalli"
-   ]
+  "id": "gundam-seed-freedom-zero",
+  "slug": "gundam-seed-freedom-zero",
+  "media": "anime",
+  "url": "/anime/gundam-seed-freedom-zero/",
+  "names": {
+    "en": "Gundam SEED Freedom Zero",
+    "ru": "Гандам SEED Freedom Zero",
+    "uk": "Гандам SEED Freedom Zero",
+    "pl": "Gundam SEED Freedom Zero",
+    "de": "Gundam SEED Freedom Zero",
+    "fr": "Gundam SEED Freedom Zero",
+    "es": "Gundam SEED Freedom Zero",
+    "it": "Gundam SEED Freedom Zero",
+    "pt-BR": "Gundam SEED Freedom Zero",
+    "tr": "Gundam SEED Freedom Zero",
+    "ja": "機動戦士ガンダムSEED FREEDOM ZERO",
+    "ko": "기동전사 건담 SEED FREEDOM ZERO",
+    "zh-CN": "机动战士高达SEED FREEDOM ZERO"
   },
-  "de": {
-   "basic": [
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "gundam seed",
-    "freedom zero"
-   ],
-   "balanced": [
-    "kira yamato",
-    "lacus clyne",
-    "athrun zala",
-    "cagalli"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": null
   },
-  "es": {
-   "basic": [
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "gundam seed",
-    "freedom zero"
-   ],
-   "balanced": [
-    "kira yamato",
-    "lacus clyne",
-    "athrun zala",
-    "cagalli"
-   ]
+  "season": null,
+  "wikidata": "Q130755995",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "gundam seed",
+        "freedom zero"
+      ],
+      "balanced": [
+        "kira yamato",
+        "lacus clyne",
+        "athrun zala",
+        "cagalli"
+      ]
+    },
+    "de": {
+      "basic": [
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "gundam seed",
+        "freedom zero"
+      ],
+      "balanced": [
+        "kira yamato",
+        "lacus clyne",
+        "athrun zala",
+        "cagalli"
+      ]
+    },
+    "es": {
+      "basic": [
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "gundam seed",
+        "freedom zero"
+      ],
+      "balanced": [
+        "kira yamato",
+        "lacus clyne",
+        "athrun zala",
+        "cagalli"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "gundam seed",
+        "freedom zero"
+      ],
+      "balanced": [
+        "kira yamato",
+        "lacus clyne",
+        "athrun zala",
+        "cagalli"
+      ]
+    },
+    "it": {
+      "basic": [
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "gundam seed",
+        "freedom zero"
+      ],
+      "balanced": [
+        "kira yamato",
+        "lacus clyne",
+        "athrun zala",
+        "cagalli"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ガンダムseed freedom zero",
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "freedom zero"
+      ],
+      "balanced": [
+        "キラ・ヤマト",
+        "ラクス・クライン",
+        "アスラン・ザラ",
+        "カガリ"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "건담 seed freedom zero",
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "freedom zero"
+      ],
+      "balanced": [
+        "키라 야마토",
+        "라크스 클라인",
+        "아스란 자라",
+        "카가리"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "gundam seed",
+        "freedom zero"
+      ],
+      "balanced": [
+        "kira yamato",
+        "lacus clyne",
+        "athrun zala",
+        "cagalli"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "gundam seed",
+        "freedom zero"
+      ],
+      "balanced": [
+        "kira yamato",
+        "lacus clyne",
+        "athrun zala",
+        "cagalli"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "гандам seed freedom zero",
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "freedom zero"
+      ],
+      "balanced": [
+        "кира ямато",
+        "лакус клайн",
+        "атрун зала",
+        "кагалли"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "gundam seed",
+        "freedom zero"
+      ],
+      "balanced": [
+        "kira yamato",
+        "lacus clyne",
+        "athrun zala",
+        "cagalli"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "гандам seed freedom zero",
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "freedom zero"
+      ],
+      "balanced": [
+        "кіра ямато",
+        "лакус клайн",
+        "атрун зала",
+        "каґаллі"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "高达seed freedom zero",
+        "gundam seed freedom zero",
+        "seed freedom zero",
+        "freedom zero"
+      ],
+      "balanced": [
+        "基拉·大和",
+        "拉克丝·克莱因",
+        "阿斯兰·萨拉",
+        "卡佳莉"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "gundam seed",
-    "freedom zero"
-   ],
-   "balanced": [
-    "kira yamato",
-    "lacus clyne",
-    "athrun zala",
-    "cagalli"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Gundam SEED Freedom Zero",
+      "desc": "Gundam SEED Freedom Zero is a new entry in the Gundam SEED line, and Japan usually sees it first. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "A new entry in the Gundam SEED story, which in Gundam usually means Japan sees it before the rest of the world.",
+      "why_h": "New mobile suits leak through model kits",
+      "why": "<p>Gundam spoilers often come from model kit announcements and toy listings, which show new mobile suits and who pilots them before the story does.</p><p>Japanese premieres and screenings come first. Mute the title with Gundam SEED, Kira and words like gunpla, spoilers and premiere.</p>"
+    },
+    "ru": {
+      "name": "Гандам SEED Freedom Zero",
+      "desc": "«Гандам SEED Freedom Zero» — новая часть линейки Gundam SEED, и Япония обычно видит её первой. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Новая часть истории Gundam SEED, а для «Гандама» это обычно значит, что Япония увидит её раньше остального мира.",
+      "why_h": "Новые мобильные доспехи сливают модели",
+      "why": "<p>Спойлеры «Гандама» часто приходят из анонсов моделей и карточек игрушек: там видно новые мобильные доспехи и их пилотов раньше, чем в самой истории.</p><p>Японские премьеры и показы идут первыми. Мьють название вместе с Gundam SEED, «Кира» и словами «ганпла», «спойлеры» и «премьера».</p>"
+    },
+    "uk": {
+      "name": "Гандам SEED Freedom Zero"
+    },
+    "pl": {
+      "name": "Gundam SEED Freedom Zero",
+      "desc": "Gundam SEED Freedom Zero to nowa część serii Gundam SEED, a Japonia zwykle widzi ją pierwsza. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Nowa część historii Gundam SEED, a w Gundamie to zwykle znaczy, że Japonia zobaczy ją przed resztą świata.",
+      "why_h": "Nowe mobile suity wyciekają przez modele",
+      "why": "<p>Spoilery Gundama często pochodzą z zapowiedzi modeli i ofert zabawek, które pokazują nowe mobile suity i ich pilotów przed fabułą.</p><p>Japońskie premiery i pokazy są pierwsze. Wycisz tytuł razem z Gundam SEED, Kira i słowami gunpla, spoilery i premiera.</p>"
+    },
+    "de": {
+      "name": "Gundam SEED Freedom Zero"
+    },
+    "fr": {
+      "name": "Gundam SEED Freedom Zero"
+    },
+    "es": {
+      "name": "Gundam SEED Freedom Zero"
+    },
+    "it": {
+      "name": "Gundam SEED Freedom Zero"
+    },
+    "pt-BR": {
+      "name": "Gundam SEED Freedom Zero",
+      "desc": "Gundam SEED Freedom Zero é uma nova entrada da linha Gundam SEED, e o Japão costuma ver primeiro. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "Uma nova entrada na história de Gundam SEED, o que em Gundam costuma significar que o Japão vê antes do resto do mundo.",
+      "why_h": "Os novos mobile suits vazam pelos kits",
+      "why": "<p>Os spoilers de Gundam muitas vezes vêm de anúncios de kits e anúncios de brinquedos, que mostram os novos mobile suits e quem pilota antes da história.</p><p>As estreias e sessões no Japão vêm primeiro. Silencie o título com Gundam SEED, Kira e palavras como gunpla, spoilers e estreia.</p>"
+    },
+    "tr": {
+      "name": "Gundam SEED Freedom Zero"
+    },
+    "ja": {
+      "name": "機動戦士ガンダムSEED FREEDOM ZERO"
+    },
+    "ko": {
+      "name": "기동전사 건담 SEED FREEDOM ZERO"
+    },
+    "zh-CN": {
+      "name": "机动战士高达SEED FREEDOM ZERO"
+    }
   },
-  "it": {
-   "basic": [
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "gundam seed",
-    "freedom zero"
-   ],
-   "balanced": [
-    "kira yamato",
-    "lacus clyne",
-    "athrun zala",
-    "cagalli"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-gundam-seed-freedom-zero-spoilers.html",
+      "block/gundam-seed-freedom-zero.html",
+      "mute-list/gundam-seed-freedom-zero.html"
+    ],
+    "de": [
+      "avoid-gundam-seed-freedom-zero-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-gundam-seed-freedom-zero-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-gundam-seed-freedom-zero-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-gundam-seed-freedom-zero-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-gundam-seed-freedom-zero-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-gundam-seed-freedom-zero-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-gundam-seed-freedom-zero-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-gundam-seed-freedom-zero-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-gundam-seed-freedom-zero-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-gundam-seed-freedom-zero-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-gundam-seed-freedom-zero-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-gundam-seed-freedom-zero-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ガンダムseed freedom zero",
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "freedom zero"
-   ],
-   "balanced": [
-    "キラ・ヤマト",
-    "ラクス・クライン",
-    "アスラン・ザラ",
-    "カガリ"
-   ]
+  "legacy": {
+    "page": "avoid-gundam-seed-freedom-zero-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "건담 seed freedom zero",
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "freedom zero"
-   ],
-   "balanced": [
-    "키라 야마토",
-    "라크스 클라인",
-    "아스란 자라",
-    "카가리"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "gundam seed",
-    "freedom zero"
-   ],
-   "balanced": [
-    "kira yamato",
-    "lacus clyne",
-    "athrun zala",
-    "cagalli"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "gundam seed",
-    "freedom zero"
-   ],
-   "balanced": [
-    "kira yamato",
-    "lacus clyne",
-    "athrun zala",
-    "cagalli"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "гандам seed freedom zero",
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "freedom zero"
-   ],
-   "balanced": [
-    "кира ямато",
-    "лакус клайн",
-    "атрун зала",
-    "кагалли"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "gundam seed",
-    "freedom zero"
-   ],
-   "balanced": [
-    "kira yamato",
-    "lacus clyne",
-    "athrun zala",
-    "cagalli"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "гандам seed freedom zero",
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "freedom zero"
-   ],
-   "balanced": [
-    "кіра ямато",
-    "лакус клайн",
-    "атрун зала",
-    "каґаллі"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "高达seed freedom zero",
-    "gundam seed freedom zero",
-    "seed freedom zero",
-    "freedom zero"
-   ],
-   "balanced": [
-    "基拉·大和",
-    "拉克丝·克莱因",
-    "阿斯兰·萨拉",
-    "卡佳莉"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-30",
+    "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2027-02-01",
+        "place": "",
+        "note": "Theatrical release is scheduled for February 2027.",
+        "sources": [
+          {
+            "host": "prnewswire.com",
+            "url": "https://www.prnewswire.com/news-releases/mobile-suit-gundam-seed-freedom-zero-drops-main-trailer-and-key-visual-ahead-of-february-2027-theatrical-release-with-takanori-nishikawa-and-tetsuya-komuro-on-the-theme-song-302951936.html",
+            "quote": "opens in theaters in February 2027."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Gundam SEED Freedom Zero",
-   "desc": "Gundam SEED Freedom Zero is a new entry in the Gundam SEED line, and Japan usually sees it first. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "A new entry in the Gundam SEED story, which in Gundam usually means Japan sees it before the rest of the world.",
-   "why_h": "New mobile suits leak through model kits",
-   "why": "<p>Gundam spoilers often come from model kit announcements and toy listings, which show new mobile suits and who pilots them before the story does.</p><p>Japanese premieres and screenings come first. Mute the title with Gundam SEED, Kira and words like gunpla, spoilers and premiere.</p>"
-  },
-  "ru": {
-   "name": "Гандам SEED Freedom Zero",
-   "desc": "«Гандам SEED Freedom Zero» — новая часть линейки Gundam SEED, и Япония обычно видит её первой. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Новая часть истории Gundam SEED, а для «Гандама» это обычно значит, что Япония увидит её раньше остального мира.",
-   "why_h": "Новые мобильные доспехи сливают модели",
-   "why": "<p>Спойлеры «Гандама» часто приходят из анонсов моделей и карточек игрушек: там видно новые мобильные доспехи и их пилотов раньше, чем в самой истории.</p><p>Японские премьеры и показы идут первыми. Мьють название вместе с Gundam SEED, «Кира» и словами «ганпла», «спойлеры» и «премьера».</p>"
-  },
-  "uk": {
-   "name": "Гандам SEED Freedom Zero"
-  },
-  "pl": {
-   "name": "Gundam SEED Freedom Zero",
-   "desc": "Gundam SEED Freedom Zero to nowa część serii Gundam SEED, a Japonia zwykle widzi ją pierwsza. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Nowa część historii Gundam SEED, a w Gundamie to zwykle znaczy, że Japonia zobaczy ją przed resztą świata.",
-   "why_h": "Nowe mobile suity wyciekają przez modele",
-   "why": "<p>Spoilery Gundama często pochodzą z zapowiedzi modeli i ofert zabawek, które pokazują nowe mobile suity i ich pilotów przed fabułą.</p><p>Japońskie premiery i pokazy są pierwsze. Wycisz tytuł razem z Gundam SEED, Kira i słowami gunpla, spoilery i premiera.</p>"
-  },
-  "de": {
-   "name": "Gundam SEED Freedom Zero"
-  },
-  "fr": {
-   "name": "Gundam SEED Freedom Zero"
-  },
-  "es": {
-   "name": "Gundam SEED Freedom Zero"
-  },
-  "it": {
-   "name": "Gundam SEED Freedom Zero"
-  },
-  "pt-BR": {
-   "name": "Gundam SEED Freedom Zero",
-   "desc": "Gundam SEED Freedom Zero é uma nova entrada da linha Gundam SEED, e o Japão costuma ver primeiro. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "Uma nova entrada na história de Gundam SEED, o que em Gundam costuma significar que o Japão vê antes do resto do mundo.",
-   "why_h": "Os novos mobile suits vazam pelos kits",
-   "why": "<p>Os spoilers de Gundam muitas vezes vêm de anúncios de kits e anúncios de brinquedos, que mostram os novos mobile suits e quem pilota antes da história.</p><p>As estreias e sessões no Japão vêm primeiro. Silencie o título com Gundam SEED, Kira e palavras como gunpla, spoilers e estreia.</p>"
-  },
-  "tr": {
-   "name": "Gundam SEED Freedom Zero"
-  },
-  "ja": {
-   "name": "機動戦士ガンダムSEED FREEDOM ZERO"
-  },
-  "ko": {
-   "name": "기동전사 건담 SEED FREEDOM ZERO"
-  },
-  "zh-CN": {
-   "name": "机动战士高达SEED FREEDOM ZERO"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-gundam-seed-freedom-zero-spoilers.html",
-   "block/gundam-seed-freedom-zero.html",
-   "mute-list/gundam-seed-freedom-zero.html"
-  ],
-  "de": [
-   "avoid-gundam-seed-freedom-zero-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-gundam-seed-freedom-zero-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-gundam-seed-freedom-zero-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-gundam-seed-freedom-zero-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-gundam-seed-freedom-zero-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-gundam-seed-freedom-zero-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-gundam-seed-freedom-zero-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-gundam-seed-freedom-zero-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-gundam-seed-freedom-zero-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-gundam-seed-freedom-zero-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-gundam-seed-freedom-zero-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-gundam-seed-freedom-zero-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-gundam-seed-freedom-zero-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

@@ -469,11 +469,25 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "leak",
+        "date": "",
+        "place": "empty",
+        "note": "Massive LEGO set quietly detailed in new leak",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-ragnarok-chapter-75-release-date-spoilers-preview/",
+            "quote": "Massive LEGO Set for March 2027 Quietly Detailed in New Leak"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
-      "level": "quiet",
-      "whispers_from": "2027-12-18",
+      "level": "whispers",
+      "whispers_from": "2026-11-30",
       "leaking_from": "2027-12-29",
       "everyone_knows_from": "2028-01-09",
       "all_clear": "2028-01-22",
@@ -481,7 +495,7 @@
     },
     "weekly": {
       "official_day": "wednesday",
-      "platform": "KakaoPage (manga)",
+      "platform": "KakaoPage, Tapas (manga)",
       "leak_day": "",
       "scan_day": "",
       "break_until": "",

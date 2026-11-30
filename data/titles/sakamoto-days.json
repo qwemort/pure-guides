@@ -370,6 +370,34 @@
         "status": "confirmed"
       },
       {
+        "type": "world_premiere",
+        "date": "2027-01-18",
+        "place": "Netflix",
+        "note": "Season 2 premieres on Netflix",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/sakamoto-days/277343/sakamoto-days-season-2-premiere-date-on-netflix-announced",
+            "quote": "Sakamoto Days Season 2 will premiere on Netflix on January 18, 2027."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2027-01-18",
+        "place": "Japan / Worldwide",
+        "note": "Season 2 releases in Japan and worldwide on Netflix",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/sakamoto-days-season-2-confirms-release-date-ahead-of-shonen-jump-finale-watch-trailer/",
+            "quote": "Sakamoto Days Season 2 will be making its debut on January 18th in Japan as part of the Winter 2027 anime schedule, and will be streaming worldwide with Netflix when it hits"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2027-01-19",
         "place": "Japan",

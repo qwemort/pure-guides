@@ -735,9 +735,14 @@
             "host": "wwd.com",
             "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-michelle-yeoh-blade-runner-2099-premiere-1239415119/",
             "quote": "The series debuts Nov. 25 on Prime Video."
+          },
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/331291/20261123/blade-runner-2099-premieres-november-25-los-angeles-robots-make-wall-panels-humans-finish-homes.htm",
+            "quote": "Amazon's announcement confirms the November 25 date, eight episodes, and exclusive availability in more than 240 countries and territories."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -763,6 +768,20 @@
         "date": "2026-11-25",
         "place": "Prime Video",
         "note": "Global premiere date on Prime Video",
+        "sources": [
+          {
+            "host": "tbreak.com",
+            "url": "https://tbreak.com/where-to-watch-blade-runner-2099-in-the-uae-prime-video-release-date-and-price/",
+            "quote": "Amazon set 25 November 2026 as the global Prime Video premiere for all eight episodes of Blade Runner 2099."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-11-25",
+        "place": "Prime Video",
+        "note": "Global Prime Video premiere set for all eight episodes.",
         "sources": [
           {
             "host": "tbreak.com",
