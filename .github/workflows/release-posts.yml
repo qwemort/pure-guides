@@ -3,9 +3,7 @@ name: release-posts
 # пишет пост голосом Антона (GitHub Models / Gemini) в queue/<дата>.json; публикует scheduled-post (~04:20 UTC).
 # По понедельникам — сводка в Telegram: что вышло за неделю, посмотреть в Threads.
 on:
-  schedule:
-    - cron: '47 2 * * *'   # каждый день, до scheduled-post
-    - cron: '13 8 * * 1'   # понедельник: сводка за неделю
+  # 30.11.2026: расписание снято — посты перед релизами теперь в daily-post.yml (один пост в день, без дублей)
   workflow_dispatch:
     inputs:
       date: { description: 'Дата ГГГГ-ММ-ДД (пусто = сегодня)', default: '' }

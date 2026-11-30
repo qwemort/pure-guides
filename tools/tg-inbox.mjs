@@ -2,6 +2,7 @@
 //   rv:<коммит>  ↩️ Откатить   — отменить то, что робот разведки выложил сам; эти факты робот больше не предложит;
 //   mg:<номер>   ✅ Замержить  — слить Pull Request (разведка, которую ворота придержали, или новые тайтлы недели);
 //   rj:<номер>   ❌ Отклонить  — закрыть Pull Request; робот запоминает и больше это не предлагает.
+//   pp/pr/px:<дата> — пост дня в Threads: выложить / другой вариант / не публиковать; pd:<id> — удалить вышедший пост.
 //   mb:<ветка> / rb:<ветка> — то же без Pull Request (если GitHub не разрешает роботу открывать PR): слить ветку / удалить ветку.
 // Слушает только хозяина бота (TELEGRAM_CHAT_ID). Чужие нажатия игнорируются.
 //   node tools/tg-inbox.mjs [минут слушать, по умолчанию 1]
@@ -181,6 +182,44 @@ async function reject(n) {
   return `❌ Отклонено (${nowRu()}). Робот это больше не предложит.`;
 }
 
+// ---------- пост дня в Threads (30.11.2026): pp выложить, pr другой вариант, px не публиковать, pd удалить вышедший
+function freshMain() { sh('git', ['fetch', '-q', '--depth=20', 'origin', 'main']); sh('git', ['checkout', '-q', '-B', 'tg-post', 'FETCH_HEAD']); }
+const DATE_OK = /^\d{4}-\d{2}-\d{2}$/;
+async function postPublish(date) {
+  if (!DATE_OK.test(date)) return 'не понял дату';
+  freshMain();
+  if (fs.existsSync(path.join(ROOT, 'queue', `daily-posted-${date}.txt`))) return 'уже вышло';
+  if (!fs.existsSync(path.join(ROOT, 'queue', `daily-${date}.json`))) return 'черновика нет (может, уже заменён)';
+  trySh('node', ['tools/daily-publish.mjs', date]);
+  if (!fs.existsSync(path.join(ROOT, 'queue', `daily-posted-${date}.txt`))) return 'не вышло — подробности отдельным сообщением';
+  trySh('bash', ['tools/push-main.sh', `Пост дня ${date}: вышел (кнопка)`, 'queue', 'data/post-learn.json']);
+  return `✅ Выложено (${nowRu()}).`;
+}
+async function postRegen(date) {
+  if (!DATE_OK.test(date)) return 'не понял дату';
+  if (trySh('gh', ['workflow', 'run', 'daily-post.yml', '-R', REPO, '-f', 'step=draft', '-f', 'regen=1']) === null) return 'не смог запустить робота — попробуй ещё раз';
+  return `✅ Пишу другой вариант (${nowRu()}), пришлю через пару минут.`;
+}
+async function postSkip(date) {
+  if (!DATE_OK.test(date)) return 'не понял дату';
+  freshMain();
+  if (fs.existsSync(path.join(ROOT, 'queue', `daily-posted-${date}.txt`))) return 'уже вышло — можно только удалить';
+  fs.writeFileSync(path.join(ROOT, 'queue', `daily-skip-${date}.txt`), `отменил Антон ${new Date().toISOString()}\n`);
+  trySh('node', ['tools/daily-post.mjs', 'reject']);
+  trySh('bash', ['tools/push-main.sh', `Пост дня ${date}: отменён`, 'queue', 'data/post-learn.json']);
+  return `❌ Сегодня без поста (${nowRu()}). Этот текст робот запомнил как неудачный.`;
+}
+async function postDelete(id) {
+  if (!/^\d{5,25}$/.test(id)) return 'не понял пост';
+  const T = process.env.THREADS_TOKEN;
+  if (!T) return 'нет токена Threads у бота';
+  try {
+    const r = await fetch(`https://graph.threads.net/v1.0/${id}?access_token=${encodeURIComponent(T)}`, { method: 'DELETE', signal: AbortSignal.timeout(20000) }).then((x) => x.json());
+    if (r.success || r.id) return `🗑 Удалено (${nowRu()}).`;
+    return `не дали удалить через бота (${String(r.error?.message || '').slice(0, 80)}) — удали в приложении Threads`;
+  } catch (e) { return `не получилось: ${e.message} — удали в приложении Threads`; }
+}
+
 // ---------- цикл
 const deadline = Date.now() + MINUTES * 60e3;
 let offset;
@@ -195,23 +234,27 @@ while (Date.now() < deadline) {
     if (!q) continue;
     if (String(q.from?.id) !== owner() && String(q.message?.chat?.id) !== owner()) { await answer(q.id, 'нет доступа'); continue; }
     const data = String(q.data || ''); const act = data.slice(0, 2); const arg = data.slice(3);
-    await answer(q.id, { rv: 'Откатываю…', mg: 'Сливаю…', rj: 'Закрываю…', mb: 'Сливаю…', rb: 'Удаляю…' }[act] || 'не понял кнопку');
+    await answer(q.id, { rv: 'Откатываю…', mg: 'Сливаю…', rj: 'Закрываю…', mb: 'Сливаю…', rb: 'Удаляю…', pp: 'Выкладываю…', pr: 'Пишу другой…', px: 'Отменяю…', pd: 'Удаляю…' }[act] || 'не понял кнопку');
     let res;
     try {
       if (act === 'rv' && /^[0-9a-f]{7,40}$/.test(arg)) res = await revert(arg);
       else if (act === 'mg' && /^\d+$/.test(arg)) res = await merge(+arg);
       else if (act === 'rj' && /^\d+$/.test(arg)) res = await reject(+arg);
       else if (act === 'mb') res = await mergeBranch(arg);
+      else if (act === 'pp') res = await postPublish(arg);
+      else if (act === 'pr') res = await postRegen(arg);
+      else if (act === 'px') res = await postSkip(arg);
+      else if (act === 'pd') res = await postDelete(arg);
       else if (act === 'rb') res = await rejectBranch(arg);
       else res = 'не понял кнопку';
     } catch (e) { res = `сбой: ${String(e.message || e).slice(0, 200)}`; }
     finally { trySh('git', ['checkout', '-q', '--detach']); }
     console.log(`кнопка ${q.data}: ${res}`);
     handled++;
-    const finalOk = /^(↩️|✅|❌)/.test(res) || /^уже/.test(res);
+    const finalOk = /^(↩️|✅|❌|🗑)/.test(res) || /^уже/.test(res);
     const kb = q.message?.reply_markup?.inline_keyboard || [];
     // готово — убираем только кнопки этого тайтла/PR (в недельном сообщении остальные остаются); не вышло — оставляем всё
-    const keep = finalOk ? kb.filter((row) => !row.some((b) => b.callback_data && b.callback_data.slice(3) === arg)).filter((row) => row.some((b) => b.callback_data)) : kb;
+    const keep = finalOk && ['pp', 'pr', 'px', 'pd'].includes(act) ? [] : finalOk ? kb.filter((row) => !row.some((b) => b.callback_data && b.callback_data.slice(3) === arg)).filter((row) => row.some((b) => b.callback_data)) : kb;
     await edit(q.message?.message_id, `${q.message?.text || ''}\n\n${res}${data.startsWith('mb') || data.startsWith('rb') ? ` (${arg.replace(/^(nt|intel)\//, '')})` : ''}`, keep);
   }
 }

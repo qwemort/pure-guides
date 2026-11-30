@@ -1,0 +1,66 @@
+# Ежедневный пост в укр. Threads (Антон 30.11.2026). Как устроен — шапка tools/daily-post.mjs.
+# 09:07 по Варшаве: робот пишет пост и присылает Антону. Неделю (до approve_until в data/post-config.json) —
+#   кнопки «✅ Выложить / 🔄 Другой / ❌»; потом пост выходит сам в 17:07, а до выхода можно «❌ Не публиковать» или «🔄 Другой».
+# 17:07: публикация (если режим «сам» и Антон не отменил), сообщение со ссылкой и «🗑 Удалить».
+# Воскресенье: отчёт, какие посты зашли. Английский аккаунт переводит threads-en.yml.
+name: daily-post
+on:
+  schedule:
+    - cron: '7 8 * * *'
+    - cron: '7 16 * * *'
+  workflow_dispatch:
+    inputs:
+      step: { description: 'draft = написать, publish = выложить сегодняшний, week = отчёт', default: 'draft' }
+      regen: { description: 'написать другой вариант (1 = да)', default: '0' }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: daily-post, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      STEP: ${{ github.event.inputs.step || (github.event.schedule == '7 16 * * *' && 'publish' || 'draft') }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - name: Словарь (проверка имён)
+        run: npm i -q --no-save --no-package-lock word-list@4 >/dev/null 2>&1 || true
+      - name: Написать пост
+        if: env.STEP == 'draft'
+        run: |
+          T=$(date -u +%F)
+          if [ -f "queue/daily-posted-$T.txt" ] || { [ -f "queue/daily-$T.json" ] && [ "${{ github.event.inputs.regen }}" != "1" ]; }; then echo "на сегодня уже есть"; exit 0; fi
+          node tools/daily-post.mjs draft $([ "${{ github.event.inputs.regen }}" = 1 ] && echo --regen)
+          cat out/daily-post.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          bash tools/push-main.sh "Пост дня $T (черновик)" queue data/post-learn.json
+          if [ -f "queue/daily-$T.json" ]; then
+            TXT=$(node -e "process.stdout.write(JSON.parse(require('fs').readFileSync('queue/daily-$T.json','utf8')).threads)")
+            SC=$(node -e "process.stdout.write(String(JSON.parse(require('fs').readFileSync('queue/daily-$T.json','utf8')).score))")
+            if node -e "const c=require('./data/post-config.json');process.exit(!c.approve_until||'$T'<=c.approve_until?0:1)"; then
+              printf '🧵 Пост на сегодня (оценка критика %s/10):\n\n%s\n\nПервая неделя: выйдет, только если нажмёшь «Выложить».' "$SC" "$TXT" > out/tg.txt
+              node tools/tg.mjs send out/tg.txt "[[{\"text\":\"✅ Выложить\",\"callback_data\":\"pp:$T\"},{\"text\":\"🔄 Другой\",\"callback_data\":\"pr:$T\"},{\"text\":\"❌\",\"callback_data\":\"px:$T\"}]]"
+            else
+              printf '🧵 Сегодня в 17:07 выйдет (оценка %s/10):\n\n%s' "$SC" "$TXT" > out/tg.txt
+              node tools/tg.mjs send out/tg.txt "[[{\"text\":\"🔄 Другой\",\"callback_data\":\"pr:$T\"},{\"text\":\"❌ Не публиковать\",\"callback_data\":\"px:$T\"}]]"
+            fi
+            gh workflow run tg-inbox.yml -f listen=30 || true
+          elif [ -f out/daily-fail.txt ]; then node tools/tg.mjs send out/daily-fail.txt '[]'; fi
+          if [ "$(date -u +%u)" = 7 ]; then node tools/daily-post.mjs week && [ -s out/daily-week.txt ] && node tools/tg.mjs send out/daily-week.txt '[]'; bash tools/push-main.sh "Пост дня: обучение $T" data/post-learn.json; fi
+      - name: Выложить (режим «сам»)
+        if: env.STEP == 'publish'
+        run: |
+          T=$(date -u +%F)
+          [ -f "queue/daily-$T.json" ] || { echo "поста на сегодня нет"; exit 0; }
+          [ -f "queue/daily-posted-$T.txt" ] && { echo "уже вышло"; exit 0; }
+          [ -f "queue/daily-skip-$T.txt" ] && { echo "Антон отменил"; exit 0; }
+          if node -e "const c=require('./data/post-config.json');process.exit(!c.approve_until||'$T'<=c.approve_until?0:1)" && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then echo "неделя с одобрением: без «Выложить» не публикуем"; exit 0; fi
+          node tools/daily-publish.mjs "$T"
+          bash tools/push-main.sh "Пост дня $T: вышел" queue data/post-learn.json
