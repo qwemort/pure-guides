@@ -3,11 +3,9 @@
 Собрано из открытых RSS за последние 8 дней (tools/news-digest.py, раз в неделю). Не постится никуда.
 Как использовать: найти инфоповоды для Антона (утечки GTA, ПК-версия, финалы, переносы), предложить тексты в чате, обновить страницы pure-guides, если факт изменился.
 
-## GTA 6 / Rockstar (98)
+## GTA 6 / Rockstar (103)
 - **24.11 · GameSpot** — [Call Of Duty’s 19-Year Sales Streak Continues](https://www.gamespot.com/articles/call-of-dutys-19-year-sales-streak-continues/) _(GTA, Gears of War: E-Day, утечка/спойлер/дата)_
   Circana has released its latest monthly sales report for the US video game industry, and in terms of game sales, Call of Duty: Modern Warfare 4 led the way. It was the No. 1 best-selling game of October 2026, and that's…
-- **24.11 · GameSpot** — [GTA 6 Is Giving Pornhub A Hard Time](https://www.gamespot.com/articles/gta-6-is-giving-pornhub-a-hard-time/) _(GTA, The Hunger Games: Sunrise on the Reaping, утечка/спойлер/дата)_
-  Not even porn is immune to the GTA 6 effect, as it's just one of several forms of entertainment that has seen a decline in viewership since the massive open-world game launched. It's not surprising, given the game's rec…
 - **24.11 · Rock Paper Shotgun** — ["Game feel is impossible to copy": CEO of Probably Stolen publisher tinyBuild says devs "shouldn't be afraid" of AI clones](https://www.rockpapershotgun.com/game-feel-is-impossible-to-copy-ceo-of-probably-stolen-publisher-tinybuild-says-devs-shouldnt-be-afraid-of-ai-clones) _(GTA, GTA VI, утечка/спойлер/дата)_
   GenAI game clones are apparently becoming a real enough threat to the industry that Take-Two CEO Strauss Zelnick pre-warned "this is likely to invade our business to a greater or lesser extent," while threatening legal …
 - **30.11 · GameSpot** — [GTA 6’s New Patch May Have Killed An Xbox 60fps Trick](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/) _(GTA, утечка/спойлер/дата)_
@@ -54,12 +52,12 @@
   A PC version of Grand Theft Auto 6 - one from unofficial sources, at least - may be closer than we thought. After suddenly returning last week with a near-full build of the Xbox version , notorious leaker CyberLeek has …
 - **23.11 · Eurogamer** — [Metacritic's user review problem worsens, as GTA 6's launch prompts review-bombing for completely unrelated games like Soul Calibur and The Ocarina of Time](https://www.eurogamer.net/gta-6-metacritic-review-bomb) _(GTA, утечка/спойлер/дата)_
   In the wake of Grand Theft Auto 6 's release and the wave of glowing reviews it received, a war is raging in Metacritic's user reviews, with some of the medium's best games of all time caught in the crossfire. Read more
+- **27.11 · Rock Paper Shotgun** — ["Does changing where games run cross a legal line?" Microsoft-owned Github ask in now-deleted post celebrating GTA 6's effect on PC port-focused PS5 emulator](https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted-post-celebrating-gta-6s-effect-on-pc-port-focused-ps5-emulator) _(GTA, утечка/спойлер/дата)_
+  'Yay, GTA 6 is out on consoles and lots of people are playing it' is a fairly harmless thing to say. Unless you're, I dunno, a development platform mentioning that in a post celebrating the recent success of a PS5 emula…
 
-## Тайтлы из списков Shield и спойлеры (26)
+## Тайтлы из списков Shield и спойлеры (23)
 - **25.11 · GameSpot** — [PlayStation Plus Free Games For December 2026 Revealed](https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-december-2026/) _(Dragon Ball, утечка/спойлер/дата)_
   PlayStation has revealed this month's batch of free games for PlayStation Plus subscribers. All PS Plus members will be able to claim a trio of freebies starting December 1-- Tony Hawk's Pro Skater 3+4 , Dragon Ball Xen…
-- **30.11 · GamesRadar** — [Dune 3 director Denis Villeneuve says he's still "a bit sad" that Avengers: Doomsday "tried to vampire" his release date](https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3-director-denis-villeneuve-says-hes-still-a-bit-sad-that-avengers-doomsday-tried-to-vampire-his-release-date-but-doesnt-feel-in-competition-with-such-a-giant/) _(Avengers: Doomsday, утечка/спойлер/дата)_
-  Denis Villeneuve addresses Doomsday and Dune 3 releasing on the same day
 - **28.11 · Anime News Network** — [Gundam Seed Freedom Zero Anime's Trailer Unveils Theme Songs](https://www.animenewsnetwork.com/news/2026-11-28/gundam-seed-freedom-zero-anime-trailer-unveils-theme-songs/.244270) _(Gundam Seed Freedom Zero, утечка/спойлер/дата)_
   Takanori Nishikawa with t.komuro, See-Saw perform opening, ending songs
 - **30.11 · GamesRadar** — [Blade Runner 2099 is a "pit stop" before the franchise returns to the big screen, say producers](https://www.gamesradar.com/entertainment/sci-fi-shows/blade-runner-2099-is-a-pit-stop-before-the-iconic-sci-fi-franchise-returns-to-the-big-screen-say-producers/) _(Blade Runner 2099)_
@@ -72,14 +70,8 @@
   Shuri has a future king to protect in Avengers: Doomsday
 - **30.11 · GamesRadar** — [Avengers: Doomsday star Channing Tatum says he thinks Marvel is "going way younger" for Gambit in X-Men](https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-star-channing-tatum-says-he-thinks-marvel-is-going-way-younger-for-gambit-in-x-men/) _(Avengers: Doomsday)_
   Channing Tatum doesn't think he'll be back as Gambit for the new X-Men movie
-- **30.11 · GamesRadar** — [Avengers: Doomsday co-director wouldn’t mind adapting Avengers/X-Men team-up comic House of M](https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-co-director-joe-russo-wouldnt-mind-adapting-avengers-x-men-team-up-comic-house-of-m-for-the-big-screen/) _(Avengers: Doomsday)_
-  "There's certainly a more robust interpretation that could be done"
-- **30.11 · GamesRadar** — [Joe Russo says "there's a reason" there are no MCU movies between Avengers: Doomsday and Secret Wars](https://www.gamesradar.com/entertainment/marvel-movies/joe-russo-says-theres-a-reason-there-are-no-mcu-movies-between-avengers-doomsday-and-secret-wars/) _(Avengers: Doomsday)_
-  The slate is clear on the big screen between the Avengers movies
-- **28.11 · GamesRadar** — [Marvel Rivals takes another page from Overwatch with a K-pop collab promoting Avengers: Doomsday](https://www.gamesradar.com/games/third-person-shooter/marvel-rivals-takes-another-page-from-overwatchs-playbook-this-time-with-a-k-pop-collab-promoting-its-avengers-doomsday-season/) _(Avengers: Doomsday)_
-  Executive producer Danny Koo says it's the "most thirsty song ever"
-- **28.11 · GamesRadar** — [The Rings of Power showrunners know what the last shot of the show will be](https://www.gamesradar.com/entertainment/lord-of-the-rings-tv-shows/the-rings-of-power-showrunners-know-what-the-last-shot-of-the-show-will-be-but-there-is-some-problem-solving-we-have-yet-to-do/) _(The Rings of Power)_
-  The hit Prime Video show has just been renewed for season 4
+- **30.11 · Anime News Network** — [Black Clover Season 2 ‒ Episode 179](https://www.animenewsnetwork.com/review/black-clover-season-2/episode-179/.244285) _(Black Clover)_
+  The fights are good; the plot flows naturally. And it gets pretty ridiculous in parts too. And I want it that way.
 - **30.11 · Anime News Network** — [Magic Knight Rayearth ‒ Episode 8](https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-8/.244282) _(Black Clover)_
   Congrats to Rafaga and CLAMP for predicting Black Clover and Mashle .
 - **30.11 · Anime News Network** — [Reincarnated as a Sword Season 2 ‒ Episode 9](https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-9/.244267) _(Reincarnated as a Sword)_
@@ -104,19 +96,21 @@
   Nice cinematic touch ya got going on here, Black Clover . Nice cinematic touch. Somewhere out there, the ghost of Sergei Eisenstein is blushing.
 - **23.11 · Anime News Network** — [Overgeared ‒ Episode 9](https://www.animenewsnetwork.com/review/overgeared/episode-9/.244103) _(Overgeared)_
   As Overgeared keeps trying to let Grid cake and eat it too, all its attempts to subvert the usual expectations of a gamer fantasy just circle back to playing them straight.
+- **30.11 · TVLine** — [Rings Of Power: Sauron And The Balrog's Relationship Explained](https://www.tvline.com/2331182/rings-of-power-sauron-balrog-relationship-explained/) _(The Rings of Power)_
+  Sauron came face to face with the Balrog in "The Rings of Power" Season 3, but this wasn't their first meeting according to J.R.R. Tolkien's writings.
 - **30.11 · TVLine** — [Why Marek From Blade Runner 2099 Looks So Familiar](https://www.tvline.com/2329143/marek-blade-runner-2099-actor-johnny-harris/) _(Blade Runner 2099)_
   If you've binge-watched "Blade Runner 2099" and you're wondering why the actor who plays Marek looks familiar, here's where you may have seen him in action.
 - **30.11 · TVLine** — [The Gilded Age: George's Addiction Turns President Cleveland's Visit Into The Dinner Party From Hell](https://www.tvline.com/2330353/the-gilded-age-season-4-episode-5-recap-george-laudanum-addiction-explained/) _(The Gilded Age)_
   This week's recap of The Gilded Age, in which George's explosive behavior threatens everything the Russells have built, is brought to you by laudanum.
 
 ## Источники
-- PC Gamer: ок, подходящих 12
-- GameSpot: ок, подходящих 20
-- Eurogamer: ок, подходящих 36
+- PC Gamer: ок, подходящих 9
+- GameSpot: ок, подходящих 18
+- Eurogamer: ок, подходящих 35
 - Rock Paper Shotgun: ок, подходящих 10
 - VGC: ок, подходящих 7
-- Polygon: ок, подходящих 1
-- Kotaku: ок, подходящих 4
-- GamesRadar: ок, подходящих 18
-- Anime News Network: ок, подходящих 14
-- TVLine: ок, подходящих 2
+- Polygon: ок, подходящих 3
+- Kotaku: ок, подходящих 9
+- GamesRadar: ок, подходящих 17
+- Anime News Network: ок, подходящих 15
+- TVLine: ок, подходящих 3
