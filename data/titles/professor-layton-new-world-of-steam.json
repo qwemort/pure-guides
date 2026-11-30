@@ -674,7 +674,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
       {
         "type": "release_country",
@@ -720,6 +720,20 @@
             "host": "gematsu.com",
             "url": "https://www.gematsu.com/2026/09/professor-layton-and-the-new-world-of-steam-launches-december-10",
             "quote": "In Japan, physical editions will be available for Switch 2 and Switch."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-10",
+        "place": "PlayStation 5, Switch 2, Switch, PC",
+        "note": "Launches on multiple platforms on December 10, 2026.",
+        "sources": [
+          {
+            "host": "gematsu.com",
+            "url": "https://www.gematsu.com/2026/09/professor-layton-and-the-new-world-of-steam-launches-december-10",
+            "quote": "Professor Layton and the New World of Steam will launch for PlayStation 5 , Switch 2 , Switch , and PC via Steam on December 10, LEVL-5 announced."
           }
         ],
         "status": "reported"

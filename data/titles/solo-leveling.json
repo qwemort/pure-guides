@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
       {
         "type": "release_country",
@@ -450,6 +450,25 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "",
+        "place": "worldwide",
+        "note": "Solo Leveling: Beyond the System movie slated for 2027",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-season-3-release-update/",
+            "quote": "we were all deeply excited to learn that Solo Leveling is returning in 2027 with a brand-new movie called Solo Leveling: Beyond the System ."
+          },
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/netflix-solo-leveling-live-action-release-date-update-2028/",
+            "quote": "The series has now received an official release window of 2028."
+          }
+        ],
+        "status": "confirmed"
       }
     ],
     "threat": {
@@ -462,8 +481,8 @@
     },
     "weekly": {
       "official_day": "wednesday",
-      "platform": "Manga Plus (manga)",
-      "leak_day": "tuesday",
+      "platform": "KakaoPage (manga)",
+      "leak_day": "",
       "scan_day": "",
       "break_until": "",
       "sources": [

@@ -301,288 +301,8 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
-      {
-        "type": "release_country",
-        "date": "2021-04-02",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2021-06-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2021-09-03",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2021-11-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2022-01-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2022-03-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2022-06-03",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2022-08-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2022-11-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2023-02-03",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2023-04-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2023-06-02",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2023-09-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2023-11-02",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2024-01-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2024-04-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2024-06-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2024-08-02",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2024-11-01",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2025-01-04",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q105087026",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "release_country",
         "date": "2027-01-18",
@@ -640,9 +360,14 @@
             "host": "comicbook.com",
             "url": "https://comicbook.com/anime/news/sakamoto-days-season-2-confirms-release-date-ahead-of-shonen-jump-finale-watch-trailer/",
             "quote": "Sakamoto Days Season 2 will be making its debut on January 18th in Japan as part of the Winter 2027 anime schedule, and will be streaming worldwide with Netflix when it hits ."
+          },
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/sakamoto-days/277343/sakamoto-days-season-2-premiere-date-on-netflix-announced",
+            "quote": "Sakamoto Days Season 2 will premiere on Netflix on January 18, 2027."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -682,15 +407,15 @@
       "first_out": "2027-01-18"
     },
     "weekly": {
-      "official_day": "sunday",
+      "official_day": "monday",
       "platform": "Netflix",
       "leak_day": "",
       "scan_day": "",
-      "break_until": "2027-01-18",
+      "break_until": "",
       "sources": [
         {
-          "host": "superherohype.com",
-          "url": "https://www.superherohype.com/tv/707177-sakamoto-days-season-2-release-date-netflix-january"
+          "host": "in.ign.com",
+          "url": "https://in.ign.com/sakamoto-days/277343/sakamoto-days-season-2-premiere-date-on-netflix-announced"
         }
       ]
     }

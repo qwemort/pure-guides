@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
       {
         "type": "release_country",
@@ -344,6 +344,11 @@
             "host": "techloy.com",
             "url": "https://www.techloy.com/the-gilded-age-season-4-release-schedule/",
             "quote": "Its opening episode, “Ring the Bells”, premiered in the US on November 1, with the UK broadcast following on Sky Atlantic on November 2."
+          },
+          {
+            "host": "deadline.com",
+            "url": "https://deadline.com/2026/10/the-gilded-age-season-4-release-schedule-new-episodes-1237201748/",
+            "quote": "Season 4 of the period drama premieres Sunday, November 1."
           }
         ],
         "status": "confirmed"
@@ -372,6 +377,20 @@
             "host": "techloy.com",
             "url": "https://www.techloy.com/the-gilded-age-season-4-release-schedule/",
             "quote": "Its opening episode, “Ring the Bells”, premiered in the US on November 1, with the UK broadcast following on Sky Atlantic on November 2."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-02",
+        "place": "India",
+        "note": "Season 4 premiere on JioHotstar",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/the-gilded-age-season-4-full-release-schedule-when-will-new-episodes-arrive-season-3-recap-finale-date-and-where-to-watch-315922/",
+            "quote": "Indian viewers can expect new episodes on Mondays, with the season premiere arriving on November 2 on JioHotstar."
           }
         ],
         "status": "reported"

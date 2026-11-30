@@ -685,18 +685,18 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-10-28",
-        "place": "London",
-        "note": "UK fan screening held in London",
+        "place": "United Kingdom",
+        "note": "Early fan screening held in London on Wednesday, October 28.",
         "sources": [
           {
             "host": "deseret.com",
             "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "following an early fan screening in London on Wednesday."
+            "quote": "Joseph Zada, left, and Whitney Peak pose for photographers upon arrival at 'The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
           }
         ],
         "status": "reported"
@@ -865,7 +865,7 @@
         }
       ],
       "status": "confirmed",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     }
   }
 }

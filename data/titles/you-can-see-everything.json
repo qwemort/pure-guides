@@ -114,13 +114,27 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2026-09-06",
+        "place": "Telluride Film Festival",
+        "note": "Surprise world premiere at the Telluride Film Festival",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
+            "quote": "A24 released the full trailer following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Film was released in US cinemas on October 16",
+        "note": "Released in U.S. cinemas on October 16",
         "sources": [
           {
             "host": "gram.pl",
@@ -201,6 +215,34 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-11-20",
+        "place": "United Kingdom",
+        "note": "Released in the United Kingdom on November 20",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
+            "quote": "A24 isn't releasing it in the U.K. and Australia until Nov. 20, more than a month after its U.S. bow."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-11-20",
+        "place": "Australia",
+        "note": "Released in Australia on November 20",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
+            "quote": "A24 isn't releasing it in the U.K. and Australia until Nov. 20, more than a month after its U.S. bow."
           }
         ],
         "status": "reported"
