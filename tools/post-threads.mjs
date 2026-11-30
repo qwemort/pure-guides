@@ -26,14 +26,14 @@ if (process.argv.includes('--publish')) {
   await new Promise((s) => setTimeout(s, 35000));
   const p = await call(`${G}/${me.id}/threads_publish?${new URLSearchParams({ creation_id: c.id, access_token: T })}`, 'POST');
   console.log(`опубликовано в Threads @${me.username}: ${p.id}`);
-  if (links.length) {                                  // ссылка — первым ответом под своим постом
-    try {
-      await new Promise((s) => setTimeout(s, 10000));
-      const rc = await call(`${G}/${me.id}/threads?${new URLSearchParams({ media_type: 'TEXT', text: links.join('\n'), reply_to_id: p.id, access_token: T })}`, 'POST');
-      await new Promise((s) => setTimeout(s, 20000));
-      const rp = await call(`${G}/${me.id}/threads_publish?${new URLSearchParams({ creation_id: rc.id, access_token: T })}`, 'POST');
-      console.log(`ссылка в комментарии: ${rp.id}`);
-    } catch (e) { console.log(`ссылку в комментарий добавить не удалось: ${e.message}`); }
+  if (links.length) {
+    // 30.11.2026, Антон: ссылка — НЕ сразу, а комментарием через 30 минут (алгоритм Threads режет охват постов со ссылкой).
+    // Кладём задание в queue/pending-links/; комментарий публикует tools/post-link-replies.mjs (робот tg-inbox, раз в 10 минут).
+    const dir = path.join(ROOT, 'queue', 'pending-links');
+    fs.mkdirSync(dir, { recursive: true });
+    const delay = Number(process.env.LINK_DELAY_MIN || 30);
+    fs.writeFileSync(path.join(dir, `${p.id}.json`), JSON.stringify({ reply_to: p.id, text: links.join('\n'), due: new Date(Date.now() + delay * 60e3).toISOString() }) + '\n');
+    console.log(`ссылка уйдёт комментарием через ${delay} мин.`);
   }
   let link = ''; try { link = (await call(`${G}/${p.id}?fields=permalink&access_token=${encodeURIComponent(T)}`)).permalink || ''; } catch {}
   fs.writeFileSync(path.join(ROOT, 'out', 'threads-result.txt'), `опубликовано @${me.username}, id ${p.id}${link ? ' ' + link : ''}`);

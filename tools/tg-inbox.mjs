@@ -221,10 +221,27 @@ async function postDelete(id) {
 }
 
 // ---------- цикл
+// ссылки под постами через 30 минут: проверяем при старте и каждые 5 минут прослушки
+let lastLinks = 0;
+function flushLinks() {
+  if (Date.now() - lastLinks < 5 * 60e3) return;
+  lastLinks = Date.now();
+  try {
+    freshMain();
+    if (!fs.existsSync(path.join(ROOT, 'queue', 'pending-links')) || !fs.readdirSync(path.join(ROOT, 'queue', 'pending-links')).length) return;
+    const out = trySh('node', ['tools/post-link-replies.mjs']) || '';
+    console.log(out);
+    trySh('bash', ['tools/push-main.sh', 'Ссылки под постами Threads (через 30 мин)', 'queue']);
+  } catch (e) { console.log(`ссылки: ${e.message}`); }
+  finally { trySh('git', ['checkout', '-q', '--detach']); }
+}
+
 const deadline = Date.now() + MINUTES * 60e3;
 let offset;
 let handled = 0;
+flushLinks();
 while (Date.now() < deadline) {
+  flushLinks();
   let ups;
   try { ups = await updates(offset, Math.max(1, Math.min(50, Math.round((deadline - Date.now()) / 1000) - 5))); }
   catch (e) { console.log(`tg-inbox: ${e.message}`); if (/conflict|webhook/i.test(e.message)) break; await new Promise((s) => setTimeout(s, 5000)); continue; }
