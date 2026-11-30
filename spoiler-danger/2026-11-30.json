@@ -111,21 +111,21 @@
   },
   {
    "kind": "anime",
+   "title": "Even the Student Council Has Its Holes!",
+   "date": "2026-12-05",
+   "day": "Saturday",
+   "note": "episode 9",
+   "mute": null,
+   "source": "https://anilist.co/anime/191656"
+  },
+  {
+   "kind": "anime",
    "title": "Reincarnated as a Sword Season 2",
    "date": "2026-12-02",
    "day": "Wednesday",
    "note": "episode 10",
    "mute": "mute-list/reincarnated-sword-2.html",
    "source": "https://anilist.co/anime/159042"
-  },
-  {
-   "kind": "anime",
-   "title": "Even the Student Council Has Its Holes!",
-   "date": "2026-12-05",
-   "day": "Saturday",
-   "note": "episode 10",
-   "mute": null,
-   "source": "https://anilist.co/anime/191656"
   }
  ]
 }
