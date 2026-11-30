@@ -25,6 +25,8 @@ if (!res.startsWith('опубликовано') || !id) {
   process.exit(1);
 }
 fs.writeFileSync(done, res);
+// таймер ссылки: отдельный робот ждёт 30 минут и публикует комментарий (раз в 10 минут GitHub не гарантирует)
+try { execFileSync('bash', ['tools/push-main.sh', `Пост дня ${date}: вышел`, 'queue']); execFileSync('gh', ['workflow', 'run', 'post-links.yml', '-R', process.env.GITHUB_REPOSITORY || 'qwemort/pure-guides'], { stdio: 'inherit' }); } catch (e) { console.log(`таймер ссылки: ${e.message} (подстрахует запуск раз в час)`); }
 execFileSync('node', ['tools/daily-post.mjs', 'record', date, id], { cwd: ROOT, stdio: 'inherit' });
 const p = JSON.parse(fs.readFileSync(qf, 'utf8'));
 await send(`🧵 Вышло в Threads:\n\n${p.threads.split('\n').filter((l) => !/https?:\/\//.test(l)).join('\n')}${link ? `\n\n${link}` : ''}`,

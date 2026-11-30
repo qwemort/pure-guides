@@ -1,0 +1,28 @@
+# Ссылка комментарием под постом Threads ровно через 30 минут (30.11.2026, Антон: «без помойной ссылки, в комменты через полчаса»).
+# Запускается сразу после публикации поста (daily-publish, scheduled-post) и ждёт срока; раз в час — страховка.
+name: post-links
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: post-links, cancel-in-progress: false }
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - name: Дождаться срока и опубликовать
+        run: |
+          ls queue/pending-links/*.json >/dev/null 2>&1 || { echo "ссылок в очереди нет"; exit 0; }
+          WAIT=$(node -e "const fs=require('fs');const d='queue/pending-links';const t=fs.readdirSync(d).map(f=>Date.parse(JSON.parse(fs.readFileSync(d+'/'+f)).due));console.log(Math.max(0,Math.min(36*60,Math.ceil((Math.min(...t)-Date.now())/1000))))")
+          echo "жду $WAIT с"; sleep "$WAIT"
+          node tools/post-link-replies.mjs
+          git pull -q --rebase origin main || true
+          bash tools/push-main.sh "Ссылки под постами Threads (через 30 мин)" queue
