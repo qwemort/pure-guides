@@ -1,5 +1,14 @@
 {
- "posts": [],
+ "posts": [
+  {
+   "date": "2026-11-30",
+   "threads_id": "18129880681675306",
+   "text": "можна сміливо вставати і йти з сеансу the hunger games sunrise on the reaping ніяких сценок після титрів не завезли https://mutespoilers.com/movies/hunger-games-sunrise-on-the-reaping/",
+   "kind": "credits",
+   "key": "credits:hunger-games-sunrise-on-the-reaping",
+   "mention": true
+  }
+ ],
  "weights": {},
  "rejected": [],
  "median": 99
