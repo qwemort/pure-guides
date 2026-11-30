@@ -314,18 +314,18 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
       {
         "type": "release_country",
         "date": "2026-08-09",
         "place": "United States",
-        "note": "Season 3 finale release date on HBO and HBO Max",
+        "note": "Season 3 finale premiere on HBO and HBO Max",
         "sources": [
           {
             "host": "ibtimes.co.uk",
             "url": "https://www.ibtimes.co.uk/house-dragon-season-3-finale-showdown-tumbleton-1812129",
-            "quote": "The highly anticipated House of the Dragon Season 3 Episode 8 release date has been confirmed for Sunday, 9 August, at 9 p.m. ET/PT on HBO and HBO Max in the United States."
+            "quote": "The highly anticipated House of the Dragon Season 3 Episode 8 release date has been confirmed for Sunday, 9 August, at p.m. ET/PT on HBO and HBO Max in the United States."
           }
         ],
         "status": "reported"
@@ -334,12 +334,26 @@
         "type": "release_country",
         "date": "2026-08-10",
         "place": "United Kingdom",
-        "note": "Season 3 finale release date on Sky Atlantic and NOW TV",
+        "note": "Season 3 finale release on Sky Atlantic and NOW TV",
         "sources": [
           {
             "host": "ibtimes.co.uk",
             "url": "https://www.ibtimes.co.uk/house-dragon-season-3-finale-showdown-tumbleton-1812129",
             "quote": "UK viewers will be able to watch the season finale the following day on Sky Atlantic and NOW TV"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-30",
+        "place": "United Kingdom",
+        "note": "Season 3 physical box set release in the UK",
+        "sources": [
+          {
+            "host": "ibtimes.co.uk",
+            "url": "https://www.ibtimes.co.uk/house-dragon-season-3-box-set-release-1814151",
+            "quote": "Complete Third Season box set is scheduled to arrive in the UK on 30 November 2026"
           }
         ],
         "status": "reported"

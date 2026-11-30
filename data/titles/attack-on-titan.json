@@ -327,13 +327,41 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-12-07",
+        "place": "",
+        "note": "Digital Deluxe Edition offers 72 hours early access on PS5, Xbox Series X|S, and PC.",
+        "sources": [
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/322949/20260804/attack-titan-3-locks-dec-10-launch-editions-early-access-switch-2-caveats.htm",
+            "quote": "Buyers of the Digital Deluxe Edition on PS5, Xbox Series X|S, or PC can access the game 72 hours early, beginning December 7."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-12-09",
         "place": "PC",
         "note": "Attack on Titan 3 releases on PC via Steam",
+        "sources": [
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/attack-on-titan-3-gameplay-video-december-10-ps5-181612/",
+            "quote": "Steam shows Attack on Titan 3, written there as A.O.T. 3, with a release date of December 9, 2026, which is one day before the PS5 date given by PlayStation."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-12-09",
+        "place": "Steam",
+        "note": "Steam lists PC version release one day earlier than console launch.",
         "sources": [
           {
             "host": "happygamer.com",
@@ -353,6 +381,20 @@
             "host": "happygamer.com",
             "url": "https://happygamer.com/attack-on-titan-3-gameplay-video-december-10-ps5-181612/",
             "quote": "PlayStation has put out a new gameplay video called Explorations Within the Walls ahead of its December 10, 2026 launch on PS5."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-10",
+        "place": "",
+        "note": "Attack on Titan 3 launches on PS5, Xbox Series X|S, Nintendo Switch 2, and PC.",
+        "sources": [
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/322949/20260804/attack-titan-3-locks-dec-10-launch-editions-early-access-switch-2-caveats.htm",
+            "quote": "Attack on Titan 3 launches December 10, 2026, on PlayStation 5, Xbox Series X|S, Nintendo Switch 2, and PC via Steam."
           }
         ],
         "status": "reported"

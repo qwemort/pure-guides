@@ -327,18 +327,18 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
       {
-        "type": "platform_later",
-        "date": "2026-10-25",
-        "place": "Japan",
-        "note": "Episode 4 releases on Japanese broadcast and Netflix.",
+        "type": "world_premiere",
+        "date": "2026-10-04",
+        "place": "Netflix",
+        "note": "Blue Box Season 2 worldwide debut on Netflix",
         "sources": [
           {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/blue-box-season-2-episode-053000000.html",
-            "quote": "According to official sources, it has been confirmed that Blue Box Season 2 Episode 4 is going to be released on October 25, 2026 ."
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/blue-box-season-2-confirms-netflix-release-date-with-new-trailer-watch/",
+            "quote": "Blue Box Season 2 is going to be making its worldwide debut with Netflix on October 4th"
           }
         ],
         "status": "reported"

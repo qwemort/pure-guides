@@ -1,324 +1,344 @@
 {
- "id": "last-of-us",
- "slug": "the-last-of-us",
- "media": "tv",
- "url": "/tv/the-last-of-us/",
- "names": {
-  "en": "The Last of Us",
-  "ru": "Одни из нас",
-  "uk": "Одні з нас",
-  "pl": "The Last of Us",
-  "de": "The Last of Us",
-  "fr": "The Last of Us",
-  "es": "The Last of Us",
-  "it": "The Last of Us",
-  "pt-BR": "The Last of Us",
-  "tr": "The Last of Us",
-  "ja": "THE LAST OF US",
-  "ko": "더 라스트 오브 어스",
-  "zh-CN": "最后生还者"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2023-01-15"
- },
- "season": null,
- "wikidata": "Q87131973",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "the last of us",
-    "last of us season 3",
-    "the last of us hbo",
-    "tlou"
-   ],
-   "balanced": [
-    "ellie",
-    "joel",
-    "seraphites",
-    "abby anderson"
-   ]
+  "id": "last-of-us",
+  "slug": "the-last-of-us",
+  "media": "tv",
+  "url": "/tv/the-last-of-us/",
+  "names": {
+    "en": "The Last of Us",
+    "ru": "Одни из нас",
+    "uk": "Одні з нас",
+    "pl": "The Last of Us",
+    "de": "The Last of Us",
+    "fr": "The Last of Us",
+    "es": "The Last of Us",
+    "it": "The Last of Us",
+    "pt-BR": "The Last of Us",
+    "tr": "The Last of Us",
+    "ja": "THE LAST OF US",
+    "ko": "더 라스트 오브 어스",
+    "zh-CN": "最后生还者"
   },
-  "de": {
-   "basic": [
-    "the last of us",
-    "last of us season 3",
-    "the last of us hbo",
-    "tlou"
-   ],
-   "balanced": [
-    "ellie",
-    "joel",
-    "seraphites",
-    "abby anderson"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2023-01-15"
   },
-  "es": {
-   "basic": [
-    "the last of us",
-    "last of us season 3",
-    "the last of us hbo",
-    "tlou"
-   ],
-   "balanced": [
-    "ellie",
-    "joel",
-    "seraphites",
-    "abby anderson"
-   ]
+  "season": null,
+  "wikidata": "Q87131973",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "the last of us",
+        "last of us season 3",
+        "the last of us hbo",
+        "tlou"
+      ],
+      "balanced": [
+        "ellie",
+        "joel",
+        "seraphites",
+        "abby anderson"
+      ]
+    },
+    "de": {
+      "basic": [
+        "the last of us",
+        "last of us season 3",
+        "the last of us hbo",
+        "tlou"
+      ],
+      "balanced": [
+        "ellie",
+        "joel",
+        "seraphites",
+        "abby anderson"
+      ]
+    },
+    "es": {
+      "basic": [
+        "the last of us",
+        "last of us season 3",
+        "the last of us hbo",
+        "tlou"
+      ],
+      "balanced": [
+        "ellie",
+        "joel",
+        "seraphites",
+        "abby anderson"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "the last of us",
+        "last of us season 3",
+        "the last of us hbo",
+        "tlou"
+      ],
+      "balanced": [
+        "ellie",
+        "joel",
+        "seraphites",
+        "abby anderson"
+      ]
+    },
+    "it": {
+      "basic": [
+        "the last of us",
+        "last of us season 3",
+        "the last of us hbo",
+        "tlou"
+      ],
+      "balanced": [
+        "ellie",
+        "joel",
+        "seraphites",
+        "abby anderson"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "the last of us",
+        "last of us season 3",
+        "the last of us hbo",
+        "tlou"
+      ],
+      "balanced": [
+        "エリー",
+        "ジョエル",
+        "セラファイト"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "더 라스트 오브 어스",
+        "the last of us",
+        "last of us season 3",
+        "tlou"
+      ],
+      "balanced": [
+        "엘리",
+        "조엘",
+        "세라파이트"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "the last of us",
+        "last of us season 3",
+        "the last of us hbo",
+        "tlou"
+      ],
+      "balanced": [
+        "ellie",
+        "joel",
+        "seraphites",
+        "abby anderson"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "the last of us",
+        "last of us season 3",
+        "the last of us hbo",
+        "tlou"
+      ],
+      "balanced": [
+        "ellie",
+        "joel",
+        "seraphites",
+        "abby anderson"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "одни из нас",
+        "the last of us",
+        "last of us season 3",
+        "tlou"
+      ],
+      "balanced": [
+        "элли",
+        "джоэл",
+        "серафиты"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "the last of us",
+        "last of us season 3",
+        "the last of us hbo",
+        "tlou"
+      ],
+      "balanced": [
+        "ellie",
+        "joel",
+        "seraphites",
+        "abby anderson"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "одні з нас",
+        "the last of us",
+        "last of us season 3",
+        "tlou"
+      ],
+      "balanced": [
+        "еллі",
+        "джоел",
+        "серафіти"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "最后生还者",
+        "the last of us",
+        "last of us season 3",
+        "tlou"
+      ],
+      "balanced": [
+        "艾莉",
+        "乔尔",
+        "六芒星教"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "the last of us",
-    "last of us season 3",
-    "the last of us hbo",
-    "tlou"
-   ],
-   "balanced": [
-    "ellie",
-    "joel",
-    "seraphites",
-    "abby anderson"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "The Last of Us",
+      "desc": "The Last of Us show follows the Naughty Dog games, so game spoilers are show spoilers. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The HBO show adapts the Naughty Dog games, and their story has been public since the games came out, so game talk spoils the show.",
+      "why_h": "The games already told the story",
+      "why": "<p>Players know the big turns of both games, including the ones that split the fan base, and they bring them up under every trailer and casting announcement. Arguments about the second game alone are full of the biggest spoiler in the series.</p><p>Mute the title together with words like Part II, game and ending. Be careful with gaming news and \"best story games\" lists too, they often show key scenes in the thumbnail.</p>"
+    },
+    "ru": {
+      "name": "Одни из нас",
+      "desc": "Сериал «Одни из нас» следует играм Naughty Dog, так что спойлеры игр это спойлеры сериала. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал HBO экранизирует игры Naughty Dog, а их сюжет известен с выхода игр, поэтому разговоры об играх спойлерят сериал.",
+      "why_h": "Игры уже рассказали историю",
+      "why": "<p>Игроки знают главные повороты обеих игр, включая те, что раскололи фанатов, и вспоминают их под каждым трейлером и новостью о кастинге. В одних только спорах о второй игре полно главного спойлера серии.</p><p>Мьють название вместе со словами «Part II», «игра» и «концовка». Осторожно и с игровыми новостями и подборками «лучшие сюжетные игры»: ключевые сцены часто прямо на превью.</p>"
+    },
+    "uk": {
+      "name": "Одні з нас"
+    },
+    "pl": {
+      "name": "The Last of Us",
+      "desc": "Serial The Last of Us idzie za grami Naughty Dog, więc spoilery z gier to spoilery serialu. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial HBO adaptuje gry Naughty Dog, a ich fabuła jest znana od premiery gier, więc rozmowy o grach spoilerują serial.",
+      "why_h": "Gry już opowiedziały historię",
+      "why": "<p>Gracze znają główne zwroty obu gier, także te, które podzieliły fanów, i przypominają je pod każdym zwiastunem i newsem o obsadzie. Same kłótnie o drugą grę są pełne największego spoilera serii.</p><p>Wycisz tytuł razem ze słowami Part II, gra i zakończenie. Uważaj też na newsy o grach i zestawienia „najlepsze gry fabularne”, bo kluczowe sceny często są na miniaturce.</p>"
+    },
+    "de": {
+      "name": "The Last of Us"
+    },
+    "fr": {
+      "name": "The Last of Us"
+    },
+    "es": {
+      "name": "The Last of Us"
+    },
+    "it": {
+      "name": "The Last of Us"
+    },
+    "pt-BR": {
+      "name": "The Last of Us",
+      "desc": "A série The Last of Us segue os jogos da Naughty Dog, então spoiler do jogo é spoiler da série. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série da HBO adapta os jogos da Naughty Dog, e a história deles é pública desde o lançamento, então falar dos jogos estraga a série.",
+      "why_h": "Os jogos já contaram a história",
+      "why": "<p>Os jogadores conhecem as grandes viradas dos dois jogos, inclusive as que dividiram os fãs, e falam delas em todo trailer e notícia de elenco. Só as brigas sobre o segundo jogo já estão cheias do maior spoiler da série.</p><p>Silencie o título junto com palavras como Part II, jogo e final. Cuidado também com notícias de games e listas de \"melhores jogos de história\", que muitas vezes mostram cenas-chave na miniatura.</p>"
+    },
+    "tr": {
+      "name": "The Last of Us"
+    },
+    "ja": {
+      "name": "THE LAST OF US"
+    },
+    "ko": {
+      "name": "더 라스트 오브 어스"
+    },
+    "zh-CN": {
+      "name": "最后生还者"
+    }
   },
-  "it": {
-   "basic": [
-    "the last of us",
-    "last of us season 3",
-    "the last of us hbo",
-    "tlou"
-   ],
-   "balanced": [
-    "ellie",
-    "joel",
-    "seraphites",
-    "abby anderson"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-the-last-of-us-spoilers.html",
+      "block/last-of-us.html",
+      "mute-list/last-of-us.html"
+    ],
+    "de": [
+      "avoid-the-last-of-us-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-the-last-of-us-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-the-last-of-us-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-the-last-of-us-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-the-last-of-us-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-the-last-of-us-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-the-last-of-us-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-the-last-of-us-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-the-last-of-us-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-the-last-of-us-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-the-last-of-us-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-the-last-of-us-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "the last of us",
-    "last of us season 3",
-    "the last of us hbo",
-    "tlou"
-   ],
-   "balanced": [
-    "エリー",
-    "ジョエル",
-    "セラファイト"
-   ]
+  "legacy": {
+    "page": "avoid-the-last-of-us-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "더 라스트 오브 어스",
-    "the last of us",
-    "last of us season 3",
-    "tlou"
-   ],
-   "balanced": [
-    "엘리",
-    "조엘",
-    "세라파이트"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "the last of us",
-    "last of us season 3",
-    "the last of us hbo",
-    "tlou"
-   ],
-   "balanced": [
-    "ellie",
-    "joel",
-    "seraphites",
-    "abby anderson"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "the last of us",
-    "last of us season 3",
-    "the last of us hbo",
-    "tlou"
-   ],
-   "balanced": [
-    "ellie",
-    "joel",
-    "seraphites",
-    "abby anderson"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "одни из нас",
-    "the last of us",
-    "last of us season 3",
-    "tlou"
-   ],
-   "balanced": [
-    "элли",
-    "джоэл",
-    "серафиты"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "the last of us",
-    "last of us season 3",
-    "the last of us hbo",
-    "tlou"
-   ],
-   "balanced": [
-    "ellie",
-    "joel",
-    "seraphites",
-    "abby anderson"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "одні з нас",
-    "the last of us",
-    "last of us season 3",
-    "tlou"
-   ],
-   "balanced": [
-    "еллі",
-    "джоел",
-    "серафіти"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "最后生还者",
-    "the last of us",
-    "last of us season 3",
-    "tlou"
-   ],
-   "balanced": [
-    "艾莉",
-    "乔尔",
-    "六芒星教"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-30",
+    "facts": [
+      {
+        "type": "leak",
+        "date": "2020-04-01",
+        "place": "",
+        "note": "Cutscenes leaked online months before the official release",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/the-last-of-us-part-ii/277834/the-last-of-us-part-2-leaks-made-backlash-worse-laura-bailey-says",
+            "quote": "The leak of various cutscenes in April 2020 — several months before The Last of Us Part 2's official release"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "The Last of Us",
-   "desc": "The Last of Us show follows the Naughty Dog games, so game spoilers are show spoilers. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The HBO show adapts the Naughty Dog games, and their story has been public since the games came out, so game talk spoils the show.",
-   "why_h": "The games already told the story",
-   "why": "<p>Players know the big turns of both games, including the ones that split the fan base, and they bring them up under every trailer and casting announcement. Arguments about the second game alone are full of the biggest spoiler in the series.</p><p>Mute the title together with words like Part II, game and ending. Be careful with gaming news and \"best story games\" lists too, they often show key scenes in the thumbnail.</p>"
-  },
-  "ru": {
-   "name": "Одни из нас",
-   "desc": "Сериал «Одни из нас» следует играм Naughty Dog, так что спойлеры игр это спойлеры сериала. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал HBO экранизирует игры Naughty Dog, а их сюжет известен с выхода игр, поэтому разговоры об играх спойлерят сериал.",
-   "why_h": "Игры уже рассказали историю",
-   "why": "<p>Игроки знают главные повороты обеих игр, включая те, что раскололи фанатов, и вспоминают их под каждым трейлером и новостью о кастинге. В одних только спорах о второй игре полно главного спойлера серии.</p><p>Мьють название вместе со словами «Part II», «игра» и «концовка». Осторожно и с игровыми новостями и подборками «лучшие сюжетные игры»: ключевые сцены часто прямо на превью.</p>"
-  },
-  "uk": {
-   "name": "Одні з нас"
-  },
-  "pl": {
-   "name": "The Last of Us",
-   "desc": "Serial The Last of Us idzie za grami Naughty Dog, więc spoilery z gier to spoilery serialu. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial HBO adaptuje gry Naughty Dog, a ich fabuła jest znana od premiery gier, więc rozmowy o grach spoilerują serial.",
-   "why_h": "Gry już opowiedziały historię",
-   "why": "<p>Gracze znają główne zwroty obu gier, także te, które podzieliły fanów, i przypominają je pod każdym zwiastunem i newsem o obsadzie. Same kłótnie o drugą grę są pełne największego spoilera serii.</p><p>Wycisz tytuł razem ze słowami Part II, gra i zakończenie. Uważaj też na newsy o grach i zestawienia „najlepsze gry fabularne”, bo kluczowe sceny często są na miniaturce.</p>"
-  },
-  "de": {
-   "name": "The Last of Us"
-  },
-  "fr": {
-   "name": "The Last of Us"
-  },
-  "es": {
-   "name": "The Last of Us"
-  },
-  "it": {
-   "name": "The Last of Us"
-  },
-  "pt-BR": {
-   "name": "The Last of Us",
-   "desc": "A série The Last of Us segue os jogos da Naughty Dog, então spoiler do jogo é spoiler da série. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série da HBO adapta os jogos da Naughty Dog, e a história deles é pública desde o lançamento, então falar dos jogos estraga a série.",
-   "why_h": "Os jogos já contaram a história",
-   "why": "<p>Os jogadores conhecem as grandes viradas dos dois jogos, inclusive as que dividiram os fãs, e falam delas em todo trailer e notícia de elenco. Só as brigas sobre o segundo jogo já estão cheias do maior spoiler da série.</p><p>Silencie o título junto com palavras como Part II, jogo e final. Cuidado também com notícias de games e listas de \"melhores jogos de história\", que muitas vezes mostram cenas-chave na miniatura.</p>"
-  },
-  "tr": {
-   "name": "The Last of Us"
-  },
-  "ja": {
-   "name": "THE LAST OF US"
-  },
-  "ko": {
-   "name": "더 라스트 오브 어스"
-  },
-  "zh-CN": {
-   "name": "最后生还者"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-the-last-of-us-spoilers.html",
-   "block/last-of-us.html",
-   "mute-list/last-of-us.html"
-  ],
-  "de": [
-   "avoid-the-last-of-us-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-the-last-of-us-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-the-last-of-us-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-the-last-of-us-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-the-last-of-us-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-the-last-of-us-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-the-last-of-us-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-the-last-of-us-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-the-last-of-us-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-the-last-of-us-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-the-last-of-us-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-the-last-of-us-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-the-last-of-us-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

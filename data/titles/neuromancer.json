@@ -110,5 +110,32 @@
       "date": "2026-11-28",
       "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
     }
-  ]
+  ],
+  "intel": {
+    "checked": "2026-11-30",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2027-01-22",
+        "place": "United States",
+        "note": "Apple TV series premieres on January 22, 2027.",
+        "sources": [
+          {
+            "host": "space.com",
+            "url": "https://www.space.com/entertainment/space-movies-shows/neuromancer-release-date-cast-and-everything-we-know-about-apple-tvs-new-cyberpunk-series",
+            "quote": "Apple TV's \"Neuromancer\" fires up on January 22, 2027."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2027-01-08",
+      "leaking_from": "2027-01-19",
+      "everyone_knows_from": "2027-01-30",
+      "all_clear": "2027-02-12",
+      "first_out": "2027-01-22"
+    }
+  }
 }

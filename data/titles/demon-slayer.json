@@ -326,32 +326,32 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
       {
-        "type": "release_country",
-        "date": "2025-07-01",
-        "place": "Japan",
-        "note": "Infinity Castle Part 1 initially debuted in Japan.",
+        "type": "platform_later",
+        "date": "2026-07-28",
+        "place": "",
+        "note": "Infinity Castle Part 1 released on streaming services",
         "sources": [
           {
             "host": "gamerant.com",
             "url": "https://gamerant.com/demon-slayer-release-dvd-record-japan/",
-            "quote": "The movie first debuted in July 2025 in Japan, and it has since become one of the most successful endeavors of Ufotable Studio."
+            "quote": "On July 28, 2026, Demon Slayer: Infinity Castle finally received its streaming release"
           }
         ],
         "status": "reported"
       },
       {
         "type": "platform_later",
-        "date": "2026-07-28",
-        "place": "",
-        "note": "Infinity Castle received its streaming release.",
+        "date": "2026-07-29",
+        "place": "Japan",
+        "note": "Infinity Castle Part 1 physical DVD released in Japan",
         "sources": [
           {
             "host": "gamerant.com",
             "url": "https://gamerant.com/demon-slayer-release-dvd-record-japan/",
-            "quote": "On July 28, 2026, Demon Slayer: Infinity Castle finally received its streaming release , and one day later, on July 29, the physical DVD dropped."
+            "quote": "and one day later, on July 29, the physical DVD dropped."
           }
         ],
         "status": "reported"
@@ -360,12 +360,45 @@
         "type": "platform_later",
         "date": "2026-09-28",
         "place": "United States",
-        "note": "Infinity Castle Part 1 came to Netflix in the US.",
+        "note": "Infinity Castle Part 1 released on Netflix in the US",
         "sources": [
           {
             "host": "timesofindia.indiatimes.com",
             "url": "https://timesofindia.indiatimes.com/web-series/news/english/demon-slayer-infinity-castle-part-1-ott-release-japanese-anime-film-set-for-digital-debut-release-date-time-plot-and-other-details-revealed/articleshow/134229939.cms",
             "quote": "Netflix has announced that the film will begin streaming in the US and additional regions on September 28."
+          },
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/demon-slayer-infinity-castle-confirms-hulu-release-date-its-very-soon/",
+            "quote": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I has now been confirmed to be hitting Hulu and Hulu on Disney+ on September 28th in the United States"
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-19",
+        "place": "",
+        "note": "Demon Slayer featured at Jump Festa 2027 Super Stage Red",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/demon-slayer-infinity-castle-part-2-us-release-update/",
+            "quote": "This event will specifically take place on December 19, 2026, and it is here that we will finally get the release date of Demon Slayer: Infinity Castle Part 2."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-20",
+        "place": "",
+        "note": "Demon Slayer panel at Jump Festa 2027",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/demon-slayer-infinity-castle-part-2-update-december-20/",
+            "quote": "It has been confirmed that Demon Slayer will get its own panel at Jump Festa 2027 on Day 2 of the event, which is on December 20, 2026."
           }
         ],
         "status": "reported"

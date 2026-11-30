@@ -1,329 +1,362 @@
 {
- "id": "one-punch-man",
- "slug": "one-punch-man",
- "media": "anime",
- "url": "/anime/one-punch-man/",
- "names": {
-  "en": "One-Punch Man",
-  "ru": "Ванпанчмен",
-  "uk": "Ванпанчмен",
-  "pl": "One-Punch Man",
-  "de": "One-Punch Man",
-  "fr": "One-Punch Man",
-  "es": "One-Punch Man",
-  "it": "One-Punch Man",
-  "pt-BR": "One-Punch Man",
-  "tr": "One-Punch Man",
-  "ja": "ワンパンマン",
-  "ko": "원펀맨",
-  "zh-CN": "一拳超人"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2015-10-04"
- },
- "season": null,
- "wikidata": "Q22341674",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "one punch man",
-    "one-punch man",
-    "one punch man season 3",
-    "opm"
-   ],
-   "balanced": [
-    "saitama",
-    "genos",
-    "garou",
-    "tatsumaki"
-   ]
+  "id": "one-punch-man",
+  "slug": "one-punch-man",
+  "media": "anime",
+  "url": "/anime/one-punch-man/",
+  "names": {
+    "en": "One-Punch Man",
+    "ru": "Ванпанчмен",
+    "uk": "Ванпанчмен",
+    "pl": "One-Punch Man",
+    "de": "One-Punch Man",
+    "fr": "One-Punch Man",
+    "es": "One-Punch Man",
+    "it": "One-Punch Man",
+    "pt-BR": "One-Punch Man",
+    "tr": "One-Punch Man",
+    "ja": "ワンパンマン",
+    "ko": "원펀맨",
+    "zh-CN": "一拳超人"
   },
-  "de": {
-   "basic": [
-    "one punch man",
-    "one-punch man",
-    "one punch man season 3",
-    "opm"
-   ],
-   "balanced": [
-    "saitama",
-    "genos",
-    "garou",
-    "tatsumaki"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2015-10-04"
   },
-  "es": {
-   "basic": [
-    "one punch man",
-    "one-punch man",
-    "one punch man season 3",
-    "opm"
-   ],
-   "balanced": [
-    "saitama",
-    "genos",
-    "garou",
-    "tatsumaki"
-   ]
+  "season": null,
+  "wikidata": "Q22341674",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "one punch man",
+        "one-punch man",
+        "one punch man season 3",
+        "opm"
+      ],
+      "balanced": [
+        "saitama",
+        "genos",
+        "garou",
+        "tatsumaki"
+      ]
+    },
+    "de": {
+      "basic": [
+        "one punch man",
+        "one-punch man",
+        "one punch man season 3",
+        "opm"
+      ],
+      "balanced": [
+        "saitama",
+        "genos",
+        "garou",
+        "tatsumaki"
+      ]
+    },
+    "es": {
+      "basic": [
+        "one punch man",
+        "one-punch man",
+        "one punch man season 3",
+        "opm"
+      ],
+      "balanced": [
+        "saitama",
+        "genos",
+        "garou",
+        "tatsumaki"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "one punch man",
+        "one-punch man",
+        "one punch man season 3",
+        "opm"
+      ],
+      "balanced": [
+        "saitama",
+        "genos",
+        "garou",
+        "tatsumaki"
+      ]
+    },
+    "it": {
+      "basic": [
+        "one punch man",
+        "one-punch man",
+        "one punch man season 3",
+        "opm"
+      ],
+      "balanced": [
+        "saitama",
+        "genos",
+        "garou",
+        "tatsumaki"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ワンパンマン",
+        "one punch man",
+        "one-punch man",
+        "opm"
+      ],
+      "balanced": [
+        "サイタマ",
+        "ジェノス",
+        "ガロウ",
+        "タツマキ"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "원펀맨",
+        "one punch man",
+        "one-punch man",
+        "opm"
+      ],
+      "balanced": [
+        "사이타마",
+        "제노스",
+        "가로우",
+        "타츠마키"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "one punch man",
+        "one-punch man",
+        "one punch man season 3",
+        "opm"
+      ],
+      "balanced": [
+        "saitama",
+        "genos",
+        "garou",
+        "tatsumaki"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "one punch man",
+        "one-punch man",
+        "one punch man season 3",
+        "opm"
+      ],
+      "balanced": [
+        "saitama",
+        "genos",
+        "garou",
+        "tatsumaki"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "ванпанчмен",
+        "one punch man",
+        "one-punch man",
+        "opm"
+      ],
+      "balanced": [
+        "сайтама",
+        "генос",
+        "гароу",
+        "тацумаки"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "one punch man",
+        "one-punch man",
+        "one punch man season 3",
+        "opm"
+      ],
+      "balanced": [
+        "saitama",
+        "genos",
+        "garou",
+        "tatsumaki"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "ванпанчмен",
+        "one punch man",
+        "one-punch man",
+        "opm"
+      ],
+      "balanced": [
+        "сайтама",
+        "ґенос",
+        "ґароу",
+        "тацумакі"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "一拳超人",
+        "one punch man",
+        "one-punch man",
+        "opm"
+      ],
+      "balanced": [
+        "埼玉",
+        "杰诺斯",
+        "饿狼",
+        "龙卷"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "one punch man",
-    "one-punch man",
-    "one punch man season 3",
-    "opm"
-   ],
-   "balanced": [
-    "saitama",
-    "genos",
-    "garou",
-    "tatsumaki"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "One-Punch Man",
+      "desc": "One-Punch Man has a webcomic and a manga that are both far ahead of the anime. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "ONE's original webcomic and Yusuke Murata's manga remake are both far ahead of the anime, and they do not always match.",
+      "why_h": "Two versions ahead of the show",
+      "why": "<p>Fans compare the webcomic, the manga and the anime all the time, so a simple \"which version is better\" post can spoil the Monster Association arc and beyond.</p><p>Murata's art is shared as wallpapers and edits. Mute the title with Saitama, Garou and words like manga, webcomic and chapter.</p>"
+    },
+    "ru": {
+      "name": "Ванпанчмен",
+      "desc": "У «Ванпанчмена» есть веб-комикс и манга, и оба далеко впереди аниме. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Оригинальный веб-комикс ONE и ремейк-манга Юсукэ Мураты оба далеко впереди аниме и не всегда совпадают.",
+      "why_h": "Две версии впереди сериала",
+      "why": "<p>Фанаты постоянно сравнивают веб-комикс, мангу и аниме, так что даже пост «какая версия лучше» может заспойлерить арку Ассоциации монстров и дальше.</p><p>Рисунки Мураты разлетаются как обои и эдиты. Мьють название вместе с «Сайтама», «Гароу» и словами «манга», «веб-комикс» и «глава».</p>"
+    },
+    "uk": {
+      "name": "Ванпанчмен"
+    },
+    "pl": {
+      "name": "One-Punch Man",
+      "desc": "One-Punch Man ma webkomiks i mangę, które są daleko przed anime. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Oryginalny webkomiks ONE i manga-remake Yusuke Muraty są daleko przed anime i nie zawsze się zgadzają.",
+      "why_h": "Dwie wersje przed serialem",
+      "why": "<p>Fani ciągle porównują webkomiks, mangę i anime, więc nawet post „która wersja lepsza” może zaspoilerować arc Stowarzyszenia Potworów i dalej.</p><p>Rysunki Muraty krążą jako tapety i edity. Wycisz tytuł razem z Saitama, Garou i słowami manga, webkomiks i rozdział.</p>"
+    },
+    "de": {
+      "name": "One-Punch Man"
+    },
+    "fr": {
+      "name": "One-Punch Man"
+    },
+    "es": {
+      "name": "One-Punch Man"
+    },
+    "it": {
+      "name": "One-Punch Man"
+    },
+    "pt-BR": {
+      "name": "One-Punch Man",
+      "desc": "One-Punch Man tem um webcomic e um mangá muito à frente do anime. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O webcomic original de ONE e o mangá remake de Yusuke Murata estão muito à frente do anime, e nem sempre batem.",
+      "why_h": "Duas versões à frente da série",
+      "why": "<p>Os fãs comparam webcomic, mangá e anime o tempo todo, então até um post de \"qual versão é melhor\" pode estragar o arco da Associação dos Monstros e o que vem depois.</p><p>A arte de Murata circula como papel de parede e edit. Silencie o título com Saitama, Garou e palavras como mangá, webcomic e capítulo.</p>"
+    },
+    "tr": {
+      "name": "One-Punch Man"
+    },
+    "ja": {
+      "name": "ワンパンマン"
+    },
+    "ko": {
+      "name": "원펀맨"
+    },
+    "zh-CN": {
+      "name": "一拳超人"
+    }
   },
-  "it": {
-   "basic": [
-    "one punch man",
-    "one-punch man",
-    "one punch man season 3",
-    "opm"
-   ],
-   "balanced": [
-    "saitama",
-    "genos",
-    "garou",
-    "tatsumaki"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-one-punch-man-spoilers.html",
+      "block/one-punch-man.html",
+      "mute-list/one-punch-man.html"
+    ],
+    "de": [
+      "avoid-one-punch-man-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-one-punch-man-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-one-punch-man-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-one-punch-man-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-one-punch-man-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-one-punch-man-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-one-punch-man-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-one-punch-man-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-one-punch-man-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-one-punch-man-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-one-punch-man-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-one-punch-man-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ワンパンマン",
-    "one punch man",
-    "one-punch man",
-    "opm"
-   ],
-   "balanced": [
-    "サイタマ",
-    "ジェノス",
-    "ガロウ",
-    "タツマキ"
-   ]
+  "legacy": {
+    "page": "avoid-one-punch-man-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "원펀맨",
-    "one punch man",
-    "one-punch man",
-    "opm"
-   ],
-   "balanced": [
-    "사이타마",
-    "제노스",
-    "가로우",
-    "타츠마키"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "one punch man",
-    "one-punch man",
-    "one punch man season 3",
-    "opm"
-   ],
-   "balanced": [
-    "saitama",
-    "genos",
-    "garou",
-    "tatsumaki"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "one punch man",
-    "one-punch man",
-    "one punch man season 3",
-    "opm"
-   ],
-   "balanced": [
-    "saitama",
-    "genos",
-    "garou",
-    "tatsumaki"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "ванпанчмен",
-    "one punch man",
-    "one-punch man",
-    "opm"
-   ],
-   "balanced": [
-    "сайтама",
-    "генос",
-    "гароу",
-    "тацумаки"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "one punch man",
-    "one-punch man",
-    "one punch man season 3",
-    "opm"
-   ],
-   "balanced": [
-    "saitama",
-    "genos",
-    "garou",
-    "tatsumaki"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "ванпанчмен",
-    "one punch man",
-    "one-punch man",
-    "opm"
-   ],
-   "balanced": [
-    "сайтама",
-    "ґенос",
-    "ґароу",
-    "тацумакі"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "一拳超人",
-    "one punch man",
-    "one-punch man",
-    "opm"
-   ],
-   "balanced": [
-    "埼玉",
-    "杰诺斯",
-    "饿狼",
-    "龙卷"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "intel": {
+    "checked": "2026-11-30",
+    "facts": [
+      {
+        "type": "world_premiere",
+        "date": "",
+        "place": "",
+        "note": "Season 3 Part 2 scheduled for January 2027",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/one-punch-man/274534/one-punch-man-season-3-part-2-gets-release-window-and-new-trailer",
+            "quote": "One-Punch Man Season 3 Part 2 is scheduled to arrive in January 2027"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null,
+    "weekly": {
+      "official_day": "thursday",
+      "platform": "Viz Media (manga)",
+      "leak_day": "wednesday",
+      "scan_day": "tuesday",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "fandomwire.com",
+          "url": "https://fandomwire.com/one-punch-man-introduces-neo-heroes-immune-saitama/"
+        }
+      ]
+    }
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "One-Punch Man",
-   "desc": "One-Punch Man has a webcomic and a manga that are both far ahead of the anime. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "ONE's original webcomic and Yusuke Murata's manga remake are both far ahead of the anime, and they do not always match.",
-   "why_h": "Two versions ahead of the show",
-   "why": "<p>Fans compare the webcomic, the manga and the anime all the time, so a simple \"which version is better\" post can spoil the Monster Association arc and beyond.</p><p>Murata's art is shared as wallpapers and edits. Mute the title with Saitama, Garou and words like manga, webcomic and chapter.</p>"
-  },
-  "ru": {
-   "name": "Ванпанчмен",
-   "desc": "У «Ванпанчмена» есть веб-комикс и манга, и оба далеко впереди аниме. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Оригинальный веб-комикс ONE и ремейк-манга Юсукэ Мураты оба далеко впереди аниме и не всегда совпадают.",
-   "why_h": "Две версии впереди сериала",
-   "why": "<p>Фанаты постоянно сравнивают веб-комикс, мангу и аниме, так что даже пост «какая версия лучше» может заспойлерить арку Ассоциации монстров и дальше.</p><p>Рисунки Мураты разлетаются как обои и эдиты. Мьють название вместе с «Сайтама», «Гароу» и словами «манга», «веб-комикс» и «глава».</p>"
-  },
-  "uk": {
-   "name": "Ванпанчмен"
-  },
-  "pl": {
-   "name": "One-Punch Man",
-   "desc": "One-Punch Man ma webkomiks i mangę, które są daleko przed anime. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Oryginalny webkomiks ONE i manga-remake Yusuke Muraty są daleko przed anime i nie zawsze się zgadzają.",
-   "why_h": "Dwie wersje przed serialem",
-   "why": "<p>Fani ciągle porównują webkomiks, mangę i anime, więc nawet post „która wersja lepsza” może zaspoilerować arc Stowarzyszenia Potworów i dalej.</p><p>Rysunki Muraty krążą jako tapety i edity. Wycisz tytuł razem z Saitama, Garou i słowami manga, webkomiks i rozdział.</p>"
-  },
-  "de": {
-   "name": "One-Punch Man"
-  },
-  "fr": {
-   "name": "One-Punch Man"
-  },
-  "es": {
-   "name": "One-Punch Man"
-  },
-  "it": {
-   "name": "One-Punch Man"
-  },
-  "pt-BR": {
-   "name": "One-Punch Man",
-   "desc": "One-Punch Man tem um webcomic e um mangá muito à frente do anime. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O webcomic original de ONE e o mangá remake de Yusuke Murata estão muito à frente do anime, e nem sempre batem.",
-   "why_h": "Duas versões à frente da série",
-   "why": "<p>Os fãs comparam webcomic, mangá e anime o tempo todo, então até um post de \"qual versão é melhor\" pode estragar o arco da Associação dos Monstros e o que vem depois.</p><p>A arte de Murata circula como papel de parede e edit. Silencie o título com Saitama, Garou e palavras como mangá, webcomic e capítulo.</p>"
-  },
-  "tr": {
-   "name": "One-Punch Man"
-  },
-  "ja": {
-   "name": "ワンパンマン"
-  },
-  "ko": {
-   "name": "원펀맨"
-  },
-  "zh-CN": {
-   "name": "一拳超人"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-one-punch-man-spoilers.html",
-   "block/one-punch-man.html",
-   "mute-list/one-punch-man.html"
-  ],
-  "de": [
-   "avoid-one-punch-man-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-one-punch-man-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-one-punch-man-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-one-punch-man-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-one-punch-man-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-one-punch-man-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-one-punch-man-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-one-punch-man-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-one-punch-man-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-one-punch-man-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-one-punch-man-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-one-punch-man-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-one-punch-man-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

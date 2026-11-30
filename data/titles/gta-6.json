@@ -983,7 +983,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-29",
+    "checked": "2026-11-30",
     "facts": [
       {
         "type": "leak",
@@ -1070,6 +1070,20 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q23648408",
             "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "PlayStation 5 and Xbox Series X|S",
+        "note": "Game launched on PlayStation 5 and Xbox Series X|S",
+        "sources": [
+          {
+            "host": "mashable.com",
+            "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
+            "quote": "Grand Theft Auto VI arrived on PlayStation 5 and Xbox Series X/S on Nov. 19, 2026"
           }
         ],
         "status": "reported"

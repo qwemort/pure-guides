@@ -327,18 +327,18 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
       {
-        "type": "release_country",
-        "date": "2022-09-02",
-        "place": "worldwide",
-        "note": "release in worldwide",
+        "type": "world_premiere",
+        "date": "2026-11-11",
+        "place": "Prime Video",
+        "note": "Season 3 premiered on Prime Video with four episodes.",
         "sources": [
           {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q59149852",
-            "quote": ""
+            "host": "economictimes.indiatimes.com",
+            "url": "https://economictimes.indiatimes.com/magazines/panache/the-rings-of-power-season-3-part-1-episodes-1-4-global-release-timings-complete-schedule-cast-and-where-to-watch/articleshow/135720073.cms",
+            "quote": "The first four episodes of The Rings of Power Season 3 will be released on Prime Video on November 11, 2026."
           }
         ],
         "status": "reported"
@@ -353,6 +353,20 @@
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/tv/articles/see-rings-power-season-3s-125901857.html",
             "quote": "On Monday, November 23, The Rings of Power season 3 episode 7 will screen in 662 selected theaters in nine countries, including the US and UK, according to The Lord of the Rings Fan Club ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-11-23",
+        "place": "Cineworld",
+        "note": "Cineworld hosted an early big screen screening for season 3 episode 7.",
+        "sources": [
+          {
+            "host": "comicbookmovie.com",
+            "url": "https://comicbookmovie.com/fantasy/lord-of-the-rings/the-rings-of-power-season-3-episodes-5-6-teaser-released-sauron-forges-the-one-ring-on-new-poster-a231030",
+            "quote": "On Nov 23, experience The Lord of the Rings: The Rings of Power Season 3 Ep 7 early at Cineworld!"
           }
         ],
         "status": "reported"

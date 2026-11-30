@@ -301,79 +301,32 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-11-30",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-09-27",
         "place": "Japan",
-        "note": "Viewers in Japan get early weekly access via Prime Video",
+        "note": "Early streaming access on Prime Video in Japan",
         "sources": [
           {
             "host": "aol.com",
-            "url": "https://www.aol.com/articles/overgeared-anime-confirms-october-2026-133000000.html",
-            "quote": "viewers in Japan will get some early weekly access through Prime Video starting from September 27, 2026."
+            "url": "https://www.aol.com/articles/overgeared-episode-1-release-date-090000000.html",
+            "quote": "Prime Video will showcase early access streaming of Overgeared Episode 1 beginning on Sunday, September 27, before its Japanese television airing."
           }
         ],
         "status": "reported"
       },
       {
         "type": "world_premiere",
-        "date": "2026-09-27",
-        "place": "Crunchyroll",
-        "note": "Overgeared anime makes its debut as part of the early start",
-        "sources": [
-          {
-            "host": "comicbook.com",
-            "url": "https://comicbook.com/anime/news/solo-leveling-passes-the-torch-to-new-fall-2026-anime-with-official-crossover/",
-            "quote": "Overgeared is set to make its debut on September 27th as part of the Fall 2026 anime schedule, and it will be exclusively streaming with Crunchyroll alongside its premiere in Japan."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
         "date": "2026-10-02",
         "place": "Japan",
-        "note": "Anime scheduled to start broadcasting in Japan",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/overgeared-anime-confirms-october-2026-133000000.html",
-            "quote": "This series has been scheduled to start broadcasting on Friday, October 2, 2026 ."
-          },
-          {
-            "host": "techtimes.com",
-            "url": "https://www.techtimes.com/articles/325057/20260819/overgeared-confirms-october-2-crunchyroll-forging-items-beats-fighting-bosses.htm",
-            "quote": "locking in an October 2 broadcast premiere and confirming Crunchyroll as the international streaming destination"
-          }
-        ],
-        "status": "confirmed"
-      },
-      {
-        "type": "world_premiere",
-        "date": "2026-10-02",
-        "place": "Crunchyroll",
-        "note": "Worldwide Crunchyroll release and premiere date",
+        "note": "Japanese television broadcast premiere",
         "sources": [
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/overgeared-episode-1-release-date-090000000.html",
-            "quote": "Overgeared Episode 1 release date ©Studio J.C. Staff The premiere date for Overgeared Episode 1 has finally been established."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "2026-10-04",
-        "place": "Japan",
-        "note": "Available on additional platforms after Prime Video exclusive rights expire",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/overgeared-episode-1-release-date-090000000.html",
-            "quote": "After the expiration of exclusive rights for Prime Video, Overgeared Episode 1 will be made available to additional companies on October 4."
+            "quote": "Overgeared Episode 1 will air in Japan on Friday, October 2, at 11:30 PM JST."
           }
         ],
         "status": "reported"
@@ -393,6 +346,19 @@
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "friday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "radiotimes.com",
+          "url": "https://www.radiotimes.com/tv/fantasy/anime/overgeared-release-schedule/"
+        }
+      ]
+    }
   }
 }
