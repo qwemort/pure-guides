@@ -54,6 +54,12 @@ if (!pick.length) { say('intel: нет тайтлов для разведки');
 const RADAR_F = path.join(ROOT, 'data', 'intel-radar.json');
 const RADAR = (() => { try { return JSON.parse(fs.readFileSync(RADAR_F, 'utf8')); } catch { return {}; } })();
 RADAR.hosts ||= {}; RADAR.queries ||= {}; RADAR.titles ||= {}; RADAR.log ||= [];
+// Имя для поиска новостей (01.12): «Harry Potter (HBO series)» в заголовках никто не пишет — искали точную фразу со скобками и находили 0.
+// Ищем «"Harry Potter" HBO» (скобки — уточнение вне кавычек), а статью считаем своей по «Harry Potter».
+const searchBase = (t) => (t.names?.en || t.slug).replace(/\s*\([^)]*\)\s*/g, ' ').trim();
+const searchHint = (t) => ((t.names?.en || '').match(/\(([^)]*)\)/)?.[1] || '').replace(/\b(series|show|tv|film|movie)\b/gi, '').trim();
+const fill = (q, t) => q.replaceAll('"{name}"', `"${searchBase(t)}"${searchHint(t) ? ' ' + searchHint(t) : ''}`).replaceAll('{name}', searchBase(t));
+const about = (t, text) => norm(text).includes(norm(searchBase(t)).split(':')[0]);
 const kind = (t) => (/^game/.test(t.media || '') ? 'game' : /^(anime|tv)/.test(t.media || '') ? 'series' : 'film');
 const BASE_Q = {
   game: ['"{name}" release date', '"{name}" leak', '"{name}" review embargo', '"{name}" PC release', '"{name}" early access'],
@@ -70,9 +76,9 @@ function queriesFor(t) {
 }
 // сайты, которые чаще других дают проверенные факты по этому типу медиа — отдельный поиск по ним
 function siteQueries(t) {
-  const k = kind(t); const name = t.names?.en || t.slug;
+  const k = kind(t);
   return Object.entries(RADAR.hosts).filter(([h, v]) => v.hit >= 2 && (v.kinds || {})[k] && h !== 'wikidata.org').sort((a, b) => hostScore(b[0]) - hostScore(a[0])).slice(0, 3)
-    .map(([h]) => `"${name}" site:${h}`);
+    .map(([h]) => fill(`"{name}" site:${h}`, t));
 }
 
 // Запреты (ветка intel-memory): факты, которые Антон откатил или отклонил кнопкой в Telegram, — больше не предлагаем.
@@ -164,9 +170,9 @@ async function intelFor(t) {
   const name = t.names?.en || t.slug;
   say(`\n# ${name} (${t.slug}), релиз ${t.release?.date || '?'}`);
   const tpl = queriesFor(t);
-  const qs = [...tpl.map((q) => q.replaceAll('{name}', name)), ...siteQueries(t)];
+  const qs = [...tpl.map((q) => fill(q, t)), ...siteQueries(t)];
   const seen = new Map();
-  for (const [i, q] of qs.entries()) for (const it of await news(q)) if (!seen.has(it.link) && norm(it.title + ' ' + it.desc).includes(norm(name).split(':')[0])) seen.set(it.link, { ...it, q: tpl[i] || 'site:' });
+  for (const [i, q] of qs.entries()) for (const it of await news(q)) if (!seen.has(it.link) && about(t, it.title + ' ' + it.desc)) seen.set(it.link, { ...it, q: tpl[i] || 'site:' });
   // сначала ссылки, где по тайтлу уже были факты, потом сайты с лучшей историей; 6 мест из 24 — новым сайтам (разведка нового)
   const known = (RADAR.titles[t.slug]?.urls || []).map((u) => ({ link: u, title: '', desc: '', q: 'memory' }));
   const ranked = [...seen.values()].sort((a, b) => hostScore(host(b.link)) - hostScore(host(a.link)));
@@ -322,7 +328,7 @@ async function weeklyFor(t, docs) {
   const name = t.names?.en || t.slug;
   const extra = [];
   const wq = [...new Set(['"{name}" chapter spoilers leaks when', '"{name}" new episode release day time', ...Object.entries(RADAR.queries.series).filter(([q, v]) => /week|schedul|day|chapter|episode/i.test(q) && v.origin !== 'base').map(([q]) => q)])].slice(0, 4);
-  for (const q of wq.map((x) => x.replaceAll('{name}', name))) for (const it of await news(q)) {
+  for (const q of wq.map((x) => fill(x, t))) for (const it of await news(q)) {
     if (extra.length >= 6) break;
     try { const { url, text } = await get(it.link, 15000); const b = unhtml(text); if (b.length > 800) extra.push({ url, title: it.title, text: b.slice(0, 8000) }); } catch { /* skip */ }
   }
@@ -354,9 +360,9 @@ async function creditsFor(t) {
   if (dd > 10 || dd < -150) return null;   // данные появляются с первых показов; через 5 месяцев искать уже нечего
   const name = t.names?.en || t.slug;
   const pool = [];
-  for (const q of [`"${name}" post-credits scene`, `"${name}" mid-credits scene`, `"${name}" end credits scene`]) for (const it of await news(q)) {
+  for (const q of ['"{name}" post-credits scene', '"{name}" mid-credits scene', '"{name}" end credits scene'].map((x) => fill(x, t))) for (const it of await news(q)) {
     if (pool.length >= 8) break;
-    if (pool.find((d) => d.url === it.link) || !norm(it.title + ' ' + it.desc).includes(norm(name).split(':')[0])) continue;
+    if (pool.find((d) => d.url === it.link) || !about(t, it.title + ' ' + it.desc)) continue;
     try { const { url, text } = await get(it.link, 15000); const b = unhtml(text); if (b.length > 800) pool.push({ url, title: it.title, text: b.slice(0, 7000) }); } catch { /* skip */ }
   }
   if (!pool.length) return null;
