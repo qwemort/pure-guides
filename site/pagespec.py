@@ -40,11 +40,11 @@ TAB_ORDER = ['ptab-now', 'ptab-words', 'ptab-streamers', 'ptab-faq']
 
 
 def _ui_strings():
-    """Английские строки интерфейса, которых не должно быть на ru/pl/pt-BR страницах (значит, забыли перевод)."""
+    """Английские строки интерфейса, которых не должно быть на ru/pl/pt-BR/uk страницах (значит, забыли перевод)."""
     fc = json.loads((R / 'i18n/ms-forecast.json').read_text(encoding='utf-8'))['strings']
     ms = json.loads((R / 'i18n/ms-title.json').read_text(encoding='utf-8'))['strings']
     out = {}
-    for lang in ('ru', 'pl', 'pt-BR'):
+    for lang in ('ru', 'pl', 'pt-BR', 'uk'):
         bad = set()
         for src in (fc, ms):
             en, tr = src['en'], src.get(lang, {})

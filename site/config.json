@@ -5,7 +5,8 @@
   "en",
   "pt-BR",
   "pl",
-  "ru"
+  "ru",
+  "uk"
  ],
  "gta_only": [
   "fr",
@@ -13,7 +14,6 @@
   "es",
   "tr",
   "de",
-  "uk",
   "ja"
  ],
  "gta_slug": "gta-6",
@@ -22,32 +22,37 @@
    "en": "Games",
    "ru": "Игры",
    "pl": "Gry",
-   "pt-BR": "Jogos"
+   "pt-BR": "Jogos",
+   "uk": "Ігри"
   },
   "movies": {
    "en": "Movies",
    "ru": "Фильмы",
    "pl": "Filmy",
-   "pt-BR": "Filmes"
+   "pt-BR": "Filmes",
+   "uk": "Фільми"
   },
   "tv": {
    "en": "TV shows",
    "ru": "Сериалы",
    "pl": "Seriale",
-   "pt-BR": "Séries"
+   "pt-BR": "Séries",
+   "uk": "Серіали"
   },
   "anime": {
    "en": "Anime",
    "ru": "Аниме",
    "pl": "Anime",
-   "pt-BR": "Animes"
+   "pt-BR": "Animes",
+   "uk": "Аніме"
   }
  },
  "home": {
   "en": "Home",
   "ru": "Главная",
   "pl": "Strona główna",
-  "pt-BR": "Início"
+  "pt-BR": "Início",
+  "uk": "Головна"
  },
  "bots": [
   "Googlebot",
