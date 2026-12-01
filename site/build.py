@@ -232,6 +232,15 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     fmap = {'games': 'g', 'movies': 'mt', 'tv': 'mt', 'anime': 'an'}
     cal = sorted(({**c, 'date': titlepage.fmt(s, c['d']), 'media': Hs[t['media'] + '_h'], 'f': fmap[t['media']]}
                   for c, t in zip(cards, live) if c['d'] and 0 <= (c['d'] - today).days <= 30), key=lambda r: r['d'])[:8]
+    # ГДЕСПОЙЛЕР.net: лента фактов «что и когда утекло / показали раньше срока» из intel (только тип, дата, тайтл: без текста заметок)
+    kinds = T['feed_t']; feed = []
+    for c, t in zip(cards, live):
+        for x in ((t.get('intel') or {}).get('facts') or []):
+            if x.get('type') not in kinds or not x.get('date'): continue
+            fd = dt.date.fromisoformat(x['date'])
+            if -45 <= (fd - today).days <= 14:
+                feed.append({'d': fd, 'date': titlepage.fmt(s, fd, False, True), 'name': c['name'], 'href': c['href'], 'kind': kinds[x['type']], 'ok': x.get('status') == 'confirmed'})
+    feed = sorted({(f['d'], f['href'], f['kind']): f for f in feed}.values(), key=lambda f: (f['d'], f['name']), reverse=True)[:40]
     index = []
     for c, t in zip(cards, live):
         al = set(t['names'].values()) | {t['slug'].replace('-', ' ')}
@@ -246,7 +255,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     ctx = {**common(lang, C['wave0'], home), 'main_class': 'ms-home'}
     danger = forecast.home_html(forecast.home_rows(titles, lambda t: f"{prefix(lang if lang in title_langs(t) else 'en')}/{t['media']}/{t['slug']}/", today, lang), today, lang)   # «Опасно на этой неделе», 28.11.2026
     html = env.get_template('home.html').render(**ctx, title=T['title'], description=T['desc'], canonical=BASE + home(lang), T=T,
-        danger_html=danger,
+        danger_html=danger, feed=feed,
         index=json.dumps(index, ensure_ascii=False).replace('</', '<\\/'), chips=chips, radar=radar, cal=cal, media=media, pulse=pulse, guides=guides,
         filters=[{'k': 'all', 'label': T['all']}, {'k': 'g', 'label': T['g']}, {'k': 'mt', 'label': T['mt']}, {'k': 'an', 'label': T['an']}],
         req_href=f'{P}/request/', ext_href=f'{P}/extension/', guides_href=f'{P}/guides/', cal_href=f'{P}/calendar/')

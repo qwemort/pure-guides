@@ -468,3 +468,14 @@ main.ms-strm{max-width:none;padding:0}
 @media (max-width:820px){h1 .nowrap{white-space:normal}}   /* 01.12: длинное название (You Can See Everything) вылезало за экран телефона */
 .nb{white-space:nowrap}
 @media (max-width:420px){.nb{white-space:normal}}   /* узкий телефон: перенос по дефису допустим, по букве — нет */
+
+.ms-side{display:grid;gap:24px;align-content:start}
+.ms-feed{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px}
+.ms-feed .ms-sec-head{display:grid;gap:4px;margin-bottom:8px}
+.ms-feed .ms-sec-head h2{font-size:22px;letter-spacing:.02em}
+.ms-feed-list{list-style:none;margin:0;padding:0;max-height:300px;overflow-y:auto;overscroll-behavior:contain;border-top:1px solid var(--line)}
+.ms-feed-list li{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.ms-feed-list li:last-child{border-bottom:0}
+.ms-feed-list a{font-weight:700;text-decoration:none}
+.ms-feed-list a:hover{text-decoration:underline}
+@media (max-width:820px){.ms-side{display:contents}.ms-feed-list{max-height:260px}.ms-feed-list li{grid-template-columns:96px minmax(0,1fr);gap:4px 12px}.ms-feed-list .ms-cal-k{grid-column:2}}

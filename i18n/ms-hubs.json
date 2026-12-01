@@ -52,7 +52,16 @@
     "pulse": "{n} titles · {c} dates confirmed · updated {d}",
     "method": "How we check",
     "nav_more": "Request a title",
-    "leak": "Leaks out now"
+    "leak": "Leaks out now",
+    "feed_h": "ГДЕСПОЙЛЕР.net",
+    "feed_p": "What leaked or showed up early, and when. Facts only, never the details.",
+    "feed_t": {
+     "leak": "Leak",
+     "merch_leak": "Merch leak",
+     "early_screening": "Early screening",
+     "review_embargo": "Reviews open",
+     "world_premiere": "Premiere"
+    }
    }
   },
   "ru": {
@@ -106,7 +115,16 @@
     "pulse": "Тайтлов: {n} · подтверждённых дат: {c} · обновлено {d}",
     "method": "Как мы проверяем",
     "nav_more": "Попросить тайтл",
-    "leak": "Уже сливы"
+    "leak": "Уже сливы",
+    "feed_h": "ГДЕСПОЙЛЕР.net",
+    "feed_p": "Что и когда утекло или показали раньше срока. Только сам факт, без подробностей.",
+    "feed_t": {
+     "leak": "Слив",
+     "merch_leak": "Слив мерча",
+     "early_screening": "Ранний показ",
+     "review_embargo": "Открылись рецензии",
+     "world_premiere": "Премьера"
+    }
    }
   },
   "uk": {
@@ -160,7 +178,16 @@
     "pulse": "Тайтлів: {n} · підтверджених дат: {c} · оновлено {d}",
     "method": "Як ми перевіряємо",
     "nav_more": "Попросити тайтл",
-    "leak": "Вже зливи"
+    "leak": "Вже зливи",
+    "feed_h": "ГДЕСПОЙЛЕР.net",
+    "feed_p": "Що і коли витекло або показали раніше за термін. Лише сам факт, без подробиць.",
+    "feed_t": {
+     "leak": "Злив",
+     "merch_leak": "Злив мерчу",
+     "early_screening": "Ранній показ",
+     "review_embargo": "Відкрилися рецензії",
+     "world_premiere": "Прем’єра"
+    }
    }
   },
   "pl": {
@@ -214,7 +241,16 @@
     "pulse": "Tytułów: {n} · potwierdzonych dat: {c} · aktualizacja {d}",
     "method": "Jak sprawdzamy",
     "nav_more": "Poproś o tytuł",
-    "leak": "Już są przecieki"
+    "leak": "Już są przecieki",
+    "feed_h": "ГДЕСПОЙЛЕР.net",
+    "feed_p": "Co i kiedy wyciekło albo pokazano przed czasem. Tylko sam fakt, bez szczegółów.",
+    "feed_t": {
+     "leak": "Przeciek",
+     "merch_leak": "Przeciek gadżetów",
+     "early_screening": "Pokaz przedpremierowy",
+     "review_embargo": "Odblokowane recenzje",
+     "world_premiere": "Premiera"
+    }
    }
   },
   "pt-BR": {
@@ -268,7 +304,16 @@
     "pulse": "{n} títulos · {c} datas confirmadas · atualizado em {d}",
     "method": "Como verificamos",
     "nav_more": "Pedir um título",
-    "leak": "Vazamentos já saíram"
+    "leak": "Vazamentos já saíram",
+    "feed_h": "ГДЕСПОЙЛЕР.net",
+    "feed_p": "O que vazou ou apareceu antes da hora, e quando. Só o fato, nunca os detalhes.",
+    "feed_t": {
+     "leak": "Vazamento",
+     "merch_leak": "Vazamento de produtos",
+     "early_screening": "Sessão antecipada",
+     "review_embargo": "Críticas liberadas",
+     "world_premiere": "Estreia"
+    }
    }
   }
  }
