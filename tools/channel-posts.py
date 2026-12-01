@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Посты для украинского Telegram-канала (Антон 01.12.2026: «бот сам ебашит по 2-3 полезных поста в день, я писать не хочу»).
 Берёт только то, что уже прошло ворота и лежит в data/titles: события, уровень угрозы, сцена после титров. Ничего не выдумывает.
-Чего нет, о том не пишет (лучше пропустить день, чем налить воды). Не больше 3 постов в день, повторов нет (ключи в data/channel-posted.json).
+Чего нет, о том не пишет (лучше пропустить день, чем налить воды). Не больше 3 постов в день (но минимум один: запасной совет), повторов нет (ключи в data/channel-posted.json).
   python3 tools/channel-posts.py [--date YYYY-MM-DD] [--max 3]        показать, что вышло бы (ничего не отправляет и не запоминает)
   python3 tools/channel-posts.py --send                                отправить в канал (TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID) и запомнить
 """
@@ -13,11 +13,24 @@ sys.path.insert(0, str(R / 'site'))
 import forecast  # noqa: E402
 
 BASE = 'https://mutespoilers.com/uk'
-MON = ['січ.', 'лют.', 'бер.', 'квіт.', 'трав.', 'черв.', 'лип.', 'серп.', 'вер.', 'жовт.', 'лист.', 'груд.']
-LV = {'quiet': 'Тихо', 'whispers': 'Шепочуться', 'leaking': 'Витікає', 'everyone_knows': 'Знають усі'}
+MON = ['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня']
+# простыми словами для обычных людей (Антон 01.12: «знають усі» непонятно)
+LV = {'quiet': 'спойлерів майже немає', 'whispers': 'поодинокі спойлери вже трапляються',
+      'leaking': 'спойлери вже в стрічках', 'everyone_knows': 'спойлери вже всюди: у стрічках, відео й коментарях'}
 H = json.loads((R / 'i18n/ms-hubs.json').read_text(encoding='utf-8'))['strings']['uk']['home']
 KINDS, PLACES = H['feed_t'], H['feed_pl']
+# что это значит для человека (одна фраза на тип события)
+MEANS = {
+    'review_embargo': 'Критики вже можуть публікувати рецензії, а в деяких трапляються деталі сюжету.',
+    'early_screening': 'Перші глядачі побачать це раніше за всіх, і одразу з’являться їхні відгуки та реакції, часом із деталями.',
+    'world_premiere': 'Після прем’єри з’являються перші кадри й реакції гостей, і не всі вони обходяться без спойлерів.',
+    'leak': 'Щось із цього вже потрапило в мережу. Що саме, не пишемо.',
+    'merch_leak': 'Через мерч у мережу потрапило те, чого ще не показували. Що саме, не пишемо.',
+}
+DO = 'Що зробити: додай готовий список слів у розширення Pure Spoiler Blocker або заглуши ці слова в самій соцмережі.'
+LINK = 'Готові списки слів і дати: '
 POSTED_F = R / 'data/channel-posted.json'
+GUIDES = json.loads((R / 'site/content/guides.json').read_text(encoding='utf-8'))['guides']
 
 
 def dstr(iso):
@@ -43,52 +56,68 @@ def link(t):
     return f"{BASE}/{t['media']}/{t['slug']}/"
 
 
-def tail(t, today):
+def level(t, today):
     th = (t.get('intel') or {}).get('threat')
     if not th:
-        return ''
+        return None, None
     forecast.level_now(t, today)
     lv = th.get('level')
-    if lv in (None, 'archive'):
-        return ''
-    return f"\nЗараз: {LV[lv]} · безпечно з {dstr(th['all_clear'])}"
+    return (lv, th['all_clear']) if lv not in (None, 'archive') else (None, None)
+
+
+def post(head, p1, p2, url):
+    """Заголовок, два абзаца и ссылка в самом конце отдельным абзацем."""
+    return f"{head}\n\n{p1}\n\n{p2}\n\n{LINK}{url}"
 
 
 def posts_for(titles, today):
     P = []
-    # A. новости дня: факты за вчера-сегодня-завтра (тип из ленты сайта)
+    # A. событие дня (вчера-сегодня-завтра), один пост на тайтл
     for t in titles:
         near = [x for x in (t.get('intel') or {}).get('facts') or [] if x.get('type') in KINDS and x.get('date') and abs((dt.date.fromisoformat(x['date']) - today).days) <= 1]
         near.sort(key=lambda x: abs((dt.date.fromisoformat(x['date']) - today).days))
-        for x in near[:1]:   # один пост на тайтл в день, самое близкое событие
+        for x in near[:1]:
             pl = x.get('place') or ''
-            news = KINDS[x['type']] + (': ' + PLACES.get(pl, pl) if pl and '.' not in pl and x['type'] in ('early_screening', 'world_premiere') else '')
-            P.append((1, f"{t['slug']}|{x['type']}|{x['date']}|{pl}", f"{name(t)}\n{news} · {dstr(x['date'])}{tail(t, today)}\n{link(t)}"))
-    # C. сцена после титров: фильмы, вышедшие за последнюю неделю, ответ подтверждён
+            news = KINDS[x['type']].lower() + (': ' + PLACES.get(pl, pl) if pl and '.' not in pl and x['type'] in ('early_screening', 'world_premiere') else '')
+            lv, ac = level(t, today)
+            now = f"Спойлери зараз: {LV[lv]}. Безпечно знову буде з {dstr(ac)}." if lv else 'Спойлери поки що рідкі.'
+            P.append((1, f"{t['slug']}|{x['type']}|{x['date']}|{pl}",
+                      post(f"{name(t)}: {news} ({dstr(x['date'])})", f"{MEANS[x['type']]} {now}", DO, link(t))))
+    # C. сцена после титров (фильм вышел за последнюю неделю, ответ подтверждён)
     for t in titles:
         c = (t.get('intel') or {}).get('credits')
         rd = (t.get('release') or {}).get('date')
-        if t['media'] != 'movies' or not c or c.get('status') != 'confirmed' or not rd:
+        if t['media'] != 'movies' or not c or c.get('status') != 'confirmed' or not rd or not 0 <= (today - dt.date.fromisoformat(rd)).days <= 7:
             continue
-        if not 0 <= (today - dt.date.fromisoformat(rd)).days <= 7:
-            continue
-        ans = 'Сцен після титрів немає. Можна спокійно йти.' if not c.get('mid') and not c.get('post') else \
+        ans = 'Сцен після титрів немає. Можна спокійно йти, щойно почнуться титри.' if not c.get('mid') and not c.get('post') else \
             ('Є сцена посеред титрів.' if c.get('mid') and not c.get('post') else
-             'Є сцена після титрів.' if c.get('post') and not c.get('mid') else 'Є сцена посеред титрів і є після них.')
-        P.append((2, f"{t['slug']}|credits", f"Сцена після титрів: {name(t)}\n{ans}\n{link(t)}"))
-    # B. «небезпечно цього тижня»: до трьох тайтлів з рівнем вище «Тихо»
+             'Є сцена після титрів, тож залишайся до кінця.' if c.get('post') and not c.get('mid') else 'Є сцена посеред титрів і ще одна після них, тож залишайся до кінця.')
+        P.append((2, f"{t['slug']}|credits", post(f"Чи є сцена після титрів у «{name(t)}»?", ans, 'Перевірено за кількома джерелами. Спойлерів тут немає, ми не розповідаємо, що саме в сцені.', link(t))))
+    # B. «небезпечно цього тижня»
     hot = []
     for t in titles:
-        th = (t.get('intel') or {}).get('threat')
-        if th:
-            forecast.level_now(t, today)
-            if th.get('level') in ('whispers', 'leaking', 'everyone_knows'):
-                hot.append((list(LV).index(th['level']), th['all_clear'], t))
+        lv, ac = level(t, today)
+        if lv in ('whispers', 'leaking', 'everyone_knows'):
+            hot.append((list(LV).index(lv), ac, t, lv))
     hot.sort(key=lambda h: (-h[0], h[1]))
     if hot:
-        lines = [f"• {name(t)}: {LV[t['intel']['threat']['level']]}, безпечно з {dstr(ac)}" for _, ac, t in hot[:3]]
-        P.append((3, f'danger|{today.isoformat()}', 'Небезпечно цього тижня\n' + '\n'.join(lines) + f'\n{BASE}/'))
+        lines = '\n'.join(f"• {name(t)}: {LV[lv]}, безпечно з {dstr(ac)}" for _, ac, t, lv in hot[:3])
+        P.append((3, f'danger|{today.isoformat()}', post('Небезпечно цього тижня', lines, 'Чим ближче вихід, тим більше спойлерів у стрічках. Заглуши слова заздалегідь, поки їх ще не побачив.', f'{BASE}/')))
+    # D. що виходить найближчими днями
+    soon = sorted(((dt.date.fromisoformat(t['release']['date']), t) for t in titles if (t.get('release') or {}).get('date') and 0 <= (dt.date.fromisoformat(t['release']['date']) - today).days <= 7), key=lambda x: x[0])
+    if soon:
+        lines = '\n'.join(f"• {name(t)}: {dstr(d.isoformat())}" for d, t in soon[:5])
+        P.append((4, f'soon|{today.isoformat()}', post('Що виходить цього тижня', lines, 'Саме перед виходом спойлерів найбільше: скриншоти, ролики-реакції, обговорення. Готові списки слів уже чекають.', f'{BASE}/calendar/')))
     return sorted(P, key=lambda p: p[0])
+
+
+def tip(today):
+    """Запасной пост (минимум один пост в день, Антон 01.12): совет по заглушению с шагами из гайдов сайта."""
+    keys = list(GUIDES)
+    k = keys[today.toordinal() % len(keys)]
+    G = GUIDES[k]['uk']
+    steps = '\n'.join(f'{i}. {x}' for i, x in enumerate(G['steps'][:5], 1))
+    return (9, f'tip|{today.isoformat()}', f"{G['h1']}\n\n{steps}\n\nТак новий серіал чи фільм не зіпсують стрічка й коментарі, поки не подивишся сам.\n\n{LINK}{BASE}/guides/{k}/")
 
 
 def main():
@@ -97,7 +126,11 @@ def main():
     a = ap.parse_args()
     today = dt.date.fromisoformat(a.date) if a.date else dt.date.today()
     done = json.loads(POSTED_F.read_text(encoding='utf-8')) if POSTED_F.exists() else {}
-    fresh = [p for p in posts_for(load(), today) if p[1] not in done][:a.max]
+    posted_today = any(v == today.isoformat() for v in done.values())
+    cand = [p for p in posts_for(load(), today) if p[1] not in done]
+    if not cand and not posted_today and tip(today)[1] not in done:
+        cand = [tip(today)]   # хотя бы один пост в день
+    fresh = cand[:a.max]
     if not fresh:
         print('сегодня писать нечего, пропускаю (воды не льём)'); return
     for _, key, text in fresh:
