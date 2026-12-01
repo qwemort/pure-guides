@@ -205,6 +205,11 @@ async function intelFor(t) {
     const dayOk = (x) => !f.date || (() => { const dt = new Date(f.date + 'T12:00:00Z'); const day = String(dt.getUTCDate()); const mon = dt.toLocaleString('en-US', { month: 'long', timeZone: 'UTC' }).toLowerCase(); const t2 = norm(x.text); return t2.includes(mon) && new RegExp(`(^|\\D)${day}(\\D|$)`).test(t2); })();
     const d = [docs.find((x) => x.url === f.url), ...docs].find((x) => x && flat(x.text).includes(flat(f.quote))) || [docs.find((x) => x.url === f.url), ...docs].find((x) => x && close(x) && dayOk(x));
     if (!TYPES.includes(f.type)) continue;
+    // 01.12: факты про игру (PS5, Steam, Digital Deluxe) попали в аниме «Атака титанов»: игра Attack on Titan 3 и сериал это разные тайтлы
+    { const GAMEY = /\b(ps5|ps4|playstation|xbox|steam|nintendo switch|switch 2|digital deluxe|dlc|epic games|fortnite|roblox)\b/i, FILMY = /\b(box office|imax|cinemas?|theaters?|theatrical|film|movie|anime|episodes?)\b/i;
+      const own = `${f.note || ''} ${f.place || ''}`;
+      if (t.media !== 'games' && GAMEY.test(own)) { say(`  ✗ игровой факт у не-игры (${t.media}): ${f.note}`); continue; }
+      if (t.media === 'games' && FILMY.test(own)) { say(`  ✗ кино/аниме-факт у игры: ${f.note}`); continue; } }
     if (!d || !f.quote || flat(f.quote).length < 20) { say(`  ✗ цитаты нет в статье: ${f.type} ${f.note}`); continue; }
     if (f.date && !DAY.test(f.date)) f.date = '';
     { const ys = [...String(f.note || "").matchAll(/\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|spring|summer|fall|autumn|winter|q[1-4]|h[12]|early|late|mid|in|by|until|of)\.?,?\s+(20\d{2})\b/gi)].map((m) => m[1]);   // «October 2027», «in 2027», но не «Jump Festa 2027»
@@ -409,11 +414,38 @@ function threat(t, facts, old) {
   return { level, whispers_from: hasLeak && TODAY < whispers ? (DAY.test(old?.whispers_from || '') && old.whispers_from <= TODAY ? old.whispers_from : TODAY) : whispers, leaking_from: leaking, everyone_knows_from: add(rel, 8), all_clear: clear, first_out: firstOut };
 }
 
+// ---------- завершён ли тайтл (01.12.2026, Антон про «Атаку титанов»: «вышла давно, а сайт пишет 7 декабря»)
+// Wikidata: P582 = дата конца (в прошлом: ended), P577/P580 в будущем: upcoming, иначе ongoing. Ручную пометку (source: manual) не трогаем.
+async function refreshRun(t) {
+  if (!t.wikidata || t.run?.source === 'manual') return;
+  try {
+    const j = JSON.parse((await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${t.wikidata}&props=claims&format=json`)).text);
+    const cl = j.entities?.[t.wikidata]?.claims || {};
+    const day = (p) => (cl[p] || []).map((c) => c.mainsnak?.datavalue?.value?.time).filter(Boolean).map((x) => x.replace(/^\+/, '').slice(0, 10)).filter((x) => DAY.test(x) && !x.endsWith('-00-00') && !x.slice(5).startsWith('00')).sort();
+    const end = day('P582').filter((x) => x <= TODAY).pop();
+    const start = [...day('P577'), ...day('P580')];
+    const run = end ? { state: 'ended', ended: end, source: 'wikidata' }
+      : start.some((x) => x > TODAY) ? { state: 'upcoming', ended: null, source: 'wikidata' }
+      : start.length ? { state: 'ongoing', ended: null, source: 'wikidata' } : null;
+    // защита от франшиз (Dragon Ball: оригинал закончился в 1989, но выходят новые): «закончился» по Wikidata принимаем, только если за 90 дней нет свежих фактов
+    const fresh = (t.intel?.facts || []).some((x) => x.date && x.date >= new Date(Date.now() - 90 * 864e5).toISOString().slice(0, 10));
+    if (run?.state === 'ended' && fresh) { say(`  Wikidata говорит «закончился ${run.ended}», но есть свежие факты: считаю, что идёт (проверь вручную)`); t.run = { state: 'ongoing', ended: null, source: 'wikidata' }; }
+    else if (run) t.run = run;
+  } catch (e) { say(`  Wikidata (завершён ли тайтл) не ответил: ${e.message}`); }
+}
+
 // ---------- запуск
 const changed = [];
 const gaps = [];
 for (const { f, t } of pick) {
   try {
+    await refreshRun(t);
+    if (t.run?.state === 'ended') {   // закончился: нового ждать нечего, факты и прогноз убираем (иначе игра с тем же названием попадала к аниме)
+      say(`\n# ${t.names?.en || t.slug}: завершён ${t.run.ended}, разведку пропускаю`);
+      const had = (t.intel?.facts?.length || 0) + (t.intel?.threat ? 1 : 0);
+      if (had || t.run.source === 'wikidata') { t.intel = { ...(t.intel || {}), facts: [], threat: null }; if (!DRY) fs.writeFileSync(path.join(TDIR, f), JSON.stringify(t, null, 2) + '\n'); if (had) changed.push(t.names?.en || t.slug); }
+      continue;
+    }
     const intel = await intelFor(t);
     if (kind(t) === 'series' && !intel.weekly) gaps.push(`${t.names?.en || t.slug} (${t.media}): weekly schedule not found`);
     else if (intel.weekly && !intel.weekly.leak_day) gaps.push(`${t.names?.en || t.slug} (${t.media}): leak day unknown`);

@@ -58,7 +58,9 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     st = lambda ok: f'<span class="ms-st{" ok" if ok else ""}">{esc(M["st_conf"] if ok else M["st_est"])}</span>'
 
     # BLUF: свой лид + одно предложение из подтверждённых полей (без свободной генерации)
-    if not d:
+    if (t.get('run') or {}).get('state') == 'ended':
+        bluf_tail = M['bluf_end']
+    elif not d:
         bluf_tail = M['bluf_nd']
     elif today >= d:
         bluf_tail = M['bluf_out'].format(date=full, keep=keep)

@@ -345,34 +345,6 @@
         "status": "reported"
       },
       {
-        "type": "early_screening",
-        "date": "2026-10-12",
-        "place": "Japan",
-        "note": "Prologue demo released on Japanese eShop",
-        "sources": [
-          {
-            "host": "polygon.com",
-            "url": "https://www.polygon.com/nintendo-switch-2-metaphor-refantazio-rpg-prologue-demo-released/",
-            "quote": "As spotted by RPG Site , the game's Prologue Demo has started to appear for download as of Oct. 12. Currently, the demo is available on the Japanese and Australian eShops"
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "early_screening",
-        "date": "2026-10-12",
-        "place": "Australia",
-        "note": "Prologue demo released on Australian eShop",
-        "sources": [
-          {
-            "host": "polygon.com",
-            "url": "https://www.polygon.com/nintendo-switch-2-metaphor-refantazio-rpg-prologue-demo-released/",
-            "quote": "As spotted by RPG Site , the game's Prologue Demo has started to appear for download as of Oct. 12. Currently, the demo is available on the Japanese and Australian eShops"
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "release_country",
         "date": "2026-11-12",
         "place": "worldwide",

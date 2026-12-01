@@ -167,6 +167,8 @@ def nodate_html(t, facts, chips, cta_href, intel, today, lang='en', cta_text=Non
         why = l['why_week'].format(kind=kind, every=l['every'][WD.index(w['official_day'])])
     elif leaks:
         why = _leak_why(leaks, l, lang, 'why_leaks_nd')
+    elif (t.get('run') or {}).get('state') == 'ended':
+        why = l['why_end']   # 01.12: завершённый тайтл (Атака титанов), ждать нового нечего
     else:
         why = l['why_none']
     items = _items(t, facts, today, lang)
