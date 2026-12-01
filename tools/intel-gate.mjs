@@ -54,7 +54,7 @@ async function judgeTitle(old, nu) {
 
   // G0: робот меняет только поле intel
   if (old) {
-    const strip = (x) => { const { intel, ...r } = x; return JSON.stringify(r); };
+    const strip = (x) => { const { intel, run, ...r } = x; return JSON.stringify(r); };   // run (завершён или нет) тоже пишет робот
     if (strip(old) !== strip(nu)) reasons.push('робот поменял не только прогноз (другие поля файла)');
   } else if (!AUDIT) reasons.push('новый файл тайтла — это не работа разведки');
   const intel = nu.intel || {};
@@ -171,7 +171,8 @@ async function judgeTitle(old, nu) {
   if (!lines.length) lines.push('уточнены источники');
   // 01.12: есть ли изменение по смыслу? Нет — это шум: файл возвращается как был и в счёт «сколько тайтлов» не идёт
   const wk = (x) => (x ? JSON.stringify([x.official_day, x.leak_day || '', x.scan_day || '', x.break_until || '', x.platform || '']) : '');
-  const meaningful = AUDIT || !old || fresh.length > 0 || gone.length > 0 || threatSig(th) !== threatSig(old?.intel?.threat) || wk(w) !== wk(ow)
+  const runChanged = JSON.stringify(old?.run || null) !== JSON.stringify(nu.run || null);   // завершён или нет: тоже по смыслу
+  const meaningful = AUDIT || !old || runChanged || fresh.length > 0 || gone.length > 0 || threatSig(th) !== threatSig(old?.intel?.threat) || wk(w) !== wk(ow)
     || (c ? `${c.mid}/${c.post}` : '') !== (oc ? `${oc.mid}/${oc.post}` : '');
   const weeklySig = w && (!ow || ow.official_day !== w.official_day || ow.platform !== w.platform) ? `${w.official_day}|${w.platform}` : '';
   return { meaningful, slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai };
