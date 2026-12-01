@@ -4,6 +4,7 @@
 Ничего не выдумывает: каждая клетка карточки строится из уже существующих данных страницы. Не нашёл метку → страница без изменений."""
 import re
 from html import escape
+import episodes
 
 E = lambda s: escape(str(s), quote=True)
 DEF = {'tab_now': 'Now', 'tab_words': 'Words to mute', 'tab_streamers': 'Streamers and mods', 'tab_faq': 'Questions',
@@ -21,7 +22,7 @@ def _cut(s, start, end=None, incl_end=True):
     return s[i:j + (len(end) if incl_end else 0)]
 
 
-def restructure(main_html, t, lang, M):
+def restructure(main_html, t, lang, M, S_fmt=None):
     g = lambda k: M.get(k) or DEF[k]
     head_end = main_html.find('<div class="ms-grid">')
     if head_end < 0: return main_html
@@ -71,9 +72,9 @@ def restructure(main_html, t, lang, M):
         sure = c.get('status') == 'confirmed'
         cells.append(f'<div><p class="ms-vk">{E(g("vd_credits"))}</p><p class="ms-vv">{E(g("vd_yes") if yes else g("vd_no"))}</p>'
                      f'<p class="ms-vs"><a href="#credits">{E(g("vd_details"))}</a></p></div>')
-    ne = (t.get('intel') or {}).get('next_ep')        # место под «следующую серию» (данные придут от робота расписаний)
-    if ne and ne.get('title') and ne.get('sub'):
-        cells.append(f'<div><p class="ms-vk">{E(ne.get("label", "Next episode"))}</p><p class="ms-vv">{E(ne["title"])}</p><p class="ms-vs">{E(ne["sub"])}</p></div>')
+    if S_fmt:                                           # «следующая серия»: из data/episodes.json (робот tools/episodes.mjs)
+        ep = episodes.cell(t['slug'], S_fmt, M, lang)
+        if ep: cells.append(ep)
     verdict = f'<section class="ms-vd" aria-label="{E(g("vd_label"))}" data-n="{len(cells)}">{"".join(cells)}</section>' if cells else ''
 
     # вкладки

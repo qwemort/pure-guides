@@ -41,7 +41,18 @@
    "vd_details": "Details",
    "src_h": "Sources and how we checked",
    "vd_label": "Quick answers",
-   "tabs_label": "Page sections"
+   "tabs_label": "Page sections",
+   "ep_label": "Next episode",
+   "ep_n": "Episode {n}",
+   "ep_fin": "Episode {n} · finale",
+   "ep_out": "Episode {n} is out",
+   "ep_next": "Next: episode {n} {rel}",
+   "ep_today": "today",
+   "ep_tom": "tomorrow",
+   "ep_days": "in {d} days",
+   "ep_break": "break",
+   "ep_ended": "Season ended",
+   "ep_all": "All {n} episodes are out"
   },
   "ru": {
    "bluf_soon": "Выход {date}. Спойлеры обычно начинаются на несколько дней раньше, примерно {from}. Фильтры держать: {keep}.",
@@ -83,7 +94,18 @@
    "vd_details": "Подробнее",
    "src_h": "Источники и как проверяли",
    "vd_label": "Быстрые ответы",
-   "tabs_label": "Разделы страницы"
+   "tabs_label": "Разделы страницы",
+   "ep_label": "Следующая серия",
+   "ep_n": "Серия {n}",
+   "ep_fin": "Серия {n} · финал",
+   "ep_out": "Серия {n} вышла",
+   "ep_next": "Дальше: серия {n} {rel}",
+   "ep_today": "сегодня",
+   "ep_tom": "завтра",
+   "ep_days": "через {d} дн.",
+   "ep_break": "перерыв",
+   "ep_ended": "Сезон закончился",
+   "ep_all": "Все {n} серий вышли"
   },
   "uk": {
    "bluf_soon": "Вихід {date}. Спойлери зазвичай з'являються на кілька днів раніше, приблизно {from}. Фільтри тримати: {keep}.",
@@ -125,7 +147,18 @@
    "vd_details": "Докладніше",
    "src_h": "Джерела і як перевіряли",
    "vd_label": "Швидкі відповіді",
-   "tabs_label": "Розділи сторінки"
+   "tabs_label": "Розділи сторінки",
+   "ep_label": "Наступна серія",
+   "ep_n": "Серія {n}",
+   "ep_fin": "Серія {n} · фінал",
+   "ep_out": "Серія {n} вийшла",
+   "ep_next": "Далі: серія {n} {rel}",
+   "ep_today": "сьогодні",
+   "ep_tom": "завтра",
+   "ep_days": "через {d} дн.",
+   "ep_break": "перерва",
+   "ep_ended": "Сезон завершено",
+   "ep_all": "Усі {n} серій вийшли"
   },
   "pl": {
    "bluf_soon": "Premiera {date}. Spoilery zwykle pojawiają się kilka dni wcześniej, około {from}. Filtry trzymaj: {keep}.",
@@ -167,7 +200,18 @@
    "vd_details": "Szczegóły",
    "src_h": "Źródła i weryfikacja",
    "vd_label": "Szybkie odpowiedzi",
-   "tabs_label": "Sekcje strony"
+   "tabs_label": "Sekcje strony",
+   "ep_label": "Następny odcinek",
+   "ep_n": "Odcinek {n}",
+   "ep_fin": "Odcinek {n} · finał",
+   "ep_out": "Odcinek {n} już jest",
+   "ep_next": "Dalej: odcinek {n} {rel}",
+   "ep_today": "dziś",
+   "ep_tom": "jutro",
+   "ep_days": "za {d} dni",
+   "ep_break": "przerwa",
+   "ep_ended": "Sezon się zakończył",
+   "ep_all": "Wszystkie odcinki ({n}) już są"
   },
   "pt-BR": {
    "bluf_soon": "Lançamento em {date}. Os spoilers costumam aparecer alguns dias antes, por volta de {from}. Mantenha os filtros: {keep}.",
@@ -209,7 +253,18 @@
    "vd_details": "Detalhes",
    "src_h": "Fontes e como verificamos",
    "vd_label": "Respostas rápidas",
-   "tabs_label": "Seções da página"
+   "tabs_label": "Seções da página",
+   "ep_label": "Próximo episódio",
+   "ep_n": "Episódio {n}",
+   "ep_fin": "Episódio {n} · final",
+   "ep_out": "Episódio {n} saiu",
+   "ep_next": "Próximo: episódio {n} {rel}",
+   "ep_today": "hoje",
+   "ep_tom": "amanhã",
+   "ep_days": "em {d} dias",
+   "ep_break": "pausa",
+   "ep_ended": "A temporada terminou",
+   "ep_all": "Todos os {n} episódios saíram"
   },
   "fr": {
    "bluf_soon": "Sortie le {date}. Les spoilers arrivent souvent quelques jours avant, vers le {from}. Gardez les filtres : {keep}.",
@@ -251,7 +306,18 @@
    "vd_details": "Détails",
    "src_h": "Sources et vérification",
    "vd_label": "Réponses rapides",
-   "tabs_label": "Sections de la page"
+   "tabs_label": "Sections de la page",
+   "ep_label": "Prochain épisode",
+   "ep_n": "Épisode {n}",
+   "ep_fin": "Épisode {n} · finale",
+   "ep_out": "L'épisode {n} est sorti",
+   "ep_next": "Ensuite : épisode {n} {rel}",
+   "ep_today": "aujourd'hui",
+   "ep_tom": "demain",
+   "ep_days": "dans {d} jours",
+   "ep_break": "pause",
+   "ep_ended": "Saison terminée",
+   "ep_all": "Les {n} épisodes sont sortis"
   },
   "it": {
    "bluf_soon": "Esce il {date}. Gli spoiler di solito arrivano qualche giorno prima, verso il {from}. Tieni i filtri: {keep}.",
@@ -293,7 +359,18 @@
    "vd_details": "Dettagli",
    "src_h": "Fonti e verifiche",
    "vd_label": "Risposte rapide",
-   "tabs_label": "Sezioni della pagina"
+   "tabs_label": "Sezioni della pagina",
+   "ep_label": "Prossimo episodio",
+   "ep_n": "Episodio {n}",
+   "ep_fin": "Episodio {n} · finale",
+   "ep_out": "Episodio {n} è uscito",
+   "ep_next": "Poi: episodio {n} {rel}",
+   "ep_today": "oggi",
+   "ep_tom": "domani",
+   "ep_days": "tra {d} giorni",
+   "ep_break": "pausa",
+   "ep_ended": "Stagione finita",
+   "ep_all": "Tutti i {n} episodi sono usciti"
   },
   "es": {
    "bluf_soon": "Sale el {date}. Los spoilers suelen llegar unos días antes, hacia el {from}. Mantén los filtros: {keep}.",
@@ -335,7 +412,18 @@
    "vd_details": "Detalles",
    "src_h": "Fuentes y cómo lo comprobamos",
    "vd_label": "Respuestas rápidas",
-   "tabs_label": "Secciones de la página"
+   "tabs_label": "Secciones de la página",
+   "ep_label": "Próximo episodio",
+   "ep_n": "Episodio {n}",
+   "ep_fin": "Episodio {n} · final",
+   "ep_out": "Episodio {n} ya salió",
+   "ep_next": "Luego: episodio {n} {rel}",
+   "ep_today": "hoy",
+   "ep_tom": "mañana",
+   "ep_days": "en {d} días",
+   "ep_break": "pausa",
+   "ep_ended": "Temporada terminada",
+   "ep_all": "Los {n} episodios ya salieron"
   },
   "de": {
    "bluf_soon": "Erscheint am {date}. Spoiler tauchen meist ein paar Tage früher auf, etwa ab {from}. Filter an lassen: {keep}.",
@@ -377,7 +465,18 @@
    "vd_details": "Details",
    "src_h": "Quellen und Prüfung",
    "vd_label": "Schnelle Antworten",
-   "tabs_label": "Seitenabschnitte"
+   "tabs_label": "Seitenabschnitte",
+   "ep_label": "Nächste Folge",
+   "ep_n": "Folge {n}",
+   "ep_fin": "Folge {n} · Finale",
+   "ep_out": "Folge {n} ist da",
+   "ep_next": "Danach: Folge {n} {rel}",
+   "ep_today": "heute",
+   "ep_tom": "morgen",
+   "ep_days": "in {d} Tagen",
+   "ep_break": "Pause",
+   "ep_ended": "Staffel beendet",
+   "ep_all": "Alle {n} Folgen sind da"
   },
   "tr": {
    "bluf_soon": "Çıkış {date}. Spoilerlar genelde birkaç gün önce, {from} civarında başlar. Filtreleri açık tut: {keep}.",
@@ -419,7 +518,18 @@
    "vd_details": "Ayrıntılar",
    "src_h": "Kaynaklar ve doğrulama",
    "vd_label": "Hızlı yanıtlar",
-   "tabs_label": "Sayfa bölümleri"
+   "tabs_label": "Sayfa bölümleri",
+   "ep_label": "Sonraki bölüm",
+   "ep_n": "{n}. bölüm",
+   "ep_fin": "{n}. bölüm · final",
+   "ep_out": "{n}. bölüm yayında",
+   "ep_next": "Sonra: {n}. bölüm {rel}",
+   "ep_today": "bugün",
+   "ep_tom": "yarın",
+   "ep_days": "{d} gün sonra",
+   "ep_break": "ara",
+   "ep_ended": "Sezon bitti",
+   "ep_all": "{n} bölümün hepsi yayında"
   },
   "ja": {
    "bluf_soon": "発売日は{date}。ネタバレはたいてい数日前、{from}ごろから出回ります。フィルターの目安：{keep}。",
@@ -461,7 +571,18 @@
    "vd_details": "詳細",
    "src_h": "出典と確認方法",
    "vd_label": "クイックアンサー",
-   "tabs_label": "ページの項目"
+   "tabs_label": "ページの項目",
+   "ep_label": "次のエピソード",
+   "ep_n": "第{n}話",
+   "ep_fin": "第{n}話 · 最終話",
+   "ep_out": "第{n}話が公開",
+   "ep_next": "次: 第{n}話 {rel}",
+   "ep_today": "今日",
+   "ep_tom": "明日",
+   "ep_days": "{d}日後",
+   "ep_break": "休止",
+   "ep_ended": "シーズン終了",
+   "ep_all": "全{n}話が公開"
   }
  }
 }

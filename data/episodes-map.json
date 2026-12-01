@@ -1,0 +1,94 @@
+{
+ "_note": "Привязка тайтлов к источникам расписания (робот tools/episodes.mjs). tvmaze: ID шоу из Wikidata (P8600), проверены. anilist: ID ПЕРВОГО сезона из Wikidata (P8729); робот сам идёт по связям «продолжение» до сезона, который идёт сейчас или скоро выйдет. Пустой {} = робот ищет по названию и показывает результат только при точном совпадении. skip = не показывать серии. Править руками можно: робот не перезаписывает.",
+ "titles": {
+  "apothecary-diaries-movie": {},
+  "attack-on-titan": {},
+  "bad-monkey": {
+   "tvmaze": 56778
+  },
+  "black-clover": {},
+  "black-doves": {
+   "tvmaze": 68407
+  },
+  "blade-runner-2099": {
+   "tvmaze": 60458
+  },
+  "blue-box": {},
+  "boruto-two-blue-vortex": {},
+  "chainsaw-man": {
+   "anilist": 127230
+  },
+  "cyberpunk-edgerunners-2": {},
+  "demon-slayer": {},
+  "detective-conan": {
+   "anilist": 235
+  },
+  "dragon-ball": {
+   "skip": "франшиза с десятком отдельных сериалов, не гадаем"
+  },
+  "dune-prophecy": {
+   "tvmaze": 42846
+  },
+  "exiled-heavy-knight": {},
+  "firefly-wedding": {},
+  "frieren": {},
+  "golden-kamuy": {},
+  "gundam-seed-freedom-zero": {
+   "anilist": 183692
+  },
+  "harry-potter-hbo-series": {},
+  "house-of-the-dragon": {
+   "tvmaze": 44778
+  },
+  "jojo-steel-ball-run": {},
+  "jujutsu-kaisen": {},
+  "kaiju-no-8": {},
+  "mashle": {},
+  "neuromancer": {
+   "tvmaze": 75029
+  },
+  "one-piece": {
+   "anilist": 21
+  },
+  "one-punch-man": {},
+  "only-murders-in-the-building": {
+   "tvmaze": 48830
+  },
+  "overgeared": {},
+  "percy-jackson": {
+   "tvmaze": 48108
+  },
+  "pride-and-prejudice-netflix": {},
+  "reincarnated-as-a-sword": {},
+  "rings-of-power": {
+   "tvmaze": 33352
+  },
+  "sakamoto-days": {},
+  "sekiro-no-defeat": {
+   "anilist": 197620
+  },
+  "severance": {
+   "tvmaze": 44933
+  },
+  "shangri-la-frontier": {},
+  "solo-leveling": {},
+  "the-boys": {
+   "tvmaze": 15299
+  },
+  "the-chosen": {},
+  "the-gilded-age": {
+   "tvmaze": 34685
+  },
+  "the-hunting-wives": {
+   "tvmaze": 72427
+  },
+  "the-institute": {},
+  "the-last-of-us": {
+   "tvmaze": 46562
+  },
+  "tokyo-revengers": {},
+  "yellowjackets": {
+   "tvmaze": 36672
+  }
+ }
+}

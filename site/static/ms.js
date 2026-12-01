@@ -12,6 +12,32 @@ document.querySelectorAll('.ms-tabs').forEach(function(bar){
 function reveal(el){var p=el&&el.closest('[role=tabpanel][hidden]');while(p){var t=document.querySelector('[aria-controls="'+p.id+'"]');if(t)t.click();p=p.parentElement&&p.parentElement.closest('[role=tabpanel][hidden]')}}
 function toHash(){if(!location.hash)return;var e=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e){reveal(e);e.scrollIntoView()}}
 window.addEventListener('hashchange',toHash);toHash();
+// «следующая серия»: пересчёт по часам человека (зеркало site/episodes.py state()); сервер дал версию по UTC, тут она уточняется
+document.querySelectorAll('.ms-ep[data-ep]').forEach(function(box){
+  var d;try{d=JSON.parse(box.getAttribute('data-ep'))}catch(e){return}
+  var K=d.k,now=new Date(),H=36e5,D=864e5;
+  var eps=d.e.map(function(x){return[x[0],new Date(x[1]*1000)]});
+  function day(x){return x.getFullYear()*400+x.getMonth()*32+x.getDate()}
+  function dd(a,b){return Math.round((new Date(a.getFullYear(),a.getMonth(),a.getDate())-new Date(b.getFullYear(),b.getMonth(),b.getDate()))/D)}
+  function fmt(x){try{return new Intl.DateTimeFormat(d.l,{day:'numeric',month:'short'}).format(x)}catch(e){return x.toDateString()}}
+  function rel(x){var k=dd(x,now);return k<=0?K.ep_today:k===1?K.ep_tom:K.ep_days.replace('{d}',k)}
+  function f(t,o){return t.replace('{n}',o.n).replace('{rel}',o.rel||'')}
+  var aired=eps.filter(function(e){return e[1]<=now}),up=eps.filter(function(e){return e[1]>now});
+  var last=aired[aired.length-1],nxt=up[0],v,sub;
+  if(last&&!nxt){
+    var drop=aired.filter(function(e){return day(e[1])===day(last[1])}),age=(now-last[1])/D;
+    if(drop.length>=3&&age<=14&&(!d.t||drop.length>=d.t)){v=f(K.ep_all,{n:drop.length});sub=fmt(last[1])}
+    else if(age<=3){v=f(K.ep_out,{n:last[0]});sub=fmt(last[1])}
+    else if(age<=21&&d.t&&last[0]>=d.t){v=K.ep_ended;sub=fmt(last[1])}
+    else{box.remove();return}
+  }else if(nxt){
+    var brk=last&&(nxt[1]-last[1])/D>10;
+    if(last&&(day(last[1])===day(now)||(now-last[1])<20*H)){v=f(K.ep_out,{n:last[0]});sub=f(K.ep_next,{n:nxt[0],rel:rel(nxt[1])})}
+    else if(!last&&(nxt[1]-now)/D>70){box.remove();return}
+    else{v=f(d.t&&nxt[0]>=d.t?K.ep_fin:K.ep_n,{n:nxt[0]});sub=rel(nxt[1])+' · '+fmt(nxt[1])+(brk?' · '+K.ep_break:'')}
+  }else{box.remove();return}
+  box.querySelector('.ms-vv').textContent=v;box.querySelector('.ms-vs').textContent=sub;
+});
 // очередь: тап копирует слово и ставит галочку
 document.querySelectorAll('.ms-queue').forEach(function(q){
   var key=q.getAttribute('data-key'),chips=[].slice.call(q.querySelectorAll('.chip.q')),cnt=q.querySelector('.ms-count'),tpl=q.getAttribute('data-done');

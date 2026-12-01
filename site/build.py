@@ -319,7 +319,7 @@ def main():
             main_html = forecast.inject(main_html, t, lang)   # прогноз угрозы из intel (робот title-intel), 28.11.2026
             if lang == 'en' and t['slug'] in st_slugs:   # п. 5: блок для стримеров (28.11.2026)
                 main_html = main_html.replace('<div class="ms-grid">', f'<div class="st-block"><span><b>Streaming {name}?</b> Spoiler filter for your Twitch, Kick, YouTube or Discord chat in one click.</span><a class="ms-ghost" href="/streamers/?t={t["slug"]}">Chat filter</a></div><div class="ms-grid">', 1)
-            main_html = tabs.restructure(main_html, t, lang, {**titlepage.MS['en'], **titlepage.MS.get(lang, {})})   # вкладки (Антон 01.12.2026)
+            main_html = tabs.restructure(main_html, t, lang, {**titlepage.MS['en'], **titlepage.MS.get(lang, {})}, lambda d, s=s: titlepage.fmt(s, d))   # вкладки (Антон 01.12.2026)
             crumbs = {'home': prefix(hl) + '/', 'home_label': C['home'].get(hl, 'Home'),
                       'media': f"{prefix(hl)}/{t['media']}/", 'media_label': C['media'][t['media']].get(hl, C['media'][t['media']]['en'])}
             ctx = common(lang, langs, path_of); ctx['main_class'] = 't-wrap ms-title'

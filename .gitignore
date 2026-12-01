@@ -1,4 +1,5 @@
+__pycache__/
+data/intel-radar.json
+dist/
 node_modules/
 out/
-dist/
-data/intel-radar.json
