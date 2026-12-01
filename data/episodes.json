@@ -1,0 +1,1395 @@
+{
+ "generated": "2026-12-01T13:22:14.914Z",
+ "titles": {
+  "apothecary-diaries-movie": {
+   "src": "anilist",
+   "id": 200929,
+   "url": "https://anilist.co/anime/200929",
+   "name": "The Apothecary Diaries: The Late Lady’s Treasure",
+   "how": "поиск по названию, точное совпадение",
+   "status": "NOT_YET_RELEASED",
+   "eps": [
+    [
+     1,
+     1796914800
+    ]
+   ],
+   "total": 1,
+   "fetched": "2026-12-01T13:19:20.478Z"
+  },
+  "bad-monkey": {
+   "src": "tvmaze",
+   "id": 56778,
+   "how": "закреплён #56778",
+   "url": "https://www.tvmaze.com/shows/56778/bad-monkey",
+   "name": "Bad Monkey",
+   "season": 2,
+   "eps": [
+    [
+     1,
+     1796212800
+    ],
+    [
+     2,
+     1796817600
+    ],
+    [
+     3,
+     1797422400
+    ],
+    [
+     4,
+     1798027200
+    ],
+    [
+     5,
+     1798632000
+    ],
+    [
+     6,
+     1799236800
+    ],
+    [
+     7,
+     1799841600
+    ],
+    [
+     8,
+     1800446400
+    ],
+    [
+     9,
+     1801051200
+    ],
+    [
+     10,
+     1801656000
+    ]
+   ],
+   "total": 10,
+   "status": "Running",
+   "fetched": "2026-12-01T13:19:22.794Z"
+  },
+  "black-clover": {
+   "src": "anilist",
+   "id": 195604,
+   "url": "https://anilist.co/anime/195604",
+   "name": "Black Clover Season 2",
+   "how": "закреплён #195604",
+   "status": "RELEASING",
+   "eps": [
+    [
+     4,
+     1792850400
+    ],
+    [
+     5,
+     1793455200
+    ],
+    [
+     6,
+     1794060000
+    ],
+    [
+     7,
+     1794664800
+    ],
+    [
+     8,
+     1795269600
+    ],
+    [
+     9,
+     1795874400
+    ],
+    [
+     10,
+     1796479200
+    ],
+    [
+     11,
+     1797084000
+    ],
+    [
+     12,
+     1797688800
+    ]
+   ],
+   "total": null,
+   "fetched": "2026-12-01T13:19:25.232Z"
+  },
+  "black-doves": {
+   "src": "tvmaze",
+   "id": 68407,
+   "how": "закреплён #68407",
+   "url": "https://www.tvmaze.com/shows/68407/black-doves",
+   "name": "Black Doves",
+   "season": 2,
+   "eps": [
+    [
+     1,
+     1793880000
+    ],
+    [
+     2,
+     1793880000
+    ],
+    [
+     3,
+     1793880000
+    ],
+    [
+     4,
+     1793880000
+    ],
+    [
+     5,
+     1793880000
+    ],
+    [
+     6,
+     1793880000
+    ]
+   ],
+   "total": 6,
+   "status": "To Be Determined",
+   "fetched": "2026-12-01T13:19:26.435Z"
+  },
+  "blade-runner-2099": {
+   "src": "tvmaze",
+   "id": 60458,
+   "how": "закреплён #60458",
+   "url": "https://www.tvmaze.com/shows/60458/blade-runner-2099",
+   "name": "Blade Runner 2099",
+   "season": 1,
+   "eps": [
+    [
+     1,
+     1795521600
+    ],
+    [
+     2,
+     1795521600
+    ],
+    [
+     3,
+     1795521600
+    ],
+    [
+     4,
+     1795521600
+    ],
+    [
+     5,
+     1795521600
+    ],
+    [
+     6,
+     1795521600
+    ],
+    [
+     7,
+     1795521600
+    ],
+    [
+     8,
+     1795521600
+    ]
+   ],
+   "total": 8,
+   "status": "To Be Determined",
+   "fetched": "2026-12-01T13:19:27.641Z"
+  },
+  "blue-box": {
+   "src": "anilist",
+   "id": 189123,
+   "url": "https://anilist.co/anime/189123",
+   "name": "Blue Box Season 2",
+   "how": "закреплён #189123",
+   "status": "RELEASING",
+   "eps": [
+    [
+     3,
+     1792308600
+    ],
+    [
+     4,
+     1792913400
+    ],
+    [
+     5,
+     1794123000
+    ],
+    [
+     6,
+     1794727800
+    ],
+    [
+     7,
+     1795332600
+    ],
+    [
+     8,
+     1795937400
+    ],
+    [
+     9,
+     1796542200
+    ],
+    [
+     10,
+     1797147000
+    ],
+    [
+     11,
+     1797751800
+    ],
+    [
+     12,
+     1798356600
+    ]
+   ],
+   "total": 12,
+   "fetched": "2026-12-01T13:19:30.065Z"
+  },
+  "detective-conan": {
+   "src": "anilist",
+   "id": 235,
+   "url": "https://anilist.co/anime/235",
+   "name": "Detective Conan",
+   "how": "закреплён #235",
+   "status": "RELEASING",
+   "eps": [
+    [
+     1216,
+     1791622800
+    ],
+    [
+     1217,
+     1792227600
+    ],
+    [
+     1218,
+     1793437200
+    ],
+    [
+     1219,
+     1794042000
+    ],
+    [
+     1220,
+     1794646800
+    ],
+    [
+     1221,
+     1795251600
+    ],
+    [
+     1222,
+     1796461200
+    ],
+    [
+     1223,
+     1797066000
+    ],
+    [
+     1224,
+     1797670800
+    ],
+    [
+     1225,
+     1798275600
+    ],
+    [
+     1226,
+     1798880400
+    ],
+    [
+     1227,
+     1799485200
+    ]
+   ],
+   "total": null,
+   "fetched": "2026-12-01T13:19:36.623Z"
+  },
+  "dune-prophecy": {
+   "src": "tvmaze",
+   "id": 42846,
+   "how": "закреплён #42846",
+   "url": "https://www.tvmaze.com/shows/42846/dune-prophecy",
+   "name": "Dune: Prophecy",
+   "season": 1,
+   "eps": [
+    [
+     1,
+     1731895200
+    ],
+    [
+     2,
+     1732500000
+    ],
+    [
+     3,
+     1733104800
+    ],
+    [
+     4,
+     1733709600
+    ],
+    [
+     5,
+     1734314400
+    ],
+    [
+     6,
+     1734919200
+    ]
+   ],
+   "total": 6,
+   "status": "Running",
+   "fetched": "2026-12-01T13:19:38.018Z"
+  },
+  "exiled-heavy-knight": {
+   "src": "anilist",
+   "id": 180136,
+   "url": "https://anilist.co/anime/180136",
+   "name": "The Exiled Heavy Knight Knows How to Game the System",
+   "how": "поиск по названию, точное совпадение",
+   "status": "RELEASING",
+   "eps": [
+    [
+     17,
+     1792682760
+    ],
+    [
+     18,
+     1793287560
+    ],
+    [
+     19,
+     1793892360
+    ],
+    [
+     20,
+     1794497160
+    ],
+    [
+     21,
+     1795101960
+    ],
+    [
+     22,
+     1795706760
+    ],
+    [
+     23,
+     1796311560
+    ],
+    [
+     24,
+     1796916360
+    ],
+    [
+     25,
+     1797521160
+    ],
+    [
+     26,
+     1798125960
+    ]
+   ],
+   "total": 26,
+   "fetched": "2026-12-01T13:19:40.463Z"
+  },
+  "firefly-wedding": {
+   "src": "anilist",
+   "id": 205909,
+   "url": "https://anilist.co/anime/205909",
+   "name": "Firefly Wedding",
+   "how": "поиск по названию, точное совпадение",
+   "status": "RELEASING",
+   "eps": [
+    [
+     3,
+     1792765800
+    ],
+    [
+     4,
+     1793370600
+    ],
+    [
+     5,
+     1793975400
+    ],
+    [
+     6,
+     1794580200
+    ],
+    [
+     7,
+     1795185000
+    ],
+    [
+     8,
+     1795789800
+    ],
+    [
+     9,
+     1796394600
+    ],
+    [
+     10,
+     1796999400
+    ],
+    [
+     11,
+     1797604200
+    ],
+    [
+     12,
+     1798209000
+    ]
+   ],
+   "total": 12,
+   "fetched": "2026-12-01T13:19:42.896Z"
+  },
+  "frieren": {
+   "src": "anilist",
+   "id": 209939,
+   "url": "https://anilist.co/anime/209939",
+   "name": "Sousou no Frieren 3rd Season",
+   "how": "закреплён #209939",
+   "status": "NOT_YET_RELEASED",
+   "eps": [],
+   "total": null,
+   "fetched": "2026-12-01T13:19:45.309Z"
+  },
+  "gundam-seed-freedom-zero": {
+   "src": "anilist",
+   "id": 183692,
+   "url": "https://anilist.co/anime/183692",
+   "name": "Mobile Suit Gundam SEED FREEDOM ZERO",
+   "how": "закреплён #183692",
+   "status": "NOT_YET_RELEASED",
+   "eps": [
+    [
+     1,
+     1799938800
+    ]
+   ],
+   "total": 1,
+   "fetched": "2026-12-01T13:20:37.618Z"
+  },
+  "house-of-the-dragon": {
+   "src": "tvmaze",
+   "id": 44778,
+   "how": "закреплён #44778",
+   "url": "https://www.tvmaze.com/shows/44778/house-of-the-dragon",
+   "name": "House of the Dragon",
+   "season": 3,
+   "eps": [
+    [
+     1,
+     1782090000
+    ],
+    [
+     2,
+     1782694800
+    ],
+    [
+     3,
+     1783299600
+    ],
+    [
+     4,
+     1783904400
+    ],
+    [
+     5,
+     1784509200
+    ],
+    [
+     6,
+     1785114000
+    ],
+    [
+     7,
+     1785718800
+    ],
+    [
+     8,
+     1786323600
+    ]
+   ],
+   "total": 8,
+   "status": "Running",
+   "fetched": "2026-12-01T13:20:39.628Z"
+  },
+  "jujutsu-kaisen": {
+   "src": "anilist",
+   "id": 209895,
+   "url": "https://anilist.co/anime/209895",
+   "name": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+   "how": "закреплён #209895",
+   "status": "NOT_YET_RELEASED",
+   "eps": [],
+   "total": null,
+   "fetched": "2026-12-01T13:20:42.900Z"
+  },
+  "kaiju-no-8": {
+   "src": "anilist",
+   "id": 204362,
+   "url": "https://anilist.co/anime/204362",
+   "name": "Kaijuu 8-gou: Kanketsu-hen",
+   "how": "закреплён #204362",
+   "status": "NOT_YET_RELEASED",
+   "eps": [],
+   "total": 1,
+   "fetched": "2026-12-01T13:20:45.346Z"
+  },
+  "mashle": {
+   "src": "anilist",
+   "id": 177704,
+   "url": "https://anilist.co/anime/177704",
+   "name": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+   "how": "закреплён #177704",
+   "status": "NOT_YET_RELEASED",
+   "eps": [],
+   "total": null,
+   "fetched": "2026-12-01T13:20:47.759Z"
+  },
+  "neuromancer": {
+   "src": "tvmaze",
+   "id": 75029,
+   "how": "закреплён #75029",
+   "url": "https://www.tvmaze.com/shows/75029/neuromancer",
+   "name": "Neuromancer",
+   "season": 1,
+   "eps": [
+    [
+     1,
+     1800619200
+    ]
+   ],
+   "total": 1,
+   "status": "In Development",
+   "fetched": "2026-12-01T13:20:49.150Z"
+  },
+  "one-piece": {
+   "src": "anilist",
+   "id": 21,
+   "url": "https://anilist.co/anime/21",
+   "name": "ONE PIECE",
+   "how": "закреплён #21",
+   "status": "RELEASING",
+   "eps": [
+    [
+     1175,
+     1787494560
+    ],
+    [
+     1176,
+     1788099360
+    ],
+    [
+     1177,
+     1788704160
+    ],
+    [
+     1178,
+     1789308960
+    ],
+    [
+     1179,
+     1789913760
+    ],
+    [
+     1180,
+     1790518560
+    ],
+    [
+     1181,
+     1798985760
+    ],
+    [
+     1182,
+     1799590560
+    ],
+    [
+     1183,
+     1800195360
+    ],
+    [
+     1184,
+     1800800160
+    ],
+    [
+     1185,
+     1801404960
+    ],
+    [
+     1186,
+     1802009760
+    ]
+   ],
+   "total": null,
+   "fetched": "2026-12-01T13:20:51.580Z"
+  },
+  "one-punch-man": {
+   "src": "anilist",
+   "id": 204747,
+   "url": "https://anilist.co/anime/204747",
+   "name": "One Punch Man Season 3 Part 2",
+   "how": "закреплён #204747",
+   "status": "NOT_YET_RELEASED",
+   "eps": [],
+   "total": null,
+   "fetched": "2026-12-01T13:20:54.010Z"
+  },
+  "only-murders-in-the-building": {
+   "src": "tvmaze",
+   "id": 48830,
+   "how": "закреплён #48830",
+   "url": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building",
+   "name": "Only Murders in the Building",
+   "season": 6,
+   "eps": [
+    [
+     1,
+     1796749200
+    ],
+    [
+     2,
+     1797354000
+    ],
+    [
+     3,
+     1797958800
+    ],
+    [
+     4,
+     1798563600
+    ],
+    [
+     5,
+     1799168400
+    ],
+    [
+     6,
+     1799773200
+    ],
+    [
+     7,
+     1800378000
+    ],
+    [
+     8,
+     1800982800
+    ],
+    [
+     9,
+     1801587600
+    ],
+    [
+     10,
+     1802192400
+    ]
+   ],
+   "total": 10,
+   "status": "Running",
+   "fetched": "2026-12-01T13:20:55.419Z"
+  },
+  "overgeared": {
+   "src": "anilist",
+   "id": 212888,
+   "url": "https://anilist.co/anime/212888",
+   "name": "Overgeared",
+   "how": "поиск по названию, точное совпадение",
+   "status": "RELEASING",
+   "eps": [
+    [
+     5,
+     1792938600
+    ],
+    [
+     6,
+     1793543400
+    ],
+    [
+     7,
+     1794148200
+    ],
+    [
+     8,
+     1794753000
+    ],
+    [
+     9,
+     1795357800
+    ],
+    [
+     10,
+     1795962600
+    ],
+    [
+     11,
+     1796567400
+    ],
+    [
+     12,
+     1797172200
+    ]
+   ],
+   "total": 12,
+   "fetched": "2026-12-01T13:20:57.840Z"
+  },
+  "percy-jackson": {
+   "src": "tvmaze",
+   "id": 48108,
+   "how": "закреплён #48108",
+   "url": "https://www.tvmaze.com/shows/48108/percy-jackson-and-the-olympians",
+   "name": "Percy Jackson and the Olympians",
+   "season": 3,
+   "eps": [
+    [
+     1,
+     1795176000
+    ],
+    [
+     2,
+     1795176000
+    ],
+    [
+     3,
+     1795780800
+    ],
+    [
+     4,
+     1795780800
+    ],
+    [
+     5,
+     1796385600
+    ],
+    [
+     6,
+     1796385600
+    ],
+    [
+     7,
+     1796990400
+    ],
+    [
+     8,
+     1796990400
+    ]
+   ],
+   "total": 8,
+   "status": "Running",
+   "fetched": "2026-12-01T13:20:59.042Z"
+  },
+  "reincarnated-as-a-sword": {
+   "src": "anilist",
+   "id": 159042,
+   "url": "https://anilist.co/anime/159042",
+   "name": "Reincarnated as a Sword Season 2",
+   "how": "закреплён #159042",
+   "status": "RELEASING",
+   "eps": [
+    [
+     4,
+     1792596600
+    ],
+    [
+     5,
+     1793201400
+    ],
+    [
+     6,
+     1793806200
+    ],
+    [
+     7,
+     1794411000
+    ],
+    [
+     8,
+     1795015800
+    ],
+    [
+     9,
+     1795620600
+    ],
+    [
+     10,
+     1796225400
+    ],
+    [
+     11,
+     1796830200
+    ],
+    [
+     12,
+     1797435000
+    ]
+   ],
+   "total": 12,
+   "fetched": "2026-12-01T13:21:02.088Z"
+  },
+  "rings-of-power": {
+   "src": "tvmaze",
+   "id": 33352,
+   "how": "закреплён #33352",
+   "url": "https://www.tvmaze.com/shows/33352/the-lord-of-the-rings-the-rings-of-power",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "season": 3,
+   "eps": [
+    [
+     1,
+     1794398400
+    ],
+    [
+     2,
+     1794398400
+    ],
+    [
+     3,
+     1794398400
+    ],
+    [
+     4,
+     1794398400
+    ],
+    [
+     5,
+     1795003200
+    ],
+    [
+     6,
+     1795003200
+    ],
+    [
+     7,
+     1795521600
+    ],
+    [
+     8,
+     1795521600
+    ]
+   ],
+   "total": 8,
+   "status": "Running",
+   "fetched": "2026-12-01T13:21:03.290Z"
+  },
+  "sakamoto-days": {
+   "src": "anilist",
+   "id": 204363,
+   "url": "https://anilist.co/anime/204363",
+   "name": "SAKAMOTO DAYS Season 2",
+   "how": "закреплён #204363",
+   "status": "NOT_YET_RELEASED",
+   "eps": [
+    [
+     1,
+     1800284400
+    ],
+    [
+     2,
+     1800284400
+    ],
+    [
+     3,
+     1800889200
+    ],
+    [
+     4,
+     1801494000
+    ],
+    [
+     5,
+     1802098800
+    ],
+    [
+     6,
+     1802703600
+    ]
+   ],
+   "total": null,
+   "fetched": "2026-12-01T13:21:05.712Z"
+  },
+  "sekiro-no-defeat": {
+   "src": "anilist",
+   "id": 197620,
+   "url": "https://anilist.co/anime/197620",
+   "name": "Sekiro: No Defeat",
+   "how": "закреплён #197620",
+   "status": "NOT_YET_RELEASED",
+   "eps": [],
+   "total": 8,
+   "fetched": "2026-12-01T13:21:08.148Z"
+  },
+  "severance": {
+   "src": "tvmaze",
+   "id": 44933,
+   "how": "закреплён #44933",
+   "url": "https://www.tvmaze.com/shows/44933/severance",
+   "name": "Severance",
+   "season": 2,
+   "eps": [
+    [
+     1,
+     1737115200
+    ],
+    [
+     2,
+     1737720000
+    ],
+    [
+     3,
+     1738324800
+    ],
+    [
+     4,
+     1738929600
+    ],
+    [
+     5,
+     1739534400
+    ],
+    [
+     6,
+     1740139200
+    ],
+    [
+     7,
+     1740744000
+    ],
+    [
+     8,
+     1741348800
+    ],
+    [
+     9,
+     1741953600
+    ],
+    [
+     10,
+     1742558400
+    ]
+   ],
+   "total": 10,
+   "status": "Running",
+   "fetched": "2026-12-01T13:21:09.536Z"
+  },
+  "shangri-la-frontier": {
+   "src": "anilist",
+   "id": 189323,
+   "url": "https://anilist.co/anime/189323",
+   "name": "Shangri-La Frontier Season 3",
+   "how": "закреплён #189323",
+   "status": "NOT_YET_RELEASED",
+   "eps": [
+    [
+     1,
+     1800172800
+    ],
+    [
+     2,
+     1800777600
+    ],
+    [
+     3,
+     1801382400
+    ],
+    [
+     4,
+     1801987200
+    ],
+    [
+     5,
+     1802592000
+    ],
+    [
+     6,
+     1803196800
+    ]
+   ],
+   "total": null,
+   "fetched": "2026-12-01T13:22:00.206Z"
+  },
+  "solo-leveling": {
+   "src": "anilist",
+   "id": 213846,
+   "url": "https://anilist.co/anime/213846",
+   "name": "Solo Leveling: Beyond the System",
+   "how": "закреплён #213846",
+   "status": "NOT_YET_RELEASED",
+   "eps": [],
+   "total": 1,
+   "fetched": "2026-12-01T13:22:02.641Z"
+  },
+  "the-boys": {
+   "src": "tvmaze",
+   "id": 15299,
+   "how": "закреплён #15299",
+   "url": "https://www.tvmaze.com/shows/15299/the-boys",
+   "name": "The Boys",
+   "season": 5,
+   "eps": [
+    [
+     1,
+     1775649600
+    ],
+    [
+     2,
+     1775649600
+    ],
+    [
+     3,
+     1776254400
+    ],
+    [
+     4,
+     1776859200
+    ],
+    [
+     5,
+     1777464000
+    ],
+    [
+     6,
+     1778068800
+    ],
+    [
+     7,
+     1778673600
+    ],
+    [
+     8,
+     1779278400
+    ]
+   ],
+   "total": 8,
+   "status": "Ended",
+   "fetched": "2026-12-01T13:22:04.050Z"
+  },
+  "the-chosen": {
+   "src": "tvmaze",
+   "id": 47119,
+   "how": "поиск по названию, точное совпадение",
+   "url": "https://www.tvmaze.com/shows/47119/the-chosen",
+   "name": "The Chosen",
+   "season": 6,
+   "eps": [
+    [
+     1,
+     1794744000
+    ],
+    [
+     2,
+     1794744000
+    ],
+    [
+     3,
+     1794744000
+    ],
+    [
+     4,
+     1795348800
+    ],
+    [
+     5,
+     1795953600
+    ],
+    [
+     6,
+     1796558400
+    ]
+   ],
+   "total": 6,
+   "status": "Running",
+   "fetched": "2026-12-01T13:22:05.854Z"
+  },
+  "the-gilded-age": {
+   "src": "tvmaze",
+   "id": 34685,
+   "how": "закреплён #34685",
+   "url": "https://www.tvmaze.com/shows/34685/the-gilded-age",
+   "name": "The Gilded Age",
+   "season": 4,
+   "eps": [
+    [
+     1,
+     1793584800
+    ],
+    [
+     2,
+     1794189600
+    ],
+    [
+     3,
+     1794794400
+    ],
+    [
+     4,
+     1795399200
+    ],
+    [
+     5,
+     1796004000
+    ],
+    [
+     6,
+     1796608800
+    ],
+    [
+     7,
+     1797213600
+    ],
+    [
+     8,
+     1797818400
+    ]
+   ],
+   "total": 8,
+   "status": "Running",
+   "fetched": "2026-12-01T13:22:07.058Z"
+  },
+  "the-hunting-wives": {
+   "src": "tvmaze",
+   "id": 72427,
+   "how": "закреплён #72427",
+   "url": "https://www.tvmaze.com/shows/72427/the-hunting-wives",
+   "name": "The Hunting Wives",
+   "season": 2,
+   "eps": [
+    [
+     1,
+     1795694400
+    ],
+    [
+     2,
+     1795694400
+    ],
+    [
+     3,
+     1795694400
+    ],
+    [
+     4,
+     1795694400
+    ],
+    [
+     5,
+     1795694400
+    ],
+    [
+     6,
+     1795694400
+    ],
+    [
+     7,
+     1795694400
+    ],
+    [
+     8,
+     1795694400
+    ]
+   ],
+   "total": 8,
+   "status": "Running",
+   "fetched": "2026-12-01T13:22:08.260Z"
+  },
+  "the-institute": {
+   "src": "tvmaze",
+   "id": 77778,
+   "how": "поиск по названию, точное совпадение",
+   "url": "https://www.tvmaze.com/shows/77778/the-institute",
+   "name": "The Institute",
+   "season": 2,
+   "eps": [
+    [
+     1,
+     1794189600
+    ],
+    [
+     2,
+     1794794400
+    ],
+    [
+     3,
+     1795399200
+    ],
+    [
+     4,
+     1796004000
+    ],
+    [
+     5,
+     1796608800
+    ],
+    [
+     6,
+     1797213600
+    ],
+    [
+     7,
+     1797818400
+    ],
+    [
+     8,
+     1798423200
+    ]
+   ],
+   "total": 8,
+   "status": "Running",
+   "fetched": "2026-12-01T13:22:10.063Z"
+  },
+  "the-last-of-us": {
+   "src": "tvmaze",
+   "id": 46562,
+   "how": "закреплён #46562",
+   "url": "https://www.tvmaze.com/shows/46562/the-last-of-us",
+   "name": "The Last of Us",
+   "season": 2,
+   "eps": [
+    [
+     1,
+     1744592400
+    ],
+    [
+     2,
+     1745197200
+    ],
+    [
+     3,
+     1745802000
+    ],
+    [
+     4,
+     1746406800
+    ],
+    [
+     5,
+     1747011600
+    ],
+    [
+     6,
+     1747616400
+    ],
+    [
+     7,
+     1748221200
+    ]
+   ],
+   "total": 7,
+   "status": "Running",
+   "fetched": "2026-12-01T13:22:11.264Z"
+  },
+  "tokyo-revengers": {
+   "src": "anilist",
+   "id": 178083,
+   "url": "https://anilist.co/anime/178083",
+   "name": "Tokyo Revengers: War of the Three Titans Arc",
+   "how": "закреплён #178083",
+   "status": "RELEASING",
+   "eps": [
+    [
+     4,
+     1792772880
+    ],
+    [
+     5,
+     1793379180
+    ],
+    [
+     6,
+     1793982180
+    ],
+    [
+     7,
+     1794586980
+    ],
+    [
+     8,
+     1795191780
+    ],
+    [
+     9,
+     1795796580
+    ],
+    [
+     10,
+     1796401380
+    ],
+    [
+     11,
+     1797006180
+    ],
+    [
+     12,
+     1797610980
+    ],
+    [
+     13,
+     1798215780
+    ]
+   ],
+   "total": 13,
+   "fetched": "2026-12-01T13:22:13.710Z"
+  },
+  "yellowjackets": {
+   "src": "tvmaze",
+   "id": 36672,
+   "how": "закреплён #36672",
+   "url": "https://www.tvmaze.com/shows/36672/yellowjackets",
+   "name": "Yellowjackets",
+   "season": 4,
+   "eps": [
+    [
+     1,
+     1795176000
+    ],
+    [
+     2,
+     1795780800
+    ],
+    [
+     3,
+     1796385600
+    ],
+    [
+     4,
+     1796990400
+    ],
+    [
+     5,
+     1797595200
+    ],
+    [
+     6,
+     1798200000
+    ],
+    [
+     7,
+     1798804800
+    ],
+    [
+     8,
+     1799409600
+    ],
+    [
+     9,
+     1800014400
+    ],
+    [
+     10,
+     1800619200
+    ]
+   ],
+   "total": 10,
+   "status": "Running",
+   "fetched": "2026-12-01T13:22:14.913Z"
+  }
+ }
+}
