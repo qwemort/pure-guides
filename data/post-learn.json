@@ -7,6 +7,14 @@
    "kind": "credits",
    "key": "credits:hunger-games-sunrise-on-the-reaping",
    "mention": true
+  },
+  {
+   "date": "2026-12-01",
+   "threads_id": "18143236774628170",
+   "text": "від якого фільму чи гри спойлер досі болить найбільше",
+   "kind": "question",
+   "key": "question:2026-12-01",
+   "mention": false
   }
  ],
  "weights": {},
