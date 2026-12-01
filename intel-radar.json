@@ -289,9 +289,12 @@
    "kinds": {}
   },
   "notebookcheck.net": {
-   "hit": 0,
-   "seen": 1,
-   "kinds": {}
+   "hit": 1,
+   "seen": 2,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-12-01"
   },
   "dsogaming.com": {
    "hit": 5,
@@ -303,7 +306,7 @@
   },
   "ign.com": {
    "hit": 7,
-   "seen": 21,
+   "seen": 22,
    "kinds": {
     "game": 5,
     "film": 2
@@ -328,7 +331,7 @@
   },
   "fanbolt.com": {
    "hit": 10,
-   "seen": 25,
+   "seen": 26,
    "kinds": {
     "series": 10
    },
@@ -631,12 +634,13 @@
    "kinds": {}
   },
   "deseret.com": {
-   "hit": 5,
-   "seen": 6,
+   "hit": 6,
+   "seen": 7,
    "kinds": {
-    "film": 5
+    "film": 5,
+    "series": 1
    },
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "gematsu.com": {
    "hit": 4,
@@ -817,9 +821,12 @@
    "last": "2026-11-30"
   },
   "thedirect.com": {
-   "hit": 0,
-   "seen": 1,
-   "kinds": {}
+   "hit": 1,
+   "seen": 2,
+   "kinds": {
+    "series": 1
+   },
+   "last": "2026-12-01"
   },
   "wdwnt.com": {
    "hit": 0,
@@ -841,7 +848,7 @@
   },
   "radiotimes.com": {
    "hit": 3,
-   "seen": 6,
+   "seen": 7,
    "kinds": {
     "series": 3
    },
@@ -1076,6 +1083,41 @@
    "hit": 0,
    "seen": 1,
    "kinds": {}
+  },
+  "insidethemagic.net": {
+   "hit": 0,
+   "seen": 2,
+   "kinds": {}
+  },
+  "tribune.com.pk": {
+   "hit": 0,
+   "seen": 2,
+   "kinds": {}
+  },
+  "thenews.com.pk": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "thestatesman.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "hollywoodreporter.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "today.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "geekvibesnation.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
   }
  },
  "queries": {
@@ -1160,27 +1202,27 @@
     "origin": "base"
    },
    "\"{name}\" international release": {
-    "runs": 139,
+    "runs": 140,
     "hits": 15,
     "origin": "base"
    },
    "\"{name}\" leak": {
-    "runs": 139,
-    "hits": 10,
+    "runs": 140,
+    "hits": 12,
     "origin": "base"
    },
    "\"{name}\" episode schedule": {
-    "runs": 139,
+    "runs": 140,
     "hits": 18,
     "origin": "base"
    },
    "\"{name}\" manga leaks": {
-    "runs": 139,
+    "runs": 140,
     "hits": 7,
     "origin": "base"
    },
    "\"{name}\" chapter spoilers leaks when": {
-    "runs": 126,
+    "runs": 127,
     "hits": 1,
     "origin": "base"
    },
@@ -1220,7 +1262,7 @@
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" release schedule time": {
-    "runs": 114,
+    "runs": 115,
     "hits": 15,
     "origin": "ai 2026-11-28"
    },
@@ -1235,22 +1277,22 @@
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" episode release date international": {
-    "runs": 106,
+    "runs": 107,
     "hits": 2,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" release schedule": {
-    "runs": 95,
-    "hits": 55,
+    "runs": 96,
+    "hits": 56,
     "origin": "ai 2026-11-29"
    },
    "\"{name}\" premiere date": {
-    "runs": 95,
+    "runs": 96,
     "hits": 14,
     "origin": "ai 2026-11-29"
    },
    "\"{name}\" episode release": {
-    "runs": 95,
+    "runs": 96,
     "hits": 22,
     "origin": "ai 2026-11-29"
    },
@@ -1265,7 +1307,7 @@
     "origin": "ai 2026-11-30"
    },
    "\"{name}\" chapter leak schedule": {
-    "runs": 48,
+    "runs": 49,
     "hits": 1,
     "origin": "ai 2026-11-30"
    },
@@ -1278,6 +1320,16 @@
     "runs": 8,
     "hits": 0,
     "origin": "ai 2026-11-30"
+   },
+   "\"{name}\" release schedule weekly": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-12-01"
+   },
+   "\"{name}\" episode release date schedule": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-12-01"
    }
   }
  },
@@ -1551,7 +1603,11 @@
    ]
   },
   "harry-potter-hbo-series": {
-   "urls": []
+   "urls": [
+    "https://www.deseret.com/entertainment/2026/12/01/harry-potter-hbo-series-release-schedule/",
+    "https://thedirect.com/article/harry-potter-hbo-lego-dominic-mclaughlin-minifigure",
+    "https://www.notebookcheck.net/Details-about-the-upcoming-LEGO-Harry-Potter-sets-have-leaked.1456730.0.html"
+   ]
   },
   "hunger-games-sunrise-on-the-reaping": {
    "urls": [
@@ -1677,6 +1733,8 @@
   }
  },
  "log": [
+  "2026-12-01 + series: \"{name}\" episode release date schedule",
+  "2026-12-01 + series: \"{name}\" release schedule weekly",
   "2026-11-30 + series: \"{name}\" weekly release schedule time",
   "2026-11-30 + series: \"{name}\" raw scans release schedule",
   "2026-11-30 + series: \"{name}\" chapter leak schedule",
