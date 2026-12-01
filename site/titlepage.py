@@ -17,7 +17,7 @@ EN_S = json.loads((R / 'i18n/title.en.json').read_text(encoding='utf-8'))   # з
 MS = json.loads((R / 'i18n/ms-title.json').read_text(encoding='utf-8'))['strings']
 TYPE = {'games': 'VideoGame', 'movies': 'Movie', 'tv': 'TVSeries', 'anime': 'TVSeries'}
 CH = 'https://chromewebstore.google.com/detail/aloilpojkoblacapdlknacjiljgjibng?utm_source=mutespoilers&utm_medium=title&utm_campaign='
-FF = 'https://addons.mozilla.org/firefox/addon/pure-spoiler-shield/?utm_source=mutespoilers&utm_medium=title&utm_campaign='
+FF = 'https://addons.mozilla.org/firefox/addon/pure-mute/?utm_source=mutespoilers&utm_medium=title&utm_campaign='
 
 
 def esc(s): return _e(str(s), quote=True)

@@ -50,7 +50,7 @@ YouTube has no keyword mute, so the plan is to starve the recommendations and st
 5. Skip the comments on any video about the game, trailers and old news included. Pinned and top comments are where people post spoilers on purpose.
 6. Check your subscriptions. Turn off the bell for channels that will stream or review the game, so their notifications do not show a thumbnail.
 
-If you want YouTube filtered by words anyway: this is what I built Pure Spoiler Blocker for. It is a free extension that blurs videos, Shorts, comments and search suggestions that look like GTA 6 spoilers, and leaves trailers and news alone. The GTA 6 list is on from the first minute. [Add it to Chrome](https://chromewebstore.google.com/detail/aloilpojkoblacapdlknacjiljgjibng?utm_source=pureguides&utm_medium=avoid-gta6) or [Firefox](https://addons.mozilla.org/firefox/addon/pure-spoiler-shield/?utm_source=pureguides&utm_medium=avoid-gta6), or [try the demo](demo/) first. It works in desktop browsers, not in phone apps.
+If you want YouTube filtered by words anyway: this is what I built Pure Spoiler Blocker for. It is a free extension that blurs videos, Shorts, comments and search suggestions that look like GTA 6 spoilers, and leaves trailers and news alone. The GTA 6 list is on from the first minute. [Add it to Chrome](https://chromewebstore.google.com/detail/aloilpojkoblacapdlknacjiljgjibng?utm_source=pureguides&utm_medium=avoid-gta6) or [Firefox](https://addons.mozilla.org/firefox/addon/pure-mute/?utm_source=pureguides&utm_medium=avoid-gta6), or [try the demo](demo/) first. It works in desktop browsers, not in phone apps.
 
 ## Reddit: mute the communities
 

@@ -19,7 +19,7 @@ TD = json.loads((R / 'data/titles.json').read_text(encoding='utf-8'))
 W = json.loads((R / 'data/title-words.json').read_text(encoding='utf-8'))
 LANGS = [l['code'] for l in W['langs']]
 CH = 'https://chromewebstore.google.com/detail/aloilpojkoblacapdlknacjiljgjibng?utm_source=pureguides&amp;utm_medium=title-'
-FF = 'https://addons.mozilla.org/firefox/addon/pure-spoiler-shield/?utm_source=pureguides&amp;utm_medium=title-'
+FF = 'https://addons.mozilla.org/firefox/addon/pure-mute/?utm_source=pureguides&amp;utm_medium=title-'
 esc = lambda s: html.escape(s, quote=True)
 S_ = {l: json.loads((R / f'i18n/title.{l}.json').read_text(encoding='utf-8')) for l in LANGS}
 

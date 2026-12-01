@@ -7,7 +7,7 @@ Updated 2026-11-14
 Short answer. YouTube and Reddit have no way to mute words, so GTA VI spoilers in thumbnails, titles and comments get through. A browser extension that reads the page and blurs matching videos, posts and comments is what actually works. I build one, Pure Spoiler Blocker: it is free, ships with a ready-made GTA VI list and runs locally.
 
 [Add Pure Spoiler Blocker to Chrome, free](https://chromewebstore.google.com/detail/aloilpojkoblacapdlknacjiljgjibng?utm_source=pureguides&utm_medium=block-gta6)
-Disclosure: I build it. Also on [Firefox](https://addons.mozilla.org/firefox/addon/pure-spoiler-shield/?utm_source=pureguides&utm_medium=block-gta6).
+Disclosure: I build it. Also on [Firefox](https://addons.mozilla.org/firefox/addon/pure-mute/?utm_source=pureguides&utm_medium=block-gta6).
 
 ## Try it right here
 

@@ -64,7 +64,7 @@ for (const q of ['spoiler blocker', 'avoid spoilers', 'spoilers extension', 'spo
 }
 
 // --- Firefox AMO: наши и конкуренты ---
-const AMO = { 'pure-spoiler-shield': 'НАШ Pure Spoiler Blocker', 'spoiler-protection-2-0': 'SpoilerProtection 2.0' };
+const AMO = { 'pure-mute': 'НАШ Pure Spoiler Blocker', 'spoiler-protection-2-0': 'SpoilerProtection 2.0' };
 const amo = [];
 for (const [slug, name] of Object.entries(AMO)) {
   const j = await json(`https://addons.mozilla.org/api/v5/ratings/rating/?addon=${slug}&page_size=25&sort=created`);
