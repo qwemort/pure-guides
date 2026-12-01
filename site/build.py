@@ -362,6 +362,23 @@ def main():
             h2 = h2.replace(f'"/{a}"', f'"/{a}?v={v}"')
         if h2 != h:
             f.write_text(h2, encoding='utf-8')
+    # Защитные заголовки (проверка безопасности 01.12.2026). CSP без 'unsafe-inline' для скриптов: каждый встроенный скрипт
+    # получает хеш (сайт статичный, текст скриптов известен на сборке). Подгрузить чужой код страница не может.
+    import base64, re as _re
+    hashes = set()
+    for f in DIST.rglob('*.html'):
+        for m in _re.finditer(r'<script(?![^>]*\bsrc=)([^>]*)>(.*?)</script>', f.read_text(encoding='utf-8'), _re.S):
+            if 'json' in m.group(1): continue
+            hashes.add("'sha256-" + base64.b64encode(hashlib.sha256(m.group(2).encode('utf-8')).digest()).decode() + "'")
+    csp = ("default-src 'self'; script-src 'self' https://challenges.cloudflare.com " + ' '.join(sorted(hashes)) +
+           "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; "
+           "frame-src https://challenges.cloudflare.com; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'")
+    (DIST / '_headers').write_text(
+        'https://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\n'
+        'https://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n\n'
+        '/*\n  Content-Security-Policy: ' + csp + '\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n'
+        '  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()\n'
+        '  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin\n', encoding='utf-8')
     # 301 со всех старых адресов github.io (шаг 7)
     import redirects
     n301 = redirects.write(DIST, redirects.build(titles, title_langs, prefix, C['wave0']))

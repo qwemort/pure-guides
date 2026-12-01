@@ -10,7 +10,7 @@ document.querySelectorAll('.ms-tabs').forEach(function(bar){
 });
 // якоря: ссылка #credits, #where, #faq и т.п. открывает нужную вкладку; на телефоне без якоря первой идёт вкладка «Слова» (её ставит и встроенный скрипт, чтобы не мигало)
 function reveal(el){var p=el&&el.closest('[role=tabpanel][hidden]');while(p){var t=document.querySelector('[aria-controls="'+p.id+'"]');if(t)t.click();p=p.parentElement&&p.parentElement.closest('[role=tabpanel][hidden]')}}
-function toHash(){if(!location.hash)return;var e=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e){reveal(e);e.scrollIntoView()}}
+function toHash(){if(!location.hash)return;var e;try{e=document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(x){return}if(e){reveal(e);e.scrollIntoView()}}
 window.addEventListener('hashchange',toHash);toHash();
 // «следующая серия»: пересчёт по часам человека (зеркало site/episodes.py state()); сервер дал версию по UTC, тут она уточняется
 document.querySelectorAll('.ms-ep[data-ep]').forEach(function(box){

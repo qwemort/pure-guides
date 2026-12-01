@@ -4,6 +4,10 @@ export async function onRequestPost({ request, env }) {
   const wantsJson = (request.headers.get('Accept') || '').includes('application/json');
   const back = (ok) => wantsJson ? new Response(JSON.stringify({ ok }), { status: ok ? 200 : 400, headers: { 'content-type': 'application/json' } })
     : Response.redirect(new URL(`/request/?${ok ? 'ok' : 'err'}=1`, request.url).toString(), 303);
+  // Только с нашего сайта: форма с чужой страницы или из скрипта без Origin-заголовка браузера отклоняется (защита от подделки запроса).
+  const origin = request.headers.get('Origin');
+  if (origin && !['https://mutespoilers.com', 'https://mutespoilers.pages.dev'].includes(origin)) return back(false);
+  if (Number(request.headers.get('Content-Length') || 0) > 20000) return back(false);
   let f;
   try { f = await request.formData(); } catch { return back(false); }
   if (f.get('website')) return back(true);                       // ловушка для ботов
