@@ -327,13 +327,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
       {
         "type": "release_country",
         "date": "2026-09-21",
         "place": "Canada",
-        "note": "Black Clover Season 2 Episode 1 premiered theatrically in Canada.",
+        "note": "Season 2 Episode 1 premiered theatrically in limited release",
         "sources": [
           {
             "host": "aol.com",
@@ -347,68 +347,12 @@
         "type": "release_country",
         "date": "2026-09-21",
         "place": "United States",
-        "note": "Black Clover Season 2 Episode 1 premiered theatrically in the United States.",
+        "note": "Season 2 Episode 1 premiered theatrically in limited release",
         "sources": [
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
             "quote": "Black Clover Season 2 Episode 1 premiered theatrically in a limited release in both Canada and the United States on September 21 as part of Crunchyroll's Anime Night."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-03",
-        "place": "Japan",
-        "note": "Black Clover Season 2 began broadcasting on Japanese TV.",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/black-clover-asta-true-devil-union-form/",
-            "quote": "Black Clover Season 2 officially began , and with weekly episodes, fans can simply not get enough of the series."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-04",
-        "place": "Japan",
-        "note": "Anime Times, Lemino, U-NEXT, and Anime Hodai premiere date.",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
-            "quote": "Anime Times, Lemino, U-NEXT, and Anime Hodai have their premiere date set for October 4."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-07",
-        "place": "Japan",
-        "note": "BS TV Tokyo premiere date for Black Clover Season 2.",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
-            "quote": "BS TV Tokyo comes on air on October 7."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-08",
-        "place": "Japan",
-        "note": "Streaming platforms start streaming the anime in Japan.",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
-            "quote": "Amazon Prime Video, Disney+, Hulu, and ABEMA start streaming the anime on October 8."
           }
         ],
         "status": "reported"
@@ -426,21 +370,44 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-11-21",
+        "place": "",
+        "note": "Episode 9 leaked online early after accidental release",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/major-crunchyroll-blunder-officially-gives-black-clover-its-biggest-2026-setback/",
+            "quote": "Crunchyroll accidentally made Episode 9 available a week before its scheduled release, allowing some viewers to watch the next installment of the Spade Kingdom Raid early."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": null,
     "weekly": {
       "official_day": "saturday",
       "platform": "Crunchyroll",
-      "leak_day": "",
+      "leak_day": "saturday",
       "scan_day": "",
       "break_until": "",
       "sources": [
         {
           "host": "aol.com",
           "url": "https://www.aol.com/articles/black-clover-season-2-release-183500000.html"
+        },
+        {
+          "host": "fandomwire.com",
+          "url": "https://fandomwire.com/major-crunchyroll-blunder-officially-gives-black-clover-its-biggest-2026-setback/"
         }
       ]
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

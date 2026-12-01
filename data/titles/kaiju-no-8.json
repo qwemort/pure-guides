@@ -314,8 +314,22 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2026-09-05",
+        "place": "Japan",
+        "note": "First episode of Narumi's Week at Work premieres on YouTube",
+        "sources": [
+          {
+            "host": "polygon.com",
+            "url": "https://www.polygon.com/kaiju-no-8-new-season-narumis-week-at-work/",
+            "quote": "The first episode of Kaiju No. 8: Narumi's Week at Work premieres on Sept. 5"
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2027-01-01",
@@ -332,5 +346,10 @@
       }
     ],
     "threat": null
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

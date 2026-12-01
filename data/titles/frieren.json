@@ -301,8 +301,22 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
+      {
+        "type": "release_country",
+        "date": "2027-10-01",
+        "place": "Japan",
+        "note": "Frieren Season 3 scheduled for October 2027",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/frieren-beyond-journeys-end-confirms-final-2026-return-in-new-manga-series/",
+            "quote": "Frieren: Beyond Journey's End Season 3 is officially scheduled for October 2027."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "platform_later",
         "date": "",
@@ -332,5 +346,10 @@
         }
       ]
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }
