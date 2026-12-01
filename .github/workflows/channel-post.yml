@@ -1,0 +1,38 @@
+# Украинский Telegram-канал: бот сам постит по одному посту за запуск, 3 запуска в день (утро, день, вечер по Варшаве) = не больше 3 постов.
+# Тексты собирает tools/channel-posts.py из данных, прошедших ворота; чего нет, о том не пишет. Без секрета TELEGRAM_CHANNEL_ID ничего не отправляет.
+# Нужно от Антона (один раз): создать канал, добавить бота админом с правом «публиковать сообщения», в Secrets добавить TELEGRAM_CHANNEL_ID (@имя_канала или число -100…).
+name: channel-post
+on:
+  schedule:
+    - cron: '45 6 * * *'
+    - cron: '15 11 * * *'
+    - cron: '45 16 * * *'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'проба: только показать посты, не отправлять (1 = да)'
+        required: false
+        default: '1'
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry != '0' && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Память (что уже постили; ветка intel-memory, не сайт)
+        run: |
+          git fetch -q origin intel-memory || exit 0
+          git show origin/intel-memory:channel-posted.json > data/channel-posted.json 2>/dev/null || rm -f data/channel-posted.json
+      - name: Пост
+        run: |
+          if [ "$DRY" = 1 ] || [ -z "$TELEGRAM_CHANNEL_ID" ]; then python3 tools/channel-posts.py | tee -a "$GITHUB_STEP_SUMMARY"; [ -z "$TELEGRAM_CHANNEL_ID" ] && echo 'нет TELEGRAM_CHANNEL_ID: показал, не отправил'; exit 0; fi
+          python3 tools/channel-posts.py --send --max 1
+      - name: Запомнить отправленное
+        if: env.DRY != '1' && env.TELEGRAM_CHANNEL_ID != ''
+        run: "bash tools/mem-save.sh data/channel-posted.json 'Канал: что уже постили'"
