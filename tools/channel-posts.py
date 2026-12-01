@@ -5,6 +5,7 @@
   python3 tools/channel-posts.py [--date YYYY-MM-DD] [--max 3]        показать, что вышло бы (ничего не отправляет и не запоминает)
   python3 tools/channel-posts.py --send                                отправить в канал (TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID) и запомнить
 """
+import re
 import argparse, datetime as dt, json, os, sys, urllib.request
 from pathlib import Path
 
@@ -73,9 +74,13 @@ def level(t, today):
 
 
 def post(head, p1, p2, url):
-    """Голос Антона для Threads/Telegram: всё с маленькой буквы, коротко, без точки в конце абзаца. Ссылка последним абзацем."""
+    """Короткие строки, без точки в конце абзаца, с большой буквы в начале предложения. Ссылка последним абзацем."""
+    def cap(m):
+        return m.group(1) + m.group(2).upper()
     def fx(x):
-        return "\n".join(l.rstrip('.') for l in x.lower().split("\n"))
+        x = "\n".join(l.rstrip('.') for l in x.split("\n"))
+        x = re.sub(r'(^|\n|\. |«)([^\W\d_])', cap, x)
+        return x
     return fx(head) + "\n\n" + fx(p1) + "\n\n" + fx(p2) + "\n\n" + url
 
 
