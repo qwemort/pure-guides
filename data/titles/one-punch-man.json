@@ -327,8 +327,22 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
+      {
+        "type": "release_country",
+        "date": "2027-01-09",
+        "place": "Japan",
+        "note": "Season 3 Part 2 premieres in Japan",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/new-one-punch-man-season-3-trailer-confirms-release-date-for-2027-return-watch-now/",
+            "quote": "One-Punch Man Season 3 Part 2 will be making its debut in Japan on January 9th"
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "world_premiere",
         "date": "",
@@ -346,17 +360,22 @@
     ],
     "threat": null,
     "weekly": {
-      "official_day": "thursday",
-      "platform": "Viz Media (manga)",
-      "leak_day": "wednesday",
-      "scan_day": "tuesday",
-      "break_until": "",
+      "official_day": "saturday",
+      "platform": "TV Tokyo",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "2027-01-09",
       "sources": [
         {
           "host": "fandomwire.com",
-          "url": "https://fandomwire.com/one-punch-man-introduces-neo-heroes-immune-saitama/"
+          "url": "https://fandomwire.com/one-punch-man-season-3-part-2-new-trailer-january-2027-release-date/"
         }
       ]
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

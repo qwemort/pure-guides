@@ -327,13 +327,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
       {
-        "type": "release_country",
-        "date": "2026-09-25",
+        "type": "merch_leak",
+        "date": "2026-08-24",
         "place": "Japan",
-        "note": "Nike x One Piece collection global launch",
+        "note": "Nike x One Piece sneaker collection and launch details revealed",
         "sources": [
           {
             "host": "ibtimes.co.uk",
@@ -344,29 +344,15 @@
         "status": "reported"
       },
       {
-        "type": "release_country",
+        "type": "platform_later",
         "date": "2026-10-20",
         "place": "United States",
-        "note": "English dub of Elbaf arc premieres on Crunchyroll",
+        "note": "English dub for the Elbaph arc premieres on Crunchyroll",
         "sources": [
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/crunchyroll-announces-one-piece-elbaph-090000000.html",
             "quote": "Crunchyroll announces One Piece Elbaph arc English dub premiere for October 2026"
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-20",
-        "place": "India",
-        "note": "All 1180 episodes streaming on Crunchyroll in India",
-        "sources": [
-          {
-            "host": "telegraphindia.com",
-            "url": "https://www.telegraphindia.com/entertainment/all-1180-episodes-of-one-piece-are-now-streaming-in-india-on-crunchyroll/cid/2186308",
-            "quote": "All 1180 episodes of ‘One Piece’ are now streaming in India on Crunchyroll"
           }
         ],
         "status": "reported"
@@ -438,6 +424,20 @@
         "status": "confirmed"
       },
       {
+        "type": "platform_later",
+        "date": "2027-02-01",
+        "place": "United States",
+        "note": "The One Piece remake series to premiere on Netflix",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/one-piece-returns-netflix-with-levely-arc/",
+            "quote": "Netflix has confirmed a February 2027 premiere."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2027-06-01",
         "place": "Japan",
@@ -469,9 +469,9 @@
     "threat": null,
     "weekly": {
       "official_day": "sunday",
-      "platform": "Manga Plus (manga)",
-      "leak_day": "thursday",
-      "scan_day": "wednesday",
+      "platform": "Manga Plus",
+      "leak_day": "wednesday",
+      "scan_day": "thursday",
       "break_until": "",
       "sources": [
         {
@@ -484,5 +484,10 @@
         }
       ]
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }
