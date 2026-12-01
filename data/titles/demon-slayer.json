@@ -326,13 +326,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
       {
         "type": "platform_later",
         "date": "2026-07-28",
-        "place": "",
-        "note": "Infinity Castle Part 1 released on streaming services",
+        "place": "Japan",
+        "note": "Infinity Castle streaming release in Japan",
         "sources": [
           {
             "host": "gamerant.com",
@@ -346,7 +346,7 @@
         "type": "platform_later",
         "date": "2026-07-29",
         "place": "Japan",
-        "note": "Infinity Castle Part 1 physical DVD released in Japan",
+        "note": "Infinity Castle physical DVD release in Japan",
         "sources": [
           {
             "host": "gamerant.com",
@@ -358,9 +358,23 @@
       },
       {
         "type": "platform_later",
+        "date": "2026-07-29",
+        "place": "United States",
+        "note": "Infinity Castle movie released on Crunchyroll",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/demon-slayer-prime-video-2026-release/",
+            "quote": "The platform has had the Infinity Castle movie for U.S. audiences since July 29, 2026"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
         "date": "2026-09-28",
         "place": "United States",
-        "note": "Infinity Castle Part 1 released on Netflix in the US",
+        "note": "Infinity Castle Part 1 comes to Netflix",
         "sources": [
           {
             "host": "timesofindia.indiatimes.com",
@@ -374,6 +388,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-10-13",
+        "place": "North America",
+        "note": "All Demon Slayer episodes arrive on Prime Video",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/demon-slayer-prime-video-2026-release/",
+            "quote": "All four seasons of the Demon Slayer anime... are now available to watch on Prime Video... went live on October 13, 2026."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "early_screening",

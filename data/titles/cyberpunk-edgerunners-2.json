@@ -300,13 +300,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-07-03",
         "place": "Anime Expo",
-        "note": "First episode premiered live at Anime Expo",
+        "note": "First episode shown live at Anime Expo",
         "sources": [
           {
             "host": "aol.com",
@@ -317,18 +317,23 @@
         "status": "reported"
       },
       {
-        "type": "release_country",
+        "type": "world_premiere",
         "date": "2026-10-20",
         "place": "Netflix",
-        "note": "Released globally on Netflix",
+        "note": "Premiere date on Netflix",
         "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
+            "quote": "The new countdown for Cyberpunk: Edgerunners 2 now counts down to the premiere on October 20, 2026 . The show will be available on Netflix."
+          },
           {
             "host": "tbreak.com",
             "url": "https://tbreak.com/cyberpunk-edgerunners-2-october-20-release-date/",
             "quote": "Cyberpunk: Edgerunners 2 premieres globally on Netflix on October 20, 2026"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "platform_later",
