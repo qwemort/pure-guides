@@ -37,7 +37,7 @@ def check(titles, B):
                     B('R18c', f'дата факта не настоящая: {tag}')
             if d and rd and x.get('type') in PRE and (d - rd).days > 14:
                 B('R18b', f'«{x["type"]}» позже релиза на {(d - rd).days} дн: {tag}')
-            if not any((s or {}).get('url', '').startswith('http') for s in x.get('sources') or []):
+            if not any(str((s.get('url') if isinstance(s, dict) else s) or '').startswith('http') for s in x.get('sources') or []):   # 01.12: источник-строка не роняет проверку
                 B('R18c', f'нет источника с адресом: {tag}')
 
 

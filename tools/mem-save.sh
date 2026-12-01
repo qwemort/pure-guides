@@ -17,4 +17,4 @@ for i in 1 2 3 4 5; do
   [ "$ok" = 1 ] && { echo "память: $name записана"; exit 0; }
   echo "память: попытка $i не удалась, повторяю"; sleep $((i * 3))
 done
-echo "::warning::память $name не записалась"; exit 0
+echo "::warning::память $name не записалась"; [ "${MEM_STRICT:-0}" = 1 ] && exit 1; exit 0

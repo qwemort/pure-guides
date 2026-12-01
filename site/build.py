@@ -238,7 +238,8 @@ def home_page(lang, s, Hs, live, cards, today, titles):
         if (t.get('run') or {}).get('state') == 'ended': continue   # завершённым тайтлам ленту не показываем
         for x in ((t.get('intel') or {}).get('facts') or []):
             if x.get('type') not in kinds or not x.get('date'): continue
-            fd = dt.date.fromisoformat(x['date'])
+            try: fd = dt.date.fromisoformat(x['date'])
+            except ValueError: continue   # «2026-12-00»: день неизвестен (R18 это разрешает), в ленту не ставим
             if -45 <= (fd - today).days <= 14:
                 pl = x.get('place') or ''
                 news = kinds[x['type']] + (': ' + fpl.get(pl, pl) if pl and '.' not in pl and x['type'] in ('early_screening', 'world_premiere') else '')
