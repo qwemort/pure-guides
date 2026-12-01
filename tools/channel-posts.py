@@ -142,6 +142,17 @@ def tip(today):
     return (9, f'tip|{today.isoformat()}', post(G['h1'].replace('Як заглушити', 'як заглушити'), steps, 'так нову серію чи фільм не зіпсують чужі пости й коментарі, поки сам не подивишся', f'{BASE}/guides/{k}/'))
 
 
+def tg_html(text):
+    """01.12, Антон: голая ссылка и большая карточка сайта внизу выглядят помойно.
+    Последний абзац-ссылку превращаем в короткую текстовую ссылку, карточку отключаем."""
+    import html
+    body, _, url = text.rpartition('\n\n')
+    if not url.startswith('http'):
+        return html.escape(text)
+    label = 'Як заглушити в соцмережах' if '/guides/' in url else 'Слова для заглушення і дати'
+    return f'{html.escape(body)}\n\n<a href="{html.escape(url)}">{label} →</a>'
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,danger,soon,tip (ручной запуск)')
@@ -167,7 +178,7 @@ def main():
     if not tok or not chat:
         print('нет TELEGRAM_BOT_TOKEN или TELEGRAM_CHANNEL_ID, ничего не отправил'); sys.exit(1)
     for _, key, text in fresh:
-        req = urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendMessage', data=json.dumps({'chat_id': chat, 'text': text, 'disable_web_page_preview': False}).encode(), headers={'content-type': 'application/json'})
+        req = urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendMessage', data=json.dumps({'chat_id': chat, 'text': tg_html(text), 'parse_mode': 'HTML', 'link_preview_options': {'is_disabled': True}}).encode(), headers={'content-type': 'application/json'})
         try:
             r = json.load(urllib.request.urlopen(req, timeout=30))
         except urllib.error.HTTPError as e:   # 01.12: бот не админ, канал переименован и т.п. — падаем громко, сторож скажет Антону
