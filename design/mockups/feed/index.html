@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Макет: лента спойлеров</title>
+<style>
+@font-face{font-family:Archivo;font-weight:700;font-display:swap;src:url(../../../fonts/archivo-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#F4F5F3;--ink:#2A2D32;--muted:#666B66;--line:#E2E4E0;--cover:#3A3E45;
+ --night:#1E2125;--night-2:#272A30;--paper:#F4F5F3;--dim:#B4B8B3;--hot:#F6D860;
+ --s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--f-d:Archivo,"Arial Narrow",system-ui,sans-serif;--f-m:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;padding:14px var(--s4);border-bottom:1px solid var(--line);font:700 17px var(--f-d)}
+.pill{width:34px;height:12px;border-radius:8px;background:var(--cover)}
+.next{padding:var(--s5) var(--s4) var(--s4)}
+.next h2{margin:0 0 6px;font:700 28px/1.1 var(--f-d)}.next p{margin:0;color:var(--muted)}
+.feed{margin:var(--s5) 0 0;border-radius:0;background:var(--night);color:var(--paper)}
+.feed h2{margin:0;padding:var(--s5) var(--s4) var(--s3);font:700 36px/1 var(--f-d);color:var(--hot);overflow-wrap:anywhere}
+.win{height:560px;overflow:hidden;position:relative;border-top:3px solid var(--hot)}
+.win::before,.win::after{content:"";position:absolute;left:0;right:0;height:56px;z-index:2;pointer-events:none}
+.win::before{top:0;background:linear-gradient(var(--night),transparent)}
+.win::after{bottom:0;background:linear-gradient(transparent,var(--night))}
+.track{margin:0;padding:0;list-style:none;animation:up 48s linear infinite}
+.win:hover .track,.win:focus-within .track,.win:active .track{animation-play-state:paused}
+@keyframes up{to{transform:translateY(-50%)}}
+.it{padding:var(--s5) var(--s4);border-bottom:1px solid #3A3E45}
+.it a{display:block;color:inherit;text-decoration:none;min-height:44px}
+.it .t{display:flex;justify-content:space-between;gap:var(--s3);font:600 13px/1.3 var(--f-m);color:var(--dim)}
+.it .t b{color:var(--hot);font-weight:600;white-space:nowrap}
+.it .n{margin:10px 0 0;font:700 24px/1.2 var(--f-d)}
+.it a:focus-visible{outline:3px solid var(--paper);outline-offset:4px}
+.it.ok .t b::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--hot);margin-right:6px}
+@media (prefers-reduced-motion:reduce){.track{animation:none}.win{overflow-y:auto}.win::before,.win::after{display:none}}
+.sw{display:flex;gap:6px;padding:10px var(--s4);flex-wrap:wrap;background:var(--night-2)}
+.sw a{font:600 13px var(--f-m);color:var(--dim);text-decoration:none;padding:10px 12px;min-height:44px;border:1px solid #3A3E45;border-radius:8px}
+.sw a[aria-current]{color:var(--night);background:var(--paper)}
+.rows{list-style:none;margin:var(--s5) 0 0;padding:0}
+.rows li{display:flex;justify-content:space-between;align-items:center;gap:var(--s4);padding:var(--s4) 0;border-top:1px solid var(--line);font:700 18px var(--f-d)}
+.rows b{font:700 13px var(--f-d);background:var(--cover);color:var(--paper);padding:6px 10px;border-radius:8px}
+.rows b.w{background:var(--hot);color:var(--night)}
+@media (min-width:821px){.pg{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:var(--s6);max-width:1180px;margin:0 auto;padding:0 var(--s5);align-items:start}
+.feed{margin:var(--s5) 0 0;border-radius:14px;overflow:hidden;position:sticky;top:16px}.next{padding:var(--s6) 0}.win{height:620px}.top{padding:14px var(--s5)}}
+</style></head><body>
+<header class="top"><span class="pill"></span>mutespoilers</header>
+<main class="pg"><section class="next"><h2 id="h2"></h2><p id="p"></p><ul class="rows" id="rows"></ul></section>
+<section class="feed" aria-labelledby="fh"><h2 id="fh"></h2>
+<div class="win" tabindex="0"><ol class="track" id="tr"></ol></div>
+<nav class="sw" id="sw" aria-label="language"></nav></section></main>
+<script>
+const D={
+uk:{name:"ДЕСПОЙЛЕР.net",h:"Небезпечно цього тижня",p:"Оновлюється щодня за новинами й датами виходу.",items:[
+["15 груд","Месники: Судний день","Відкриваються рецензії",1],
+["15 груд","Дюна: Частина третя","Ранній IMAX-показ у Лондоні й Дубаї",0],
+["14 груд","Месники: Судний день","Світова прем’єра в Лос-Анджелесі",1],
+["14 груд","Боруто: Два сині вихори","Перший огляд розділу 40",0],
+["16 груд","Дюна: Частина третя","Платні перегляди в Індії",0],
+["17 груд","Месники: Судний день","Показ для друзів D23 у США",0]]},
+ru:{name:"ГДЕСПОЙЛЕР.net",h:"Опасно на этой неделе",p:"Обновляется каждый день по новостям и датам выхода.",items:[
+["15 дек","Мстители: Судный день","Открываются рецензии",1],
+["15 дек","Дюна: Часть третья","Ранний IMAX-показ в Лондоне и Дубае",0],
+["14 дек","Мстители: Судный день","Мировая премьера в Лос-Анджелесе",1],
+["14 дек","Боруто: Два синих вихря","Первый обзор главы 40",0],
+["16 дек","Дюна: Часть третья","Платные просмотры в Индии",0],
+["17 дек","Мстители: Судный день","Показ для друзей D23 в США",0]]},
+en:{name:"WHERESPOILER.net",h:"Danger this week",p:"Updated daily from news and release dates.",items:[
+["Dec 15","Avengers: Doomsday","Reviews go live",1],
+["Dec 15","Dune: Part Three","Early IMAX screenings in London and Dubai",0],
+["Dec 14","Avengers: Doomsday","World premiere in Los Angeles",1],
+["Dec 14","Boruto: Two Blue Vortex","First look at chapter 40",0],
+["Dec 16","Dune: Part Three","Paid previews in India",0],
+["Dec 17","Avengers: Doomsday","D23 members screening in the US",0]]},
+pl:{name:"GDZIESPOILER.net",h:"Niebezpiecznie w tym tygodniu",p:"Aktualizowane codziennie według newsów i dat premier.",items:[
+["15 gru","Avengers: Doomsday","Odblokowanie recenzji",1],
+["15 gru","Diuna: Część trzecia","Wczesne pokazy IMAX w Londynie i Dubaju",0],
+["14 gru","Avengers: Doomsday","Światowa premiera w Los Angeles",1],
+["14 gru","Boruto: Two Blue Vortex","Pierwszy rzut oka na rozdział 40",0],
+["16 gru","Diuna: Część trzecia","Płatne pokazy w Indiach",0],
+["17 gru","Avengers: Doomsday","Pokaz dla członków D23 w USA",0]]},
+"pt-BR":{name:"ONDESPOILER.net",h:"Perigo nesta semana",p:"Atualizado todo dia com notícias e datas de lançamento.",items:[
+["15 dez","Vingadores: Doomsday","Críticas liberadas",1],
+["15 dez","Duna: Parte Três","Sessões antecipadas em IMAX em Londres e Dubai",0],
+["14 dez","Vingadores: Doomsday","Estreia mundial em Los Angeles",1],
+["14 dez","Boruto: Two Blue Vortex","Primeiro olhar no capítulo 40",0],
+["16 dez","Duna: Parte Três","Pré-estreias pagas na Índia",0],
+["17 dez","Vingadores: Doomsday","Sessão para membros D23 nos EUA",0]]}};
+const q=new URLSearchParams(location.search).get("lang");const L=D[q]?q:"uk",d=D[L];
+document.documentElement.lang=L;const R={uk:[['Чорна куля','Витікає',0],['Ти можеш побачити все','Витікає',0],['Месники: Судний день','Шепочуться',1],['Дюна: Частина третя','Шепочуться',1]],ru:[['Чёрный шар','Утекает',0],['Ты можешь увидеть всё','Утекает',0],['Мстители: Судный день','Шепчутся',1],['Дюна: Часть третья','Шепчутся',1]]};const RR=R[L]||R.uk.map(x=>[x[0],x[1],x[2]]);rows.innerHTML=RR.map(r=>`<li>${r[0]}<b class="${r[2]?'w':''}">${r[1]}</b></li>`).join('');h2.textContent=d.h;p.textContent=d.p;fh.textContent=d.name;
+const li=d.items.map(i=>`<li class="it${i[3]?' ok':''}"><a href="#"><div class="t"><span>${i[1]}</span><b>${i[0]}</b></div><p class="n">${i[2]}</p></a></li>`).join("");
+tr.innerHTML=li+li;
+sw.innerHTML=Object.keys(D).map(k=>`<a href="?lang=${k}"${k===L?' aria-current="true"':''}>${k}</a>`).join("");
+</script></body></html>
