@@ -53,15 +53,15 @@
     "method": "How we check",
     "nav_more": "Request a title",
     "leak": "Leaks out now",
-    "feed_h": "ГДЕСПОЙЛЕР.net",
-    "feed_p": "What leaked or showed up early, and when. Facts only, never the details.",
+    "feed_h": "WHERESPOILER.net",
     "feed_t": {
      "leak": "Leak",
      "merch_leak": "Merch leak",
      "early_screening": "Early screening",
-     "review_embargo": "Reviews open",
-     "world_premiere": "Premiere"
-    }
+     "review_embargo": "Reviews go live",
+     "world_premiere": "World premiere"
+    },
+    "feed_pl": {}
    }
   },
   "ru": {
@@ -117,13 +117,24 @@
     "nav_more": "Попросить тайтл",
     "leak": "Уже сливы",
     "feed_h": "ГДЕСПОЙЛЕР.net",
-    "feed_p": "Что и когда утекло или показали раньше срока. Только сам факт, без подробностей.",
     "feed_t": {
      "leak": "Слив",
      "merch_leak": "Слив мерча",
      "early_screening": "Ранний показ",
-     "review_embargo": "Открылись рецензии",
-     "world_premiere": "Премьера"
+     "review_embargo": "Открываются рецензии",
+     "world_premiere": "Мировая премьера"
+    },
+    "feed_pl": {
+     "Australia": "Австралия",
+     "India": "Индия",
+     "Japan": "Япония",
+     "London": "Лондон",
+     "Los Angeles": "Лос-Анджелес",
+     "New York City": "Нью-Йорк",
+     "United Arab Emirates": "ОАЭ",
+     "United Kingdom": "Великобритания",
+     "United States": "США",
+     "United States and United Kingdom": "США и Великобритания"
     }
    }
   },
@@ -179,14 +190,25 @@
     "method": "Як ми перевіряємо",
     "nav_more": "Попросити тайтл",
     "leak": "Вже зливи",
-    "feed_h": "ГДЕСПОЙЛЕР.net",
-    "feed_p": "Що і коли витекло або показали раніше за термін. Лише сам факт, без подробиць.",
+    "feed_h": "ДЕСПОЙЛЕР.net",
     "feed_t": {
      "leak": "Злив",
      "merch_leak": "Злив мерчу",
      "early_screening": "Ранній показ",
-     "review_embargo": "Відкрилися рецензії",
-     "world_premiere": "Прем’єра"
+     "review_embargo": "Відкриваються рецензії",
+     "world_premiere": "Світова прем’єра"
+    },
+    "feed_pl": {
+     "Australia": "Австралія",
+     "India": "Індія",
+     "Japan": "Японія",
+     "London": "Лондон",
+     "Los Angeles": "Лос-Анджелес",
+     "New York City": "Нью-Йорк",
+     "United Arab Emirates": "ОАЕ",
+     "United Kingdom": "Британія",
+     "United States": "США",
+     "United States and United Kingdom": "США й Британія"
     }
    }
   },
@@ -242,14 +264,25 @@
     "method": "Jak sprawdzamy",
     "nav_more": "Poproś o tytuł",
     "leak": "Już są przecieki",
-    "feed_h": "ГДЕСПОЙЛЕР.net",
-    "feed_p": "Co i kiedy wyciekło albo pokazano przed czasem. Tylko sam fakt, bez szczegółów.",
+    "feed_h": "GDZIESPOILER.net",
     "feed_t": {
      "leak": "Przeciek",
      "merch_leak": "Przeciek gadżetów",
-     "early_screening": "Pokaz przedpremierowy",
-     "review_embargo": "Odblokowane recenzje",
-     "world_premiere": "Premiera"
+     "early_screening": "Wczesny pokaz",
+     "review_embargo": "Odblokowanie recenzji",
+     "world_premiere": "Światowa premiera"
+    },
+    "feed_pl": {
+     "Australia": "Australia",
+     "India": "Indie",
+     "Japan": "Japonia",
+     "London": "Londyn",
+     "Los Angeles": "Los Angeles",
+     "New York City": "Nowy Jork",
+     "United Arab Emirates": "ZEA",
+     "United Kingdom": "Wielka Brytania",
+     "United States": "USA",
+     "United States and United Kingdom": "USA i Wielka Brytania"
     }
    }
   },
@@ -305,14 +338,25 @@
     "method": "Como verificamos",
     "nav_more": "Pedir um título",
     "leak": "Vazamentos já saíram",
-    "feed_h": "ГДЕСПОЙЛЕР.net",
-    "feed_p": "O que vazou ou apareceu antes da hora, e quando. Só o fato, nunca os detalhes.",
+    "feed_h": "ONDESPOILER.net",
     "feed_t": {
      "leak": "Vazamento",
      "merch_leak": "Vazamento de produtos",
      "early_screening": "Sessão antecipada",
      "review_embargo": "Críticas liberadas",
-     "world_premiere": "Estreia"
+     "world_premiere": "Estreia mundial"
+    },
+    "feed_pl": {
+     "Australia": "Austrália",
+     "India": "Índia",
+     "Japan": "Japão",
+     "London": "Londres",
+     "Los Angeles": "Los Angeles",
+     "New York City": "Nova York",
+     "United Arab Emirates": "Emirados Árabes",
+     "United Kingdom": "Reino Unido",
+     "United States": "EUA",
+     "United States and United Kingdom": "EUA e Reino Unido"
     }
    }
   }

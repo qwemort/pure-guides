@@ -12,7 +12,6 @@
  </div>
  {% if not danger_html %}<p class="ms-chips">{% for c in chips %}<a href="{{ c.href }}">{{ c.name }}</a>{% endfor %}</p>{% endif %}
 </div>
-<div class="ms-side">
 {% if not danger_html %}<aside class="ms-next" aria-labelledby="next-h">
  <div class="ms-sec-head"><h2 id="next-h">{{ T.cal_h }}</h2>
   <div class="ms-ftabs" role="group">{% for f in filters %}<button type="button" data-f="{{ f.k }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ f.label }}</button>{% endfor %}</div></div>
@@ -21,14 +20,9 @@
  {% endfor %}</ol>
  <p><a href="{{ cal_href }}">{{ T.cal_all }}</a></p>
 </aside>{% endif %}
-{% if feed %}<aside class="ms-feed" aria-labelledby="feed-h">
- <div class="ms-sec-head"><h2 id="feed-h">{{ T.feed_h }}</h2><p class="muted">{{ T.feed_p }}</p></div>
- <ol class="ms-feed-list" tabindex="0">
- {% for f in feed %}<li><span class="ms-cal-d"><span class="ms-st{{ ' ok' if f.ok else '' }}">{{ f.date }}</span></span><a href="{{ f.href }}">{{ f.name }}</a><span class="ms-cal-k">{{ f.kind }}</span></li>
- {% endfor %}</ol>
-</aside>{% endif %}
-</div>
 </section>
+<div class="ms-mid{{ ' has-feed' if feed else '' }}">
+<div class="ms-mid-main">
 {% if danger_html %}{{ danger_html | safe }}{% else %}
 <section class="ms-radar" aria-labelledby="radar-h">
  <div class="ms-sec-head"><h2 id="radar-h">{{ T.radar_h }}</h2><p class="muted">{{ T.radar_p }}</p></div>
@@ -40,6 +34,15 @@
  </a></li>
  {% endfor %}</ul>
 </section>{% endif %}
+</div>
+{% if feed %}{% set dup = false %}<aside class="ms-feed" aria-labelledby="feed-h">
+ <h2 id="feed-h">{{ T.feed_h }}</h2>
+ <div class="ms-fwin" tabindex="0"><ol class="ms-ftrack">
+ {% for f in feed %}<li class="ms-fi{{ ' ok' if f.ok else '' }}"><a href="{{ f.href }}"{{ ' tabindex="-1"' if dup else '' }}><span class="ms-ft"><span>{{ f.name }}</span><b>{{ f.date }}</b></span><span class="ms-fn">{{ f.news }}</span></a></li>{% endfor %}
+ {% set dup = true %}{% for f in feed %}<li aria-hidden="true" class="ms-fi{{ ' ok' if f.ok else '' }}"><a href="{{ f.href }}"{{ ' tabindex="-1"' if dup else '' }}><span class="ms-ft"><span>{{ f.name }}</span><b>{{ f.date }}</b></span><span class="ms-fn">{{ f.news }}</span></a></li>{% endfor %}
+ </ol></div>
+</aside>{% endif %}
+</div>
 
 <section class="ms-strip">
  <p class="ms-strip-m"><span>{{ T.strip_m }}</span>{% for g in guides %}<a href="{{ g.href }}">{{ g.label }}</a>{% endfor %}</p>
