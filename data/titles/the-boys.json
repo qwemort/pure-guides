@@ -322,22 +322,8 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
-      {
-        "type": "release_country",
-        "date": "2026-03-01",
-        "place": "",
-        "note": "The Boys: Trigger Warning VR game released in March.",
-        "sources": [
-          {
-            "host": "collider.com",
-            "url": "https://collider.com/the-boys-trigger-warning-homelander-recast-jake-green/",
-            "quote": "The Boys: Trigger Warning , the VR game that was released back in March."
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "world_premiere",
         "date": "2027-01-01",
@@ -354,5 +340,10 @@
       }
     ],
     "threat": null
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
       {
         "type": "release_country",
@@ -339,9 +339,14 @@
             "host": "in.ign.com",
             "url": "https://in.ign.com/mashle-muscles-and-magic/276814/mashle-magic-and-muscles-season-3-release-date-revealed-in-new-trailer",
             "quote": "Mashle: Magic and Muscles Season 3 will premiere on January 9, 2027."
+          },
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/mashle-season-3-confirms-crunchyroll-release-date-with-new-trailer-watch/",
+            "quote": "The Tri-Magicathlon Divine Visionary Final Exam Arc will be making its debut early next year as part of the Winter 2027 anime schedule , and it will be streaming exclusively with Crunchyroll when it hits on January 9th."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -353,11 +358,28 @@
             "host": "comicbook.com",
             "url": "https://comicbook.com/anime/news/new-mashle-live-action-movie-reveals-best-look-at-its-hero-yet/",
             "quote": "The movie will hit the Japanese theatres on March 19th, 2027."
+          },
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/mashle-magic-and-muscles-live-action-trailer-release-date-harry-potter-rival/",
+            "quote": "the adaptation will premiere on March 19, 2027, with Toho handling Japanese distribution."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
-    "threat": null
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2026-12-26",
+      "leaking_from": "2027-01-06",
+      "everyone_knows_from": "2027-01-17",
+      "all_clear": "2027-01-30",
+      "first_out": "2027-01-09"
+    }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

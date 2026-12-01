@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
       {
         "type": "release_country",
@@ -441,6 +441,39 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "",
+        "place": "South Korea",
+        "note": "Solo Leveling Season 3 target release window",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/solo-leveling-season-3-release-update/",
+            "quote": "target release date for Solo Leveling Season 3 would be between 2027 and 2028."
+          },
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/netflix-solo-leveling-live-action-release-date-update-2028/",
+            "quote": "The series has now received an official release window of 2028."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "",
+        "place": "United States",
+        "note": "Reportedly targeting 2028 release window",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/new-solo-leveling-live-action-series-just-took-a-promising-step-closer-to-release/",
+            "quote": "Financial News , however, may have just confirmed a 2028 release window for the series."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
@@ -464,5 +497,10 @@
         }
       ]
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

@@ -301,13 +301,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-09-27",
         "place": "Japan",
-        "note": "Early streaming access on Prime Video in Japan",
+        "note": "Early access streaming on Prime Video in Japan before TV",
         "sources": [
           {
             "host": "aol.com",
@@ -318,15 +318,34 @@
         "status": "reported"
       },
       {
-        "type": "world_premiere",
+        "type": "release_country",
         "date": "2026-10-02",
         "place": "Japan",
-        "note": "Japanese television broadcast premiere",
+        "note": "Broadcast premiere on Japanese television",
         "sources": [
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/overgeared-episode-1-release-date-090000000.html",
-            "quote": "Overgeared Episode 1 will air in Japan on Friday, October 2, at 11:30 PM JST."
+            "quote": "Overgeared Episode 1 will air in Japan on Friday, October 2, at 11:30 PM JST ."
+          },
+          {
+            "host": "radiotimes.com",
+            "url": "https://www.radiotimes.com/tv/fantasy/anime/overgeared-release-schedule/",
+            "quote": "The Overgeared release schedule started on 2 October 2026 when the first episode aired on Crunchyroll."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-10-04",
+        "place": "Japan",
+        "note": "Available on additional platforms after Prime Video exclusive window",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/overgeared-episode-1-release-date-090000000.html",
+            "quote": "After the expiration of exclusive rights for Prime Video, Overgeared Episode 1 will be made available to additional companies on October 4."
           }
         ],
         "status": "reported"
@@ -341,6 +360,20 @@
             "host": "invenglobal.com",
             "url": "https://www.invenglobal.com/articles/28217/nexons-new-mmorpg-overgeared-launches-november-26",
             "quote": "Nexon's new MMORPG 'Overgeared' will officially launch at midnight on November 26."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-26",
+        "place": "South Korea",
+        "note": "MMORPG game launch in South Korea, Taiwan, Hong Kong, and Macau",
+        "sources": [
+          {
+            "host": "invenglobal.com",
+            "url": "https://www.invenglobal.com/articles/29143/nexon-officially-launches-temppal-overgeared-on-pc-and-mobile",
+            "quote": "Nexon officially launched the MMORPG Temppal: Overgeared, developed by GrayGames, in Korea, Taiwan, Hong Kong, and Macau at midnight on November 26."
           }
         ],
         "status": "reported"
@@ -360,5 +393,10 @@
         }
       ]
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

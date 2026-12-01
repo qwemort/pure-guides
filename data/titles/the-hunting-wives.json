@@ -294,8 +294,22 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2025-07-21",
+        "place": "",
+        "note": "Season 1 released on Netflix on July 21, 2025",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/season-3-hunting-wives-everything-130000570.html",
+            "quote": "Season 1 of The Hunting Wives released all episodes on July 21, 2025."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "world_premiere",
         "date": "2026-11-26",
@@ -314,8 +328,27 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-26",
+        "place": "United States",
+        "note": "Season 2 released on Netflix on November 26, 2026",
+        "sources": [
+          {
+            "host": "thetab.com",
+            "url": "https://thetab.com/filmshrine/2026/11/25/the-hunting-wives-season-2-netflix-release-date-time-cast-episode-details/",
+            "quote": "The Hunting Wives season 2 lands on Netflix on Thursday, November 26, 2026 at 12am PT / 3am ET."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": null
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

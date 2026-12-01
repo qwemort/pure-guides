@@ -302,7 +302,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
       {
         "type": "world_premiere",
@@ -377,9 +377,14 @@
             "host": "deadline.com",
             "url": "https://deadline.com/gallery/only-murders-in-the-building-season-6-london-premiere-red-carpet-photos-hulu/",
             "quote": "and on Disney+ internationally."
+          },
+          {
+            "host": "standard.co.uk",
+            "url": "https://www.standard.co.uk/showbiz/only-murders-in-the-building-season-6-trailer-london-release-date-b1305091.html",
+            "quote": "The Emmy Award -winning series will return to Disney+ on December 8, with the upcoming episodes marking the first time the much-loved characters have left the States."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": {
@@ -390,5 +395,10 @@
       "all_clear": "2026-12-29",
       "first_out": "2026-11-23"
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

@@ -1,290 +1,295 @@
 {
- "id": "reincarnated-sword-2",
- "slug": "reincarnated-as-a-sword",
- "media": "anime",
- "url": "/anime/reincarnated-as-a-sword/",
- "names": {
-  "en": "Reincarnated as a Sword",
-  "ru": "Перерождение в меч",
-  "uk": "Переродження в меч",
-  "pl": "Reincarnated as a Sword",
-  "de": "Reincarnated as a Sword",
-  "fr": "Reincarnated as a Sword",
-  "es": "Reincarnated as a Sword",
-  "it": "Reincarnated as a Sword",
-  "pt-BR": "Reincarnated as a Sword",
-  "tr": "Reincarnated as a Sword",
-  "ja": "転生したら剣でした",
-  "ko": "전생했더니 검이었습니다",
-  "zh-CN": "转生成为魔剑"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2022-10-05"
- },
- "season": null,
- "wikidata": "Q110962162",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tensei shitara ken deshita",
-    "tenken"
-   ],
-   "balanced": [
-    "black cat tribe"
-   ]
+  "id": "reincarnated-sword-2",
+  "slug": "reincarnated-as-a-sword",
+  "media": "anime",
+  "url": "/anime/reincarnated-as-a-sword/",
+  "names": {
+    "en": "Reincarnated as a Sword",
+    "ru": "Перерождение в меч",
+    "uk": "Переродження в меч",
+    "pl": "Reincarnated as a Sword",
+    "de": "Reincarnated as a Sword",
+    "fr": "Reincarnated as a Sword",
+    "es": "Reincarnated as a Sword",
+    "it": "Reincarnated as a Sword",
+    "pt-BR": "Reincarnated as a Sword",
+    "tr": "Reincarnated as a Sword",
+    "ja": "転生したら剣でした",
+    "ko": "전생했더니 검이었습니다",
+    "zh-CN": "转生成为魔剑"
   },
-  "de": {
-   "basic": [
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tensei shitara ken deshita",
-    "tenken"
-   ],
-   "balanced": [
-    "black cat tribe"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2022-10-05"
   },
-  "es": {
-   "basic": [
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tensei shitara ken deshita",
-    "tenken"
-   ],
-   "balanced": [
-    "black cat tribe"
-   ]
+  "season": null,
+  "wikidata": "Q110962162",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tensei shitara ken deshita",
+        "tenken"
+      ],
+      "balanced": [
+        "black cat tribe"
+      ]
+    },
+    "de": {
+      "basic": [
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tensei shitara ken deshita",
+        "tenken"
+      ],
+      "balanced": [
+        "black cat tribe"
+      ]
+    },
+    "es": {
+      "basic": [
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tensei shitara ken deshita",
+        "tenken"
+      ],
+      "balanced": [
+        "black cat tribe"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tensei shitara ken deshita",
+        "tenken"
+      ],
+      "balanced": [
+        "black cat tribe"
+      ]
+    },
+    "it": {
+      "basic": [
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tensei shitara ken deshita",
+        "tenken"
+      ],
+      "balanced": [
+        "black cat tribe"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "転生したら剣でした",
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tenken"
+      ],
+      "balanced": [
+        "黒猫族"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "전생했더니 검이었습니다",
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tenken"
+      ],
+      "balanced": [
+        "흑묘족"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tensei shitara ken deshita",
+        "tenken"
+      ],
+      "balanced": [
+        "black cat tribe"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tensei shitara ken deshita",
+        "tenken"
+      ],
+      "balanced": [
+        "black cat tribe"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "перерождение в меч",
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tenken"
+      ],
+      "balanced": [
+        "чёрные кошки"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tensei shitara ken deshita",
+        "tenken"
+      ],
+      "balanced": [
+        "black cat tribe"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "переродження в меч",
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tenken"
+      ],
+      "balanced": [
+        "чорні коти"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "转生成为魔剑",
+        "reincarnated as a sword",
+        "reincarnated as a sword season 2",
+        "tenken"
+      ],
+      "balanced": [
+        "黑猫族"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tensei shitara ken deshita",
-    "tenken"
-   ],
-   "balanced": [
-    "black cat tribe"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Reincarnated as a Sword",
+      "desc": "Reincarnated as a Sword adapts a light novel and manga that are ahead of the anime. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The anime adapts Yuu Tanaka's light novels and their manga, which are well ahead of the show.",
+      "why_h": "Fran's journey is mapped out in the novels",
+      "why": "<p>Readers know Fran's later evolutions, new skills for the sword and the big fights ahead. Those come up as screenshots of manga pages and novel illustrations.</p><p>Mute the title with Fran, Teacher and words like light novel, manga and evolution.</p>"
+    },
+    "ru": {
+      "name": "Перерождение в меч",
+      "desc": "«Перерождение в меч» экранизирует ранобэ и мангу, которые впереди аниме. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Аниме экранизирует ранобэ Юу Танаки и мангу по нему, а они заметно впереди сериала.",
+      "why_h": "Путь Фран уже расписан в романах",
+      "why": "<p>Читатели знают будущие эволюции Фран, новые навыки меча и крупные битвы впереди. Это всплывает скринами страниц манги и иллюстрациями из ранобэ.</p><p>Мьють название вместе с «Фран», «Учитель» и словами «ранобэ», «манга» и «эволюция».</p>"
+    },
+    "uk": {
+      "name": "Переродження в меч"
+    },
+    "pl": {
+      "name": "Reincarnated as a Sword",
+      "desc": "Reincarnated as a Sword adaptuje light novel i mangę, które są przed anime. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Anime adaptuje light novel Yuu Tanaki i mangę na jej podstawie, które są wyraźnie przed serialem.",
+      "why_h": "Droga Fran jest rozpisana w powieściach",
+      "why": "<p>Czytelnicy znają późniejsze ewolucje Fran, nowe umiejętności miecza i duże walki. Wychodzą jako zrzuty stron mangi i ilustracje z powieści.</p><p>Wycisz tytuł razem z Fran, Teacher i słowami light novel, manga i ewolucja.</p>"
+    },
+    "de": {
+      "name": "Reincarnated as a Sword"
+    },
+    "fr": {
+      "name": "Reincarnated as a Sword"
+    },
+    "es": {
+      "name": "Reincarnated as a Sword"
+    },
+    "it": {
+      "name": "Reincarnated as a Sword"
+    },
+    "pt-BR": {
+      "name": "Reincarnated as a Sword",
+      "desc": "Reincarnated as a Sword adapta uma light novel e um mangá que estão à frente do anime. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O anime adapta as light novels de Yuu Tanaka e o mangá delas, que estão bem à frente da série.",
+      "why_h": "A jornada de Fran já está nas novels",
+      "why": "<p>Os leitores conhecem as evoluções futuras de Fran, as novas habilidades da espada e as grandes lutas. Isso aparece em prints do mangá e ilustrações das novels.</p><p>Silencie o título com Fran, Mestre e palavras como light novel, mangá e evolução.</p>"
+    },
+    "tr": {
+      "name": "Reincarnated as a Sword"
+    },
+    "ja": {
+      "name": "転生したら剣でした"
+    },
+    "ko": {
+      "name": "전생했더니 검이었습니다"
+    },
+    "zh-CN": {
+      "name": "转生成为魔剑"
+    }
   },
-  "it": {
-   "basic": [
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tensei shitara ken deshita",
-    "tenken"
-   ],
-   "balanced": [
-    "black cat tribe"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-reincarnated-as-a-sword-spoilers.html",
+      "block/reincarnated-sword-2.html",
+      "mute-list/reincarnated-sword-2.html"
+    ],
+    "de": [
+      "avoid-reincarnated-as-a-sword-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-reincarnated-as-a-sword-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-reincarnated-as-a-sword-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-reincarnated-as-a-sword-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-reincarnated-as-a-sword-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-reincarnated-as-a-sword-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-reincarnated-as-a-sword-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-reincarnated-as-a-sword-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-reincarnated-as-a-sword-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-reincarnated-as-a-sword-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-reincarnated-as-a-sword-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-reincarnated-as-a-sword-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "転生したら剣でした",
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tenken"
-   ],
-   "balanced": [
-    "黒猫族"
-   ]
+  "legacy": {
+    "page": "avoid-reincarnated-as-a-sword-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "전생했더니 검이었습니다",
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tenken"
-   ],
-   "balanced": [
-    "흑묘족"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tensei shitara ken deshita",
-    "tenken"
-   ],
-   "balanced": [
-    "black cat tribe"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tensei shitara ken deshita",
-    "tenken"
-   ],
-   "balanced": [
-    "black cat tribe"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "перерождение в меч",
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tenken"
-   ],
-   "balanced": [
-    "чёрные кошки"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tensei shitara ken deshita",
-    "tenken"
-   ],
-   "balanced": [
-    "black cat tribe"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "переродження в меч",
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tenken"
-   ],
-   "balanced": [
-    "чорні коти"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "转生成为魔剑",
-    "reincarnated as a sword",
-    "reincarnated as a sword season 2",
-    "tenken"
-   ],
-   "balanced": [
-    "黑猫族"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Reincarnated as a Sword",
-   "desc": "Reincarnated as a Sword adapts a light novel and manga that are ahead of the anime. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The anime adapts Yuu Tanaka's light novels and their manga, which are well ahead of the show.",
-   "why_h": "Fran's journey is mapped out in the novels",
-   "why": "<p>Readers know Fran's later evolutions, new skills for the sword and the big fights ahead. Those come up as screenshots of manga pages and novel illustrations.</p><p>Mute the title with Fran, Teacher and words like light novel, manga and evolution.</p>"
-  },
-  "ru": {
-   "name": "Перерождение в меч",
-   "desc": "«Перерождение в меч» экранизирует ранобэ и мангу, которые впереди аниме. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Аниме экранизирует ранобэ Юу Танаки и мангу по нему, а они заметно впереди сериала.",
-   "why_h": "Путь Фран уже расписан в романах",
-   "why": "<p>Читатели знают будущие эволюции Фран, новые навыки меча и крупные битвы впереди. Это всплывает скринами страниц манги и иллюстрациями из ранобэ.</p><p>Мьють название вместе с «Фран», «Учитель» и словами «ранобэ», «манга» и «эволюция».</p>"
-  },
-  "uk": {
-   "name": "Переродження в меч"
-  },
-  "pl": {
-   "name": "Reincarnated as a Sword",
-   "desc": "Reincarnated as a Sword adaptuje light novel i mangę, które są przed anime. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Anime adaptuje light novel Yuu Tanaki i mangę na jej podstawie, które są wyraźnie przed serialem.",
-   "why_h": "Droga Fran jest rozpisana w powieściach",
-   "why": "<p>Czytelnicy znają późniejsze ewolucje Fran, nowe umiejętności miecza i duże walki. Wychodzą jako zrzuty stron mangi i ilustracje z powieści.</p><p>Wycisz tytuł razem z Fran, Teacher i słowami light novel, manga i ewolucja.</p>"
-  },
-  "de": {
-   "name": "Reincarnated as a Sword"
-  },
-  "fr": {
-   "name": "Reincarnated as a Sword"
-  },
-  "es": {
-   "name": "Reincarnated as a Sword"
-  },
-  "it": {
-   "name": "Reincarnated as a Sword"
-  },
-  "pt-BR": {
-   "name": "Reincarnated as a Sword",
-   "desc": "Reincarnated as a Sword adapta uma light novel e um mangá que estão à frente do anime. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O anime adapta as light novels de Yuu Tanaka e o mangá delas, que estão bem à frente da série.",
-   "why_h": "A jornada de Fran já está nas novels",
-   "why": "<p>Os leitores conhecem as evoluções futuras de Fran, as novas habilidades da espada e as grandes lutas. Isso aparece em prints do mangá e ilustrações das novels.</p><p>Silencie o título com Fran, Mestre e palavras como light novel, mangá e evolução.</p>"
-  },
-  "tr": {
-   "name": "Reincarnated as a Sword"
-  },
-  "ja": {
-   "name": "転生したら剣でした"
-  },
-  "ko": {
-   "name": "전생했더니 검이었습니다"
-  },
-  "zh-CN": {
-   "name": "转生成为魔剑"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-reincarnated-as-a-sword-spoilers.html",
-   "block/reincarnated-sword-2.html",
-   "mute-list/reincarnated-sword-2.html"
-  ],
-  "de": [
-   "avoid-reincarnated-as-a-sword-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-reincarnated-as-a-sword-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-reincarnated-as-a-sword-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-reincarnated-as-a-sword-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-reincarnated-as-a-sword-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-reincarnated-as-a-sword-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-reincarnated-as-a-sword-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-reincarnated-as-a-sword-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-reincarnated-as-a-sword-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-reincarnated-as-a-sword-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-reincarnated-as-a-sword-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-reincarnated-as-a-sword-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-reincarnated-as-a-sword-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }
