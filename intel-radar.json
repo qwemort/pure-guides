@@ -1160,27 +1160,27 @@
     "origin": "base"
    },
    "\"{name}\" international release": {
-    "runs": 138,
+    "runs": 139,
     "hits": 15,
     "origin": "base"
    },
    "\"{name}\" leak": {
-    "runs": 138,
+    "runs": 139,
     "hits": 10,
     "origin": "base"
    },
    "\"{name}\" episode schedule": {
-    "runs": 138,
+    "runs": 139,
     "hits": 18,
     "origin": "base"
    },
    "\"{name}\" manga leaks": {
-    "runs": 138,
+    "runs": 139,
     "hits": 7,
     "origin": "base"
    },
    "\"{name}\" chapter spoilers leaks when": {
-    "runs": 125,
+    "runs": 126,
     "hits": 1,
     "origin": "base"
    },
@@ -1220,7 +1220,7 @@
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" release schedule time": {
-    "runs": 113,
+    "runs": 114,
     "hits": 15,
     "origin": "ai 2026-11-28"
    },
@@ -1235,22 +1235,22 @@
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" episode release date international": {
-    "runs": 105,
+    "runs": 106,
     "hits": 2,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" release schedule": {
-    "runs": 94,
+    "runs": 95,
     "hits": 55,
     "origin": "ai 2026-11-29"
    },
    "\"{name}\" premiere date": {
-    "runs": 94,
+    "runs": 95,
     "hits": 14,
     "origin": "ai 2026-11-29"
    },
    "\"{name}\" episode release": {
-    "runs": 94,
+    "runs": 95,
     "hits": 22,
     "origin": "ai 2026-11-29"
    },
@@ -1265,7 +1265,7 @@
     "origin": "ai 2026-11-30"
    },
    "\"{name}\" chapter leak schedule": {
-    "runs": 47,
+    "runs": 48,
     "hits": 1,
     "origin": "ai 2026-11-30"
    },
@@ -1700,5 +1700,5 @@
   "2026-11-28 + series: \"{name}\" chapter leak schedule",
   "2026-11-28 + series: \"{name}\" raw leaks release day"
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }
