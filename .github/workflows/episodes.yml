@@ -1,0 +1,50 @@
+# Расписание серий для страниц тайтлов (Антон 01.12.2026). Как устроен — шапка tools/episodes.mjs.
+# Каждый день 04:11 UTC (до утренней сборки сайта у людей): AniList (аниме) + TVmaze (сериалы) → data/episodes.json → пересборка сайта.
+# В Telegram пишет ТОЛЬКО при проблеме (источник не ответил) или когда появились тайтлы «не уверен» (раз в день, не чаще).
+name: episodes
+on:
+  schedule:
+    - cron: '11 4 * * *'
+  workflow_dispatch:
+    inputs:
+      dry: { description: 'Пробный прогон, файл не записывать (1 = да)', default: '0' }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: episodes, cancel-in-progress: false }
+jobs:
+  episodes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - name: Собрать расписание
+        run: |
+          mkdir -p out
+          node tools/episodes.mjs $([ "${{ github.event.inputs.dry }}" = 1 ] && echo --dry)
+          cat out/episodes-report.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+      - name: Записать и пересобрать сайт
+        if: github.event.inputs.dry != '1'
+        run: |
+          bash tools/push-main.sh "Расписание серий $(date -u +%F)" data/episodes.json
+          gh workflow run ms-build.yml --ref main && echo "сайт пересобирается" || echo 'сборка сайта запустится по расписанию'
+      - name: Сообщить Антону, только если есть о чём
+        run: |
+          if grep -q '^Ошибки:' out/episodes-report.txt 2>/dev/null || grep -q 'не отвечает' out/episodes-report.txt 2>/dev/null; then
+            printf '📺 Расписание серий: источник не ответил, на сайте остаются вчерашние данные (через 3 дня клетка сама скроется).\n\n%s' "$(head -c 1200 out/episodes-report.txt)" > out/tg.txt
+            node tools/tg.mjs send out/tg.txt '[]'
+          elif [ ! -f data/episodes-reported.txt ] || ! diff -q <(sed -n '/^Не показываем:/,/^Ошибки:/p' out/episodes-report.txt | sort) data/episodes-reported.txt >/dev/null; then
+            N=$(sed -n '/^Не показываем:/,$p' out/episodes-report.txt | grep -c '[^[:space:]]' || true)
+            if [ "${N:-0}" -gt 1 ]; then
+              printf '📺 Расписание серий: не уверен насчёт тайтлов, на сайте их нет. Список:\n\n%s' "$(sed -n '/^Не показываем:/,$p' out/episodes-report.txt | head -c 1500)" > out/tg.txt
+              node tools/tg.mjs send out/tg.txt '[]'
+            fi
+            sed -n '/^Не показываем:/,/^Ошибки:/p' out/episodes-report.txt | sort > data/episodes-reported.txt
+            [ "${{ github.event.inputs.dry }}" = 1 ] || bash tools/push-main.sh "Расписание серий: список сомнений отправлен" data/episodes-reported.txt
+          fi

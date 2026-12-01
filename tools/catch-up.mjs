@@ -23,6 +23,7 @@ const JOBS = {
   'anime-radar.yml': {}, 'mutelists.yml': {}, 'news.yml': {}, 'spoiler-danger.yml': {}, 'title-dates.yml': {}, 'weekly-report.yml': {},
   'fp-fuzzer.yml': {}, 'privacy-proof.yml': {},
   'daily-post.yml': { inputs: { step: 'draft', regen: '0' }, crons: ['7 8 * * *'] },   // 01.12: утренний черновик поста дня GitHub пропустил; только черновик (в режиме одобрения не публикует, вечерний выход — отдельный cron)
+  'episodes.yml': { crons: ['11 4 * * *'] },   // 01.12: расписание серий раз в день
   'title-intel.yml': {}, 'new-titles.yml': { inputs: { max: '3', dry: '0' } },   // 29.11: разведка опоздала на 9 ч, воскресные тайтлы GitHub пропустил
 };
 const api = async (p, opt = {}) => {
