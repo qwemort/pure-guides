@@ -47,9 +47,21 @@ export async function updates(offset, timeout = 50) {
   return r.result || [];
 }
 
+// 01.12.2026 Антон: «чтобы бот писал в Telegram по-русски, а не на английском». Английские фразы (заметки фактов, причины) переводит Gemini;
+// не вышло или нет ключа: шлём как было, уведомление не должно ломаться.
+async function ruText(text) {
+  const eng = (text.match(/[A-Za-z][A-Za-z'’-]+/g) || []).length;
+  if (eng < 6 || !process.env.GEMINI_API_KEY) return text;
+  try {
+    const { gemini } = await import('./lib/spoiler-guard.mjs');
+    const out = await gemini('Переведи на русский все английские фразы и предложения в этом служебном сообщении. НЕ меняй: эмодзи, числа, даты, ссылки, адреса сайтов, имена файлов и slug, названия тайтлов (фильмов, игр, сериалов, аниме), названия площадок и брендов, типы фактов в виде кода (leak, release_country и т.п. оставь, но после них можно не добавлять пояснений), переносы строк и общую структуру. Верни только готовый текст, без пояснений и без обрамляющих кавычек.', text, { json: false });
+    return out && out.length > text.length * 0.4 ? out : text;
+  } catch (e) { console.log(`tg: перевод на русский не вышел (${e.message.slice(0, 80)}), шлю как есть`); return text; }
+}
+
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop()) && process.argv[2] === 'send') {
   const text = fs.readFileSync(process.argv[3], 'utf8').trim();
   let buttons = [];
   try { buttons = JSON.parse(process.argv[4] || '[]'); } catch { console.log('tg: кнопки не читаются, шлю без них'); }
-  if (text) await send(text, buttons);
+  if (text) await send(await ruText(text), buttons);
 }
