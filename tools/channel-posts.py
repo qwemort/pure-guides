@@ -6,6 +6,7 @@
   python3 tools/channel-posts.py --send                                отправить в канал (TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID) и запомнить
 """
 import re
+from zoneinfo import ZoneInfo
 import argparse, datetime as dt, json, os, sys, urllib.request, urllib.error
 from pathlib import Path
 
@@ -124,12 +125,12 @@ def posts_for(titles, today):
     hot.sort(key=lambda h: (-h[0], h[1]))
     if hot:
         lines = '\n'.join(f"{name(t)}: до {dstr(ac)}" for _, ac, t, lv in hot[:3])
-        P.append((3, f'danger|{today.isoformat()}', post('цього тижня найбільше спойлерять', lines, 'до цих дат краще не сидіти в соцмережах без заглушених слів. слова по кожному тайтлу вже зібрані', f'{BASE}/')))
+        P.append((3, f'danger|{today.isocalendar()[0]}-W{today.isocalendar()[1]:02d}', post('цього тижня найбільше спойлерять', lines, 'до цих дат краще не сидіти в соцмережах без заглушених слів. слова по кожному тайтлу вже зібрані', f'{BASE}/')))
     # D. що виходить найближчими днями
     soon = sorted(((pdate(t['release']['date']), t) for t in titles if pdate((t.get('release') or {}).get('date')) and 0 <= (pdate(t['release']['date']) - today).days <= 7), key=lambda x: x[0])
     if soon:
         lines = '\n'.join(f"{name(t)}, {dstr(d.isoformat())}" for d, t in soon[:5])
-        P.append((4, f'soon|{today.isoformat()}', post('цього тижня виходить', lines, 'саме перед виходом спойлерів найбільше: скріншоти, реакції, обговорення. слова для заглушення вже зібрані', f'{BASE}/calendar/')))
+        P.append((4, f'soon|{today.isocalendar()[0]}-W{today.isocalendar()[1]:02d}', post('цього тижня виходить', lines, 'саме перед виходом спойлерів найбільше: скріншоти, реакції, обговорення. слова для заглушення вже зібрані', f'{BASE}/calendar/')))
     return sorted(P, key=lambda p: p[0])
 
 
@@ -157,7 +158,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,danger,soon,tip (ручной запуск)')
     a = ap.parse_args()
-    today = dt.date.fromisoformat(a.date) if a.date else dt.date.today()
+    today = dt.date.fromisoformat(a.date) if a.date else dt.datetime.now(ZoneInfo('Europe/Kyiv')).date()   # день по Киеву, а не по UTC сервера
     done = json.loads(POSTED_F.read_text(encoding='utf-8') or '{}') if POSTED_F.exists() else {}
     posted_today = any(v == today.isoformat() for v in done.values())
     cand = [p for p in posts_for(load(), today) if p[1] not in done]
