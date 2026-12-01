@@ -465,3 +465,6 @@ main.ms-strm{max-width:none;padding:0}
   .ms-ptabs{order:5}.ms-pane{order:6}.ms-ext{order:7}.ms-rel{order:8}
   .ms-ptabs{margin:0 -16px;padding:0 16px}
 }
+@media (max-width:820px){h1 .nowrap{white-space:normal}}   /* 01.12: длинное название (You Can See Everything) вылезало за экран телефона */
+.nb{white-space:nowrap}
+@media (max-width:420px){.nb{white-space:normal}}   /* узкий телефон: перенос по дефису допустим, по букве — нет */

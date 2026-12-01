@@ -4,7 +4,7 @@ name: ms-build
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'functions/**', 'data/titles/**', 'data/vocab.json', 'data/leaks.json', 'data/episodes.json', 'i18n/ms-hubs.json', 'i18n/title.*.json', '.github/workflows/ms-build.yml']
+    paths: ['site/**', 'tools/layout-check.py', 'i18n/ms-title.json', 'i18n/ms-forecast.json', 'functions/**', 'data/titles/**', 'data/vocab.json', 'data/leaks.json', 'data/episodes.json', 'i18n/ms-hubs.json', 'i18n/title.*.json', '.github/workflows/ms-build.yml']
   workflow_dispatch: {}
   schedule:   # каждый день: уровни угрозы, «сегодня» в окнах недели и отбой пересчитываются по дате, даже без новых данных (28.11)
     - cron: '7 0 * * *'
@@ -20,6 +20,10 @@ jobs:
       - run: python3 site/build.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Робот-контролёр (R-правила, блокирует при ошибках)
         run: python3 site/check.py | tee -a "$GITHUB_STEP_SUMMARY"; exit ${PIPESTATUS[0]}
+      - name: Вёрстка в браузере (ничего не вылезает, слова не рвутся; блокирует при ошибках)
+        run: |
+          pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+          python3 tools/layout-check.py | tee -a "$GITHUB_STEP_SUMMARY"; exit ${PIPESTATUS[0]}
       - uses: actions/upload-artifact@v4
         with: { name: mutespoilers-dist, path: dist, retention-days: 7 }
   deploy:

@@ -7,7 +7,7 @@
 Запуск: pip install jinja2 && python3 site/build.py
 Дизайн и модули карточки — шаги 3–5 (по скиллу pure-design). Здесь только адреса и структура.
 """
-import json, shutil, sys
+import json, re, shutil, sys
 from pathlib import Path
 from xml.sax.saxutils import escape
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
@@ -319,7 +319,7 @@ def main():
             main_html = forecast.inject(main_html, t, lang)   # прогноз угрозы из intel (робот title-intel), 28.11.2026
             if lang == 'en' and t['slug'] in st_slugs:   # п. 5: блок для стримеров (28.11.2026)
                 main_html = main_html.replace('<div class="ms-grid">', f'<div class="st-block"><span><b>Streaming {name}?</b> Spoiler filter for your Twitch, Kick, YouTube or Discord chat in one click.</span><a class="ms-ghost" href="/streamers/?t={t["slug"]}">Chat filter</a></div><div class="ms-grid">', 1)
-            main_html = tabs.restructure(main_html, t, lang, {**titlepage.MS['en'], **titlepage.MS.get(lang, {})}, lambda d, s=s: titlepage.fmt(s, d))   # вкладки (Антон 01.12.2026)
+            main_html = tabs.restructure(main_html, t, lang, {**titlepage.MS['en'], **titlepage.MS.get(lang, {})}, lambda d, s=s, **k: titlepage.fmt(s, d, **k))   # вкладки (Антон 01.12.2026)
             crumbs = {'home': prefix(hl) + '/', 'home_label': C['home'].get(hl, 'Home'),
                       'media': f"{prefix(hl)}/{t['media']}/", 'media_label': C['media'][t['media']].get(hl, C['media'][t['media']]['en'])}
             ctx = common(lang, langs, path_of); ctx['main_class'] = 't-wrap ms-title'
@@ -379,6 +379,11 @@ def main():
         '/*\n  Content-Security-Policy: ' + csp + '\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n'
         '  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()\n'
         '  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin\n', encoding='utf-8')
+    # 01.12: в заголовке слова через дефис («Человек-бензопила», «Spider-Man:») не рвём по дефису
+    for f in DIST.rglob('*.html'):
+        h = f.read_text(encoding='utf-8')
+        h2 = re.sub(r'<h1([^>]*)>([\s\S]*?)</h1>', lambda m: '<h1' + m.group(1) + '>' + re.sub(r'(?<![<\w/="-])([^\s<>"]*\w-\w[^\s<>"]*)', r'<span class="nb">\1</span>', m.group(2)) + '</h1>', h)
+        if h2 != h: f.write_text(h2, encoding='utf-8')
     # 301 со всех старых адресов github.io (шаг 7)
     import redirects
     n301 = redirects.write(DIST, redirects.build(titles, title_langs, prefix, C['wave0']))

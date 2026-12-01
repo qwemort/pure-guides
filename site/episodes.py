@@ -10,11 +10,21 @@ R = Path(__file__).resolve().parent.parent
 E = lambda s: escape(str(s), quote=True)
 DEF = {'ep_label': 'Next episode', 'ep_n': 'Episode {n}', 'ep_fin': 'Episode {n} · finale', 'ep_out': 'Episode {n} is out',
        'ep_next': 'Next: episode {n} {rel}', 'ep_today': 'today', 'ep_tom': 'tomorrow', 'ep_days': 'in {d} days', 'ep_break': 'break',
-       'ep_ended': 'Season ended', 'ep_all': 'All {n} episodes are out'}
+       'ep_ended': 'Season ended', 'ep_season': 'Season {s}', 'ep_done': 'Finished', 'ep_done_s': 'last episode {d} · next season not announced', 'ep_all': 'All {n} episodes are out'}
 STALE_DAYS = 3
 BREAK_DAYS = 10      # пауза между сериями дольше этого = «перерыв»
 ENDED_DAYS = 21      # «сезон закончился» показываем только 3 недели после финала
 KEYS = list(DEF)
+
+
+def season_done(slug, now=None):
+    """(сезон, серий, дата последней) если текущий сезон вышел целиком и нового нет; иначе None. Для блока прогноза."""
+    now = now or datetime.now(timezone.utc)
+    e = load()['titles'].get(slug)
+    if not e or not e.get('eps'): return None
+    eps = [(n, datetime.fromtimestamp(at, timezone.utc)) for n, at in e['eps']]
+    st = state(eps, e.get('total'), now)
+    return (e.get('season'), e.get('total') or len(eps), st['at']) if st and st['kind'] in ('done', 'all') else None
 
 _cache = {}
 def load():
@@ -35,7 +45,7 @@ def state(eps, total, now):
         if len(drop) >= 3 and (now - last[1]).days <= 14 and (not total or len(drop) >= total):
             return dict(kind='all', n=len(drop), at=last[1])
         if (now - last[1]).days <= 3: return dict(kind='out', n=last[0], at=last[1], next_n=None)
-        if (now - last[1]).days <= ENDED_DAYS and total and last[0] >= total: return dict(kind='ended', at=last[1])
+        if total and last[0] >= total: return dict(kind='done', at=last[1])   # сезон вышел целиком (01.12: TLOU, «Дом дракона»)
         return None
     if nxt:
         brk = bool(last and (nxt[1] - last[1]).days > BREAK_DAYS)
@@ -69,8 +79,8 @@ def cell(slug, S_fmt, M, lang, now=None):
         return g('ep_today') if k <= 0 else g('ep_tom') if k == 1 else g('ep_days').format(d=k)
     if st['kind'] == 'all':
         v, sub = g('ep_all').format(n=st['n']), S_fmt(st['at'].date())
-    elif st['kind'] == 'ended':
-        v, sub = g('ep_ended'), S_fmt(st['at'].date())
+    elif st['kind'] == 'done':
+        v, sub = g('ep_done'), g('ep_done_s').format(d=S_fmt(st['at'].date(), year=st['at'].year != now.year))
     elif st['kind'] == 'out':
         v = g('ep_out').format(n=st['n'])
         sub = g('ep_next').format(n=st['next_n'], rel=rel(st['next_at'])) if st.get('next_n') else S_fmt(st['at'].date())
@@ -79,4 +89,4 @@ def cell(slug, S_fmt, M, lang, now=None):
         sub = f"{rel(st['at'])} · {S_fmt(st['at'].date())}" + (f" · {g('ep_break')}" if st['brk'] else '')
     data = {'e': [[n, int(at.timestamp())] for n, at in eps], 't': e.get('total'), 'l': lang, 'k': {k: g(k) for k in KEYS}}
     return (f'<div class="ms-ep" data-ep=\'{E(json.dumps(data, ensure_ascii=False, separators=(",", ":")))}\'>'
-            f'<p class="ms-vk">{E(g("ep_label"))}</p><p class="ms-vv">{E(v)}</p><p class="ms-vs">{E(sub)}</p></div>')
+            f'<p class="ms-vk">{E(g("ep_season").format(s=e.get("season") or "") if st["kind"] == "done" else g("ep_label"))}</p><p class="ms-vv">{E(v)}</p><p class="ms-vs">{E(sub)}</p></div>')

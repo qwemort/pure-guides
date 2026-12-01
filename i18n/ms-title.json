@@ -52,7 +52,13 @@
    "ep_days": "in {d} days",
    "ep_break": "break",
    "ep_ended": "Season ended",
-   "ep_all": "All {n} episodes are out"
+   "ep_all": "All {n} episodes are out",
+   "vd_rel": "Release",
+   "vd_notset": "Not set",
+   "vd_out": "Out",
+   "ep_season": "Season {s}",
+   "ep_done": "Finished",
+   "ep_done_s": "last episode {d} · next season not announced"
   },
   "ru": {
    "bluf_soon": "Выход {date}. Спойлеры обычно начинаются на несколько дней раньше, примерно {from}. Фильтры держать: {keep}.",
@@ -105,7 +111,13 @@
    "ep_days": "через {d} дн.",
    "ep_break": "перерыв",
    "ep_ended": "Сезон закончился",
-   "ep_all": "Все {n} серий вышли"
+   "ep_all": "Все {n} серий вышли",
+   "vd_rel": "Выход",
+   "vd_notset": "Не объявлен",
+   "vd_out": "Вышло",
+   "ep_season": "Сезон {s}",
+   "ep_done": "Вышел целиком",
+   "ep_done_s": "последняя серия {d} · следующий сезон не объявлен"
   },
   "uk": {
    "bluf_soon": "Вихід {date}. Спойлери зазвичай з'являються на кілька днів раніше, приблизно {from}. Фільтри тримати: {keep}.",
@@ -158,7 +170,13 @@
    "ep_days": "через {d} дн.",
    "ep_break": "перерва",
    "ep_ended": "Сезон завершено",
-   "ep_all": "Усі {n} серій вийшли"
+   "ep_all": "Усі {n} серій вийшли",
+   "vd_rel": "Вихід",
+   "vd_notset": "Не оголошено",
+   "vd_out": "Вийшло",
+   "ep_season": "Сезон {s}",
+   "ep_done": "Вийшов повністю",
+   "ep_done_s": "остання серія {d} · наступний сезон не оголошено"
   },
   "pl": {
    "bluf_soon": "Premiera {date}. Spoilery zwykle pojawiają się kilka dni wcześniej, około {from}. Filtry trzymaj: {keep}.",
@@ -211,7 +229,13 @@
    "ep_days": "za {d} dni",
    "ep_break": "przerwa",
    "ep_ended": "Sezon się zakończył",
-   "ep_all": "Wszystkie odcinki ({n}) już są"
+   "ep_all": "Wszystkie odcinki ({n}) już są",
+   "vd_rel": "Premiera",
+   "vd_notset": "Brak daty",
+   "vd_out": "Wyszło",
+   "ep_season": "Sezon {s}",
+   "ep_done": "Wyszedł cały",
+   "ep_done_s": "ostatni odcinek {d} · następny sezon nieogłoszony"
   },
   "pt-BR": {
    "bluf_soon": "Lançamento em {date}. Os spoilers costumam aparecer alguns dias antes, por volta de {from}. Mantenha os filtros: {keep}.",
@@ -264,7 +288,13 @@
    "ep_days": "em {d} dias",
    "ep_break": "pausa",
    "ep_ended": "A temporada terminou",
-   "ep_all": "Todos os {n} episódios saíram"
+   "ep_all": "Todos os {n} episódios saíram",
+   "vd_rel": "Lançamento",
+   "vd_notset": "Não definido",
+   "vd_out": "Lançado",
+   "ep_season": "Temporada {s}",
+   "ep_done": "Completa",
+   "ep_done_s": "último episódio {d} · próxima temporada não anunciada"
   },
   "fr": {
    "bluf_soon": "Sortie le {date}. Les spoilers arrivent souvent quelques jours avant, vers le {from}. Gardez les filtres : {keep}.",
@@ -317,7 +347,13 @@
    "ep_days": "dans {d} jours",
    "ep_break": "pause",
    "ep_ended": "Saison terminée",
-   "ep_all": "Les {n} épisodes sont sortis"
+   "ep_all": "Les {n} épisodes sont sortis",
+   "vd_rel": "Sortie",
+   "vd_notset": "Non fixée",
+   "vd_out": "Sorti",
+   "ep_season": "Saison {s}",
+   "ep_done": "Terminée",
+   "ep_done_s": "dernier épisode {d} · saison suivante non annoncée"
   },
   "it": {
    "bluf_soon": "Esce il {date}. Gli spoiler di solito arrivano qualche giorno prima, verso il {from}. Tieni i filtri: {keep}.",
@@ -370,7 +406,13 @@
    "ep_days": "tra {d} giorni",
    "ep_break": "pausa",
    "ep_ended": "Stagione finita",
-   "ep_all": "Tutti i {n} episodi sono usciti"
+   "ep_all": "Tutti i {n} episodi sono usciti",
+   "vd_rel": "Uscita",
+   "vd_notset": "Non fissata",
+   "vd_out": "Uscito",
+   "ep_season": "Stagione {s}",
+   "ep_done": "Conclusa",
+   "ep_done_s": "ultimo episodio {d} · prossima stagione non annunciata"
   },
   "es": {
    "bluf_soon": "Sale el {date}. Los spoilers suelen llegar unos días antes, hacia el {from}. Mantén los filtros: {keep}.",
@@ -423,7 +465,13 @@
    "ep_days": "en {d} días",
    "ep_break": "pausa",
    "ep_ended": "Temporada terminada",
-   "ep_all": "Los {n} episodios ya salieron"
+   "ep_all": "Los {n} episodios ya salieron",
+   "vd_rel": "Estreno",
+   "vd_notset": "Sin fecha",
+   "vd_out": "Estrenado",
+   "ep_season": "Temporada {s}",
+   "ep_done": "Completa",
+   "ep_done_s": "último episodio {d} · próxima temporada sin anunciar"
   },
   "de": {
    "bluf_soon": "Erscheint am {date}. Spoiler tauchen meist ein paar Tage früher auf, etwa ab {from}. Filter an lassen: {keep}.",
@@ -476,7 +524,13 @@
    "ep_days": "in {d} Tagen",
    "ep_break": "Pause",
    "ep_ended": "Staffel beendet",
-   "ep_all": "Alle {n} Folgen sind da"
+   "ep_all": "Alle {n} Folgen sind da",
+   "vd_rel": "Erscheint",
+   "vd_notset": "Noch offen",
+   "vd_out": "Erschienen",
+   "ep_season": "Staffel {s}",
+   "ep_done": "Abgeschlossen",
+   "ep_done_s": "letzte Folge {d} · nächste Staffel nicht angekündigt"
   },
   "tr": {
    "bluf_soon": "Çıkış {date}. Spoilerlar genelde birkaç gün önce, {from} civarında başlar. Filtreleri açık tut: {keep}.",
@@ -529,7 +583,13 @@
    "ep_days": "{d} gün sonra",
    "ep_break": "ara",
    "ep_ended": "Sezon bitti",
-   "ep_all": "{n} bölümün hepsi yayında"
+   "ep_all": "{n} bölümün hepsi yayında",
+   "vd_rel": "Çıkış",
+   "vd_notset": "Belli değil",
+   "vd_out": "Çıktı",
+   "ep_season": "{s}. sezon",
+   "ep_done": "Tamamlandı",
+   "ep_done_s": "son bölüm {d} · yeni sezon duyurulmadı"
   },
   "ja": {
    "bluf_soon": "発売日は{date}。ネタバレはたいてい数日前、{from}ごろから出回ります。フィルターの目安：{keep}。",
@@ -582,7 +642,13 @@
    "ep_days": "{d}日後",
    "ep_break": "休止",
    "ep_ended": "シーズン終了",
-   "ep_all": "全{n}話が公開"
+   "ep_all": "全{n}話が公開",
+   "vd_rel": "公開",
+   "vd_notset": "未定",
+   "vd_out": "公開済み",
+   "ep_season": "シーズン{s}",
+   "ep_done": "完結",
+   "ep_done_s": "最終話 {d} · 次シーズン未発表"
   }
  }
 }

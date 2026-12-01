@@ -30,9 +30,9 @@ def _fmt(iso, lang='en'):
     return fmtd(x, lang) if x else ''
 
 
-def fmtd(x, lang='en'):
+def fmtd(x, lang='en', year=False):
     l = L(lang)
-    return l['date'].format(m=l['months'][x.month - 1], d=x.day)
+    return l['date_y' if year else 'date'].format(m=l['months'][x.month - 1], d=x.day, y=x.year)
 
 
 def _dn(n, l):
@@ -66,7 +66,8 @@ def _items(t, facts, today, lang='en'):
         elif ty == 'platform_later':
             out.append((dt or '0', f"{when} · {escape(pl or l['later_def'])}", escape(f.get('note', ''))))
         elif ty in ('leak', 'merch_leak'):
-            out.append(('0', l['now_merch'] if ty == 'merch_leak' else l['now_leaks'], escape(f.get('note', ''))))
+            if dt and _d(dt) and (today - _d(dt)).days > 180: continue
+            out.append(('0', l['now_merch'] if ty == 'merch_leak' else l['now_leaks'], escape(f.get('note', '')) if lang == 'en' else ''))
     for dt, places in sorted(early.items()):
         n = (_d(rel) - _d(dt)).days
         out.append((dt, l['out_in'].format(when=f_(dt), p=escape(', '.join(sorted(set(places))[:4]))),
@@ -76,6 +77,17 @@ def _items(t, facts, today, lang='en'):
         if it[1] not in seen:
             seen.add(it[1]); uniq.append(it)
     return uniq[:5]
+
+
+def _leaks(facts, today):
+    """Утечки, которые ещё актуальны: без даты или не старше 180 дней (01.12: у TLOU висела утечка игры 2020 года)."""
+    return [f for f in facts if f['type'] in ('leak', 'merch_leak') and not (f.get('date') and _d(f['date']) and (today - _d(f['date'])).days > 180)]
+
+
+def _leak_why(leaks, l, lang, key):
+    # заметки из разведки только на английском: на других языках — общая фраза, без английского текста
+    if lang != 'en': return l['why_leaks_plain']
+    return l[key].format(x='; '.join(escape(f['note'].rstrip('.')) for f in leaks[:2]))
 
 
 def _plan(t, chips, cta_href, l, cta_text):
@@ -106,10 +118,10 @@ def render(t, chips, cta_href, lang='en', today=None, cta_text=None):
              'leaking': l['range'].format(a=f_(th['leaking_from']), b=f_(th['everyone_knows_from'])),
              'everyone_knows': l['to'].format(d=f_(th['all_clear']))}
     scale = ''.join(f'<li{" class=\"on\"" if k == lvl else ""}>{"<i>" + l["now"] + "</i>" if k == lvl else ""}<b>{n}</b><span>{spans[k]}</span></li>' for k, n in LV)
-    leaks = [f for f in facts if f['type'] in ('leak', 'merch_leak')]
+    leaks = _leaks(facts, today)
     left = (_d(rel) - today).days if _d(rel) else None
     if leaks:
-        why = l['why_leaks'].format(x='; '.join(escape(f['note'].rstrip('.')) for f in leaks[:2]))
+        why = _leak_why(leaks, l, lang, 'why_leaks')
     elif left is not None and left > 0:
         why = l['why_days'].format(n=_dn(left, l))
     else:
@@ -141,13 +153,20 @@ def nodate_html(t, facts, chips, cta_href, intel, today, lang='en', cta_text=Non
     l = L(lang)
     LV = list(zip([k for k, _ in LEVELS], l['levels']))
     w = intel.get('weekly')
-    leaks = [f for f in facts if f['type'] in ('leak', 'merch_leak')]
+    leaks = _leaks(facts, today)
     lvl = 'whispers' if leaks else 'quiet'
-    if w and w.get('official_day') in WD:
+    sd = None
+    if t['media'] in ('tv', 'anime') and not (w and w.get('official_day') in WD):
+        import episodes
+        sd = episodes.season_done(t['slug'])
+    if sd:
+        lvl = 'everyone_knows'
+        why = l['why_season'].format(s=sd[0] or '')
+    elif w and w.get('official_day') in WD:
         kind = l['kind_ch'] if 'manga' in (w.get('platform') or '').lower() else l['kind_ep']
         why = l['why_week'].format(kind=kind, every=l['every'][WD.index(w['official_day'])])
     elif leaks:
-        why = l['why_leaks_nd'].format(x='; '.join(escape(f['note'].rstrip('.')) for f in leaks[:2]))
+        why = _leak_why(leaks, l, lang, 'why_leaks_nd')
     else:
         why = l['why_none']
     items = _items(t, facts, today, lang)
@@ -158,8 +177,8 @@ def nodate_html(t, facts, chips, cta_href, intel, today, lang='en', cta_text=Non
 <div class="fc-now"><p class="fc-label">{l['l_threat']}</p><p class="fc-level">{dict(LV)[lvl]}</p>
 <ol class="fc-scale" aria-label="{l['aria_scale']}">{scale}</ol><p class="fc-why">{why}</p></div>
 <div class="fc-from"><p class="fc-label">{l['l_from']}</p><ul>{lis}</ul></div>
-<div class="fc-clear"><p class="fc-label">{l['l_reldate']}</p><p class="fc-date">{l['notset']}</p>
-<p class="fc-note">{l['nd_note']}</p>
+<div class="fc-clear" data-nd="1"><p class="fc-label">{l['l_season'].format(s=sd[0] or '') if sd else l['l_reldate']}</p><p class="fc-date">{l['season_out'] if sd else l['notset']}</p>
+<p class="fc-note">{l['season_note'].format(n=sd[1], d=fmtd(sd[2].date(), lang, sd[2].year != today.year)).replace('..', '.') if sd else l['nd_note']}</p>
 <dl class="fc-facts"><div><dt>{l['checked']}</dt><dd>{chk or l['weekly']}</dd></div></dl></div>
 </section>
 ''' + _plan(t, chips, cta_href, l, cta_text)

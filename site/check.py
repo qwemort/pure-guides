@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Робот-контролёр нового сайта (шаг 7): проверяет готовый dist/ до выкладки. Правила Фазы 1 из плана (R01–R15).
+"""Робот-контролёр нового сайта (шаг 7): проверяет готовый dist/ до выкладки. Правила Фазы 1 из плана (R01–R15), R17 — шаблоны страниц (site/pagespec.py).
 BLOCK = выкладка запрещена (выход 1). WARN = записать и разобрать, но не блокирует.
 Запуск: python3 site/check.py            (после site/build.py)
         python3 site/check.py --write    (обновить site/state/manifest.json — список адресов и отпечатков страниц)
@@ -58,6 +58,12 @@ def main():
         pages[url_of(f)] = (f, raw, d)
     exists = lambda u: u in pages or (DIST / u.lstrip('/')).is_file()
     titles = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((R / 'data/titles').glob('*.json'))]
+    # R17: шаблон страницы по типу (игры/фильмы/сериалы/аниме) на всех языках — site/pagespec.py (01.12.2026)
+    sys.path.insert(0, str(R / 'site'))
+    import pagespec, forecast
+    from build import title_langs
+    for t in titles: forecast.level_now(t)
+    pagespec.check(pages, titles, C['wave0'], title_langs, B)
     tmap = {f"/{t['media']}/{t['slug']}/": t for t in titles}
     vocab = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']
 

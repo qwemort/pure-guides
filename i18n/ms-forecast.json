@@ -173,7 +173,13 @@
    "worldwide": " worldwide",
    "in_p": " in {p}",
    "wk_prev": "Earlier days",
-   "wk_next": "Later days"
+   "wk_next": "Later days",
+   "why_season": "Season {s} is fully out, so spoilers are everywhere. Keep the list on until you catch up.",
+   "l_season": "Season {s}",
+   "season_out": "All out",
+   "season_note": "All {n} episodes are out, the last one on {d}. The next season has no date yet: the forecast starts when it is announced.",
+   "why_leaks_plain": "Leaks are already out.",
+   "date_y": "{m} {d}, {y}"
   },
   "ru": {
    "levels": [
@@ -347,7 +353,13 @@
    "worldwide": ": весь мир",
    "in_p": ": {p}",
    "wk_prev": "Предыдущие дни",
-   "wk_next": "Следующие дни"
+   "wk_next": "Следующие дни",
+   "why_season": "Сезон {s} вышел целиком, спойлеры уже везде. Держи список, пока не досмотришь.",
+   "l_season": "Сезон {s}",
+   "season_out": "Вышел",
+   "season_note": "Все {n} серий вышли, последняя {d}. У следующего сезона даты нет: прогноз начнётся, когда её объявят.",
+   "why_leaks_plain": "Утечки уже в сети.",
+   "date_y": "{d} {m} {y}"
   },
   "pl": {
    "levels": [
@@ -521,7 +533,13 @@
    "worldwide": ": cały świat",
    "in_p": ": {p}",
    "wk_prev": "Wcześniejsze dni",
-   "wk_next": "Następne dni"
+   "wk_next": "Następne dni",
+   "why_season": "Sezon {s} wyszedł w całości, spoilery są wszędzie. Trzymaj listę, dopóki nie nadrobisz.",
+   "l_season": "Sezon {s}",
+   "season_out": "Wyszedł",
+   "season_note": "Wszystkie odcinki ({n}) wyszły, ostatni {d}. Następny sezon nie ma daty: prognoza ruszy, gdy ją ogłoszą.",
+   "why_leaks_plain": "Przecieki są już w sieci.",
+   "date_y": "{d} {m} {y}"
   },
   "pt-BR": {
    "levels": [
@@ -695,7 +713,13 @@
    "worldwide": ": mundial",
    "in_p": ": {p}",
    "wk_prev": "Dias anteriores",
-   "wk_next": "Próximos dias"
+   "wk_next": "Próximos dias",
+   "why_season": "A temporada {s} saiu inteira, os spoilers estão em todo lugar. Mantenha a lista até se atualizar.",
+   "l_season": "Temporada {s}",
+   "season_out": "Completa",
+   "season_note": "Todos os {n} episódios saíram, o último em {d}. A próxima temporada ainda não tem data: a previsão começa quando for anunciada.",
+   "why_leaks_plain": "Os vazamentos já estão na rede.",
+   "date_y": "{d} {m} {y}"
   }
  }
 }

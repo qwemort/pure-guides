@@ -7,7 +7,7 @@ from html import escape
 import episodes
 
 E = lambda s: escape(str(s), quote=True)
-DEF = {'tab_now': 'Now', 'tab_words': 'Words to mute', 'tab_streamers': 'Streamers and mods', 'tab_faq': 'Questions',
+DEF = {'vd_rel': 'Release', 'vd_notset': 'Not set', 'vd_out': 'Out', 'tab_now': 'Now', 'tab_words': 'Words to mute', 'tab_streamers': 'Streamers and mods', 'tab_faq': 'Questions',
        'vd_threat': 'Threat now', 'vd_clear': 'All clear', 'vd_credits': 'Post-credits scene', 'vd_yes': 'Yes', 'vd_no': 'No',
        'vd_details': 'Details', 'src_h': 'Sources and how we checked', 'vd_label': 'Quick answers', 'tabs_label': 'Page sections'}
 
@@ -50,7 +50,7 @@ def restructure(main_html, t, lang, M, S_fmt=None):
         ol = re.search(r'<ol class="fc-scale"[\s\S]*?</ol>', fc_html)
         lis = re.findall(r'<li( class="on")?>', ol.group(0)) if ol else []
         scale_i = [i for i, x in enumerate(lis) if x]
-        m = re.search(r'<p class="fc-date">([^<]*)</p>', fc_html); clear_date = m.group(1) if m else ''
+        m = re.search(r'<p class="fc-date">([^<]*)</p>', fc_html); clear_date = m.group(1) if (m and 'data-nd="1"' not in fc_html) else ''
         why = re.search(r'<p class="fc-why">[\s\S]*?</p>', fc_html)
         fc_html = re.sub(r'<div class="fc-now">[\s\S]*?</div>\n?', '', fc_html, count=1)
         fc_html = fc_html.replace('<section class="fc"', '<section class="fc fc2"', 1)
@@ -64,6 +64,14 @@ def restructure(main_html, t, lang, M, S_fmt=None):
         n = len(lis)
         bars = ''.join(f'<i{" class=on" if i == (scale_i[0] if scale_i else -1) else ""}></i>' for i in range(n))
         cells.append(f'<div class="ms-vd-lv"><p class="ms-vk">{E(g("vd_threat"))}</p><p class="ms-vv">{E(level_txt)}</p><div class="ms-vbars" aria-hidden="true">{bars}</div></div>')
+    if not level_txt:                                    # шаблон (01.12): карточка ответов есть у КАЖДОЙ страницы; нет прогноза → хотя бы дата выхода
+        rd = t['release'].get('date')
+        if rd and S_fmt:
+            from datetime import date as _date
+            dd = _date.fromisoformat(rd)
+            cells.append(f'<div class="ms-vd-rel"><p class="ms-vk">{E(g("vd_out") if dd <= _date.today() else g("vd_rel"))}</p><p class="ms-vv">{E(S_fmt(dd, year=dd.year != _date.today().year))}</p></div>')
+        elif not rd:
+            cells.append(f'<div class="ms-vd-rel"><p class="ms-vk">{E(g("vd_rel"))}</p><p class="ms-vv">{E(g("vd_notset"))}</p></div>')
     if clear_date:
         cells.append(f'<div><p class="ms-vk">{E(g("vd_clear"))}</p><p class="ms-vv">{E(clear_date)}</p></div>')
     c = (t.get('intel') or {}).get('credits')

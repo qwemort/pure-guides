@@ -19,7 +19,7 @@ document.querySelectorAll('.ms-ep[data-ep]').forEach(function(box){
   var eps=d.e.map(function(x){return[x[0],new Date(x[1]*1000)]});
   function day(x){return x.getFullYear()*400+x.getMonth()*32+x.getDate()}
   function dd(a,b){return Math.round((new Date(a.getFullYear(),a.getMonth(),a.getDate())-new Date(b.getFullYear(),b.getMonth(),b.getDate()))/D)}
-  function fmt(x){try{return new Intl.DateTimeFormat(d.l,{day:'numeric',month:'short'}).format(x)}catch(e){return x.toDateString()}}
+  function fmt(x){try{return new Intl.DateTimeFormat(d.l,x.getFullYear()!==now.getFullYear()?{day:'numeric',month:'short',year:'numeric'}:{day:'numeric',month:'short'}).format(x)}catch(e){return x.toDateString()}}
   function rel(x){var k=dd(x,now);return k<=0?K.ep_today:k===1?K.ep_tom:K.ep_days.replace('{d}',k)}
   function f(t,o){return t.replace('{n}',o.n).replace('{rel}',o.rel||'')}
   var aired=eps.filter(function(e){return e[1]<=now}),up=eps.filter(function(e){return e[1]>now});
@@ -28,7 +28,7 @@ document.querySelectorAll('.ms-ep[data-ep]').forEach(function(box){
     var drop=aired.filter(function(e){return day(e[1])===day(last[1])}),age=(now-last[1])/D;
     if(drop.length>=3&&age<=14&&(!d.t||drop.length>=d.t)){v=f(K.ep_all,{n:drop.length});sub=fmt(last[1])}
     else if(age<=3){v=f(K.ep_out,{n:last[0]});sub=fmt(last[1])}
-    else if(age<=21&&d.t&&last[0]>=d.t){v=K.ep_ended;sub=fmt(last[1])}
+    else if(d.t&&last[0]>=d.t){v=K.ep_done;sub=K.ep_done_s.replace('{d}',fmt(last[1]))}
     else{box.remove();return}
   }else if(nxt){
     var brk=last&&(nxt[1]-last[1])/D>10;
