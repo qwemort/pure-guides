@@ -1,43 +1,43 @@
 {
  "hosts": {
   "gamerant.com": {
-   "hit": 38,
-   "seen": 107,
+   "hit": 45,
+   "seen": 124,
    "kinds": {
-    "series": 38
+    "series": 45
    },
    "last": "2026-12-01"
   },
   "fandomwire.com": {
-   "hit": 41,
-   "seen": 94,
+   "hit": 51,
+   "seen": 109,
    "kinds": {
-    "series": 41
+    "series": 51
    },
    "last": "2026-12-01"
   },
   "comicbook.com": {
-   "hit": 15,
-   "seen": 54,
+   "hit": 18,
+   "seen": 66,
    "kinds": {
-    "series": 15
+    "series": 18
    },
    "last": "2026-12-01"
   },
   "yahoo.com": {
-   "hit": 19,
-   "seen": 95,
+   "hit": 20,
+   "seen": 103,
    "kinds": {
-    "series": 15,
+    "series": 16,
     "film": 4
    },
    "last": "2026-12-01"
   },
   "polygon.com": {
-   "hit": 2,
-   "seen": 21,
+   "hit": 4,
+   "seen": 25,
    "kinds": {
-    "series": 2
+    "series": 4
    },
    "last": "2026-12-01"
   },
@@ -55,10 +55,10 @@
    "kinds": {}
   },
   "superherohype.com": {
-   "hit": 13,
-   "seen": 44,
+   "hit": 14,
+   "seen": 46,
    "kinds": {
-    "series": 13
+    "series": 14
    },
    "last": "2026-12-01"
   },
@@ -86,16 +86,16 @@
    "kinds": {}
   },
   "timesofindia.indiatimes.com": {
-   "hit": 5,
-   "seen": 16,
+   "hit": 6,
+   "seen": 17,
    "kinds": {
-    "series": 5
+    "series": 6
    },
    "last": "2026-12-01"
   },
   "gizmodo.com": {
    "hit": 0,
-   "seen": 7,
+   "seen": 8,
    "kinds": {}
   },
   "complex.com": {
@@ -107,10 +107,10 @@
    "last": "2026-11-30"
   },
   "aol.com": {
-   "hit": 38,
-   "seen": 91,
+   "hit": 48,
+   "seen": 108,
    "kinds": {
-    "series": 38
+    "series": 48
    },
    "last": "2026-12-01"
   },
@@ -124,7 +124,7 @@
   },
   "animenewsnetwork.com": {
    "hit": 0,
-   "seen": 12,
+   "seen": 13,
    "kinds": {}
   },
   "opencritic.com": {
@@ -160,7 +160,7 @@
   },
   "collider.com": {
    "hit": 6,
-   "seen": 34,
+   "seen": 40,
    "kinds": {
     "series": 6
    },
@@ -272,7 +272,7 @@
   },
   "forbes.com": {
    "hit": 2,
-   "seen": 27,
+   "seen": 28,
    "kinds": {
     "game": 2
    },
@@ -306,7 +306,7 @@
   },
   "ign.com": {
    "hit": 9,
-   "seen": 25,
+   "seen": 28,
    "kinds": {
     "game": 5,
     "film": 2,
@@ -316,25 +316,25 @@
   },
   "decider.com": {
    "hit": 7,
-   "seen": 30,
+   "seen": 31,
    "kinds": {
     "series": 7
    },
    "last": "2026-11-30"
   },
   "theweek.in": {
-   "hit": 14,
-   "seen": 24,
+   "hit": 17,
+   "seen": 29,
    "kinds": {
-    "series": 14
+    "series": 17
    },
    "last": "2026-12-01"
   },
   "fanbolt.com": {
-   "hit": 12,
-   "seen": 28,
+   "hit": 13,
+   "seen": 30,
    "kinds": {
-    "series": 12
+    "series": 13
    },
    "last": "2026-12-01"
   },
@@ -345,7 +345,7 @@
   },
   "firstshowing.net": {
    "hit": 1,
-   "seen": 4,
+   "seen": 6,
    "kinds": {
     "series": 1
    },
@@ -358,7 +358,7 @@
   },
   "escapistmagazine.com": {
    "hit": 3,
-   "seen": 4,
+   "seen": 6,
    "kinds": {
     "series": 3
    },
@@ -376,7 +376,7 @@
   },
   "comicbookmovie.com": {
    "hit": 4,
-   "seen": 9,
+   "seen": 10,
    "kinds": {
     "film": 2,
     "series": 2
@@ -480,11 +480,11 @@
    "kinds": {}
   },
   "tbreak.com": {
-   "hit": 9,
-   "seen": 18,
+   "hit": 10,
+   "seen": 19,
    "kinds": {
     "film": 4,
-    "series": 5
+    "series": 6
    },
    "last": "2026-12-01"
   },
@@ -514,7 +514,7 @@
   },
   "ijr.com": {
    "hit": 1,
-   "seen": 3,
+   "seen": 4,
    "kinds": {
     "film": 1
    },
@@ -534,11 +534,11 @@
    "last": "2026-11-28"
   },
   "sundayguardianlive.com": {
-   "hit": 8,
-   "seen": 13,
+   "hit": 10,
+   "seen": 18,
    "kinds": {
     "film": 3,
-    "series": 5
+    "series": 7
    },
    "last": "2026-12-01"
   },
@@ -598,7 +598,7 @@
   },
   "hollywoodlife.com": {
    "hit": 0,
-   "seen": 6,
+   "seen": 7,
    "kinds": {}
   },
   "25yearslatersite.com": {
@@ -680,11 +680,11 @@
    "kinds": {}
   },
   "variety.com": {
-   "hit": 8,
-   "seen": 15,
+   "hit": 9,
+   "seen": 16,
    "kinds": {
     "film": 5,
-    "series": 3
+    "series": 4
    },
    "last": "2026-12-01"
   },
@@ -761,7 +761,7 @@
   },
   "aceshowbiz.com": {
    "hit": 1,
-   "seen": 5,
+   "seen": 6,
    "kinds": {
     "film": 1
    },
@@ -839,7 +839,7 @@
   },
   "in.ign.com": {
    "hit": 11,
-   "seen": 21,
+   "seen": 22,
    "kinds": {
     "series": 11
    },
@@ -847,7 +847,7 @@
   },
   "elle.com": {
    "hit": 0,
-   "seen": 4,
+   "seen": 5,
    "kinds": {}
   },
   "radiotimes.com": {
@@ -865,14 +865,14 @@
   },
   "macobserver.com": {
    "hit": 0,
-   "seen": 3,
+   "seen": 4,
    "kinds": {}
   },
   "outlookindia.com": {
-   "hit": 3,
-   "seen": 6,
+   "hit": 4,
+   "seen": 7,
    "kinds": {
-    "series": 3
+    "series": 4
    },
    "last": "2026-12-01"
   },
@@ -887,16 +887,16 @@
    "kinds": {}
   },
   "ibtimes.co.uk": {
-   "hit": 7,
-   "seen": 14,
+   "hit": 9,
+   "seen": 18,
    "kinds": {
-    "series": 7
+    "series": 9
    },
    "last": "2026-12-01"
   },
   "geo.tv": {
    "hit": 0,
-   "seen": 3,
+   "seen": 4,
    "kinds": {}
   },
   "space.com": {
@@ -1028,16 +1028,16 @@
    "kinds": {}
   },
   "respawn.outlookindia.com": {
-   "hit": 1,
-   "seen": 4,
+   "hit": 2,
+   "seen": 5,
    "kinds": {
-    "series": 1
+    "series": 2
    },
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "prnewswire.com": {
    "hit": 1,
-   "seen": 2,
+   "seen": 3,
    "kinds": {
     "series": 1
    },
@@ -1045,20 +1045,20 @@
   },
   "theouterhaven.net": {
    "hit": 0,
-   "seen": 4,
+   "seen": 6,
    "kinds": {}
   },
   "tidewaternews.com": {
-   "hit": 1,
-   "seen": 2,
+   "hit": 2,
+   "seen": 3,
    "kinds": {
-    "series": 1
+    "series": 2
    },
    "last": "2026-12-01"
   },
   "wikiofthrones.com": {
    "hit": 1,
-   "seen": 2,
+   "seen": 3,
    "kinds": {
     "series": 1
    },
@@ -1071,7 +1071,7 @@
   },
   "msn.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "philadelphiaweekly.com": {
@@ -1131,7 +1131,7 @@
   },
   "webwire.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "levelup.com": {
@@ -1140,6 +1140,11 @@
    "kinds": {}
   },
   "noisypixel.net": {
+   "hit": 0,
+   "seen": 2,
+   "kinds": {}
+  },
+  "gulfnews.com": {
    "hit": 0,
    "seen": 1,
    "kinds": {}
@@ -1171,6 +1176,11 @@
     "runs": 8,
     "hits": 0,
     "origin": "base"
+   },
+   "\"{name}\" launch timing time zones": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-12-01"
    }
   },
   "film": {
@@ -1227,27 +1237,27 @@
     "origin": "base"
    },
    "\"{name}\" international release": {
-    "runs": 159,
-    "hits": 19,
+    "runs": 178,
+    "hits": 21,
     "origin": "base"
    },
    "\"{name}\" leak": {
-    "runs": 159,
+    "runs": 178,
     "hits": 14,
     "origin": "base"
    },
    "\"{name}\" episode schedule": {
-    "runs": 159,
+    "runs": 178,
     "hits": 19,
     "origin": "base"
    },
    "\"{name}\" manga leaks": {
-    "runs": 159,
-    "hits": 9,
+    "runs": 178,
+    "hits": 10,
     "origin": "base"
    },
    "\"{name}\" chapter spoilers leaks when": {
-    "runs": 138,
+    "runs": 149,
     "hits": 1,
     "origin": "base"
    },
@@ -1287,8 +1297,8 @@
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" release schedule time": {
-    "runs": 134,
-    "hits": 15,
+    "runs": 153,
+    "hits": 16,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" raw scans release day": {
@@ -1302,23 +1312,23 @@
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" episode release date international": {
-    "runs": 126,
+    "runs": 137,
     "hits": 3,
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" release schedule": {
-    "runs": 115,
-    "hits": 71,
+    "runs": 134,
+    "hits": 87,
     "origin": "ai 2026-11-29"
    },
    "\"{name}\" premiere date": {
-    "runs": 115,
-    "hits": 14,
+    "runs": 134,
+    "hits": 16,
     "origin": "ai 2026-11-29"
    },
    "\"{name}\" episode release": {
-    "runs": 115,
-    "hits": 28,
+    "runs": 134,
+    "hits": 31,
     "origin": "ai 2026-11-29"
    },
    "\"{name}\" broadcast schedule": {
@@ -1332,7 +1342,7 @@
     "origin": "ai 2026-11-30"
    },
    "\"{name}\" chapter leak schedule": {
-    "runs": 68,
+    "runs": 79,
     "hits": 1,
     "origin": "ai 2026-11-30"
    },
@@ -1357,21 +1367,36 @@
     "origin": "ai 2026-12-01"
    },
    "\"{name}\" spoiler release day": {
-    "runs": 0,
-    "hits": 0,
+    "runs": 19,
+    "hits": 2,
     "origin": "ai 2026-12-01"
    },
    "\"{name}\" manga raw scans release day": {
-    "runs": 0,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-12-01"
    },
    "\"{name}\" release schedule time day": {
-    "runs": 0,
+    "runs": 8,
     "hits": 0,
     "origin": "ai 2026-12-01"
    },
    "\"{name}\" weekly episode release date time": {
+    "runs": 8,
+    "hits": 0,
+    "origin": "ai 2026-12-01"
+   },
+   "\"{name}\" raw scans leak day": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-12-01"
+   },
+   "\"{name}\" chapter leaks release schedule": {
+    "runs": 0,
+    "hits": 0,
+    "origin": "ai 2026-12-01"
+   },
+   "\"{name}\" tv schedule release time": {
     "runs": 0,
     "hits": 0,
     "origin": "ai 2026-12-01"
@@ -1384,8 +1409,8 @@
     "https://www.aol.com/articles/boruto-two-blue-vortex-chapter-140000000.html",
     "https://www.aol.com/articles/boruto-two-blue-vortex-chapter-123000000.html",
     "https://gamerant.com/boruto-two-blue-vortex-chapter-39-spoilers-release-date/",
-    "https://gamerant.com/boruto-two-blue-vortex-chapter-40-release-date-time/",
-    "https://www.aol.com/articles/boruto-two-blue-vortex-chapter-080000000.html"
+    "https://www.aol.com/articles/boruto-two-blue-vortex-chapter-080000000.html",
+    "https://gamerant.com/boruto-two-blue-vortex-chapter-40-release-date-time/"
    ]
   },
   "frieren": {
@@ -1400,7 +1425,8 @@
     "https://fandomwire.com/jujutsu-kaisen-new-yuji-itadori-figure-release/",
     "https://fandomwire.com/jujutsu-kaisen-yuta-maki-hakari-return-zone-energy-collab/",
     "https://fandomwire.com/mahito-nanami-rejoin-jujutsu-kaisen-2027/",
-    "https://gamerant.com/jujutsu-kaisen-season-4-new-illustrations-jump-festa-2027/"
+    "https://gamerant.com/jujutsu-kaisen-season-4-new-illustrations-jump-festa-2027/",
+    "https://comicbook.com/anime/news/jujutsu-kaisen-gives-the-anime-a-cool-makeover-ahead-of-jump-festa-2027-update/"
    ]
   },
   "kaiju-no-8": {
@@ -1488,6 +1514,7 @@
   "bad-monkey": {
    "urls": [
     "https://www.theweek.in/news/entertainment/2026/11/07/bad-monkey-season-2-release-date-apple-tv.html",
+    "https://www.yahoo.com/entertainment/tv/articles/bad-monkey-season-2-release-144500823.html",
     "https://www.aol.com/articles/bad-monkey-lands-season-2-140000000.html",
     "https://decider.com/2026/11/12/bad-monkey-season-2-release-date-cast-apple-tv/"
    ]
@@ -1495,8 +1522,8 @@
   "black-clover": {
    "urls": [
     "https://www.aol.com/articles/black-clover-season-2-release-183500000.html",
-    "https://fandomwire.com/major-crunchyroll-blunder-officially-gives-black-clover-its-biggest-2026-setback/",
     "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
+    "https://fandomwire.com/major-crunchyroll-blunder-officially-gives-black-clover-its-biggest-2026-setback/",
     "https://gamerant.com/black-clover-asta-true-devil-union-form/"
    ]
   },
@@ -1517,7 +1544,9 @@
    ]
   },
   "chainsaw-man": {
-   "urls": []
+   "urls": [
+    "https://fandomwire.com/chainsaw-man-brings-back-aki-hayakawa-2027-figure/"
+   ]
   },
   "cyberpunk-edgerunners-2": {
    "urls": [
@@ -1538,7 +1567,9 @@
     "https://comicbook.com/anime/news/demon-slayer-infinity-castle-confirms-hulu-release-date-its-very-soon/",
     "https://gamerant.com/demon-slayer-prime-video-2026-release/",
     "https://gamerant.com/demon-slayer-infinity-castle-part-2-update-december-20/",
-    "https://gamerant.com/demon-slayer-infinity-castle-part-2-us-release-update/"
+    "https://gamerant.com/demon-slayer-infinity-castle-part-2-release-update/?pubDate=20260927",
+    "https://gamerant.com/demon-slayer-infinity-castle-part-2-us-release-update/",
+    "https://www.polygon.com/demon-slayer-infinity-castle-hulu-streaming-release-date-where-to-watch/"
    ]
   },
   "detective-conan": {
@@ -1792,6 +1823,10 @@
   }
  },
  "log": [
+  "2026-12-01 + game: \"{name}\" launch timing time zones",
+  "2026-12-01 + series: \"{name}\" tv schedule release time",
+  "2026-12-01 + series: \"{name}\" chapter leaks release schedule",
+  "2026-12-01 + series: \"{name}\" raw scans leak day",
   "2026-12-01 + series: \"{name}\" weekly episode release date time",
   "2026-12-01 + series: \"{name}\" release schedule time day",
   "2026-12-01 + series: \"{name}\" manga raw scans release day",
