@@ -244,7 +244,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     guides = [{'href': f'{P}/guides/{k}/', 'label': v} for k, v in (('x', 'X'), ('tiktok', 'TikTok'), ('instagram', 'Instagram'), ('threads', 'Threads'), ('bluesky', 'Bluesky'), ('youtube', 'YouTube'))]
     home = lambda l: f'{prefix(l)}/'
     ctx = {**common(lang, C['wave0'], home), 'main_class': 'ms-home'}
-    danger = forecast.home_html(forecast.home_rows(titles, lambda t: f"/{t['media']}/{t['slug']}/", today), today) if lang == 'en' else ''   # «Опасно на этой неделе», 28.11.2026
+    danger = forecast.home_html(forecast.home_rows(titles, lambda t: f"{prefix(lang if lang in title_langs(t) else 'en')}/{t['media']}/{t['slug']}/", today, lang), today, lang)   # «Опасно на этой неделе», 28.11.2026
     html = env.get_template('home.html').render(**ctx, title=T['title'], description=T['desc'], canonical=BASE + home(lang), T=T,
         danger_html=danger,
         index=json.dumps(index, ensure_ascii=False).replace('</', '<\\/'), chips=chips, radar=radar, cal=cal, media=media, pulse=pulse, guides=guides,

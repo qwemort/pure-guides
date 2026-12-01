@@ -38,6 +38,18 @@ document.querySelectorAll('.ms-ep[data-ep]').forEach(function(box){
   }else{box.remove();return}
   box.querySelector('.ms-vv').textContent=v;box.querySelector('.ms-vs').textContent=sub;
 });
+// неделя: если 7 дней не влезают — прокрутка и стрелки ←/→, слова не переносятся; сегодня всегда в кадре (Антон 01.12: «лучше стрелочка»)
+document.querySelectorAll('.wk1-row').forEach(function(w){
+  var ol=w.querySelector('.wk1-days'),pv=w.querySelector('.wk1-prev'),nx=w.querySelector('.wk1-next');if(!ol||!nx||!pv)return;
+  function upd(){var x=ol.scrollLeft,m=ol.scrollWidth-ol.clientWidth;pv.hidden=x<8;nx.hidden=m-x<8}
+  pv.addEventListener('click',function(){ol.scrollBy({left:-ol.clientWidth*0.8})});
+  nx.addEventListener('click',function(){ol.scrollBy({left:ol.clientWidth*0.8})});
+  ol.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);
+  var now=ol.querySelector('.now');if(now&&now.offsetLeft+now.offsetWidth>ol.clientWidth)ol.scrollLeft=now.offsetLeft-8;
+  upd();
+  // вкладка могла быть скрыта при загрузке (телефон): пересчитать, когда её откроют
+  document.querySelectorAll('[role=tab]').forEach(function(t){t.addEventListener('click',function(){setTimeout(upd,0)})});
+});
 // очередь: тап копирует слово и ставит галочку
 document.querySelectorAll('.ms-queue').forEach(function(q){
   var key=q.getAttribute('data-key'),chips=[].slice.call(q.querySelectorAll('.chip.q')),cnt=q.querySelector('.ms-count'),tpl=q.getAttribute('data-done');

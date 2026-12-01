@@ -2,9 +2,17 @@
 Строится ТОЛЬКО из поля `intel` (робот tools/title-intel.mjs, факты с цитатами, мерж Антона). Нет intel → блока нет.
 Пока только английские страницы: тексты блока на других языках добавим отдельно.
 """
-import re
+import re, json
 from datetime import date
 from html import escape
+from pathlib import Path
+
+_FC = json.loads((Path(__file__).resolve().parent.parent / 'i18n' / 'ms-forecast.json').read_text(encoding='utf-8'))['strings']
+
+
+def L(lang):
+    """Строки блока прогноза для языка (нет перевода → английский)."""
+    return _FC.get(lang) or _FC['en']
 
 LEVELS = [('quiet', 'Quiet'), ('whispers', 'Whispers'), ('leaking', 'Leaking'), ('everyone_knows', 'Everyone knows')]
 MAIN = {'united states', 'us', 'usa', 'worldwide', ''}
@@ -17,12 +25,23 @@ def _d(iso):
         return None
 
 
-def _fmt(iso):
+def _fmt(iso, lang='en'):
     x = _d(iso)
-    return f"{x.strftime('%b')} {x.day}" if x else ''
+    return fmtd(x, lang) if x else ''
 
 
-def _items(t, facts, today):
+def fmtd(x, lang='en'):
+    l = L(lang)
+    return l['date'].format(m=l['months'][x.month - 1], d=x.day)
+
+
+def _dn(n, l):
+    return (l['dn1'] if n == 1 else l['dn']).format(n=n)
+
+
+def _items(t, facts, today, lang='en'):
+    l = L(lang)
+    f_ = lambda iso: _fmt(iso, lang)
     rel = t['release'].get('date')
     out = []
     early = {}
@@ -33,25 +52,25 @@ def _items(t, facts, today):
         dt, ty, pl = f.get('date', ''), f['type'], f.get('place', '')
         if dt and _d(dt) and _d(dt) < today:
             continue
-        when = _fmt(dt) if dt else 'Announced'
+        when = f_(dt) if dt else l['announced']
         if ty == 'world_premiere':
-            out.append((dt or '0', f"{when} · world premiere" + (f" in {escape(pl)}" if pl else ''), 'first social reactions can land that night'))
+            out.append((dt or '0', (l['world_in'].format(when=when, p=escape(pl)) if pl else l['world'].format(when=when)), l['world_s']))
         elif ty == 'review_embargo':
-            out.append((dt or '0', f"{when} · reviews go live", 'headlines and thumbnails can name surprises'))
+            out.append((dt or '0', l['review'].format(when=when), l['review_s']))
         elif ty == 'social_embargo':
-            out.append((dt or '0', f"{when} · first reactions allowed", 'posts from the premiere crowd start that day'))
+            out.append((dt or '0', l['social'].format(when=when), l['social_s']))
         elif ty == 'early_screening':
             if dt and rel and _d(dt) and _d(rel) and (_d(rel) - _d(dt)).days > 10:
                 continue   # ранний показ дальше 10 дней до выхода — узкий зал, не волна (Dune, 28.11)
-            out.append((dt or '0', f"{when} · early screenings" + (f" ({escape(pl)})" if pl else ''), 'people who saw it start posting'))
+            out.append((dt or '0', (l['early_in'].format(when=when, p=escape(pl)) if pl else l['early'].format(when=when)), l['early_s']))
         elif ty == 'platform_later':
-            out.append((dt or '0', f"{when} · {escape(pl or 'later platform')}", escape(f.get('note', ''))))
+            out.append((dt or '0', f"{when} · {escape(pl or l['later_def'])}", escape(f.get('note', ''))))
         elif ty in ('leak', 'merch_leak'):
-            out.append(('0', 'Now · ' + ('toys and merch' if ty == 'merch_leak' else 'leaks'), escape(f.get('note', ''))))
+            out.append(('0', l['now_merch'] if ty == 'merch_leak' else l['now_leaks'], escape(f.get('note', ''))))
     for dt, places in sorted(early.items()):
         n = (_d(rel) - _d(dt)).days
-        out.append((dt, f"{_fmt(dt)} · out in {escape(', '.join(sorted(set(places))[:4]))}",
-                    f"full plot online {n} day{'s' if n != 1 else ''} before the US. In the US? Your danger starts {_fmt(dt)}"))
+        out.append((dt, l['out_in'].format(when=f_(dt), p=escape(', '.join(sorted(set(places))[:4]))),
+                    l['out_s'].format(n=_dn(n, l), when=f_(dt))))
     seen, uniq = set(), []
     for it in sorted(out, key=lambda x: x[0]):
         if it[1] not in seen:
@@ -59,89 +78,91 @@ def _items(t, facts, today):
     return uniq[:5]
 
 
-def render(t, chips, cta_href, lang='en', today=None):
+def _plan(t, chips, cta_href, l, cta_text):
+    chips_html = ''.join(f'<button class="chip q" type="button">{escape(c)}</button>' for c in chips[:6])
+    return f'''<section class="fc-plan" aria-label="{l['aria_plan']}">
+<div class="fc-phone"><p class="fc-label">{l['l_phone']}</p><p>{l['phone_p']}</p>
+<div class="chips">{chips_html}</div><a class="fc-link" href="#where">{l['phone_link']}</a></div>
+<div class="fc-pc"><p class="fc-label">{l['l_pc']}</p><p>{_ext_line(t, l)}</p>
+<a class="cta" href="{escape(cta_href)}">{cta_text or l['cta']}</a><small>{l['pc_small']}</small></div>
+</section>'''
+
+
+def render(t, chips, cta_href, lang='en', today=None, cta_text=None):
+    l = L(lang)
+    f_ = lambda iso: _fmt(iso, lang)
+    LV = list(zip([k for k, _ in LEVELS], l['levels']))
     intel = t.get('intel') or {}
     th, facts = intel.get('threat'), intel.get('facts') or []
-    if lang != 'en':
-        return ''
     if not th and not t['release'].get('date'):
-        return nodate_html(t, facts, chips, cta_href, intel, today or date.today())
+        return nodate_html(t, facts, chips, cta_href, intel, today or date.today(), lang, cta_text)
     if not th or not facts or th.get('level') == 'archive':
         return ''
     today = today or date.today()
     rel = t['release'].get('date')
     lvl = th['level']
-    spans = {'quiet': 'over' if lvl != 'quiet' else f"to {_fmt(th['whispers_from'])}",
-             'whispers': f"to {_fmt(th['leaking_from'])}",
-             'leaking': f"{_fmt(th['leaking_from'])} to {_fmt(th['everyone_knows_from'])}",
-             'everyone_knows': f"to {_fmt(th['all_clear'])}"}
-    scale = ''.join(f'<li{" class=\"on\"" if k == lvl else ""}>{"<i>now</i>" if k == lvl else ""}<b>{n}</b><span>{spans[k]}</span></li>' for k, n in LEVELS)
+    spans = {'quiet': l['over'] if lvl != 'quiet' else l['to'].format(d=f_(th['whispers_from'])),
+             'whispers': l['to'].format(d=f_(th['leaking_from'])),
+             'leaking': l['range'].format(a=f_(th['leaking_from']), b=f_(th['everyone_knows_from'])),
+             'everyone_knows': l['to'].format(d=f_(th['all_clear']))}
+    scale = ''.join(f'<li{" class=\"on\"" if k == lvl else ""}>{"<i>" + l["now"] + "</i>" if k == lvl else ""}<b>{n}</b><span>{spans[k]}</span></li>' for k, n in LV)
     leaks = [f for f in facts if f['type'] in ('leak', 'merch_leak')]
     left = (_d(rel) - today).days if _d(rel) else None
     if leaks:
-        why = 'Leaks are already out: ' + '; '.join(escape(f['note'].rstrip('.')) for f in leaks[:2]) + '. Stay off leak accounts and toy news.'
+        why = l['why_leaks'].format(x='; '.join(escape(f['note'].rstrip('.')) for f in leaks[:2]))
     elif left is not None and left > 0:
-        why = f"{left} days to release. Nothing has leaked that we could confirm yet."
+        why = l['why_days'].format(n=_dn(left, l))
     else:
-        why = 'It is out. Spoilers are in titles, thumbnails and comments.'
-    items = _items(t, facts, today)
-    lis = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for _, a, b in items) or '<li><b>Nothing dated yet</b><span>we check every day</span></li>'
+        why = l['why_out']
+    items = _items(t, facts, today, lang)
+    lis = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for _, a, b in items) or f"<li><b>{l['nothing']}</b><span>{l['nothing_s']}</span></li>"
     rows = []
     for f in sorted([f for f in facts if f['type'] == 'release_country' and f.get('date')], key=lambda f: f['date']):
         if len(rows) < 3 and f['place'] not in [r[0] for r in rows]:
-            rows.append((f['place'], _fmt(f['date'])))
+            rows.append((f['place'], f_(f['date'])))
     hosts = sorted({s['host'] for f in facts for s in f.get('sources', []) if s.get('host')})
     dl = ''.join(f'<div><dt>{escape(p)}</dt><dd>{d}</dd></div>' for p, d in rows)
-    dl += f'<div><dt>Checked</dt><dd>{_fmt(intel.get("checked", ""))} · {len(hosts)} sources</dd></div>'
+    dl += f'<div><dt>{l["checked"]}</dt><dd>{f_(intel.get("checked", ""))} · {l["sources_n"].format(n=len(hosts))}</dd></div>'
     src = ' · '.join(f'<a href="{escape(s["url"])}" rel="nofollow noopener">{escape(s["host"])}</a>'
                      for s in {s['host']: s for f in facts for s in f.get('sources', []) if s.get('url')}.values())
-    chips_html = ''.join(f'<button class="chip q" type="button">{escape(c)}</button>' for c in chips[:6])
-    return f'''<section class="fc" aria-label="Spoiler forecast">
-<div class="fc-now"><p class="fc-label">Threat now</p><p class="fc-level">{dict(LEVELS)[lvl]}</p>
-<ol class="fc-scale" aria-label="Threat scale">{scale}</ol><p class="fc-why">{why}</p></div>
-<div class="fc-from"><p class="fc-label">Where it comes from, by date</p><ul>{lis}</ul></div>
-<div class="fc-clear"><p class="fc-label">All clear</p><p class="fc-date">{_fmt(th["all_clear"])}</p>
-<p class="fc-note">3 weeks after release. Watching later? Keep filters on until you have seen it.</p><dl class="fc-facts">{dl}</dl></div>
+    return f'''<section class="fc" aria-label="{l['aria_fc']}">
+<div class="fc-now"><p class="fc-label">{l['l_threat']}</p><p class="fc-level">{dict(LV)[lvl]}</p>
+<ol class="fc-scale" aria-label="{l['aria_scale']}">{scale}</ol><p class="fc-why">{why}</p></div>
+<div class="fc-from"><p class="fc-label">{l['l_from_date']}</p><ul>{lis}</ul></div>
+<div class="fc-clear"><p class="fc-label">{l['l_clear']}</p><p class="fc-date">{f_(th["all_clear"])}</p>
+<p class="fc-note">{l['clear_note']}</p><dl class="fc-facts">{dl}</dl></div>
 </section>
-<p class="fc-src muted">Sources: {src}. Dates marked "reported" come from one outlet.</p>
-<section class="fc-plan" aria-label="2-minute plan">
-<div class="fc-phone"><p class="fc-label">On your phone · 1 minute</p><p>Copy these into muted words. Full lists per app below.</p>
-<div class="chips">{chips_html}</div><a class="fc-link" href="#where">X, Instagram, TikTok, Bluesky: step by step</a></div>
-<div class="fc-pc"><p class="fc-label">On your computer · 1 click</p><p>{_ext_line(t)}</p>
-<a class="cta" href="{escape(cta_href)}">Add to Chrome, free</a><small>Also for Firefox. No account, nothing leaves your browser.</small></div>
-</section>'''
+<p class="fc-src muted">{l['src_pre'].format(src=src)}</p>
+''' + _plan(t, chips, cta_href, l, cta_text)
 
 
-def nodate_html(t, facts, chips, cta_href, intel, today):
+def nodate_html(t, facts, chips, cta_href, intel, today, lang='en', cta_text=None):
     """Тайтл без даты выхода (28.11, Антон: «почему остальные не обновились»): честно — даты нет, угроза по фактам, план на 2 минуты."""
+    l = L(lang)
+    LV = list(zip([k for k, _ in LEVELS], l['levels']))
     w = intel.get('weekly')
     leaks = [f for f in facts if f['type'] in ('leak', 'merch_leak')]
     lvl = 'whispers' if leaks else 'quiet'
     if w and w.get('official_day') in WD:
-        why = f"New {'chapters' if 'manga' in (w.get('platform') or '').lower() else 'episodes'} come out every {w['official_day'].capitalize()}. The weekly window is below."
+        kind = l['kind_ch'] if 'manga' in (w.get('platform') or '').lower() else l['kind_ep']
+        why = l['why_week'].format(kind=kind, every=l['every'][WD.index(w['official_day'])])
     elif leaks:
-        why = 'Leaks are already out: ' + '; '.join(escape(f['note'].rstrip('.')) for f in leaks[:2]) + '.'
+        why = l['why_leaks_nd'].format(x='; '.join(escape(f['note'].rstrip('.')) for f in leaks[:2]))
     else:
-        why = 'No release date is announced, and nothing has leaked that we could confirm.'
-    items = _items(t, facts, today)
-    lis = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for _, a, b in items) or '<li><b>No date announced yet</b><span>the forecast starts 14 days before release</span></li>'
-    scale = ''.join(f'<li{" class=\"on\"" if k == lvl else ""}>{"<i>now</i>" if k == lvl else ""}<b>{n}</b><span>{"" if k != lvl else "now"}</span></li>' for k, n in LEVELS)
-    chk = _fmt(intel.get('checked', '')) if intel.get('checked') else ''
-    chips_html = ''.join(f'<button class="chip q" type="button">{escape(c)}</button>' for c in chips[:6])
-    return f'''<section class="fc" aria-label="Spoiler forecast">
-<div class="fc-now"><p class="fc-label">Threat now</p><p class="fc-level">{dict(LEVELS)[lvl]}</p>
-<ol class="fc-scale" aria-label="Threat scale">{scale}</ol><p class="fc-why">{why}</p></div>
-<div class="fc-from"><p class="fc-label">Where it comes from</p><ul>{lis}</ul></div>
-<div class="fc-clear"><p class="fc-label">Release date</p><p class="fc-date">Not set</p>
-<p class="fc-note">When a date is announced, this page shows when spoilers start and when it is all clear.</p>
-<dl class="fc-facts"><div><dt>Checked</dt><dd>{chk or 'weekly'}</dd></div></dl></div>
+        why = l['why_none']
+    items = _items(t, facts, today, lang)
+    lis = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for _, a, b in items) or f"<li><b>{l['nodate']}</b><span>{l['nodate_s']}</span></li>"
+    scale = ''.join(f'<li{" class=\"on\"" if k == lvl else ""}>{"<i>" + l["now"] + "</i>" if k == lvl else ""}<b>{n}</b><span>{"" if k != lvl else l["now"]}</span></li>' for k, n in LV)
+    chk = _fmt(intel.get('checked', ''), lang) if intel.get('checked') else ''
+    return f'''<section class="fc" aria-label="{l['aria_fc']}">
+<div class="fc-now"><p class="fc-label">{l['l_threat']}</p><p class="fc-level">{dict(LV)[lvl]}</p>
+<ol class="fc-scale" aria-label="{l['aria_scale']}">{scale}</ol><p class="fc-why">{why}</p></div>
+<div class="fc-from"><p class="fc-label">{l['l_from']}</p><ul>{lis}</ul></div>
+<div class="fc-clear"><p class="fc-label">{l['l_reldate']}</p><p class="fc-date">{l['notset']}</p>
+<p class="fc-note">{l['nd_note']}</p>
+<dl class="fc-facts"><div><dt>{l['checked']}</dt><dd>{chk or l['weekly']}</dd></div></dl></div>
 </section>
-<section class="fc-plan" aria-label="2-minute plan">
-<div class="fc-phone"><p class="fc-label">On your phone · 1 minute</p><p>Copy these into muted words. Full lists per app below.</p>
-<div class="chips">{chips_html}</div><a class="fc-link" href="#where">X, Instagram, TikTok, Bluesky: step by step</a></div>
-<div class="fc-pc"><p class="fc-label">On your computer · 1 click</p><p>{_ext_line(t)}</p>
-<a class="cta" href="{escape(cta_href)}">Add to Chrome, free</a><small>Also for Firefox. No account, nothing leaves your browser.</small></div>
-</section>'''
+''' + _plan(t, chips, cta_href, l, cta_text)
 
 
 def level_now(t, today=None):
@@ -164,12 +185,9 @@ def level_now(t, today=None):
     th['level'] = lv
 
 
-def _ext_line(t):
+def _ext_line(t, l):
     from titlepage import in_ext
-    if in_ext(t['slug']):
-        return 'Pure Spoiler Blocker has a ready list for this title. It blurs matching videos, posts and comments on YouTube, Reddit and X.'
-    return ('The ready list for this title comes with the next update of Pure Spoiler Blocker. Until then, add it yourself in about 10 seconds: '
-            '“+ Add a game, show, film or anime”, then type the title. It blurs matching videos, posts and comments on YouTube, Reddit and X.')
+    return l['ext_yes'] if in_ext(t['slug']) else l['ext_no']
 
 
 WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
@@ -178,14 +196,16 @@ WD = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunda
 def weekly_html(t, lang='en', today=None):
     """Еженедельное окно, вариант 1 (Антон 28.11): 7 клеток текущей недели. Только из intel.weekly (цитаты проверены роботом)."""
     from datetime import timedelta
+    l = L(lang)
     w = (t.get('intel') or {}).get('weekly')
-    if lang != 'en' or not w or w.get('official_day') not in WD:
+    if not w or w.get('official_day') not in WD:
         return ''
     today = today or date.today()
     mon = today - timedelta(days=today.weekday())
+    kind = l['kind_ch'] if 'manga' in (w.get('platform') or '').lower() else l['kind_ep']
     if w.get('break_until') and _d(w['break_until']) and _d(w['break_until']) > today:
-        return (f'<section class="wk1" aria-label="Weekly spoiler window"><p class="fc-label">Weekly · {escape(w.get("platform", ""))}</p>'
-                f'<h2>On a break until {_fmt(w["break_until"])}</h2><p class="muted">No new {"chapters" if "manga" in w.get("platform", "").lower() else "episodes"} until then, so the weekly leak cycle is paused too.</p></section>')
+        return (f'<section class="wk1" aria-label="{l["aria_wk"]}"><p class="fc-label">{l["l_wk"].format(p=escape(w.get("platform", "")))}</p>'
+                f'<h2>{l["break_h"].format(d=_fmt(w["break_until"], lang))}</h2><p class="muted">{l["break_p"].format(kind=kind)}</p></section>')
     off = WD.index(w['official_day'])
     leak = WD.index(w['leak_day']) if w.get('leak_day') in WD else None
     scan = WD.index(w['scan_day']) if w.get('scan_day') in WD else None
@@ -194,26 +214,31 @@ def weekly_html(t, lang='en', today=None):
         d = mon + timedelta(days=i)
         # опасные дни: от дня утечек до дня официального выхода (по кругу недели)
         if i == off:
-            st, ev = 'official', f'new one on {escape(w.get("platform") or "release")}'
+            st, ev = 'official', l['wk_official'].format(p=escape(w.get('platform') or l['wk_release']))
         elif leak is not None and ((leak <= i < off) if leak < off else (i >= leak or i < off)):
             st = 'leaking'
-            ev = 'raw scans leak' if scan is not None and i == scan else ('text summaries leak' if i == leak else 'leaks spread')
+            ev = l['ev_scan'] if scan is not None and i == scan else (l['ev_text'] if i == leak else l['ev_spread'])
         else:
-            st, ev = 'quiet', 'calm day'
+            st, ev = 'quiet', l['ev_calm']
         now = d == today
-        cells.append(f'<li class="d-{st}{" now" if now else ""}">{"<i>today</i>" if now else ""}<b>{d.strftime("%a")}</b><span class="dt">{_fmt(d.isoformat())}</span>'
-                     f'<span class="st">{ {"official": "Official", "leaking": "Leaking", "quiet": "Quiet"}[st] }</span><span class="ev">{ev}</span></li>')
-    safe = f'Safe to open your feed: <b>after you watch or read it on {w["official_day"].capitalize()}</b>.' + (f' Mute from {w["leak_day"].capitalize()}.' if leak is not None else '')
+        cells.append(f'<li class="d-{st}{" now" if now else ""}">{"<i>" + l["today"] + "</i>" if now else ""}<b>{l["wd"][i]}</b><span class="dt">{fmtd(d, lang)}</span>'
+                     f'<span class="wk-st">{l["st_" + st]}</span><span class="ev">{ev}</span></li>')
+    safe = l['safe'].format(on=l['on'][off]) + (l['mute_from'].format(day=l['frm'][leak]) if leak is not None else '')
     src = ' · '.join(f'<a href="{escape(x["url"])}" rel="nofollow noopener">{escape(x["host"])}</a>' for x in w.get('sources', []))
-    return (f'<section class="wk1" aria-label="Weekly spoiler window"><p class="fc-label">Weekly · {escape(w.get("platform", ""))}</p><h2>This week</h2>'
-            f'<ol class="wk1-days">{"".join(cells)}</ol><p class="wk1-safe">{safe}</p><p class="fc-src muted">Sources: {src}</p></section>')
+    return (f'<section class="wk1" aria-label="{l["aria_wk"]}"><p class="fc-label">{l["l_wk"].format(p=escape(w.get("platform", "")))}</p><h2>{l["this_week"]}</h2>'
+            f'<div class="wk1-row"><ol class="wk1-days">{"".join(cells)}</ol>'
+            f'<button class="wk1-arr wk1-prev" type="button" aria-label="{l["wk_prev"]}" hidden>←</button>'
+            f'<button class="wk1-arr wk1-next" type="button" aria-label="{l["wk_next"]}" hidden>→</button></div>'
+            f'<p class="wk1-safe">{safe}</p><p class="fc-src muted">{l["sources"].format(src=src)}</p></section>')
 
 
 def inject(main_html, t, lang='en', today=None):
     """Ставит прогноз над двумя колонками: заголовок страницы, потом прогноз, потом остальное."""
+    l = L(lang)
     chips = re.findall(r'<button class="chip q" type="button">([^<]+)</button>', main_html)
-    cta = re.search(r'<a class="cta" href="([^"]+)"', main_html)
-    block = render(t, chips, cta.group(1) if cta else '#', lang, today) + weekly_html(t, lang, today)
+    cta = re.search(r'<a class="cta" href="([^"]+)"[^>]*>([^<]*)</a>', main_html)
+    cta_text = cta.group(2) if (cta and lang != 'en') else None
+    block = render(t, chips, cta.group(1) if cta else '#', lang, today, cta_text) + weekly_html(t, lang, today)
     if not block:
         return main_html
     top = re.search(r'<div class="ms-top">[\s\S]*?</div>\s*', main_html)
@@ -224,8 +249,8 @@ def inject(main_html, t, lang='en', today=None):
     # старые оценки «спойлеры примерно с …» и «держите фильтры N недель» заменяет прогноз — убираем, чтобы не спорили с ним
     th = (t.get('intel') or {}).get('threat')
     if th and render(t, chips, '#', lang, today):
-        head = re.sub(r'Spoilers usually start[^.]*\.', f"Spoilers start around {_fmt(th['leaking_from'])}.", head)
-        head = re.sub(r'Keep filters on:[^.<]*\.?', f"Keep filters on until {_fmt(th['all_clear'])}.", head)
+        head = re.sub(l['start_re'], l['start_new'].format(d=_fmt(th['leaking_from'], lang)), head)
+        head = re.sub(l['keep_re'], l['keep_new'].format(d=_fmt(th['all_clear'], lang)), head)
     head = re.sub(r'<p class="ms-checked[\s\S]*?</p>', '', head)
     return rest.replace('<div class="ms-grid">', head + block + '<div class="ms-grid">', 1)
 
@@ -237,8 +262,9 @@ EVN = {'world_premiere': 'world premiere', 'review_embargo': 'reviews go live', 
 MEDIA1 = {'games': 'Game', 'movies': 'Film', 'tv': 'TV show', 'anime': 'Anime'}
 
 
-def home_rows(titles, href_of, today=None):
+def home_rows(titles, href_of, today=None, lang='en'):
     from datetime import timedelta
+    l = L(lang)
     today = today or date.today()
     rows = []
     for t in titles:
@@ -256,14 +282,14 @@ def home_rows(titles, href_of, today=None):
             if abs((_d(x['date']) - rel).days) <= 30 or x['type'] == 'platform_later':
                 pl = x.get('place', '')
                 if x['type'] == 'platform_later':
-                    lab = f"{pl} release"
+                    lab = l['plat_rel'].format(p=pl)
                 elif pl and x['type'] in ('release_country', 'world_premiere'):
-                    lab = EVN[x['type']] + (' worldwide' if pl.lower() == 'worldwide' else f' in {pl}')
+                    lab = l['evn'][x['type']] + (l['worldwide'] if pl.lower() == 'worldwide' else l['in_p'].format(p=pl))
                 else:
-                    lab = EVN[x['type']]
+                    lab = l['evn'][x['type']]
                 nxt = (_d(x['date']), lab)
                 break
-        rows.append(dict(name=t['names']['en'], href=href_of(t), media=MEDIA1.get(t['media'], t['media']), rel=rel, lv=th['level'],
+        rows.append(dict(name=t['names'].get(lang) or t['names']['en'], href=href_of(t), media=l['media'].get(t['media'], t['media']), rel=rel, lv=th['level'],
                          wh=_d(th['whispers_from']), lk=max(_d(th['leaking_from']), rel - timedelta(days=30)), ek=_d(th['everyone_knows_from']),
                          clear=_d(th['all_clear']), nxt=nxt, pc=any(x['type'] == 'platform_later' for x in it.get('facts', []))))
     order = {'leaking': 0, 'whispers': 1, 'quiet': 2, 'everyone_knows': 3}
@@ -271,18 +297,20 @@ def home_rows(titles, href_of, today=None):
     return rows
 
 
-def home_html(rows, today=None):
+def home_html(rows, today=None, lang='en'):
     from datetime import timedelta
     if not rows:
         return ''
+    l = L(lang)
+    LVN = dict(zip([k for k, _ in LEVELS], l['levels']))
     today = today or date.today()
-    f = lambda d: f"{d.strftime('%b')} {d.day}"
-    nx = lambda r: f"{f(r['nxt'][0])} · {escape(r['nxt'][1])}" if r['nxt'] else f"all clear {f(r['clear'])}"
+    f = lambda d: fmtd(d, lang)
+    nx = lambda r: f"{f(r['nxt'][0])} · {escape(r['nxt'][1])}" if r['nxt'] else l['all_clear_d'].format(d=f(r['clear']))
     bar = lambda r: ''.join(f'<i class="b-{k}{" on" if k == r["lv"] else ""}"></i>' for k, _ in LEVELS)
     tr = ''.join(
-        f'<tr class="lv-{r["lv"]}"><td><a href="{r["href"]}"><b>{escape(r["name"])}</b></a><span class="muted">{r["media"]} · out {f(r["rel"])}</span></td>'
+        f'<tr class="lv-{r["lv"]}"><td><a href="{r["href"]}"><b>{escape(r["name"])}</b></a><span class="muted">{r["media"]} · {l["out_d"].format(d=f(r["rel"]))}</span></td>'
         f'<td><span class="lvl">{LVN[r["lv"]]}</span><span class="bar">{bar(r)}</span></td><td>{nx(r)}</td>'
-        f'<td><b>{f(r["clear"])}</b>{"<span class=muted>PC players: later</span>" if r["pc"] else ""}</td><td><a class="hm-go" href="{r["href"]}">Mute it</a></td></tr>'
+        f'<td><b>{f(r["clear"])}</b>{"<span class=muted>" + l["pc_later"] + "</span>" if r["pc"] else ""}</td><td><a class="hm-go" href="{r["href"]}">{l["mute_it"]}</a></td></tr>'
         for r in rows)
     start = today - timedelta(days=today.weekday()); span = 49
     pct = lambda d: max(0.0, min(100.0, (d - start).days / span * 100))
@@ -291,9 +319,10 @@ def home_html(rows, today=None):
         f'<li class="lv-{r["lv"]}"><a href="{r["href"]}"><span class="m-top"><b>{escape(r["name"])}</b><span class="lvl">{LVN[r["lv"]]}</span></span>'
         f'<span class="m-track">' + ''.join(f'<i class="b-{k}" style="left:{pct(a):.2f}%;width:{max(0.0, pct(b) - pct(a)):.2f}%"></i>'
                                           for k, a, b in (('whispers', r['wh'], r['lk']), ('leaking', r['lk'], r['ek']), ('everyone_knows', r['ek'], r['clear'])))
-        + f'<em style="left:{pct(today):.2f}%"></em></span><span class="m-next">' + (f'Next: {nx(r)} · all clear {f(r["clear"])}' if r['nxt'] else f'All clear {f(r["clear"])}') + '</span></a></li>'
+        + f'<em style="left:{pct(today):.2f}%"></em></span><span class="m-next">' + (l['next_pre'].format(x=nx(r), d=f(r['clear'])) if r['nxt'] else l['clear_only'].format(d=f(r['clear']))) + '</span></a></li>'
         for r in rows)
-    return f'''<section class="hm-a" aria-labelledby="danger-h"><div class="hm-h"><h2 id="danger-h">Dangerous this week</h2><p class="muted">Updated daily from news and release dates · {f(today)}</p></div>
-<table class="hm-table"><thead><tr><th>Title</th><th>Threat now</th><th>Next danger</th><th>All clear</th><th></th></tr></thead><tbody>{tr}</tbody></table>
-<div class="hm-m"><p class="m-legend muted"><i class="sw b-whispers"></i>Whispers <i class="sw b-leaking"></i>Leaking <i class="sw b-everyone_knows"></i>Everyone knows</p>
+    lg = l['legend']
+    return f'''<section class="hm-a" aria-labelledby="danger-h"><div class="hm-h"><h2 id="danger-h">{l['h_danger']}</h2><p class="muted">{l['h_upd'].format(d=f(today))}</p></div>
+<table class="hm-table"><thead><tr><th>{l['th_title']}</th><th>{l['th_threat']}</th><th>{l['th_next']}</th><th>{l['th_clear']}</th><th></th></tr></thead><tbody>{tr}</tbody></table>
+<div class="hm-m"><p class="m-legend muted"><i class="sw b-whispers"></i>{lg[0]} <i class="sw b-leaking"></i>{lg[1]} <i class="sw b-everyone_knows"></i>{lg[2]}</p>
 <div class="m-axis">{axis}</div><ul class="m-list">{tl}</ul></div></section>'''

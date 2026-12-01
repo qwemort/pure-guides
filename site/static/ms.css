@@ -331,16 +331,22 @@ main.ms-pg{max-width:1320px;padding:24px 32px 64px}
 .wk1{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin:0 0 24px}
 .wk1 .fc-label{font:600 13px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);margin:0 0 6px}
 .wk1 h2{font:700 26px/1.1 Archivo,"Arial Narrow",sans-serif;margin:0 0 16px}
-.wk1-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;list-style:none;padding:0;margin:0}
-.wk1-days li{position:relative;min-width:0;overflow-wrap:anywhere;border-radius:10px;padding:12px 10px;background:var(--bg);display:flex;flex-direction:column;gap:2px;min-height:118px}
-.wk1-days li b{font-size:15px}.wk1-days .dt,.wk1-days .ev{font-size:13px;color:var(--muted)}.wk1-days .st{font-weight:700;margin-top:6px}
+.wk1-row{position:relative}
+.wk1-days{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(104px,1fr);gap:6px;list-style:none;padding:12px 4px 6px;margin:0 -4px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:4px;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
+.wk1-days::-webkit-scrollbar{display:none}
+.wk1-days li{position:relative;min-width:0;scroll-snap-align:start;border-radius:10px;padding:12px 10px;background:var(--bg);display:flex;flex-direction:column;gap:2px;min-height:118px}
+.wk1-days li b{font-size:15px}.wk1-days .dt,.wk1-days .ev{font-size:13px;color:var(--muted)}.wk1-days .wk-st{font-weight:700;margin-top:6px;white-space:nowrap}
 .wk1-days .d-leaking{background:var(--accent);color:var(--bg)}.wk1-days .d-leaking .dt,.wk1-days .d-leaking .ev{color:inherit;opacity:.75}
 .wk1-days .d-official{background:var(--signal);color:var(--on-signal)}.wk1-days .d-official .dt,.wk1-days .d-official .ev{color:inherit;opacity:.8}
 .wk1-days .now{outline:3px solid var(--signal);outline-offset:2px}
 .wk1-days i{position:absolute;top:-10px;left:10px;background:var(--signal);color:var(--on-signal);font:700 11px/1 ui-monospace,monospace;padding:3px 5px;border-radius:4px;font-style:normal}
+.wk1-arr{position:absolute;top:-50px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);font:700 18px/1 system-ui,sans-serif;cursor:pointer}
+.wk1-arr:hover{background:var(--signal);color:var(--on-signal);border-color:var(--signal)}
+.wk1-prev{right:46px}.wk1-next{right:0}
+.wk1 h2{padding-right:96px}
+.wk1-arr:focus-visible{outline:3px solid var(--text);outline-offset:2px}
 .wk1-safe{margin:14px 0 4px}.wk1 .fc-src{font-size:13px;margin:0}.wk1 .fc-src a{color:inherit}
-@media (max-width:1000px){.wk1-days{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media (max-width:820px){.wk1-days{grid-template-columns:repeat(4,minmax(0,1fr))}.wk1-days li{min-height:96px}}
+@media (max-width:820px){.wk1-days li{min-height:96px}}
 /* /streamers/ (Антон 28.11.2026: макет F, экран стрима + пульт) */
 .st{--fd:Archivo,"Arial Narrow",sans-serif;max-width:1180px;margin:0 auto;padding:24px 24px 64px}
 .st-hero{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:stretch}
