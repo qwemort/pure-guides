@@ -241,7 +241,7 @@ function validateEn(T, F, t) {
 
 const TRANSLATE = (lang) => `Translate the JSON values of a page from mutespoilers.com into ${{ ru: 'Russian', pl: 'Polish', 'pt-BR': 'Brazilian Portuguese', uk: 'Ukrainian' }[lang]}.
 Return the same JSON keys. Keep {D} and {D0} exactly. Keep <p> and <em> tags exactly where they are. Use the title name exactly as given: NAME.
-Plain, natural, calm language like a careful local editor. No additions, no omissions, no em dashes. Names of platforms (YouTube, Reddit, X, TikTok) stay in Latin letters.${lang === 'uk' ? '\nUkrainian: address the reader informally as «ти», never «ви». Use the apostrophe ’ (as in «прем’єра»). Say «заглушити» for mute and «злив» for a leak.' : ''}`;
+Plain, natural, calm language like a careful local editor. No additions, no omissions, no em dashes. Names of platforms (YouTube, Reddit, X, TikTok) stay in Latin letters.${lang === 'ru' ? '\nRussian: address the reader informally as «ты», never «вы».' : ''}${lang === 'uk' ? '\nUkrainian: address the reader informally as «ти», never «ви». Use the apostrophe ’ (as in «прем’єра»). Say «заглушити» for mute and «злив» for a leak.' : ''}`;
 function validateTr(en, T) {
   const errs = [];
   for (const k of ['desc', 'lead', 'why_h', 'why']) {
