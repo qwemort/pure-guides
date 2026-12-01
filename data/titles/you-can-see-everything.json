@@ -220,34 +220,6 @@
         "status": "reported"
       },
       {
-        "type": "platform_later",
-        "date": "2026-11-20",
-        "place": "United Kingdom",
-        "note": "Released in the United Kingdom on November 20",
-        "sources": [
-          {
-            "host": "variety.com",
-            "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
-            "quote": "A24 isn't releasing it in the U.K. and Australia until Nov. 20, more than a month after its U.S. bow."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "2026-11-20",
-        "place": "Australia",
-        "note": "Released in Australia on November 20",
-        "sources": [
-          {
-            "host": "variety.com",
-            "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
-            "quote": "A24 isn't releasing it in the U.K. and Australia until Nov. 20, more than a month after its U.S. bow."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "release_country",
         "date": "2026-11-27",
         "place": "Italy",

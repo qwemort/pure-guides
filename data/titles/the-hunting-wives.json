@@ -306,23 +306,14 @@
             "host": "primetimer.com",
             "url": "https://www.primetimer.com/features/what-time-does-the-hunting-wives-season-2-release-on-netflix-global-release-time-what-to-expect-and-more",
             "quote": "The Hunting Wives season 2 arrives on Netflix on November 26."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "early_screening",
-        "date": "2026-11-26",
-        "place": "Netflix",
-        "note": "Season 2 dropped all eight episodes on Netflix.",
-        "sources": [
+          },
           {
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/season-3-hunting-wives-everything-130000570.html",
             "quote": "Season 2 of The Hunting Wives releasing all eight episodes on November 26, 2026."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": null

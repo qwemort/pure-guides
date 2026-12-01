@@ -367,23 +367,14 @@
             "host": "superherohype.com",
             "url": "https://www.superherohype.com/news/696782-dragon-ball-super-beerus-netflix-usa-october-17",
             "quote": "Netflix will add Dragon Ball Super: Beerus to its U.S. lineup on Oct. 17 ."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "2026-10-17",
-        "place": "United States",
-        "note": "Netflix streaming release follows Japanese premiere",
-        "sources": [
+          },
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/dragon-ball-super-beerus-episode-113000000.html",
             "quote": "Netflix would begin its weekly release from October 17 in the US, so it is a few days behind Japan."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",

@@ -706,20 +706,6 @@
         "status": "reported"
       },
       {
-        "type": "release_country",
-        "date": "2026-12-04",
-        "place": "India",
-        "note": "Re-release of first two films with preview",
-        "sources": [
-          {
-            "host": "bollywoodhungama.com",
-            "url": "https://www.bollywoodhungama.com/news/international/dune-part-one-and-dune-part-two-to-re-release-in-india-on-december-4-with-exclusive-preview-of-dune-part-three/",
-            "quote": "Dune: Part One and Dune: Part Two are set to return to cinemas across India on December 4 for a one-week re-release."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "early_screening",
         "date": "2026-12-15",
         "place": "United Arab Emirates",
@@ -757,23 +743,14 @@
             "host": "bollywoodhungama.com",
             "url": "https://www.bollywoodhungama.com/news/international/dune-part-one-and-dune-part-two-to-re-release-in-india-on-december-4-with-exclusive-preview-of-dune-part-three/",
             "quote": "Denis Villeneuve’s trilogy finale will have paid previews in IMAX and other premium formats from December 16, ahead of its December 18 theatrical release."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-12-16",
-        "place": "",
-        "note": "International rollout starting date",
-        "sources": [
+          },
           {
             "host": "25yearslatersite.com",
             "url": "https://25yearslatersite.com/film/news/dune-part-three-brings-dune-messiah-to-theaters-december-18-2026/",
             "quote": "with the international rollout starting December 16, closing out the director’s adaptation of Frank Herbert’s saga."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",

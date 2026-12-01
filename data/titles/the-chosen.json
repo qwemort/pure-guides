@@ -364,20 +364,6 @@
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "release_country",
-        "date": "2027-03-12",
-        "place": "United States",
-        "note": "A special stand-alone theatrical film hits theaters.",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/tv/articles/guide-chosen-season-6-episodes-162108299.html",
-            "quote": "The Chosen season 6 has six episodes total, and you can watch the first three now! Before we can see the finale Crucifixion film (in theaters on March 12, 2027), here's the official breakdown:"
-          }
-        ],
-        "status": "reported"
       }
     ],
     "threat": null,

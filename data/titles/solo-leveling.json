@@ -358,20 +358,6 @@
         "status": "reported"
       },
       {
-        "type": "world_premiere",
-        "date": "2027-01-01",
-        "place": "South Korea",
-        "note": "Game Karma release delayed to first half of 2027 in South Korea and Japan",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/solo-leveling-karma-cancels-release-2026/",
-            "quote": "For Solo Leveling: Karma, it is noted that, for Korea and Japan, the game is coming out in the first half of 2027."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "platform_later",
         "date": "2027-06-30",
         "place": "United States",
@@ -433,20 +419,6 @@
             "host": "comicbook.com",
             "url": "https://comicbook.com/anime/news/new-solo-leveling-live-action-series-just-took-a-promising-step-closer-to-release/",
             "quote": "Netflix's Solo Leveling Live-Action Is Reportedly Targeting a 2028 Release Window"
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "world_premiere",
-        "date": "",
-        "place": "theaters",
-        "note": "Solo Leveling: Beyond the System movie slated for 2027 release",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/solo-leveling-season-3-release-update/",
-            "quote": "In July 2026, it was officially announced that Solo Leveling would continue the journey through a theatrical movie release instead of a third season."
           }
         ],
         "status": "reported"

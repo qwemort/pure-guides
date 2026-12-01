@@ -384,20 +384,6 @@
           }
         ],
         "status": "reported"
-      },
-      {
-        "type": "merch_leak",
-        "date": "2027-05-01",
-        "place": "Japan",
-        "note": "S.H.Figuarts figure scheduled for release.",
-        "sources": [
-          {
-            "host": "fandomwire.com",
-            "url": "https://fandomwire.com/mahito-nanami-rejoin-jujutsu-kaisen-2027/",
-            "quote": "TAMASHII NATIONS has announced S.H.Figuarts figures of Kento Nanami and Mahito, with the former Grade 1 sorcerer scheduled to arrive in May and the special-grade cursed spirit following in April"
-          }
-        ],
-        "status": "reported"
       }
     ],
     "threat": null

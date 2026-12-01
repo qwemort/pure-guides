@@ -426,20 +426,6 @@
           }
         ],
         "status": "reported"
-      },
-      {
-        "type": "leak",
-        "date": "2026-11-21",
-        "place": "",
-        "note": "Episode 9 was accidentally released early on Crunchyroll",
-        "sources": [
-          {
-            "host": "fandomwire.com",
-            "url": "https://fandomwire.com/major-crunchyroll-blunder-officially-gives-black-clover-its-biggest-2026-setback/",
-            "quote": "Crunchyroll accidentally made Episode 9 available a week before its scheduled release, allowing some viewers to watch the next installment of the Spade Kingdom Raid early."
-          }
-        ],
-        "status": "reported"
       }
     ],
     "threat": null,

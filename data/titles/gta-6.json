@@ -1033,20 +1033,6 @@
         "status": "confirmed"
       },
       {
-        "type": "social_embargo",
-        "date": "2026-11-18",
-        "place": "",
-        "note": "Genki_JPN reported on X that review embargo is set for November 18",
-        "sources": [
-          {
-            "host": "happygamer.com",
-            "url": "https://happygamer.com/gta-6-review-embargo-date-november-18-174367/",
-            "quote": "Genki_JPN reported on X that the GTA 6 review embargo is apparently set for November 18."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "release_country",
         "date": "2026-11-19",
         "place": "PlayStation 5 and Xbox Series X/S",
@@ -1056,65 +1042,14 @@
             "host": "mashable.com",
             "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
             "quote": "Grand Theft Auto VI arrived on PlayStation 5 and Xbox Series X/S on Nov. 19, 2026"
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-19",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
+          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q23648408",
             "quote": ""
           }
         ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-19",
-        "place": "PlayStation 5 and Xbox Series X|S",
-        "note": "Game launched on PlayStation 5 and Xbox Series X|S",
-        "sources": [
-          {
-            "host": "mashable.com",
-            "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
-            "quote": "Grand Theft Auto VI arrived on PlayStation 5 and Xbox Series X/S on Nov. 19, 2026"
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "leak",
-        "date": "2026-11-20",
-        "place": "",
-        "note": "Xbox build executable leaked online",
-        "sources": [
-          {
-            "host": "dsogaming.com",
-            "url": "https://www.dsogaming.com/news/cyberleek-just-leaked-gta-6-xbox-series-x-build-executable/",
-            "quote": "CyberLeek has just released the .EXE executable file for the leaked Xbox Series X build of Grand Theft Auto 6."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "leak",
-        "date": "2026-11-28",
-        "place": "",
-        "note": "Xbox build executable leaked online",
-        "sources": [
-          {
-            "host": "dsogaming.com",
-            "url": "https://www.dsogaming.com/news/cyberleek-just-leaked-gta-6-xbox-series-x-build-executable/",
-            "quote": "CyberLeek has just released the .EXE executable file for the leaked Xbox Series X build of Grand Theft Auto 6."
-          }
-        ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "platform_later",
@@ -1126,20 +1061,6 @@
             "host": "mashable.com",
             "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
             "quote": "GamesBeat reports that GTA 6 will get a PC release sometime in Q1 of 2027."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "2027-03-31",
-        "place": "",
-        "note": "Reported potential PC release in early 2027",
-        "sources": [
-          {
-            "host": "mashable.com",
-            "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
-            "quote": "Gamesbeat reveals a potential PC launch in early 2027, which is sooner than we expected."
           }
         ],
         "status": "reported"
