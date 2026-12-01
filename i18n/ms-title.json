@@ -58,7 +58,8 @@
    "vd_out": "Out",
    "ep_season": "Season {s}",
    "ep_done": "Finished",
-   "ep_done_s": "last episode {d} · next season not announced"
+   "ep_done_s": "last episode {d} · next season not announced",
+   "bluf_end": "No new spoilers are coming, but the old ones are still everywhere. Keep the core list on until you catch up."
   },
   "ru": {
    "bluf_soon": "Выход {date}. Спойлеры обычно начинаются на несколько дней раньше, примерно {from}. Фильтры держать: {keep}.",
@@ -117,7 +118,8 @@
    "vd_out": "Вышло",
    "ep_season": "Сезон {s}",
    "ep_done": "Вышел целиком",
-   "ep_done_s": "последняя серия {d} · следующий сезон не объявлен"
+   "ep_done_s": "последняя серия {d} · следующий сезон не объявлен",
+   "bluf_end": "Новых спойлеров не будет, но старые встречаются везде. Держи основной список, пока не догонишь."
   },
   "uk": {
    "bluf_soon": "Вихід {date}. Спойлери зазвичай з'являються на кілька днів раніше, приблизно {from}. Фільтри тримати: {keep}.",
@@ -176,7 +178,8 @@
    "vd_out": "Вийшло",
    "ep_season": "Сезон {s}",
    "ep_done": "Вийшов повністю",
-   "ep_done_s": "остання серія {d} · наступний сезон не оголошено"
+   "ep_done_s": "остання серія {d} · наступний сезон не оголошено",
+   "bluf_end": "Нових спойлерів не буде, але старі трапляються всюди. Тримай основний список, поки не наздоженеш."
   },
   "pl": {
    "bluf_soon": "Premiera {date}. Spoilery zwykle pojawiają się kilka dni wcześniej, około {from}. Filtry trzymaj: {keep}.",
@@ -235,7 +238,8 @@
    "vd_out": "Wyszło",
    "ep_season": "Sezon {s}",
    "ep_done": "Wyszedł cały",
-   "ep_done_s": "ostatni odcinek {d} · następny sezon nieogłoszony"
+   "ep_done_s": "ostatni odcinek {d} · następny sezon nieogłoszony",
+   "bluf_end": "Nowych spoilerów nie będzie, ale stare są wszędzie. Trzymaj podstawową listę, dopóki nie nadrobisz."
   },
   "pt-BR": {
    "bluf_soon": "Lançamento em {date}. Os spoilers costumam aparecer alguns dias antes, por volta de {from}. Mantenha os filtros: {keep}.",
@@ -294,7 +298,8 @@
    "vd_out": "Lançado",
    "ep_season": "Temporada {s}",
    "ep_done": "Completa",
-   "ep_done_s": "último episódio {d} · próxima temporada não anunciada"
+   "ep_done_s": "último episódio {d} · próxima temporada não anunciada",
+   "bluf_end": "Não vêm spoilers novos, mas os antigos aparecem em todo lugar. Mantenha a lista principal até se atualizar."
   },
   "fr": {
    "bluf_soon": "Sortie le {date}. Les spoilers arrivent souvent quelques jours avant, vers le {from}. Gardez les filtres : {keep}.",

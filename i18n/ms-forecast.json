@@ -179,7 +179,8 @@
    "season_out": "All out",
    "season_note": "All {n} episodes are out, the last one on {d}. The next season has no date yet: the forecast starts when it is announced.",
    "why_leaks_plain": "Leaks are already out.",
-   "date_y": "{m} {d}, {y}"
+   "date_y": "{m} {d}, {y}",
+   "why_end": "This one is finished, so there is nothing new to expect. Old spoilers are still everywhere."
   },
   "ru": {
    "levels": [
@@ -359,7 +360,8 @@
    "season_out": "Вышел",
    "season_note": "Все {n} серий вышли, последняя {d}. У следующего сезона даты нет: прогноз начнётся, когда её объявят.",
    "why_leaks_plain": "Утечки уже в сети.",
-   "date_y": "{d} {m} {y}"
+   "date_y": "{d} {m} {y}",
+   "why_end": "Тайтл завершён, нового ждать не стоит. Старые спойлеры по-прежнему повсюду."
   },
   "uk": {
    "levels": [
@@ -539,7 +541,8 @@
    "season_out": "Вийшов",
    "season_note": "Усі {n} серій вийшли, остання {d}. У наступного сезону дати немає: прогноз почнеться, коли її оголосять.",
    "why_leaks_plain": "Витоки вже в мережі.",
-   "date_y": "{d} {m} {y}"
+   "date_y": "{d} {m} {y}",
+   "why_end": "Тайтл завершено, нового чекати не варто. Старі спойлери досі всюди."
   },
   "pl": {
    "levels": [
@@ -719,7 +722,8 @@
    "season_out": "Wyszedł",
    "season_note": "Wszystkie odcinki ({n}) wyszły, ostatni {d}. Następny sezon nie ma daty: prognoza ruszy, gdy ją ogłoszą.",
    "why_leaks_plain": "Przecieki są już w sieci.",
-   "date_y": "{d} {m} {y}"
+   "date_y": "{d} {m} {y}",
+   "why_end": "Ten tytuł jest zakończony, nic nowego nie nadejdzie. Stare spoilery są nadal wszędzie."
   },
   "pt-BR": {
    "levels": [
@@ -899,7 +903,8 @@
    "season_out": "Completa",
    "season_note": "Todos os {n} episódios saíram, o último em {d}. A próxima temporada ainda não tem data: a previsão começa quando for anunciada.",
    "why_leaks_plain": "Os vazamentos já estão na rede.",
-   "date_y": "{d} {m} {y}"
+   "date_y": "{d} {m} {y}",
+   "why_end": "Este título já terminou, não há nada novo a esperar. Os spoilers antigos continuam por toda parte."
   }
  }
 }

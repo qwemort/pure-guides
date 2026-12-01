@@ -235,6 +235,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     # ГДЕСПОЙЛЕР.net: лента фактов «что и когда утекло / показали раньше срока» из intel (только тип, дата, тайтл: без текста заметок)
     kinds = T['feed_t']; fpl = T['feed_pl']; feed = []
     for c, t in zip(cards, live):
+        if (t.get('run') or {}).get('state') == 'ended': continue   # завершённым тайтлам ленту не показываем
         for x in ((t.get('intel') or {}).get('facts') or []):
             if x.get('type') not in kinds or not x.get('date'): continue
             fd = dt.date.fromisoformat(x['date'])
