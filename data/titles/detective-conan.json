@@ -1,329 +1,334 @@
 {
- "id": "detective-conan",
- "slug": "detective-conan",
- "media": "anime",
- "url": "/anime/detective-conan/",
- "names": {
-  "en": "Detective Conan",
-  "ru": "Детектив Конан",
-  "uk": "Детектив Конан",
-  "pl": "Detective Conan",
-  "de": "Detective Conan",
-  "fr": "Detective Conan",
-  "es": "Detective Conan",
-  "it": "Detective Conan",
-  "pt-BR": "Detective Conan",
-  "tr": "Detective Conan",
-  "ja": "名探偵コナン",
-  "ko": "명탐정 코난",
-  "zh-CN": "名侦探柯南"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "1996-01-08"
- },
- "season": null,
- "wikidata": "Q5363072",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "detective conan",
-    "case closed",
-    "detective conan movie",
-    "conan manga"
-   ],
-   "balanced": [
-    "conan edogawa",
-    "shinichi kudo",
-    "ai haibara",
-    "kaito kid"
-   ]
+  "id": "detective-conan",
+  "slug": "detective-conan",
+  "media": "anime",
+  "url": "/anime/detective-conan/",
+  "names": {
+    "en": "Detective Conan",
+    "ru": "Детектив Конан",
+    "uk": "Детектив Конан",
+    "pl": "Detective Conan",
+    "de": "Detective Conan",
+    "fr": "Detective Conan",
+    "es": "Detective Conan",
+    "it": "Detective Conan",
+    "pt-BR": "Detective Conan",
+    "tr": "Detective Conan",
+    "ja": "名探偵コナン",
+    "ko": "명탐정 코난",
+    "zh-CN": "名侦探柯南"
   },
-  "de": {
-   "basic": [
-    "detective conan",
-    "case closed",
-    "detective conan movie",
-    "conan manga"
-   ],
-   "balanced": [
-    "conan edogawa",
-    "shinichi kudo",
-    "ai haibara",
-    "kaito kid"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "1996-01-08"
   },
-  "es": {
-   "basic": [
-    "detective conan",
-    "case closed",
-    "detective conan movie",
-    "conan manga"
-   ],
-   "balanced": [
-    "conan edogawa",
-    "shinichi kudo",
-    "ai haibara",
-    "kaito kid"
-   ]
+  "season": null,
+  "wikidata": "Q5363072",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "detective conan",
+        "case closed",
+        "detective conan movie",
+        "conan manga"
+      ],
+      "balanced": [
+        "conan edogawa",
+        "shinichi kudo",
+        "ai haibara",
+        "kaito kid"
+      ]
+    },
+    "de": {
+      "basic": [
+        "detective conan",
+        "case closed",
+        "detective conan movie",
+        "conan manga"
+      ],
+      "balanced": [
+        "conan edogawa",
+        "shinichi kudo",
+        "ai haibara",
+        "kaito kid"
+      ]
+    },
+    "es": {
+      "basic": [
+        "detective conan",
+        "case closed",
+        "detective conan movie",
+        "conan manga"
+      ],
+      "balanced": [
+        "conan edogawa",
+        "shinichi kudo",
+        "ai haibara",
+        "kaito kid"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "detective conan",
+        "case closed",
+        "detective conan movie",
+        "conan manga"
+      ],
+      "balanced": [
+        "conan edogawa",
+        "shinichi kudo",
+        "ai haibara",
+        "kaito kid"
+      ]
+    },
+    "it": {
+      "basic": [
+        "detective conan",
+        "case closed",
+        "detective conan movie",
+        "conan manga"
+      ],
+      "balanced": [
+        "conan edogawa",
+        "shinichi kudo",
+        "ai haibara",
+        "kaito kid"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "名探偵コナン",
+        "detective conan",
+        "case closed",
+        "conan manga"
+      ],
+      "balanced": [
+        "江戸川コナン",
+        "工藤新一",
+        "灰原哀",
+        "怪盗キッド"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "명탐정 코난",
+        "detective conan",
+        "case closed",
+        "conan manga"
+      ],
+      "balanced": [
+        "에도가와 코난",
+        "쿠도 신이치",
+        "하이바라 아이",
+        "괴도 키드"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "detective conan",
+        "case closed",
+        "detective conan movie",
+        "conan manga"
+      ],
+      "balanced": [
+        "conan edogawa",
+        "shinichi kudo",
+        "ai haibara",
+        "kaito kid"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "detective conan",
+        "case closed",
+        "detective conan movie",
+        "conan manga"
+      ],
+      "balanced": [
+        "conan edogawa",
+        "shinichi kudo",
+        "ai haibara",
+        "kaito kid"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "детектив конан",
+        "detective conan",
+        "case closed",
+        "conan manga"
+      ],
+      "balanced": [
+        "конан эдогава",
+        "синъити кудо",
+        "ай хайбара",
+        "кайто кид"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "detective conan",
+        "case closed",
+        "detective conan movie",
+        "conan manga"
+      ],
+      "balanced": [
+        "conan edogawa",
+        "shinichi kudo",
+        "ai haibara",
+        "kaito kid"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "детектив конан",
+        "detective conan",
+        "case closed",
+        "conan manga"
+      ],
+      "balanced": [
+        "конан едоґава",
+        "шінічі кудо",
+        "ай хайбара",
+        "кайто кід"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "名侦探柯南",
+        "detective conan",
+        "case closed",
+        "conan manga"
+      ],
+      "balanced": [
+        "江户川柯南",
+        "工藤新一",
+        "灰原哀",
+        "怪盗基德"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "detective conan",
-    "case closed",
-    "detective conan movie",
-    "conan manga"
-   ],
-   "balanced": [
-    "conan edogawa",
-    "shinichi kudo",
-    "ai haibara",
-    "kaito kid"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Detective Conan",
+      "desc": "Detective Conan films come out in Japan months before the rest of the world, and the manga reveals spread fast. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Gosho Aoyama's manga has run since 1994, and the yearly film reaches Japan months before most other countries.",
+      "why_h": "Japan sees it first",
+      "why": "<p>Each spring a new film opens in Japanese cinemas, and international releases come much later. In between, plot points and the identity of new characters spread through fan accounts.</p><p>Reveals about the Black Organization are the most guarded spoilers. Mute the title with Meitantei Conan, Black Organization and words like movie and chapter.</p>"
+    },
+    "ru": {
+      "name": "Детектив Конан",
+      "desc": "Фильмы «Детектив Конан» выходят в Японии на месяцы раньше остального мира, а раскрытия из манги быстро разлетаются. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Манга Госё Аоямы выходит с 1994 года, а ежегодный фильм попадает в Японию на месяцы раньше, чем в большинство стран.",
+      "why_h": "Япония видит первой",
+      "why": "<p>Каждую весну новый фильм выходит в японских кинотеатрах, а в других странах намного позже. В этот промежуток сюжет и личности новых героев расходятся через фанатские аккаунты.</p><p>Самые охраняемые спойлеры — раскрытия о Чёрной организации. Мьють название вместе с Meitantei Conan, «Чёрная организация» и словами «фильм» и «глава».</p>"
+    },
+    "uk": {
+      "name": "Детектив Конан"
+    },
+    "pl": {
+      "name": "Detective Conan",
+      "desc": "Filmy Detective Conan wychodzą w Japonii miesiące przed resztą świata, a odkrycia z mangi szybko się roznoszą. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Manga Gosho Aoyamy ukazuje się od 1994 roku, a coroczny film trafia do Japonii miesiące przed większością krajów.",
+      "why_h": "Japonia widzi pierwsza",
+      "why": "<p>Każdej wiosny nowy film wchodzi do japońskich kin, a w innych krajach dużo później. W tym czasie fabuła i tożsamość nowych postaci rozchodzą się przez konta fanów.</p><p>Najpilniej strzeżone spoilery to odkrycia o Czarnej Organizacji. Wycisz tytuł razem z Meitantei Conan, Black Organization i słowami film i rozdział.</p>"
+    },
+    "de": {
+      "name": "Detective Conan"
+    },
+    "fr": {
+      "name": "Detective Conan"
+    },
+    "es": {
+      "name": "Detective Conan"
+    },
+    "it": {
+      "name": "Detective Conan"
+    },
+    "pt-BR": {
+      "name": "Detective Conan",
+      "desc": "Os filmes de Detetive Conan saem no Japão meses antes do resto do mundo, e as revelações do mangá se espalham rápido. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O mangá de Gosho Aoyama sai desde 1994, e o filme anual chega ao Japão meses antes da maioria dos países.",
+      "why_h": "O Japão vê primeiro",
+      "why": "<p>Toda primavera um filme novo estreia nos cinemas japoneses, e no resto do mundo bem depois. Nesse intervalo, a trama e a identidade de personagens novos circulam por contas de fãs.</p><p>As revelações sobre a Organização Negra são os spoilers mais guardados. Silencie o título com Meitantei Conan, Organização Negra e palavras como filme e capítulo.</p>"
+    },
+    "tr": {
+      "name": "Detective Conan"
+    },
+    "ja": {
+      "name": "名探偵コナン"
+    },
+    "ko": {
+      "name": "명탐정 코난"
+    },
+    "zh-CN": {
+      "name": "名侦探柯南"
+    }
   },
-  "it": {
-   "basic": [
-    "detective conan",
-    "case closed",
-    "detective conan movie",
-    "conan manga"
-   ],
-   "balanced": [
-    "conan edogawa",
-    "shinichi kudo",
-    "ai haibara",
-    "kaito kid"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-detective-conan-spoilers.html",
+      "block/detective-conan.html",
+      "mute-list/detective-conan.html"
+    ],
+    "de": [
+      "avoid-detective-conan-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-detective-conan-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-detective-conan-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-detective-conan-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-detective-conan-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-detective-conan-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-detective-conan-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-detective-conan-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-detective-conan-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-detective-conan-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-detective-conan-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-detective-conan-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "名探偵コナン",
-    "detective conan",
-    "case closed",
-    "conan manga"
-   ],
-   "balanced": [
-    "江戸川コナン",
-    "工藤新一",
-    "灰原哀",
-    "怪盗キッド"
-   ]
+  "legacy": {
+    "page": "avoid-detective-conan-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "명탐정 코난",
-    "detective conan",
-    "case closed",
-    "conan manga"
-   ],
-   "balanced": [
-    "에도가와 코난",
-    "쿠도 신이치",
-    "하이바라 아이",
-    "괴도 키드"
-   ]
-  },
-  "pl": {
-   "basic": [
-    "detective conan",
-    "case closed",
-    "detective conan movie",
-    "conan manga"
-   ],
-   "balanced": [
-    "conan edogawa",
-    "shinichi kudo",
-    "ai haibara",
-    "kaito kid"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "detective conan",
-    "case closed",
-    "detective conan movie",
-    "conan manga"
-   ],
-   "balanced": [
-    "conan edogawa",
-    "shinichi kudo",
-    "ai haibara",
-    "kaito kid"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "детектив конан",
-    "detective conan",
-    "case closed",
-    "conan manga"
-   ],
-   "balanced": [
-    "конан эдогава",
-    "синъити кудо",
-    "ай хайбара",
-    "кайто кид"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "detective conan",
-    "case closed",
-    "detective conan movie",
-    "conan manga"
-   ],
-   "balanced": [
-    "conan edogawa",
-    "shinichi kudo",
-    "ai haibara",
-    "kaito kid"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "детектив конан",
-    "detective conan",
-    "case closed",
-    "conan manga"
-   ],
-   "balanced": [
-    "конан едоґава",
-    "шінічі кудо",
-    "ай хайбара",
-    "кайто кід"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "名侦探柯南",
-    "detective conan",
-    "case closed",
-    "conan manga"
-   ],
-   "balanced": [
-    "江户川柯南",
-    "工藤新一",
-    "灰原哀",
-    "怪盗基德"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Detective Conan",
-   "desc": "Detective Conan films come out in Japan months before the rest of the world, and the manga reveals spread fast. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Gosho Aoyama's manga has run since 1994, and the yearly film reaches Japan months before most other countries.",
-   "why_h": "Japan sees it first",
-   "why": "<p>Each spring a new film opens in Japanese cinemas, and international releases come much later. In between, plot points and the identity of new characters spread through fan accounts.</p><p>Reveals about the Black Organization are the most guarded spoilers. Mute the title with Meitantei Conan, Black Organization and words like movie and chapter.</p>"
-  },
-  "ru": {
-   "name": "Детектив Конан",
-   "desc": "Фильмы «Детектив Конан» выходят в Японии на месяцы раньше остального мира, а раскрытия из манги быстро разлетаются. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Манга Госё Аоямы выходит с 1994 года, а ежегодный фильм попадает в Японию на месяцы раньше, чем в большинство стран.",
-   "why_h": "Япония видит первой",
-   "why": "<p>Каждую весну новый фильм выходит в японских кинотеатрах, а в других странах намного позже. В этот промежуток сюжет и личности новых героев расходятся через фанатские аккаунты.</p><p>Самые охраняемые спойлеры — раскрытия о Чёрной организации. Мьють название вместе с Meitantei Conan, «Чёрная организация» и словами «фильм» и «глава».</p>"
-  },
-  "uk": {
-   "name": "Детектив Конан"
-  },
-  "pl": {
-   "name": "Detective Conan",
-   "desc": "Filmy Detective Conan wychodzą w Japonii miesiące przed resztą świata, a odkrycia z mangi szybko się roznoszą. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Manga Gosho Aoyamy ukazuje się od 1994 roku, a coroczny film trafia do Japonii miesiące przed większością krajów.",
-   "why_h": "Japonia widzi pierwsza",
-   "why": "<p>Każdej wiosny nowy film wchodzi do japońskich kin, a w innych krajach dużo później. W tym czasie fabuła i tożsamość nowych postaci rozchodzą się przez konta fanów.</p><p>Najpilniej strzeżone spoilery to odkrycia o Czarnej Organizacji. Wycisz tytuł razem z Meitantei Conan, Black Organization i słowami film i rozdział.</p>"
-  },
-  "de": {
-   "name": "Detective Conan"
-  },
-  "fr": {
-   "name": "Detective Conan"
-  },
-  "es": {
-   "name": "Detective Conan"
-  },
-  "it": {
-   "name": "Detective Conan"
-  },
-  "pt-BR": {
-   "name": "Detective Conan",
-   "desc": "Os filmes de Detetive Conan saem no Japão meses antes do resto do mundo, e as revelações do mangá se espalham rápido. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O mangá de Gosho Aoyama sai desde 1994, e o filme anual chega ao Japão meses antes da maioria dos países.",
-   "why_h": "O Japão vê primeiro",
-   "why": "<p>Toda primavera um filme novo estreia nos cinemas japoneses, e no resto do mundo bem depois. Nesse intervalo, a trama e a identidade de personagens novos circulam por contas de fãs.</p><p>As revelações sobre a Organização Negra são os spoilers mais guardados. Silencie o título com Meitantei Conan, Organização Negra e palavras como filme e capítulo.</p>"
-  },
-  "tr": {
-   "name": "Detective Conan"
-  },
-  "ja": {
-   "name": "名探偵コナン"
-  },
-  "ko": {
-   "name": "명탐정 코난"
-  },
-  "zh-CN": {
-   "name": "名侦探柯南"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-detective-conan-spoilers.html",
-   "block/detective-conan.html",
-   "mute-list/detective-conan.html"
-  ],
-  "de": [
-   "avoid-detective-conan-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-detective-conan-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-detective-conan-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-detective-conan-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-detective-conan-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-detective-conan-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-detective-conan-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-detective-conan-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-detective-conan-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-detective-conan-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-detective-conan-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-detective-conan-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-detective-conan-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

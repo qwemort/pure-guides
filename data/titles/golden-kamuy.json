@@ -1,329 +1,338 @@
 {
- "id": "golden-kamuy",
- "slug": "golden-kamuy",
- "media": "anime",
- "url": "/anime/golden-kamuy/",
- "names": {
-  "en": "Golden Kamuy",
-  "ru": "Золотое божество",
-  "uk": "Золоте божество",
-  "pl": "Golden Kamuy",
-  "de": "Golden Kamuy",
-  "fr": "Golden Kamuy",
-  "es": "Golden Kamuy",
-  "it": "Golden Kamuy",
-  "pt-BR": "Golden Kamuy",
-  "tr": "Golden Kamuy",
-  "ja": "ゴールデンカムイ",
-  "ko": "골든 카무이",
-  "zh-CN": "黄金神威"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2014-08-21"
- },
- "season": null,
- "wikidata": "Q19781419",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy final season",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "sugimoto",
-    "asirpa",
-    "tsurumi",
-    "hijikata"
-   ]
+  "id": "golden-kamuy",
+  "slug": "golden-kamuy",
+  "media": "anime",
+  "url": "/anime/golden-kamuy/",
+  "names": {
+    "en": "Golden Kamuy",
+    "ru": "Золотое божество",
+    "uk": "Золоте божество",
+    "pl": "Golden Kamuy",
+    "de": "Golden Kamuy",
+    "fr": "Golden Kamuy",
+    "es": "Golden Kamuy",
+    "it": "Golden Kamuy",
+    "pt-BR": "Golden Kamuy",
+    "tr": "Golden Kamuy",
+    "ja": "ゴールデンカムイ",
+    "ko": "골든 카무이",
+    "zh-CN": "黄金神威"
   },
-  "de": {
-   "basic": [
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy final season",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "sugimoto",
-    "asirpa",
-    "tsurumi",
-    "hijikata"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2014-08-21"
   },
-  "es": {
-   "basic": [
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy final season",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "sugimoto",
-    "asirpa",
-    "tsurumi",
-    "hijikata"
-   ]
+  "season": null,
+  "wikidata": "Q19781419",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy final season",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "sugimoto",
+        "asirpa",
+        "tsurumi",
+        "hijikata"
+      ]
+    },
+    "de": {
+      "basic": [
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy final season",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "sugimoto",
+        "asirpa",
+        "tsurumi",
+        "hijikata"
+      ]
+    },
+    "es": {
+      "basic": [
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy final season",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "sugimoto",
+        "asirpa",
+        "tsurumi",
+        "hijikata"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy final season",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "sugimoto",
+        "asirpa",
+        "tsurumi",
+        "hijikata"
+      ]
+    },
+    "it": {
+      "basic": [
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy final season",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "sugimoto",
+        "asirpa",
+        "tsurumi",
+        "hijikata"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "ゴールデンカムイ",
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "杉元",
+        "アシㇼパ",
+        "鶴見",
+        "土方"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "골든 카무이",
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "스기모토",
+        "아시리파",
+        "츠루미",
+        "히지카타"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy final season",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "sugimoto",
+        "asirpa",
+        "tsurumi",
+        "hijikata"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy final season",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "sugimoto",
+        "asirpa",
+        "tsurumi",
+        "hijikata"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "золотое божество",
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "сугимото",
+        "асирпа",
+        "цуруми",
+        "хидзиката"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy final season",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "sugimoto",
+        "asirpa",
+        "tsurumi",
+        "hijikata"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "золоте божество",
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "суґімото",
+        "асірпа",
+        "цурумі",
+        "хіджиката"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "黄金神威",
+        "golden kamuy",
+        "golden kamuy anime",
+        "golden kamuy manga"
+      ],
+      "balanced": [
+        "杉元",
+        "阿希莉帕",
+        "鹤见",
+        "土方"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy final season",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "sugimoto",
-    "asirpa",
-    "tsurumi",
-    "hijikata"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Golden Kamuy",
+      "desc": "The Golden Kamuy manga is finished, so the hunt for the gold has a known ending. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "Satoru Noda's manga ended in 2022, so who finds the Ainu gold and who survives is already known to readers.",
+      "why_h": "The treasure hunt is over in the manga",
+      "why": "<p>The story has a large cast that keeps shrinking, and readers discuss deaths and betrayals openly. Anime-only and live-action viewers are the ones at risk.</p><p>Mute the title with the main characters' names and words like manga, ending and final chapter.</p>"
+    },
+    "ru": {
+      "name": "Золотое божество",
+      "desc": "Манга «Золотое божество» закончена, так что у охоты за золотом известная концовка. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Манга Сатору Ноды закончилась в 2022 году, и кто найдёт золото айнов и кто выживет, читатели уже знают.",
+      "why_h": "В манге охота за сокровищем окончена",
+      "why": "<p>В истории большой состав героев, который всё время уменьшается, и читатели открыто обсуждают смерти и предательства. Рискуют те, кто смотрит только аниме или фильмы.</p><p>Мьють название вместе с именами главных героев и словами «манга», «концовка» и «последняя глава».</p>"
+    },
+    "uk": {
+      "name": "Золоте божество"
+    },
+    "pl": {
+      "name": "Golden Kamuy",
+      "desc": "Manga Golden Kamuy jest skończona, więc polowanie na złoto ma znane zakończenie. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Manga Satoru Nody skończyła się w 2022 roku, więc czytelnicy wiedzą, kto znajdzie złoto Ajnów i kto przeżyje.",
+      "why_h": "W mandze polowanie się skończyło",
+      "why": "<p>Historia ma dużą obsadę, która ciągle się kurczy, a czytelnicy otwarcie omawiają śmierci i zdrady. Ryzykują widzowie samego anime i filmów aktorskich.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami manga, zakończenie i ostatni rozdział.</p>"
+    },
+    "de": {
+      "name": "Golden Kamuy"
+    },
+    "fr": {
+      "name": "Golden Kamuy"
+    },
+    "es": {
+      "name": "Golden Kamuy"
+    },
+    "it": {
+      "name": "Golden Kamuy"
+    },
+    "pt-BR": {
+      "name": "Golden Kamuy",
+      "desc": "O mangá de Golden Kamuy terminou, então a caça ao ouro tem um final conhecido. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "O mangá de Satoru Noda terminou em 2022, então quem acha o ouro ainu e quem sobrevive os leitores já sabem.",
+      "why_h": "No mangá a caça ao tesouro acabou",
+      "why": "<p>A história tem um elenco grande que vai diminuindo, e os leitores falam abertamente de mortes e traições. Quem corre risco é quem só vê o anime ou os filmes.</p><p>Silencie o título com os nomes dos protagonistas e palavras como mangá, final e último capítulo.</p>"
+    },
+    "tr": {
+      "name": "Golden Kamuy"
+    },
+    "ja": {
+      "name": "ゴールデンカムイ"
+    },
+    "ko": {
+      "name": "골든 카무이"
+    },
+    "zh-CN": {
+      "name": "黄金神威"
+    }
   },
-  "it": {
-   "basic": [
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy final season",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "sugimoto",
-    "asirpa",
-    "tsurumi",
-    "hijikata"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-golden-kamuy-spoilers.html",
+      "block/golden-kamuy.html",
+      "mute-list/golden-kamuy.html"
+    ],
+    "de": [
+      "avoid-golden-kamuy-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-golden-kamuy-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-golden-kamuy-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-golden-kamuy-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-golden-kamuy-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-golden-kamuy-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-golden-kamuy-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-golden-kamuy-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-golden-kamuy-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-golden-kamuy-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-golden-kamuy-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-golden-kamuy-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "ゴールデンカムイ",
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "杉元",
-    "アシㇼパ",
-    "鶴見",
-    "土方"
-   ]
+  "legacy": {
+    "page": "avoid-golden-kamuy-spoilers",
+    "kind": "anime"
   },
-  "ko": {
-   "basic": [
-    "골든 카무이",
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "스기모토",
-    "아시리파",
-    "츠루미",
-    "히지카타"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "run": {
+    "state": "ended",
+    "ended": "2022-04-28",
+    "source": "wikidata"
   },
-  "pl": {
-   "basic": [
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy final season",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "sugimoto",
-    "asirpa",
-    "tsurumi",
-    "hijikata"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy final season",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "sugimoto",
-    "asirpa",
-    "tsurumi",
-    "hijikata"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "золотое божество",
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "сугимото",
-    "асирпа",
-    "цуруми",
-    "хидзиката"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy final season",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "sugimoto",
-    "asirpa",
-    "tsurumi",
-    "hijikata"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "золоте божество",
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "суґімото",
-    "асірпа",
-    "цурумі",
-    "хіджиката"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "黄金神威",
-    "golden kamuy",
-    "golden kamuy anime",
-    "golden kamuy manga"
-   ],
-   "balanced": [
-    "杉元",
-    "阿希莉帕",
-    "鹤见",
-    "土方"
-   ]
+  "intel": {
+    "facts": [],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Golden Kamuy",
-   "desc": "The Golden Kamuy manga is finished, so the hunt for the gold has a known ending. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "Satoru Noda's manga ended in 2022, so who finds the Ainu gold and who survives is already known to readers.",
-   "why_h": "The treasure hunt is over in the manga",
-   "why": "<p>The story has a large cast that keeps shrinking, and readers discuss deaths and betrayals openly. Anime-only and live-action viewers are the ones at risk.</p><p>Mute the title with the main characters' names and words like manga, ending and final chapter.</p>"
-  },
-  "ru": {
-   "name": "Золотое божество",
-   "desc": "Манга «Золотое божество» закончена, так что у охоты за золотом известная концовка. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Манга Сатору Ноды закончилась в 2022 году, и кто найдёт золото айнов и кто выживет, читатели уже знают.",
-   "why_h": "В манге охота за сокровищем окончена",
-   "why": "<p>В истории большой состав героев, который всё время уменьшается, и читатели открыто обсуждают смерти и предательства. Рискуют те, кто смотрит только аниме или фильмы.</p><p>Мьють название вместе с именами главных героев и словами «манга», «концовка» и «последняя глава».</p>"
-  },
-  "uk": {
-   "name": "Золоте божество"
-  },
-  "pl": {
-   "name": "Golden Kamuy",
-   "desc": "Manga Golden Kamuy jest skończona, więc polowanie na złoto ma znane zakończenie. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Manga Satoru Nody skończyła się w 2022 roku, więc czytelnicy wiedzą, kto znajdzie złoto Ajnów i kto przeżyje.",
-   "why_h": "W mandze polowanie się skończyło",
-   "why": "<p>Historia ma dużą obsadę, która ciągle się kurczy, a czytelnicy otwarcie omawiają śmierci i zdrady. Ryzykują widzowie samego anime i filmów aktorskich.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami manga, zakończenie i ostatni rozdział.</p>"
-  },
-  "de": {
-   "name": "Golden Kamuy"
-  },
-  "fr": {
-   "name": "Golden Kamuy"
-  },
-  "es": {
-   "name": "Golden Kamuy"
-  },
-  "it": {
-   "name": "Golden Kamuy"
-  },
-  "pt-BR": {
-   "name": "Golden Kamuy",
-   "desc": "O mangá de Golden Kamuy terminou, então a caça ao ouro tem um final conhecido. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "O mangá de Satoru Noda terminou em 2022, então quem acha o ouro ainu e quem sobrevive os leitores já sabem.",
-   "why_h": "No mangá a caça ao tesouro acabou",
-   "why": "<p>A história tem um elenco grande que vai diminuindo, e os leitores falam abertamente de mortes e traições. Quem corre risco é quem só vê o anime ou os filmes.</p><p>Silencie o título com os nomes dos protagonistas e palavras como mangá, final e último capítulo.</p>"
-  },
-  "tr": {
-   "name": "Golden Kamuy"
-  },
-  "ja": {
-   "name": "ゴールデンカムイ"
-  },
-  "ko": {
-   "name": "골든 카무이"
-  },
-  "zh-CN": {
-   "name": "黄金神威"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-golden-kamuy-spoilers.html",
-   "block/golden-kamuy.html",
-   "mute-list/golden-kamuy.html"
-  ],
-  "de": [
-   "avoid-golden-kamuy-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-golden-kamuy-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-golden-kamuy-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-golden-kamuy-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-golden-kamuy-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-golden-kamuy-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-golden-kamuy-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-golden-kamuy-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-golden-kamuy-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-golden-kamuy-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-golden-kamuy-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-golden-kamuy-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-golden-kamuy-spoilers",
-  "kind": "anime"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

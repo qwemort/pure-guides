@@ -1,316 +1,341 @@
 {
- "id": "dune-prophecy",
- "slug": "dune-prophecy",
- "media": "tv",
- "url": "/tv/dune-prophecy/",
- "names": {
-  "en": "Dune: Prophecy",
-  "ru": "Дюна: Пророчество",
-  "uk": "Дюна: Пророцтво",
-  "pl": "Diuna: Proroctwo",
-  "de": "Dune: Prophecy",
-  "fr": "Dune : Prophecy",
-  "es": "Dune: La profecía",
-  "it": "Dune: Prophecy",
-  "pt-BR": "Duna: A Profecia",
-  "tr": "Dune: Kehanet",
-  "ja": "DUNE/デューン 預言",
-  "ko": "듄: 프로퍼시",
-  "zh-CN": "沙丘：预言"
- },
- "release": {
-  "date": null,
-  "status": "unverified",
-  "source": null,
-  "platforms": null,
-  "wikidata_date": "2024-11-17"
- },
- "season": null,
- "wikidata": "Q64969653",
- "checked": "2026-11-21",
- "published": "2026-11-19",
- "modified": "2026-11-21",
- "words": {
-  "en": {
-   "basic": [
-    "dune prophecy",
-    "dune: prophecy",
-    "dune prophecy season 2",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "valya harkonnen",
-    "tula",
-    "desmond hart"
-   ]
+  "id": "dune-prophecy",
+  "slug": "dune-prophecy",
+  "media": "tv",
+  "url": "/tv/dune-prophecy/",
+  "names": {
+    "en": "Dune: Prophecy",
+    "ru": "Дюна: Пророчество",
+    "uk": "Дюна: Пророцтво",
+    "pl": "Diuna: Proroctwo",
+    "de": "Dune: Prophecy",
+    "fr": "Dune : Prophecy",
+    "es": "Dune: La profecía",
+    "it": "Dune: Prophecy",
+    "pt-BR": "Duna: A Profecia",
+    "tr": "Dune: Kehanet",
+    "ja": "DUNE/デューン 預言",
+    "ko": "듄: 프로퍼시",
+    "zh-CN": "沙丘：预言"
   },
-  "de": {
-   "basic": [
-    "dune prophecy",
-    "dune: prophecy",
-    "dune prophecy season 2",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "valya harkonnen",
-    "tula",
-    "desmond hart"
-   ]
+  "release": {
+    "date": null,
+    "status": "unverified",
+    "source": null,
+    "platforms": null,
+    "wikidata_date": "2024-11-17"
   },
-  "es": {
-   "basic": [
-    "dune: la profecía",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "valya harkonnen",
-    "tula",
-    "desmond hart"
-   ]
+  "season": null,
+  "wikidata": "Q64969653",
+  "checked": "2026-11-21",
+  "published": "2026-11-19",
+  "modified": "2026-11-21",
+  "words": {
+    "en": {
+      "basic": [
+        "dune prophecy",
+        "dune: prophecy",
+        "dune prophecy season 2",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "valya harkonnen",
+        "tula",
+        "desmond hart"
+      ]
+    },
+    "de": {
+      "basic": [
+        "dune prophecy",
+        "dune: prophecy",
+        "dune prophecy season 2",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "valya harkonnen",
+        "tula",
+        "desmond hart"
+      ]
+    },
+    "es": {
+      "basic": [
+        "dune: la profecía",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "valya harkonnen",
+        "tula",
+        "desmond hart"
+      ]
+    },
+    "fr": {
+      "basic": [
+        "dune : prophecy",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "valya harkonnen",
+        "tula",
+        "desmond hart"
+      ]
+    },
+    "it": {
+      "basic": [
+        "dune prophecy",
+        "dune: prophecy",
+        "dune prophecy season 2",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "valya harkonnen",
+        "tula",
+        "desmond hart"
+      ]
+    },
+    "ja": {
+      "basic": [
+        "dune/デューン 預言",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "ヴァリヤ・ハルコンネン",
+        "トゥーラ",
+        "デズモンド・ハート"
+      ]
+    },
+    "ko": {
+      "basic": [
+        "듄: 프로퍼시",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "발리아 하코넨",
+        "툴라",
+        "데즈먼드 하트"
+      ]
+    },
+    "pl": {
+      "basic": [
+        "diuna: proroctwo",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "valya harkonnen",
+        "tula",
+        "desmond hart"
+      ]
+    },
+    "pt-BR": {
+      "basic": [
+        "duna: a profecia",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "valya harkonnen",
+        "tula",
+        "desmond hart"
+      ]
+    },
+    "ru": {
+      "basic": [
+        "дюна: пророчество",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "валья харконнен",
+        "тула",
+        "десмонд харт"
+      ]
+    },
+    "tr": {
+      "basic": [
+        "dune: kehanet",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "valya harkonnen",
+        "tula",
+        "desmond hart"
+      ]
+    },
+    "uk": {
+      "basic": [
+        "дюна: пророцтво",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "валья харконнен",
+        "тула",
+        "десмонд гарт"
+      ]
+    },
+    "zh-CN": {
+      "basic": [
+        "沙丘：预言",
+        "dune prophecy",
+        "dune: prophecy",
+        "bene gesserit series"
+      ],
+      "balanced": [
+        "瓦莉娅·哈克南",
+        "图拉",
+        "德斯蒙德·哈特"
+      ]
+    }
   },
-  "fr": {
-   "basic": [
-    "dune : prophecy",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "valya harkonnen",
-    "tula",
-    "desmond hart"
-   ]
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": true,
+  "texts": {
+    "en": {
+      "name": "Dune: Prophecy",
+      "desc": "Dune: Prophecy draws on the Sisterhood of Dune novels and airs weekly. Words to mute on X, TikTok, Threads and Instagram.",
+      "lead": "The HBO series is set thousands of years before Paul Atreides and draws on Brian Herbert and Kevin J. Anderson's Sisterhood of Dune.",
+      "why_h": "Weekly episodes and book lore",
+      "why": "<p>Each episode lands weekly and the big reveals trend the same night. Readers of the prequel novels and Dune lore channels connect the show to events and families you may not want explained yet.</p><p>Do not mute plain \"Dune\", it hides the films too. Mute Dune Prophecy, Sisterhood and words like episode and ending.</p>"
+    },
+    "ru": {
+      "name": "Дюна: Пророчество",
+      "desc": "«Дюна: Пророчество» опирается на романы о Сестринстве и выходит раз в неделю. Слова для мьюта в X, TikTok, Threads и Instagram.",
+      "lead": "Сериал HBO идёт за тысячи лет до Пола Атрейдеса и опирается на «Сестринство Дюны» Брайана Герберта и Кевина Андерсона.",
+      "why_h": "Серии раз в неделю и книжный лор",
+      "why": "<p>Серии выходят раз в неделю, и главные раскрытия в трендах в ту же ночь. Читатели романов-приквелов и каналы по лору «Дюны» связывают сериал с событиями и семьями, которые ты, может, не хочешь знать заранее.</p><p>Не мьють просто «Дюна», это скроет и фильмы. Мьють «Дюна: Пророчество», «Сестринство» и слова «серия» и «концовка».</p>"
+    },
+    "uk": {
+      "name": "Дюна: Пророцтво"
+    },
+    "pl": {
+      "name": "Diuna: Proroctwo",
+      "desc": "Diuna: Proroctwo czerpie z powieści o Siostrzeństwie i wychodzi co tydzień. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
+      "lead": "Serial HBO dzieje się tysiące lat przed Paulem Atrydą i czerpie z „Siostrzeństwa Diuny” Briana Herberta i Kevina J. Andersona.",
+      "why_h": "Odcinki co tydzień i książkowe lore",
+      "why": "<p>Odcinki wychodzą co tydzień, a duże odkrycia są w trendach tej samej nocy. Czytelnicy powieści-prequeli i kanały o lore Diuny łączą serial z wydarzeniami i rodami, których możesz nie chcieć poznać wcześniej.</p><p>Nie wyciszaj samego „Diuna”, ukryje też filmy. Wycisz Diuna Proroctwo, Siostrzeństwo i słowa odcinek i zakończenie.</p>"
+    },
+    "de": {
+      "name": "Dune: Prophecy"
+    },
+    "fr": {
+      "name": "Dune : Prophecy"
+    },
+    "es": {
+      "name": "Dune: La profecía"
+    },
+    "it": {
+      "name": "Dune: Prophecy"
+    },
+    "pt-BR": {
+      "name": "Duna: A Profecia",
+      "desc": "Duna: A Profecia se baseia nos livros da Irmandade e sai toda semana. Palavras para silenciar no X, TikTok, Threads e Instagram.",
+      "lead": "A série da HBO se passa milhares de anos antes de Paul Atreides e se baseia em Irmandade de Duna, de Brian Herbert e Kevin J. Anderson.",
+      "why_h": "Episódios semanais e lore dos livros",
+      "why": "<p>Os episódios saem toda semana e as grandes revelações viram assunto na mesma noite. Leitores dos livros prelúdio e canais de lore de Duna ligam a série a eventos e famílias que você talvez não queira saber antes.</p><p>Não silencie só \"Duna\", isso esconde os filmes também. Silencie Duna A Profecia, Irmandade e palavras como episódio e final.</p>"
+    },
+    "tr": {
+      "name": "Dune: Kehanet"
+    },
+    "ja": {
+      "name": "DUNE/デューン 預言"
+    },
+    "ko": {
+      "name": "듄: 프로퍼시"
+    },
+    "zh-CN": {
+      "name": "沙丘：预言"
+    }
   },
-  "it": {
-   "basic": [
-    "dune prophecy",
-    "dune: prophecy",
-    "dune prophecy season 2",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "valya harkonnen",
-    "tula",
-    "desmond hart"
-   ]
+  "old_urls": {
+    "en": [
+      "avoid-dune-prophecy-spoilers.html",
+      "block/dune-prophecy.html",
+      "mute-list/dune-prophecy.html"
+    ],
+    "de": [
+      "avoid-dune-prophecy-spoilers.de.html"
+    ],
+    "es": [
+      "avoid-dune-prophecy-spoilers.es.html"
+    ],
+    "fr": [
+      "avoid-dune-prophecy-spoilers.fr.html"
+    ],
+    "it": [
+      "avoid-dune-prophecy-spoilers.it.html"
+    ],
+    "ja": [
+      "avoid-dune-prophecy-spoilers.ja.html"
+    ],
+    "ko": [
+      "avoid-dune-prophecy-spoilers.ko.html"
+    ],
+    "pl": [
+      "avoid-dune-prophecy-spoilers.pl.html"
+    ],
+    "pt-BR": [
+      "avoid-dune-prophecy-spoilers.pt-br.html"
+    ],
+    "ru": [
+      "avoid-dune-prophecy-spoilers.ru.html"
+    ],
+    "tr": [
+      "avoid-dune-prophecy-spoilers.tr.html"
+    ],
+    "uk": [
+      "avoid-dune-prophecy-spoilers.uk.html"
+    ],
+    "zh-CN": [
+      "avoid-dune-prophecy-spoilers.zh-cn.html"
+    ]
   },
-  "ja": {
-   "basic": [
-    "dune/デューン 預言",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "ヴァリヤ・ハルコンネン",
-    "トゥーラ",
-    "デズモンド・ハート"
-   ]
+  "legacy": {
+    "page": "avoid-dune-prophecy-spoilers",
+    "kind": "show"
   },
-  "ko": {
-   "basic": [
-    "듄: 프로퍼시",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "발리아 하코넨",
-    "툴라",
-    "데즈먼드 하트"
-   ]
+  "changelog": [
+    {
+      "date": "2026-11-21",
+      "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    }
+  ],
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   },
-  "pl": {
-   "basic": [
-    "diuna: proroctwo",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "valya harkonnen",
-    "tula",
-    "desmond hart"
-   ]
-  },
-  "pt-BR": {
-   "basic": [
-    "duna: a profecia",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "valya harkonnen",
-    "tula",
-    "desmond hart"
-   ]
-  },
-  "ru": {
-   "basic": [
-    "дюна: пророчество",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "валья харконнен",
-    "тула",
-    "десмонд харт"
-   ]
-  },
-  "tr": {
-   "basic": [
-    "dune: kehanet",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "valya harkonnen",
-    "tula",
-    "desmond hart"
-   ]
-  },
-  "uk": {
-   "basic": [
-    "дюна: пророцтво",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "валья харконнен",
-    "тула",
-    "десмонд гарт"
-   ]
-  },
-  "zh-CN": {
-   "basic": [
-    "沙丘：预言",
-    "dune prophecy",
-    "dune: prophecy",
-    "bene gesserit series"
-   ],
-   "balanced": [
-    "瓦莉娅·哈克南",
-    "图拉",
-    "德斯蒙德·哈特"
-   ]
+  "intel": {
+    "checked": "2026-12-01",
+    "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2027-01-01",
+        "place": "",
+        "note": "Season 2 likely to premiere in 2027",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/30/dune-prophecy-season-2-release-and-dune-part-three-connection.html",
+            "quote": "Season 2 is more likely to premiere in 2027"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
- },
- "spoiler_blocklist": [],
- "spoiler_safe_verified": true,
- "texts": {
-  "en": {
-   "name": "Dune: Prophecy",
-   "desc": "Dune: Prophecy draws on the Sisterhood of Dune novels and airs weekly. Words to mute on X, TikTok, Threads and Instagram.",
-   "lead": "The HBO series is set thousands of years before Paul Atreides and draws on Brian Herbert and Kevin J. Anderson's Sisterhood of Dune.",
-   "why_h": "Weekly episodes and book lore",
-   "why": "<p>Each episode lands weekly and the big reveals trend the same night. Readers of the prequel novels and Dune lore channels connect the show to events and families you may not want explained yet.</p><p>Do not mute plain \"Dune\", it hides the films too. Mute Dune Prophecy, Sisterhood and words like episode and ending.</p>"
-  },
-  "ru": {
-   "name": "Дюна: Пророчество",
-   "desc": "«Дюна: Пророчество» опирается на романы о Сестринстве и выходит раз в неделю. Слова для мьюта в X, TikTok, Threads и Instagram.",
-   "lead": "Сериал HBO идёт за тысячи лет до Пола Атрейдеса и опирается на «Сестринство Дюны» Брайана Герберта и Кевина Андерсона.",
-   "why_h": "Серии раз в неделю и книжный лор",
-   "why": "<p>Серии выходят раз в неделю, и главные раскрытия в трендах в ту же ночь. Читатели романов-приквелов и каналы по лору «Дюны» связывают сериал с событиями и семьями, которые ты, может, не хочешь знать заранее.</p><p>Не мьють просто «Дюна», это скроет и фильмы. Мьють «Дюна: Пророчество», «Сестринство» и слова «серия» и «концовка».</p>"
-  },
-  "uk": {
-   "name": "Дюна: Пророцтво"
-  },
-  "pl": {
-   "name": "Diuna: Proroctwo",
-   "desc": "Diuna: Proroctwo czerpie z powieści o Siostrzeństwie i wychodzi co tydzień. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
-   "lead": "Serial HBO dzieje się tysiące lat przed Paulem Atrydą i czerpie z „Siostrzeństwa Diuny” Briana Herberta i Kevina J. Andersona.",
-   "why_h": "Odcinki co tydzień i książkowe lore",
-   "why": "<p>Odcinki wychodzą co tydzień, a duże odkrycia są w trendach tej samej nocy. Czytelnicy powieści-prequeli i kanały o lore Diuny łączą serial z wydarzeniami i rodami, których możesz nie chcieć poznać wcześniej.</p><p>Nie wyciszaj samego „Diuna”, ukryje też filmy. Wycisz Diuna Proroctwo, Siostrzeństwo i słowa odcinek i zakończenie.</p>"
-  },
-  "de": {
-   "name": "Dune: Prophecy"
-  },
-  "fr": {
-   "name": "Dune : Prophecy"
-  },
-  "es": {
-   "name": "Dune: La profecía"
-  },
-  "it": {
-   "name": "Dune: Prophecy"
-  },
-  "pt-BR": {
-   "name": "Duna: A Profecia",
-   "desc": "Duna: A Profecia se baseia nos livros da Irmandade e sai toda semana. Palavras para silenciar no X, TikTok, Threads e Instagram.",
-   "lead": "A série da HBO se passa milhares de anos antes de Paul Atreides e se baseia em Irmandade de Duna, de Brian Herbert e Kevin J. Anderson.",
-   "why_h": "Episódios semanais e lore dos livros",
-   "why": "<p>Os episódios saem toda semana e as grandes revelações viram assunto na mesma noite. Leitores dos livros prelúdio e canais de lore de Duna ligam a série a eventos e famílias que você talvez não queira saber antes.</p><p>Não silencie só \"Duna\", isso esconde os filmes também. Silencie Duna A Profecia, Irmandade e palavras como episódio e final.</p>"
-  },
-  "tr": {
-   "name": "Dune: Kehanet"
-  },
-  "ja": {
-   "name": "DUNE/デューン 預言"
-  },
-  "ko": {
-   "name": "듄: 프로퍼시"
-  },
-  "zh-CN": {
-   "name": "沙丘：预言"
-  }
- },
- "old_urls": {
-  "en": [
-   "avoid-dune-prophecy-spoilers.html",
-   "block/dune-prophecy.html",
-   "mute-list/dune-prophecy.html"
-  ],
-  "de": [
-   "avoid-dune-prophecy-spoilers.de.html"
-  ],
-  "es": [
-   "avoid-dune-prophecy-spoilers.es.html"
-  ],
-  "fr": [
-   "avoid-dune-prophecy-spoilers.fr.html"
-  ],
-  "it": [
-   "avoid-dune-prophecy-spoilers.it.html"
-  ],
-  "ja": [
-   "avoid-dune-prophecy-spoilers.ja.html"
-  ],
-  "ko": [
-   "avoid-dune-prophecy-spoilers.ko.html"
-  ],
-  "pl": [
-   "avoid-dune-prophecy-spoilers.pl.html"
-  ],
-  "pt-BR": [
-   "avoid-dune-prophecy-spoilers.pt-br.html"
-  ],
-  "ru": [
-   "avoid-dune-prophecy-spoilers.ru.html"
-  ],
-  "tr": [
-   "avoid-dune-prophecy-spoilers.tr.html"
-  ],
-  "uk": [
-   "avoid-dune-prophecy-spoilers.uk.html"
-  ],
-  "zh-CN": [
-   "avoid-dune-prophecy-spoilers.zh-cn.html"
-  ]
- },
- "legacy": {
-  "page": "avoid-dune-prophecy-spoilers",
-  "kind": "show"
- },
- "changelog": [
-  {
-   "date": "2026-11-21",
-   "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
-  }
- ]
 }

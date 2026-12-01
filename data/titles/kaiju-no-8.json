@@ -314,8 +314,36 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-09-05",
+        "place": "Japan",
+        "note": "First episode of Narumi's Week at Work premieres in Japan",
+        "sources": [
+          {
+            "host": "polygon.com",
+            "url": "https://www.polygon.com/kaiju-no-8-new-season-narumis-week-at-work/",
+            "quote": "The first episode of Kaiju No. 8: Narumi's Week at Work premieres on Sept. 5, with the remaining three episodes arriving weekly on Sept. 12, Sept. 19, and Sept. 26. In Japan, the episodes will premiere on Saturdays at 8 p.m. JST on TOHO ani"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-09-05",
+        "place": "United States",
+        "note": "Crunchyroll streams the short anime on release day in United States",
+        "sources": [
+          {
+            "host": "polygon.com",
+            "url": "https://www.polygon.com/kaiju-no-8-new-season-narumis-week-at-work/",
+            "quote": "For viewers in the United States, expect new episodes to drop at 7 a.m. EDT."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2027-01-01",
@@ -332,5 +360,10 @@
       }
     ],
     "threat": null
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

@@ -327,18 +327,18 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-10-08",
         "place": "New York Comic Con",
-        "note": "World-premiere advance screening of first episode at NYCC",
+        "note": "World-premiere advance screening at New York Comic Con",
         "sources": [
           {
             "host": "outlookindia.com",
             "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
-            "quote": "The first episode will also receive a world-premiere advance screening at New York Comic Con on October 8."
+            "quote": "the first episode will also receive a world-premiere advance screening at New York Comic Con on October 8."
           }
         ],
         "status": "reported"
@@ -347,12 +347,12 @@
         "type": "release_country",
         "date": "2026-10-11",
         "place": "Japan",
-        "note": "Japanese broadcast release date on Prime Video and U-NEXT",
+        "note": "Japanese broadcast premiere on Fuji TV",
         "sources": [
           {
-            "host": "superherohype.com",
-            "url": "https://www.superherohype.com/news/696782-dragon-ball-super-beerus-netflix-usa-october-17",
-            "quote": "Japan will get the remake first on Oct. 11, creating a six-day gap between the two releases."
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/dragon-ball-super-beerus-release-105209000.html",
+            "quote": "Dragon Ball Super: Beerus premiered on October 11, 2026, with two episodes released so far."
           }
         ],
         "status": "reported"
@@ -361,31 +361,12 @@
         "type": "release_country",
         "date": "2026-10-17",
         "place": "United States",
-        "note": "Netflix release date in the United States",
+        "note": "Netflix release in the United States",
         "sources": [
           {
             "host": "superherohype.com",
             "url": "https://www.superherohype.com/news/696782-dragon-ball-super-beerus-netflix-usa-october-17",
             "quote": "Netflix will add Dragon Ball Super: Beerus to its U.S. lineup on Oct. 17 ."
-          },
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/dragon-ball-super-beerus-episode-113000000.html",
-            "quote": "Netflix would begin its weekly release from October 17 in the US, so it is a few days behind Japan."
-          }
-        ],
-        "status": "confirmed"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-17",
-        "place": "India",
-        "note": "Netflix release date in India",
-        "sources": [
-          {
-            "host": "outlookindia.com",
-            "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
-            "quote": "Netflix India will stream the anime, with episode details still unconfirmed."
           }
         ],
         "status": "reported"
@@ -408,6 +389,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "",
+        "place": "India",
+        "note": "Netflix India streaming release",
+        "sources": [
+          {
+            "host": "outlookindia.com",
+            "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
+            "quote": "Netflix India will stream the anime, with episode details still unconfirmed."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": null,
@@ -424,5 +419,10 @@
         }
       ]
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }
