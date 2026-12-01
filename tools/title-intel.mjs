@@ -439,7 +439,9 @@ const changed = [];
 const gaps = [];
 for (const { f, t } of pick) {
   try {
+    const runBefore = JSON.stringify(t.run || null);
     await refreshRun(t);
+    if (JSON.stringify(t.run || null) !== runBefore) { if (!DRY) fs.writeFileSync(path.join(TDIR, f), JSON.stringify(t, null, 2) + '\n'); const nm = t.names?.en || t.slug; if (!changed.includes(nm)) changed.push(nm); }   // run записываем сразу, даже если фактов не прибавилось
     if (t.run?.state === 'ended') {   // закончился: нового ждать нечего, факты и прогноз убираем (иначе игра с тем же названием попадала к аниме)
       say(`\n# ${t.names?.en || t.slug}: завершён ${t.run.ended}, разведку пропускаю`);
       const had = (t.intel?.facts?.length || 0) + (t.intel?.threat ? 1 : 0);
