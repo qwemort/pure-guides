@@ -767,23 +767,14 @@
             "host": "broadwayworld.com",
             "url": "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-Tickets-Now-on-Sale-20261028",
             "quote": "IMAX and premium large format exclusive early-access screenings begin nationwide on Wednesday, November 18 at 6 pm."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "early_screening",
-        "date": "2026-11-18",
-        "place": "",
-        "note": "Early premium-format shows began on November 18",
-        "sources": [
+          },
           {
             "host": "25yearslatersite.com",
             "url": "https://25yearslatersite.com/film/news/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-ahead-of-friday-s-release/",
             "quote": "Early premium-format shows began Nov. 18."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",

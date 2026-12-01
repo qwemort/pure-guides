@@ -828,37 +828,14 @@
             "host": "collider.com",
             "url": "https://collider.com/godzilla-minus-zero-minus-color-black-white-theatrical-release/",
             "quote": "According to a Regal listing , Godzilla Minus Zero/Minus Color is scheduled for a theatrical release on Friday, December 11."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-12-11",
-        "place": "United States",
-        "note": "Reportedly hits US cinemas in black-and-white version",
-        "sources": [
+          },
           {
             "host": "gram.pl",
             "url": "https://www.gram.pl/news/nowa-godzilla-powroci-do-kin-w-alternatywnej-wersji-widzowie-zobacza-produkcje-w-zupelnie-nowym-stylu",
             "quote": "Według informacji ujawnionych przez sieć kin Regal, Godzilla Minus Zero powróci na amerykańskie ekrany 11 grudnia 2026 roku."
           }
         ],
-        "status": "reported"
-      },
-      {
-        "type": "early_screening",
-        "date": "2026-12-11",
-        "place": "United States",
-        "note": "Black-and-white alternate version theatrical release in the US",
-        "sources": [
-          {
-            "host": "gram.pl",
-            "url": "https://www.gram.pl/news/nowa-godzilla-powroci-do-kin-w-alternatywnej-wersji-widzowie-zobacza-produkcje-w-zupelnie-nowym-stylu",
-            "quote": "Godzilla Minus Zero powróci na amerykańskie ekrany 11 grudnia 2026 roku. W repertuarze pojawiła się produkcja zatytułowana Godzilla Minus Zero/Minus Color"
-          }
-        ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": {

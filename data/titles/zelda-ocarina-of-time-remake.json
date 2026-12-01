@@ -348,20 +348,6 @@
         "status": "confirmed"
       },
       {
-        "type": "release_country",
-        "date": "2026-11-05",
-        "place": "Switch 2",
-        "note": "Launches on Switch 2 on November 5",
-        "sources": [
-          {
-            "host": "forbes.com",
-            "url": "https://www.forbes.com/sites/brianmazique/2026/11/04/you-can-install-zelda-ocarina-of-time-remake-early---heres-the-preload-window/",
-            "quote": "Zelda: Ocarina of Time remake launches Nov. 5 on Switch 2."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "leak",
         "date": "2026-11-14",
         "place": "",
@@ -390,20 +376,6 @@
         "status": "reported"
       },
       {
-        "type": "leak",
-        "date": "2026-11-16",
-        "place": "",
-        "note": "Paid Master Quest DLC leaked by dataminers",
-        "sources": [
-          {
-            "host": "techjuice.pk",
-            "url": "https://www.techjuice.pk/zelda-ocarina-of-time-remake-paid-master-quest-dlc-just-got-leaked/",
-            "quote": "Recently, dataminers leaked a paid Zelda Ocarina of Time remake Master Quest DLC."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "platform_later",
         "date": "",
         "place": "",
@@ -413,34 +385,6 @@
             "host": "beebom.com",
             "url": "https://beebom.com/the-legend-of-zelda-ocarina-of-time-remake-release-time-date/",
             "quote": "Preloads for The Legend of Zelda: Ocarina of Time Remake began on October 29, a week before its November 5 release."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "leak",
-        "date": "",
-        "place": "",
-        "note": "Paid Master Quest DLC leaked online by dataminers",
-        "sources": [
-          {
-            "host": "techjuice.pk",
-            "url": "https://www.techjuice.pk/zelda-ocarina-of-time-remake-paid-master-quest-dlc-just-got-leaked/",
-            "quote": "Recently, dataminers leaked a paid Zelda Ocarina of Time remake Master Quest DLC."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "review_embargo",
-        "date": "",
-        "place": "",
-        "note": "Review embargo has lifted",
-        "sources": [
-          {
-            "host": "forbes.com",
-            "url": "https://www.forbes.com/sites/paultassi/2026/11/04/the-legend-of-zelda-ocarina-of-time-remake-metacritic-review-score-is-historic/",
-            "quote": "The review embargo for the new remake has lifted, and it is no great surprise that it is putting up incredible scores"
           }
         ],
         "status": "reported"

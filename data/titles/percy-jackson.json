@@ -335,23 +335,14 @@
             "host": "bckonline.com",
             "url": "https://bckonline.com/2026/11/21/leah-sava-jeffries-steps-out-for-percy-jackson-and-the-olympians-season-3-premiere/",
             "quote": "Season 3 premiered on Friday, November 20, with two episodes available to stream on both platforms."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-20",
-        "place": "United States",
-        "note": "Season 3 premieres on Disney+ and Hulu in the U.S.",
-        "sources": [
+          },
           {
             "host": "fandomwire.com",
             "url": "https://fandomwire.com/percy-jackson-and-the-olympians-season-3-release-date-cast-plot-trailer/",
             "quote": "Disney has officially scheduled Season 3 for Friday, November 20, 2026, with a two-episode premiere on Disney+ and Hulu in the United States."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": null,

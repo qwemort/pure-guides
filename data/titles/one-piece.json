@@ -428,20 +428,6 @@
         "status": "reported"
       },
       {
-        "type": "world_premiere",
-        "date": "2026-11-01",
-        "place": "",
-        "note": "Fortnite Chapter 7 Mini Season starts",
-        "sources": [
-          {
-            "host": "beebom.com",
-            "url": "https://beebom.com/next-fortnite-season-release-date-theme-leaks/",
-            "quote": "Fortnite Chapter 7 Mini Season starts on November 1, 2026."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "early_screening",
         "date": "2026-11-06",
         "place": "Fortnite",
@@ -471,20 +457,6 @@
       },
       {
         "type": "leak",
-        "date": "2026-11-13",
-        "place": "Fortnite",
-        "note": "IShowSpeed One Piece skin and emote leaked online",
-        "sources": [
-          {
-            "host": "happygamer.com",
-            "url": "https://happygamer.com/fortnite-ishowspeed-one-piece-skin-ishowflip-emote-leak-173730/",
-            "quote": "A One Piece skin fronted by IShowSpeed has leaked for Fortnite ."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "leak",
         "date": "2026-11-18",
         "place": "",
         "note": "Manga chapter 1198 plot details leaked online",
@@ -498,25 +470,6 @@
             "host": "dexerto.com",
             "url": "https://www.dexerto.com/anime/one-piece-chapter-1199-release-date-major-spoilers-3429308/",
             "quote": "One Piece Chapter 1199 will be released on Sunday, November 22, 2026, at 7 am PT ."
-          }
-        ],
-        "status": "confirmed"
-      },
-      {
-        "type": "leak",
-        "date": "2026-11-25",
-        "place": "",
-        "note": "Manga chapter 1200 plot details leaked online",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/tv/articles/one-piece-chapter-1200-spoilers-103411768.html",
-            "quote": "One Piece Chapter 1200 spoilers are now available online."
-          },
-          {
-            "host": "superherohype.com",
-            "url": "https://www.superherohype.com/news/708916-one-piece-chapter-1200-spoilers-manga-plot-leaks",
-            "quote": "One Piece Chapter 1200 spoilers are now available online."
           }
         ],
         "status": "confirmed"

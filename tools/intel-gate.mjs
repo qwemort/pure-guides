@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { checkText, aiJudge, allowFor, hasDictionary, norm } from './lib/spoiler-guard.mjs';
+import { sameFact, threatSig } from './lib/intel-same.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const TDIR = path.join(ROOT, 'data', 'titles');
@@ -61,12 +62,16 @@ async function judgeTitle(old, nu) {
   const oldFacts = new Map(((old?.intel?.facts) || []).map((f) => [fk(f), f]));
 
   // что новое: факт с новым ключом, изменённой видимой заметкой или новыми источниками
+  // 01.12: сравнение ПО СМЫСЛУ (tools/lib/intel-same.mjs): тот же факт другими словами — не новое
+  const oldList = [...oldFacts.values()];
+  const twin = (f) => oldFacts.get(fk(f)) || oldList.find((o) => sameFact(o, f));
+  const hostsOf = (x) => new Set((x.sources || []).map((s) => s.host));
   const fresh = AUDIT ? facts : facts.filter((f) => {
-    const o = oldFacts.get(fk(f));
+    const o = twin(f);
     if (!o) return true;
-    if (VISIBLE_NOTE.has(f.type) && o.note !== f.note) return true;
-    const ou = new Set((o.sources || []).map((s) => s.url));
-    return (f.sources || []).some((s) => !ou.has(s.url));
+    if (VISIBLE_NOTE.has(f.type) && norm(o.note) !== norm(f.note)) return true;   // заметку увидит посетитель — новая формулировка проверяется
+    const oh = hostsOf(o);
+    return oh.size < 2 && [...hostsOf(f)].some((h) => !oh.has(h));   // новый сайт важен, только пока факт не подтверждён двумя
   });
 
   // G1: устройство (только новое: старое Антон уже видел)
@@ -129,7 +134,7 @@ async function judgeTitle(old, nu) {
   const oldN = (old?.intel?.facts || []).length;
   if (!AUDIT && oldN >= 3 && facts.length < Math.ceil(oldN / 2)) reasons.push(`фактов стало сильно меньше: было ${oldN}, стало ${facts.length}`);
   const th = intel.threat;
-  if (th && (AUDIT || JSON.stringify(th) !== JSON.stringify(old?.intel?.threat))) {
+  if (th && (AUDIT || threatSig(th) !== threatSig(old?.intel?.threat))) {
     for (const k of ['whispers_from', 'leaking_from', 'everyone_knows_from', 'all_clear']) if (!DAY.test(th[k] || '')) reasons.push(`прогноз: нет даты ${k}`);
     if (DAY.test(rel || '') && DAY.test(th.leaking_from || '') && days(th.leaking_from, rel) < -45) reasons.push(`прогноз: «утекает» с ${ru(th.leaking_from)}, за ${-days(th.leaking_from, rel)} дн. до релиза — подозрительно рано`);
     if (!Object.keys(RU_L).includes(th.level)) reasons.push(`прогноз: странный уровень ${th.level}`);
@@ -153,18 +158,23 @@ async function judgeTitle(old, nu) {
   // сводка для Telegram по-человечески
   const lines = [];
   const nu2 = new Map(facts.map((f) => [fk(f), f]));
-  const added = facts.filter((f) => !oldFacts.has(fk(f)));
-  const gone = [...oldFacts.values()].filter((f) => !nu2.has(fk(f)) && (!f.date || f.date >= TODAY));
+  const added = facts.filter((f) => !twin(f));
+  const gone = [...oldFacts.values()].filter((f) => !nu2.has(fk(f)) && !facts.some((x) => sameFact(f, x)) && (!f.date || f.date >= TODAY));
   if ((old?.intel?.threat?.level || '') !== (th?.level || '') && th) lines.push(`угроза: ${RU_L[old?.intel?.threat?.level] || 'нет'} → ${RU_L[th.level] || th.level}`);
   if (th && old?.intel?.threat && old.intel.threat.leaking_from !== th.leaking_from) lines.push(`«утекает» теперь с ${ru(th.leaking_from)} (было ${ru(old.intel.threat.leaking_from)})`);
   for (const f of added.slice(0, 6)) lines.push(`+ ${ru(f.date)} · ${RU_T[f.type]}${f.place ? ` (${f.place})` : ''}${VISIBLE_NOTE.has(f.type) ? `: ${f.note}` : ''} [${(f.sources || []).length} ист.]`);
   if (added.length > 6) lines.push(`+ ещё ${added.length - 6}`);
+  for (const f of fresh.filter((x) => twin(x) && VISIBLE_NOTE.has(x.type) && norm(twin(x).note) !== norm(x.note)).slice(0, 3)) lines.push(`~ ${ru(f.date)} · ${RU_T[f.type]}: новая заметка «${f.note}» (было «${twin(f).note}»)`);
   for (const f of gone.slice(0, 3)) lines.push(`− ${ru(f.date)} · ${RU_T[f.type]}${f.place ? ` (${f.place})` : ''}`);
   if (w && (!ow || ow.official_day !== w.official_day || ow.leak_day !== w.leak_day)) lines.push(`неделя: выход ${w.official_day}${w.leak_day ? `, утечки с ${w.leak_day}` : ''} (${w.platform})`);
   if (c && (!oc || oc.mid !== c.mid || oc.post !== c.post)) lines.push(`сцена после титров: в середине ${c.mid ?? '?'}, после ${c.post ?? '?'} [${(c.sources || []).map((x) => x.host).join(', ')}]`);
   if (!lines.length) lines.push('уточнены источники');
+  // 01.12: есть ли изменение по смыслу? Нет — это шум: файл возвращается как был и в счёт «сколько тайтлов» не идёт
+  const wk = (x) => (x ? JSON.stringify([x.official_day, x.leak_day || '', x.scan_day || '', x.break_until || '', x.platform || '']) : '');
+  const meaningful = AUDIT || !old || fresh.length > 0 || gone.length > 0 || threatSig(th) !== threatSig(old?.intel?.threat) || wk(w) !== wk(ow)
+    || (c ? `${c.mid}/${c.post}` : '') !== (oc ? `${oc.mid}/${oc.post}` : '');
   const weeklySig = w && (!ow || ow.official_day !== w.official_day || ow.platform !== w.platform) ? `${w.official_day}|${w.platform}` : '';
-  return { slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai };
+  return { meaningful, slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai };
 }
 
 // ---------- запуск
@@ -212,14 +222,17 @@ if (DEMOTE) {
   process.exit(0);
 }
 
+const quiet = [];
 const changed = (git('status', '--porcelain', '--', 'data/titles') || '').split('\n').filter(Boolean).map((l) => l.slice(3).trim()).filter((p) => p.endsWith('.json'));
 for (const rel of changed) {
   const abs = path.join(ROOT, rel);
   if (!fs.existsSync(abs)) { results.push({ slug: path.basename(rel, '.json'), name: rel, reasons: ['робот удалил файл тайтла'], tokens: [], keys: [], lines: ['файл удалён'], file: rel, removed: true }); continue; }
   let nu; try { nu = JSON.parse(fs.readFileSync(abs, 'utf8')); } catch { results.push({ slug: path.basename(rel, '.json'), name: rel, reasons: ['файл не читается'], tokens: [], keys: [], lines: [], file: rel }); continue; }
   const r = await judgeTitle(headJson(rel), nu);
+  if (!r.meaningful) { const before = git('show', `HEAD:${rel}`); if (before !== null) fs.writeFileSync(abs, before); quiet.push(r.slug); continue; }
   results.push({ ...r, file: rel });
 }
+if (quiet.length) console.log(`без изменений по смыслу (шум, не выкладываю и не показываю): ${quiet.length} — ${quiet.join(', ')}`);
 if (results.length > MAX_TITLES) for (const r of results) r.reasons.push(`изменено ${results.length} тайтлов за раз (> ${MAX_TITLES}) — похоже на сбой, держу всё`);
 if (!hasDictionary()) console.log('внимание: нет словаря word-list — проверка имён строже обычного');
 

@@ -10,6 +10,7 @@
 //   --auto: тайтлы с открытым окном (от -45 до +21 дня к релизу) — каждый день; остальные будущие — по понедельникам.
 import fs from 'node:fs';
 import path from 'node:path';
+import { mergeFacts, sameFact, threatSig } from './lib/intel-same.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const TDIR = path.join(ROOT, 'data', 'titles');
@@ -79,6 +80,10 @@ const BLOCK = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, '
 BLOCK.facts ||= {}; BLOCK.weekly ||= {};
 const bnorm = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}+]+/gu, ' ').trim();
 const blocked = (slug, f) => Boolean(BLOCK.facts[`${slug}|${f.type}|${f.date || ''}|${bnorm(f.place)}`]);
+// отклонённое Антоном не возвращается и в другой формулировке (01.12): тот же вид, дата и место по смыслу
+const BLOCKED_BY = {};
+for (const k of Object.keys(BLOCK.facts)) { const [slug, type, date, place] = k.split('|'); (BLOCKED_BY[slug] ||= []).push({ type, date, place, note: '' }); }
+const blockedSem = (slug, f) => blocked(slug, f) || (Boolean(f.date) && (BLOCKED_BY[slug] || []).some((b) => b.date && sameFact(b, f)));
 
 // ---------- сеть
 async function get(url, ms = 20000) {
@@ -205,43 +210,38 @@ async function intelFor(t) {
     ok.push({ type: f.type, date: f.date || '', place: (f.place || '').slice(0, 60), note: (f.note || '').slice(0, 120), quote: f.quote.slice(0, 240), url: d.url, host: host(d.url) });
   }
   learn(t, docs, ok.map((f) => f.url));
-  // склейка одинаковых фактов: тип + дата + место
-  const groups = new Map();
+  // склейка ПО СМЫСЛУ (01.12): старые факты остаются дословно, новое слово про то же событие не пишется,
+  // источник добавляется только пока у факта меньше двух сайтов (tools/lib/intel-same.mjs)
   // копим факты между запусками: ИИ каждый раз находит не всё; старый факт остаётся, пока его дата не ушла на 30+ дней в прошлое
-  for (const g of (t.intel?.facts || [])) if ((!g.date || days(g.date) > -30) && !blocked(t.slug, g) && (!g.date || DAY.test(g.date)))
-    groups.set(`${g.type}|${g.date}|${place(g.place)}`, { ...g, sources: [...new Map((g.sources || []).map((s) => [s.host, s])).values()] });   // один сайт = один источник
-  for (const f of ok) {
-    const k = `${f.type}|${f.date}|${place(f.place)}`;
-    const g = groups.get(k) || { ...f, sources: [] };
-    if (!g.sources.find((s) => s.host === f.host)) g.sources.push({ host: f.host, url: f.url, quote: f.quote });
-    groups.set(k, g);
-  }
+  const keepOld = (t.intel?.facts || []).filter((g) => (!g.date || days(g.date) > -30) && !blockedSem(t.slug, g) && (!g.date || DAY.test(g.date)));
+  const fromNews = ok.filter((f) => !blockedSem(t.slug, f)).map(({ quote, url, host: h, ...f }) => ({ ...f, sources: [{ host: h, url, quote }] }));
   const relMs = Date.parse(t.release?.date || '');
+  const fromWd = [];
   for (const w of wd) {
     if (relMs && (relMs - Date.parse(w.date)) / 864e5 > 60) continue;   // старая дата до переноса (GTA 6: май 2026) — не считаем
     if (!relMs && days(w.date) < -30) continue;   // у тайтла без даты (идущие аниме) Wikidata отдаёт даты всех прошлых серий — это шум, не прогноз
-    const k = `release_country|${w.date}|${place(w.place)}`;
-    const g = groups.get(k) || { type: 'release_country', date: w.date, place: w.place, note: `release in ${w.place}`, sources: [] };
-    if (blocked(t.slug, g)) continue;
-    if (!g.sources.find((s) => s.host === 'wikidata.org')) g.sources.push({ host: 'wikidata.org', url: `https://www.wikidata.org/wiki/${t.wikidata?.id || t.wikidata}`, quote: '' });
-    groups.set(k, g);
+    const g = { type: 'release_country', date: w.date, place: w.place, note: `release in ${w.place}`, sources: [{ host: 'wikidata.org', url: `https://www.wikidata.org/wiki/${t.wikidata?.id || t.wikidata}`, quote: '' }] };
+    if (!blockedSem(t.slug, g)) fromWd.push(g);
   }
+  const groups = new Map(mergeFacts(keepOld, [...fromNews, ...fromWd]).map((g, i) => [i, g]));
   const out = [...groups.values()].map(({ quote, url, host: h, status, ...g }) => ({ ...g, status: new Set(g.sources.map((x) => x.host)).size >= 2 ? 'confirmed' : 'reported' }))   // «подтверждено» = два разных сайта
     .sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999'));
   say(`  фактов прошло проверку: ${out.length} (отброшено ${facts.length - ok.length})`);
   for (const f of out) say(`  · ${f.date || '—'} ${f.type} ${f.place} — ${f.note} [${f.status}, ${f.sources.map((s) => s.host).join(', ')}]`);
   let weekly = /^(anime|tv)/.test(t.media || '') ? await weeklyFor(t, docs) : null;
   if (weekly && BLOCK.weekly[t.slug] === `${weekly.official_day}|${weekly.platform}`) { say('  неделя: это расписание Антон отклонил, не пишем'); weekly = null; }
+  { const ow = t.intel?.weekly;   // 01.12: то же расписание другими словами (платформа, ссылки) — оставляем старое дословно
+    if (weekly && ow && ['official_day', 'leak_day', 'scan_day', 'break_until'].every((k) => (ow[k] || '') === (weekly[k] || '')) && sameFact({ type: 'x', date: '1', place: ow.platform }, { type: 'x', date: '1', place: weekly.platform })) weekly = ow; }
   if (weekly) learn(t, [], weekly.sources.map((s) => s.url), true);
   if (weekly) say(`  неделя: выход ${weekly.official_day} (${weekly.platform}), утечки с ${weekly.leak_day || '—'}, сканы ${weekly.scan_day || '—'}${weekly.break_until ? ', перерыв до ' + weekly.break_until : ''} [${weekly.sources.map((s) => s.host).join(', ')}]`);
   let credits = await creditsFor(t);
   const oc = t.intel?.credits;
-  if (credits && oc && oc.mid === credits.mid && oc.post === credits.post) credits = { ...credits, sources: [...new Map([...(oc.sources || []), ...credits.sources].map((x) => [x.host, x])).values()] };
+  if (credits && oc && oc.mid === credits.mid && oc.post === credits.post) credits = new Set((oc.sources || []).map((x) => x.host)).size >= 2 ? oc : { ...credits, sources: [...new Map([...(oc.sources || []), ...credits.sources].map((x) => [x.host, x])).values()].slice(0, 2) };   // 01.12: два сайта уже есть — лишние ссылки не повод
   if (!credits && oc) credits = oc;   // не нашли сегодня — держим прошлое
   if (credits) { credits.status = new Set(credits.sources.map((x) => x.host)).size >= 2 ? 'confirmed' : 'reported'; credits.checked = credits.checked && oc === credits ? credits.checked : TODAY; say(`  титры: в середине ${credits.mid ?? '?'}, после ${credits.post ?? '?'} [${credits.status}, ${credits.sources.map((x) => x.host).join(', ')}]`); }
   const safe = await safePlaces(t);
   const keepSafe = safe === null ? t.intel?.safe : safe;   // сеть упала — оставляем прошлую проверку
-  return { checked: TODAY, facts: out, threat: threat(t, out), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})), ...(keepSafe?.length ? { safe: keepSafe } : {}), ...(credits ? { credits } : {}) };
+  return { checked: TODAY, facts: out, threat: threat(t, out, t.intel?.threat), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})), ...(keepSafe?.length ? { safe: keepSafe } : {}), ...(credits ? { credits } : {}) };
 }
 
 // учёба: каждый прочитанный сайт и каждый запрос получают отметку, принесли ли они проверенный факт
@@ -377,7 +377,8 @@ async function creditsFor(t) {
 }
 
 // Уровень угрозы: окно 14 до / 21 после (Антон 28.11) + поправки по реальным событиям
-function threat(t, facts) {
+// 01.12: «шёпот с» при утечке больше не сдвигается каждый день на «сегодня» (это был шум в каждом запуске)
+function threat(t, facts, old) {
   let rel = t.release?.date;
   if (!DAY.test(rel || '')) {   // даты в карточке нет — подтверждённая роботом дата выхода (2+ источника), если есть
     const c = facts.filter((f) => ['release_country', 'world_premiere'].includes(f.type) && f.status === 'confirmed' && DAY.test(f.date || '') && f.date >= TODAY).map((f) => f.date).sort()[0];
@@ -399,7 +400,7 @@ function threat(t, facts) {
   else if (TODAY >= add(rel, 8)) level = 'everyone_knows';
   else if (TODAY >= leaking) level = 'leaking';
   else if (TODAY >= whispers || hasLeak) level = 'whispers';
-  return { level, whispers_from: hasLeak && TODAY < whispers ? TODAY : whispers, leaking_from: leaking, everyone_knows_from: add(rel, 8), all_clear: clear, first_out: firstOut };
+  return { level, whispers_from: hasLeak && TODAY < whispers ? (DAY.test(old?.whispers_from || '') && old.whispers_from <= TODAY ? old.whispers_from : TODAY) : whispers, leaking_from: leaking, everyone_knows_from: add(rel, 8), all_clear: clear, first_out: firstOut };
 }
 
 // ---------- запуск
@@ -414,8 +415,8 @@ for (const { f, t } of pick) {
     if (!intel.facts.length && !intel.weekly && !intel.safe && !intel.credits) { say('  нечего записать'); continue; }
     const strip = (x) => (x || []).map(({ checked, members, ...r }) => r);
     const cred = (c) => (c ? [c.mid, c.post, (c.sources || []).map((x) => x.host).sort()] : null);   // титры: числа и источники, дата проверки не повод   // дата проверки и число участников сами по себе не повод для PR
-    const before = JSON.stringify([(t.intel || {}).facts || [], t.intel?.threat, t.intel?.weekly, strip(t.intel?.safe), cred(t.intel?.credits)]);
-    if (before === JSON.stringify([intel.facts, intel.threat, intel.weekly, strip(intel.safe), cred(intel.credits)])) { say('  без изменений'); continue; }
+    const before = JSON.stringify([(t.intel || {}).facts || [], threatSig(t.intel?.threat), t.intel?.weekly, strip(t.intel?.safe), cred(t.intel?.credits)]);
+    if (before === JSON.stringify([intel.facts, threatSig(intel.threat), intel.weekly, strip(intel.safe), cred(intel.credits)])) { say('  без изменений'); continue; }
     t.intel = intel;
     if (!DRY) fs.writeFileSync(path.join(TDIR, f), JSON.stringify(t, null, 2) + '\n');
     changed.push(t.names?.en || t.slug);

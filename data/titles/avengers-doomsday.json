@@ -741,56 +741,14 @@
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-review-embargo-marvel-201701028.html",
             "quote": "The movie's world premiere is reportedly scheduled for December 14, while early fan screenings are expected to begin on December 16."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-12-16",
-        "place": "United Kingdom",
-        "note": "Arrives in UK cinemas earlier on December 16",
-        "sources": [
+          },
           {
             "host": "fictionhorizon.com",
             "url": "https://fictionhorizon.com/chris-evans-and-letitia-wright-surprise-a-young-superfan-with-an-avengers-doomsday-red-carpet-invite/",
             "quote": "‘Avengers: Doomsday' arrives in UK cinemas on December 16, 2026, before opening in US theaters on December 18, 2026."
-          },
-          {
-            "host": "digitalspy.com",
-            "url": "https://www.digitalspy.com/movies/a73821246/avengers-doomsday-earlier-uk-release-date/?pubDate=20260924",
-            "quote": "Disney has confirmed to Digital Spy that Avengers: Doomsday will be released in UK cinemas on Wednesday 16 December ."
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "early_screening",
-        "date": "2026-12-16",
-        "place": "United Arab Emirates",
-        "note": "UAE release date",
-        "sources": [
-          {
-            "host": "tbreak.com",
-            "url": "https://tbreak.com/avengers-doomsday-uae-release-date-tickets-cast/",
-            "quote": "Avengers: Doomsday opens at VOX UAE on 16 December, two days before the US release."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-12-16",
-        "place": "United Arab Emirates",
-        "note": "Avengers: Doomsday opens at VOX UAE on December 16.",
-        "sources": [
-          {
-            "host": "tbreak.com",
-            "url": "https://tbreak.com/avengers-doomsday-uae-release-date-tickets-cast/",
-            "quote": "Avengers: Doomsday opens at VOX UAE on 16 December, two days before the US release."
-          }
-        ],
-        "status": "reported"
       },
       {
         "type": "release_country",
