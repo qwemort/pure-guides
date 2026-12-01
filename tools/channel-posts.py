@@ -20,20 +20,20 @@ H = json.loads((R / 'i18n/ms-hubs.json').read_text(encoding='utf-8'))['strings']
 KINDS, PLACES = H['feed_t'], H['feed_pl']
 # что это значит для человека (одна фраза на тип события)
 MEANS = {
-    'review_embargo': 'Дехто з критиків може розказати зайве про сюжет.',
-    'early_screening': 'Ті, хто побачить першими, одразу почнуть про це писати.',
-    'world_premiere': 'Одразу після неї в мережі з’являться кадри й реакції гостей, не завжди без спойлерів.',
-    'leak': 'Дещо вже витекло в мережу.',
-    'merch_leak': 'Через мерч у мережу вже потрапило те, чого ще не показували.',
+    'review_embargo': 'частина критиків може розказати сюжет, а потім це піде по тіктоку, ютубу і коментарях',
+    'early_screening': 'хто подивиться першим, одразу напише про це в мережі, і не завжди без спойлерів',
+    'world_premiere': 'після неї в мережі одразу з’являться кадри й реакції гостей, не завжди без спойлерів',
+    'leak': 'дещо вже витекло в мережу',
+    'merch_leak': 'через мерч у мережу вже потрапило те, чого ще не показували',
 }
 HEADS = {
-    'review_embargo': '{d}: рецензії на «{n}»',
-    'early_screening': '{d}: ранній показ «{n}»{p}',
-    'world_premiere': '{d}: світова прем’єра «{n}»{p}',
-    'leak': 'Про «{n}» уже витекло дещо в мережу',
-    'merch_leak': 'Про «{n}» уже витекло дещо через мерч',
+    'review_embargo': '{d} виходять рецензії на «{n}»',
+    'early_screening': '{d} ранній показ «{n}»{p}',
+    'world_premiere': '{d} світова прем’єра «{n}»{p}',
+    'leak': 'про «{n}» уже дещо витекло',
+    'merch_leak': 'про «{n}» уже дещо витекло через мерч',
 }
-DOS = ['Якщо ще не дивився, заглуши слова в соцмережі. Готовий список тут.', 'Хочеш лишитись без спойлерів, заглуши ці слова заздалегідь. Список уже зібраний.', 'Щоб не нарватись, заглуши слова в соцмережі. Ми вже зібрали список.']
+DOS = ['щоб не нарватись, можна заздалегідь заглушити слова з цього фільму чи серіалу в тіктоку, ютубі чи х. ми їх уже зібрали', 'слова, через які ловиш спойлери, ми вже зібрали. вставляєш у налаштування соцмережі і спойлерів не видно', 'можна заглушити ці слова в соцмережі заздалегідь, тоді спойлерів не буде. список уже готовий']
 def DO(k): return DOS[sum(map(ord, k)) % 3]
 LINK = ''
 POSTED_F = R / 'data/channel-posted.json'
@@ -73,8 +73,10 @@ def level(t, today):
 
 
 def post(head, p1, p2, url):
-    """Заголовок, два абзаца и ссылка в самом конце отдельным абзацем."""
-    return f"{head}\n\n{p1}\n\n{p2}\n\n{LINK}{url}"
+    """Голос Антона для Threads/Telegram: всё с маленькой буквы, коротко, без точки в конце абзаца. Ссылка последним абзацем."""
+    def fx(x):
+        return "\n".join(l.rstrip('.') for l in x.lower().split("\n"))
+    return fx(head) + "\n\n" + fx(p1) + "\n\n" + fx(p2) + "\n\n" + url
 
 
 def posts_for(titles, today):
@@ -88,7 +90,7 @@ def posts_for(titles, today):
             pl = PLACES.get(pl, pl) if pl and '.' not in pl and x['type'] in ('early_screening', 'world_premiere') else ''
             head = HEADS[x['type']].format(d=dstr(x['date']), n=name(t), p=f' ({pl})' if pl else '')
             lv, ac = level(t, today)
-            now = f" Зараз {LV[lv]}, спокійно буде з {dstr(ac)}." if lv else ''
+            now = f". до {dstr(ac)} краще не сидіти в соцмережах" if lv else ''
             P.append((1, f"{t['slug']}|{x['type']}|{x['date']}|{x.get('place') or ''}", post(head, MEANS[x['type']] + now, DO(t['slug']), link(t))))
     # C. сцена после титров (фильм вышел за последнюю неделю, ответ подтверждён)
     for t in titles:
@@ -96,9 +98,9 @@ def posts_for(titles, today):
         rd = (t.get('release') or {}).get('date')
         if t['media'] != 'movies' or not c or c.get('status') != 'confirmed' or not rd or not 0 <= (today - dt.date.fromisoformat(rd)).days <= 7:
             continue
-        ans = 'Сцен після титрів немає. Можна спокійно йти, щойно почнуться титри.' if not c.get('mid') and not c.get('post') else \
-            ('Є сцена посеред титрів.' if c.get('mid') and not c.get('post') else
-             'Є сцена після титрів, тож залишайся до кінця.' if c.get('post') and not c.get('mid') else 'Є сцена посеред титрів і ще одна після них, тож залишайся до кінця.')
+        ans = 'сцен після титрів немає, можна йти, щойно почнуться титри' if not c.get('mid') and not c.get('post') else \
+            ('є сцена посеред титрів' if c.get('mid') and not c.get('post') else
+             'є сцена після титрів, посидь до кінця' if c.get('post') and not c.get('mid') else 'є сцена посеред титрів і ще одна після них, посидь до кінця')
         P.append((2, f"{t['slug']}|credits", post(f"Чи є сцена після титрів у «{name(t)}»?", ans, 'Перевірено за кількома джерелами. Що саме в сцені, не розповідаємо. Спойлерів тут немає.', link(t))))
     # B. «небезпечно цього тижня»
     hot = []
@@ -108,13 +110,13 @@ def posts_for(titles, today):
             hot.append((list(LV).index(lv), ac, t, lv))
     hot.sort(key=lambda h: (-h[0], h[1]))
     if hot:
-        lines = '\n'.join(f"• {name(t)}: {LV[lv]}; спокійно з {dstr(ac)}" for _, ac, t, lv in hot[:3])
-        P.append((3, f'danger|{today.isoformat()}', post('Небезпечно цього тижня', lines, 'Чим ближче вихід, тим більше спойлерів. Заглуши слова заздалегідь, поки нічого не побачив. Список слів по кожному тайтлу тут.', f'{BASE}/')))
+        lines = '\n'.join(f"{name(t)}: до {dstr(ac)}" for _, ac, t, lv in hot[:3])
+        P.append((3, f'danger|{today.isoformat()}', post('цього тижня найбільше спойлерять', lines, 'до цих дат краще не сидіти в соцмережах без заглушених слів. слова по кожному тайтлу вже зібрані', f'{BASE}/')))
     # D. що виходить найближчими днями
     soon = sorted(((dt.date.fromisoformat(t['release']['date']), t) for t in titles if (t.get('release') or {}).get('date') and 0 <= (dt.date.fromisoformat(t['release']['date']) - today).days <= 7), key=lambda x: x[0])
     if soon:
-        lines = '\n'.join(f"• {name(t)}: {dstr(d.isoformat())}" for d, t in soon[:5])
-        P.append((4, f'soon|{today.isoformat()}', post('Що виходить цього тижня', lines, 'Саме перед виходом спойлерів найбільше: скріншоти, реакції, обговорення. Списки слів для заглушення вже готові.', f'{BASE}/calendar/')))
+        lines = '\n'.join(f"{name(t)}, {dstr(d.isoformat())}" for d, t in soon[:5])
+        P.append((4, f'soon|{today.isoformat()}', post('цього тижня виходить', lines, 'саме перед виходом спойлерів найбільше: скріншоти, реакції, обговорення. слова для заглушення вже зібрані', f'{BASE}/calendar/')))
     return sorted(P, key=lambda p: p[0])
 
 
@@ -124,7 +126,7 @@ def tip(today):
     k = keys[today.toordinal() % len(keys)]
     G = GUIDES[k]['uk']
     steps = '\n'.join(f'{i}. {x}' for i, x in enumerate(G['steps'][:5], 1))
-    return (9, f'tip|{today.isoformat()}', f"{G['h1']}\n\n{steps}\n\nТак нова серія чи фільм не зіпсуються чужими постами й коментарями, поки сам не подивишся.\n\n{LINK}{BASE}/guides/{k}/")
+    return (9, f'tip|{today.isoformat()}', post(G['h1'].replace('Як заглушити', 'як заглушити'), steps, 'так нову серію чи фільм не зіпсують чужі пости й коментарі, поки сам не подивишся', f'{BASE}/guides/{k}/'))
 
 
 def main():
