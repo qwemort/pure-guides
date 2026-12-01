@@ -291,8 +291,22 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-01",
     "facts": [
+      {
+        "type": "platform_later",
+        "date": "2026-12-01",
+        "place": "Apple TV+",
+        "note": "Season 2 premieres on Apple TV+ with new episodes at 9:00 p.m. ET on Tuesdays.",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/articles/bad-monkey-season-2-release-144500823.html",
+            "quote": "Apple TV regularly releases new episodes at 9:00 p.m. ET the night before designated premiere dates, so if you're extra eager to watch Bad Monkey , keep your eyes peeled for new episodes at 9:00 p.m. ET on Tuesdays. That means Season 2 prem"
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-12-02",
@@ -336,5 +350,10 @@
         }
       ]
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }
