@@ -28,7 +28,7 @@ jobs:
         run: |
           mkdir -p out
           node tools/episodes.mjs $([ "${{ github.event.inputs.dry }}" = 1 ] && echo --dry)
-          cat out/episodes-report.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          cat out/episodes-report.txt; cat out/episodes-report.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
       - name: Записать и пересобрать сайт
         if: github.event.inputs.dry != '1'
         run: |
