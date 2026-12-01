@@ -13,6 +13,10 @@ on:
         description: 'проба: только показать посты, не отправлять (1 = да)'
         required: false
         default: '1'
+      only:
+        description: 'только эти рубрики: event,credits,danger,soon,tip (пусто = как обычно)'
+        required: false
+        default: ''
 permissions:
   contents: write
 concurrency: { group: channel-post, cancel-in-progress: false }   # 01.12: два запуска сразу (расписание + догонялка) могли запостить одно и то же
@@ -23,6 +27,7 @@ jobs:
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      ONLY: ${{ github.event.inputs.only }}
       DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry != '0' && '1' || '0' }}
     steps:
       - uses: actions/checkout@v5
@@ -33,7 +38,7 @@ jobs:
       - name: Пост
         run: |
           if [ "$DRY" = 1 ] || [ -z "$TELEGRAM_CHANNEL_ID" ]; then python3 tools/channel-posts.py | tee -a "$GITHUB_STEP_SUMMARY"; [ -z "$TELEGRAM_CHANNEL_ID" ] && echo 'нет TELEGRAM_CHANNEL_ID: показал, не отправил'; exit 0; fi
-          python3 tools/channel-posts.py --send --max 1
+          python3 tools/channel-posts.py --send --max 1 ${ONLY:+--only "$ONLY"}
       - name: Запомнить отправленное
         if: always() && env.DRY != '1' && env.TELEGRAM_CHANNEL_ID != ''
         run: "MEM_STRICT=1 bash tools/mem-save.sh data/channel-posted.json 'Канал: что уже постили'"

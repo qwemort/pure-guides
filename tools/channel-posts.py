@@ -144,12 +144,16 @@ def tip(today):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true')
+    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,danger,soon,tip (ручной запуск)')
     a = ap.parse_args()
     today = dt.date.fromisoformat(a.date) if a.date else dt.date.today()
-    done = json.loads(POSTED_F.read_text(encoding='utf-8')) if POSTED_F.exists() else {}
+    done = json.loads(POSTED_F.read_text(encoding='utf-8') or '{}') if POSTED_F.exists() else {}
     posted_today = any(v == today.isoformat() for v in done.values())
     cand = [p for p in posts_for(load(), today) if p[1] not in done]
+    if a.only:   # ручной запуск: только нужные рубрики (tip можно и когда сегодня уже был пост)
+        want = set(a.only.split(','))
+        rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip') else ('credits' if k.endswith('|credits') else 'event')
+        cand = [p for p in cand + ([tip(today)] if 'tip' in want else []) if rub(p[1]) in want and p[1] not in done]
     if not cand and not posted_today and tip(today)[1] not in done:
         cand = [tip(today)]   # хотя бы один пост в день
     fresh = cand[:a.max]
