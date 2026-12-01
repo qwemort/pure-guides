@@ -6,14 +6,18 @@
   "bad-monkey": {
    "tvmaze": 56778
   },
-  "black-clover": {},
+  "black-clover": {
+   "anilist": 195604
+  },
   "black-doves": {
    "tvmaze": 68407
   },
   "blade-runner-2099": {
    "tvmaze": 60458
   },
-  "blue-box": {},
+  "blue-box": {
+   "anilist": 189123
+  },
   "boruto-two-blue-vortex": {},
   "chainsaw-man": {
    "anilist": 127230
@@ -31,7 +35,9 @@
   },
   "exiled-heavy-knight": {},
   "firefly-wedding": {},
-  "frieren": {},
+  "frieren": {
+   "anilist": 209939
+  },
   "golden-kamuy": {},
   "gundam-seed-freedom-zero": {
    "anilist": 183692
@@ -41,16 +47,24 @@
    "tvmaze": 44778
   },
   "jojo-steel-ball-run": {},
-  "jujutsu-kaisen": {},
-  "kaiju-no-8": {},
-  "mashle": {},
+  "jujutsu-kaisen": {
+   "anilist": 209895
+  },
+  "kaiju-no-8": {
+   "anilist": 204362
+  },
+  "mashle": {
+   "anilist": 177704
+  },
   "neuromancer": {
    "tvmaze": 75029
   },
   "one-piece": {
    "anilist": 21
   },
-  "one-punch-man": {},
+  "one-punch-man": {
+   "anilist": 204747
+  },
   "only-murders-in-the-building": {
    "tvmaze": 48830
   },
@@ -59,19 +73,27 @@
    "tvmaze": 48108
   },
   "pride-and-prejudice-netflix": {},
-  "reincarnated-as-a-sword": {},
+  "reincarnated-as-a-sword": {
+   "anilist": 159042
+  },
   "rings-of-power": {
    "tvmaze": 33352
   },
-  "sakamoto-days": {},
+  "sakamoto-days": {
+   "anilist": 204363
+  },
   "sekiro-no-defeat": {
    "anilist": 197620
   },
   "severance": {
    "tvmaze": 44933
   },
-  "shangri-la-frontier": {},
-  "solo-leveling": {},
+  "shangri-la-frontier": {
+   "anilist": 189323
+  },
+  "solo-leveling": {
+   "anilist": 213846
+  },
   "the-boys": {
    "tvmaze": 15299
   },
@@ -86,7 +108,9 @@
   "the-last-of-us": {
    "tvmaze": 46562
   },
-  "tokyo-revengers": {},
+  "tokyo-revengers": {
+   "anilist": 178083
+  },
   "yellowjackets": {
    "tvmaze": 36672
   }
