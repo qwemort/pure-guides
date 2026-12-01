@@ -205,6 +205,11 @@ async function intelFor(t) {
     const dayOk = (x) => !f.date || (() => { const dt = new Date(f.date + 'T12:00:00Z'); const day = String(dt.getUTCDate()); const mon = dt.toLocaleString('en-US', { month: 'long', timeZone: 'UTC' }).toLowerCase(); const t2 = norm(x.text); return t2.includes(mon) && new RegExp(`(^|\\D)${day}(\\D|$)`).test(t2); })();
     const d = [docs.find((x) => x.url === f.url), ...docs].find((x) => x && flat(x.text).includes(flat(f.quote))) || [docs.find((x) => x.url === f.url), ...docs].find((x) => x && close(x) && dayOk(x));
     if (!TYPES.includes(f.type)) continue;
+    // 01.12: факты про игру (PS5, Steam, Digital Deluxe) попали в аниме «Атака титанов»: игра Attack on Titan 3 и сериал это разные тайтлы
+    { const GAMEY = /\b(ps5|ps4|playstation|xbox|steam|nintendo switch|switch 2|digital deluxe|dlc|epic games|fortnite|roblox)\b/i, FILMY = /\b(box office|imax|cinemas?|theaters?|theatrical|film|movie|anime|episodes?)\b/i;
+      const own = `${f.note || ''} ${f.place || ''}`;
+      if (t.media !== 'games' && GAMEY.test(own)) { say(`  ✗ игровой факт у не-игры (${t.media}): ${f.note}`); continue; }
+      if (t.media === 'games' && FILMY.test(own)) { say(`  ✗ кино/аниме-факт у игры: ${f.note}`); continue; } }
     if (!d || !f.quote || flat(f.quote).length < 20) { say(`  ✗ цитаты нет в статье: ${f.type} ${f.note}`); continue; }
     if (f.date && !DAY.test(f.date)) f.date = '';
     { const ys = [...String(f.note || "").matchAll(/\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|spring|summer|fall|autumn|winter|q[1-4]|h[12]|early|late|mid|in|by|until|of)\.?,?\s+(20\d{2})\b/gi)].map((m) => m[1]);   // «October 2027», «in 2027», но не «Jump Festa 2027»

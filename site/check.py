@@ -64,6 +64,7 @@ def main():
     from build import title_langs
     for t in titles: forecast.level_now(t)
     pagespec.check(pages, titles, C['wave0'], title_langs, B)
+    import factcheck; factcheck.check(titles, B)   # R18: факты разведки на здравый смысл
     tmap = {f"/{t['media']}/{t['slug']}/": t for t in titles}
     vocab = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']
 

@@ -330,20 +330,6 @@
     "checked": "2026-11-30",
     "facts": [
       {
-        "type": "leak",
-        "date": "2026-09-13",
-        "place": "Rocket League",
-        "note": "One Piece x Fortnite collaboration leaked via files",
-        "sources": [
-          {
-            "host": "happygamer.com",
-            "url": "https://happygamer.com/rocket-league-files-confirm-one-piece-x-fortnite-2026-164369/",
-            "quote": "The One Piece x Fortnite collab is confirmed for 2026. Dataminers found it in Rocket League's shared files."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "release_country",
         "date": "2026-09-25",
         "place": "Japan",
@@ -353,20 +339,6 @@
             "host": "ibtimes.co.uk",
             "url": "https://www.ibtimes.co.uk/nike-one-piece-footwear-collection-launch-1815827",
             "quote": "The One Piece sneakers release date is set for 25 September 2026, when the collection launches globally through Nike's SNKRS platform."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "leak",
-        "date": "2026-10-15",
-        "place": "Fortnite",
-        "note": "Pirate chest icon teaser leaked online",
-        "sources": [
-          {
-            "host": "happygamer.com",
-            "url": "https://happygamer.com/fortnite-one-piece-collab-leak-pirate-chest-icon-168423/",
-            "quote": "Fortnite leaker HYPEX posted what it labeled the first One Piece teaser, a new pirate chest icon."
           }
         ],
         "status": "reported"
@@ -395,62 +367,6 @@
             "host": "telegraphindia.com",
             "url": "https://www.telegraphindia.com/entertainment/all-1180-episodes-of-one-piece-are-now-streaming-in-india-on-crunchyroll/cid/2186308",
             "quote": "All 1180 episodes of ‘One Piece’ are now streaming in India on Crunchyroll"
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "leak",
-        "date": "2026-10-26",
-        "place": "Fortnite",
-        "note": "Character posters leaked online",
-        "sources": [
-          {
-            "host": "happygamer.com",
-            "url": "https://happygamer.com/fortnite-one-piece-collab-skins-leak-luffy-ace-buggy-170302/",
-            "quote": "Leaker HYPEX shared One Piece x Fortnite posters on X on Monday, October 26. They show Monkey D. Luffy, Portgas D. Ace and Buggy."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-01",
-        "place": "United States",
-        "note": "Fortnite Chapter 7 Mini Season starts November 1, 2026",
-        "sources": [
-          {
-            "host": "beebom.com",
-            "url": "https://beebom.com/next-fortnite-season-release-date-theme-leaks/",
-            "quote": "Fortnite Chapter 7 Mini Season starts on November 1, 2026."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "early_screening",
-        "date": "2026-11-06",
-        "place": "Fortnite",
-        "note": "Zoro Cup rewards Roronoa Zoro outfit early",
-        "sources": [
-          {
-            "host": "happygamer.com",
-            "url": "https://happygamer.com/fortnite-zoro-cup-roronoa-zoro-outfit-171589/",
-            "quote": "Fortnite Competitive is running the One Piece: Zoro Cup on Friday, November 6. The prize is the Roronoa Zoro Outfit"
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "leak",
-        "date": "2026-11-13",
-        "place": "",
-        "note": "Fortnite skin and emote leaked online",
-        "sources": [
-          {
-            "host": "happygamer.com",
-            "url": "https://happygamer.com/fortnite-ishowspeed-one-piece-skin-ishowflip-emote-leak-173730/",
-            "quote": "A One Piece skin fronted by IShowSpeed has leaked for Fortnite ."
           }
         ],
         "status": "reported"
