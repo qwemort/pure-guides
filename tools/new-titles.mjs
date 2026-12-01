@@ -33,7 +33,7 @@ const addDays = (n) => new Date(NOW + n * 864e5).toISOString().slice(0, 10);
 const WIN = [addDays(7), addDays(80)];
 const UA = { 'user-agent': 'mutespoilers-new-titles/1.0 (https://mutespoilers.com/about/; github.com/qwemort/pure-guides)' };
 const LANGS13 = ['en', 'ru', 'uk', 'pl', 'de', 'fr', 'es', 'it', 'pt-BR', 'tr', 'ja', 'ko', 'zh-CN'];
-const SITE_LANGS = ['en', 'pt-BR', 'pl', 'ru'];   // Волна 0 (site/config.json)
+const SITE_LANGS = ['en', 'pt-BR', 'pl', 'ru', 'uk'];   // Волна 0 + украинский (site/config.json, 01.12.2026)
 const WD_LANG = { en: 'en', ru: 'ru', uk: 'uk', pl: 'pl', de: 'de', fr: 'fr', es: 'es', it: 'it', 'pt-BR': 'pt-br', tr: 'tr', ja: 'ja', ko: 'ko', 'zh-CN': 'zh-cn' };
 const KIND = { games: 'game', movies: 'film', tv: 'show', anime: 'anime' };
 const log = [];
@@ -239,9 +239,9 @@ function validateEn(T, F, t) {
   return [...new Set(errs)];
 }
 
-const TRANSLATE = (lang) => `Translate the JSON values of a page from mutespoilers.com into ${{ ru: 'Russian', pl: 'Polish', 'pt-BR': 'Brazilian Portuguese' }[lang]}.
+const TRANSLATE = (lang) => `Translate the JSON values of a page from mutespoilers.com into ${{ ru: 'Russian', pl: 'Polish', 'pt-BR': 'Brazilian Portuguese', uk: 'Ukrainian' }[lang]}.
 Return the same JSON keys. Keep {D} and {D0} exactly. Keep <p> and <em> tags exactly where they are. Use the title name exactly as given: NAME.
-Plain, natural, calm language like a careful local editor. No additions, no omissions, no em dashes. Names of platforms (YouTube, Reddit, X, TikTok) stay in Latin letters.`;
+Plain, natural, calm language like a careful local editor. No additions, no omissions, no em dashes. Names of platforms (YouTube, Reddit, X, TikTok) stay in Latin letters.${lang === 'uk' ? '\nUkrainian: address the reader informally as «ти», never «ви». Use the apostrophe ’ (as in «прем’єра»). Say «заглушити» for mute and «злив» for a leak.' : ''}`;
 function validateTr(en, T) {
   const errs = [];
   for (const k of ['desc', 'lead', 'why_h', 'why']) {

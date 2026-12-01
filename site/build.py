@@ -65,7 +65,7 @@ def footer(hl):
          + [{'href': f'{P}/guides/', 'label': F['guides']}, {'href': f'{P}/extension/', 'label': F['ext']}]
          + ([{'href': '/streamers/', 'label': 'For streamers and mods'}] if hl == 'en' else [])},
         {'h': F['proj'], 'links': [{'href': f'{P}/about/', 'label': F['about']}, {'href': f'{P}/methodology/', 'label': F['method']},
-                                   {'href': f'{P}/privacy/', 'label': F['privacy']}, {'href': f'{P}/request/', 'label': F['request']}]},
+                                   {'href': f'{P}/privacy/', 'label': F['privacy']}, {'href': f'{P}/collab/', 'label': F['collab']}, {'href': f'{P}/request/', 'label': F['request']}]},
     ]
 
 
@@ -109,7 +109,7 @@ def service_pages(titles, sitemap):
              jsonld=json.dumps({'@context': 'https://schema.org', '@type': 'SoftwareApplication', 'name': 'Pure Spoiler Blocker',
                                 'applicationCategory': 'BrowserApplication', 'operatingSystem': 'Chrome, Firefox',
                                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'url': BASE + f'{P}/extension/'}, ensure_ascii=False))
-        for slug in ('about', 'methodology', 'privacy'):
+        for slug in ('about', 'methodology', 'privacy', 'collab'):
             X = PAGES[slug][lang]
             emit(slug, 'page.html', X['h1'], X['title'], X['lead'], lead=X['lead'], steps=[], notes=[],
                  blocks=[(h, t.replace('{email}', email)) for h, t in X['blocks']], buttons=[], small='',
