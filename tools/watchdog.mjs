@@ -37,12 +37,22 @@ for (const w of flows) {
   const runs = ((await api(`actions/workflows/${w.id}/runs?per_page=10&status=completed`)).workflow_runs || [])
     .filter((r) => r.conclusion === 'success' || r.conclusion === 'failure');
   if (!runs.length) continue;
-  let streak = 0;
-  for (const r of runs) { if (r.conclusion === 'failure') streak++; else break; }
+  // 01.12: шаг с continue-on-error может упасть, а задача всё равно «зелёная» (пост не ушёл, память не записалась).
+  // Для двух последних «успешных» запусков смотрим шаги: упавший шаг = сбой.
+  const hidden = async (r) => {
+    if (r.conclusion !== 'success') return '';
+    try { for (const j of (await api(`actions/runs/${r.id}/jobs`)).jobs || []) for (const s of j.steps || []) if (s.conclusion === 'failure') return s.name; } catch {}
+    return '';
+  };
+  let streak = 0, step = '';
+  for (const [i, r] of runs.entries()) {
+    const h = i < 2 ? await hidden(r) : '';
+    if (r.conclusion === 'failure' || h) { streak++; step = step || h; } else break;
+  }
   if (streak >= 2) {
     const since = runs[streak - 1].created_at;
     if (state[name]?.since !== since) {
-      broken.push({ name, streak, since, url: runs[0].html_url, why: await reason(runs[0].id) });
+      broken.push({ name, streak, since, url: runs[0].html_url, why: step ? `упал шаг «${step}» (задача при этом зелёная)` : await reason(runs[0].id) });
       state[name] = { since, told: new Date().toISOString().slice(0, 10) };
     }
   } else if (streak === 0 && state[name]) {

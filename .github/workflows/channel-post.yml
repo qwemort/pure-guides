@@ -15,6 +15,7 @@ on:
         default: '1'
 permissions:
   contents: write
+concurrency: { group: channel-post, cancel-in-progress: false }   # 01.12: два запуска сразу (расписание + догонялка) могли запостить одно и то же
 jobs:
   post:
     runs-on: ubuntu-latest
@@ -34,5 +35,5 @@ jobs:
           if [ "$DRY" = 1 ] || [ -z "$TELEGRAM_CHANNEL_ID" ]; then python3 tools/channel-posts.py | tee -a "$GITHUB_STEP_SUMMARY"; [ -z "$TELEGRAM_CHANNEL_ID" ] && echo 'нет TELEGRAM_CHANNEL_ID: показал, не отправил'; exit 0; fi
           python3 tools/channel-posts.py --send --max 1
       - name: Запомнить отправленное
-        if: env.DRY != '1' && env.TELEGRAM_CHANNEL_ID != ''
-        run: "bash tools/mem-save.sh data/channel-posted.json 'Канал: что уже постили'"
+        if: always() && env.DRY != '1' && env.TELEGRAM_CHANNEL_ID != ''
+        run: "MEM_STRICT=1 bash tools/mem-save.sh data/channel-posted.json 'Канал: что уже постили'"

@@ -24,6 +24,7 @@ const JOBS = {
   'fp-fuzzer.yml': {}, 'privacy-proof.yml': {},
   'daily-post.yml': { inputs: { step: 'draft', regen: '0' }, crons: ['7 8 * * *'] },   // 01.12: утренний черновик поста дня GitHub пропустил; только черновик (в режиме одобрения не публикует, вечерний выход — отдельный cron)
   'episodes.yml': { crons: ['11 4 * * *'] },   // 01.12: расписание серий раз в день
+  'channel-post.yml': { inputs: { dry: '0' }, hours: [6, 19] },   // 01.12: канал бота @pureblocksp, минимум пост в день; повторов не будет (память channel-posted.json)
   'title-intel.yml': {}, 'new-titles.yml': { inputs: { max: '3', dry: '0' } },   // 29.11: разведка опоздала на 9 ч, воскресные тайтлы GitHub пропустил
 };
 const api = async (p, opt = {}) => {
@@ -65,6 +66,7 @@ const missedFiles = new Set(missed.map((x) => x.file));
 const done = [], held = [];
 for (const { file, job, last } of missed) {
   const tag = `${file.replace('.yml', '')} (должна была ${last.toISOString().slice(5, 16).replace('T', ' ')} UTC)`;
+  if (job.hours && (now.getUTCHours() < job.hours[0] || now.getUTCHours() > job.hours[1])) { held.push(tag + ' — ночь, догоню утром'); continue; }
   if (job.post && !CFG.allow_posts) { held.push(tag + ' — публикует, жду разрешения Антона'); continue; }
   if ((job.after || []).some((d) => missedFiles.has(d))) { held.push(tag + ' — после ' + job.after.join(', ')); continue; }
   if (DRY) { done.push(tag + ' [проба]'); continue; }

@@ -6,7 +6,7 @@
   python3 tools/channel-posts.py --send                                отправить в канал (TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID) и запомнить
 """
 import re
-import argparse, datetime as dt, json, os, sys, urllib.request
+import argparse, datetime as dt, json, os, sys, urllib.request, urllib.error
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
@@ -39,6 +39,14 @@ def DO(k): return DOS[sum(map(ord, k)) % 3]
 LINK = ''
 POSTED_F = R / 'data/channel-posted.json'
 GUIDES = json.loads((R / 'site/content/guides.json').read_text(encoding='utf-8'))['guides']
+
+
+def pdate(iso):
+    """Дата факта или None («2026-12-00» = день неизвестен; такие в канал не идут)."""
+    try:
+        return dt.date.fromisoformat(iso or '')
+    except ValueError:
+        return None
 
 
 def dstr(iso):
@@ -88,8 +96,8 @@ def posts_for(titles, today):
     P = []
     # A. событие дня (вчера-сегодня-завтра), один пост на тайтл
     for t in titles:
-        near = [x for x in (t.get('intel') or {}).get('facts') or [] if x.get('type') in KINDS and x.get('date') and abs((dt.date.fromisoformat(x['date']) - today).days) <= 1]
-        near.sort(key=lambda x: abs((dt.date.fromisoformat(x['date']) - today).days))
+        near = [x for x in (t.get('intel') or {}).get('facts') or [] if x.get('type') in KINDS and pdate(x.get('date')) and abs((pdate(x['date']) - today).days) <= 1]
+        near.sort(key=lambda x: abs((pdate(x['date']) - today).days))
         for x in near[:1]:
             pl = x.get('place') or ''
             pl = PLACES.get(pl, pl) if pl and '.' not in pl and x['type'] in ('early_screening', 'world_premiere') else ''
@@ -101,7 +109,7 @@ def posts_for(titles, today):
     for t in titles:
         c = (t.get('intel') or {}).get('credits')
         rd = (t.get('release') or {}).get('date')
-        if t['media'] != 'movies' or not c or c.get('status') != 'confirmed' or not rd or not 0 <= (today - dt.date.fromisoformat(rd)).days <= 7:
+        if t['media'] != 'movies' or not c or c.get('status') != 'confirmed' or not pdate(rd) or not 0 <= (today - pdate(rd)).days <= 7:
             continue
         ans = 'сцен після титрів немає, можна йти, щойно почнуться титри' if not c.get('mid') and not c.get('post') else \
             ('є сцена посеред титрів' if c.get('mid') and not c.get('post') else
@@ -118,7 +126,7 @@ def posts_for(titles, today):
         lines = '\n'.join(f"{name(t)}: до {dstr(ac)}" for _, ac, t, lv in hot[:3])
         P.append((3, f'danger|{today.isoformat()}', post('цього тижня найбільше спойлерять', lines, 'до цих дат краще не сидіти в соцмережах без заглушених слів. слова по кожному тайтлу вже зібрані', f'{BASE}/')))
     # D. що виходить найближчими днями
-    soon = sorted(((dt.date.fromisoformat(t['release']['date']), t) for t in titles if (t.get('release') or {}).get('date') and 0 <= (dt.date.fromisoformat(t['release']['date']) - today).days <= 7), key=lambda x: x[0])
+    soon = sorted(((pdate(t['release']['date']), t) for t in titles if pdate((t.get('release') or {}).get('date')) and 0 <= (pdate(t['release']['date']) - today).days <= 7), key=lambda x: x[0])
     if soon:
         lines = '\n'.join(f"{name(t)}, {dstr(d.isoformat())}" for d, t in soon[:5])
         P.append((4, f'soon|{today.isoformat()}', post('цього тижня виходить', lines, 'саме перед виходом спойлерів найбільше: скріншоти, реакції, обговорення. слова для заглушення вже зібрані', f'{BASE}/calendar/')))
@@ -156,9 +164,14 @@ def main():
         print('нет TELEGRAM_BOT_TOKEN или TELEGRAM_CHANNEL_ID, ничего не отправил'); sys.exit(1)
     for _, key, text in fresh:
         req = urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendMessage', data=json.dumps({'chat_id': chat, 'text': text, 'disable_web_page_preview': False}).encode(), headers={'content-type': 'application/json'})
-        r = json.load(urllib.request.urlopen(req, timeout=30))
-        if r.get('ok'):
-            done[key] = today.isoformat()
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=30))
+        except urllib.error.HTTPError as e:   # 01.12: бот не админ, канал переименован и т.п. — падаем громко, сторож скажет Антону
+            r = {'ok': False, 'description': e.read().decode('utf-8', 'replace')[:200]}
+        if not r.get('ok'):
+            POSTED_F.write_text(json.dumps(done, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+            print(f"Telegram не принял пост {key}: {r.get('description')}"); sys.exit(1)
+        done[key] = today.isoformat()
     POSTED_F.write_text(json.dumps(done, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
 
