@@ -320,6 +320,14 @@ def main():
     for f in (SITE / 'static').iterdir():
         shutil.copy(f, DIST / f.name)
     shutil.copytree(R / 'fonts', DIST / 'fonts', ignore=shutil.ignore_patterns('*.txt'))
+    # 02.12.2026 (скорость): иконка сайта (её не было: 404 на каждом заходе и серый глобус в выдаче Google) и один файл стилей
+    for f in (SITE / 'icons').iterdir():
+        shutil.copy(f, DIST / f.name)
+    import re as _rc
+    css = '\n'.join((DIST / f).read_text(encoding='utf-8') for f in ('style.css', 'title.css', 'ms.css'))   # тот же порядок, что был в <head>
+    css = _rc.sub(r'/\*[\s\S]*?\*/', '', css)
+    css = '\n'.join(l.strip() for l in css.splitlines() if l.strip())
+    (DIST / 'site.css').write_text(css + '\n', encoding='utf-8')
     (DIST / 'img').mkdir(); shutil.copy(R / 'img/og.png', DIST / 'img/og.png')
     # Отдельные страницы старого сайта, на которые ведёт расширение (1.5.0): /s/ (ссылка-спойлер) и /bye/ (после удаления).
     # Без них оба адреса на mutespoilers.com открывали главную. Страницы самостоятельные: ../style.css и fonts/ уже в dist.
@@ -385,7 +393,7 @@ def main():
                                    'https://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n', encoding='utf-8')
     # 28.11: у Антона браузер держал старый ms.css — страницы выглядели «голыми». Каждой выкладке свой ?v= по содержимому файлов.
     import hashlib
-    assets = ['style.css', 'title.css', 'ms.css', 'title.js', 'ms.js', 'ms-home.js', 'ms-streamers.js']
+    assets = ['site.css', 'style.css', 'title.css', 'ms.css', 'title.js', 'ms.js', 'ms-home.js', 'ms-streamers.js']
     ver = {a: hashlib.sha1((DIST / a).read_bytes()).hexdigest()[:8] for a in assets if (DIST / a).exists()}
     for f in DIST.rglob('*.html'):
         h = f.read_text(encoding='utf-8'); h2 = h
@@ -409,7 +417,12 @@ def main():
         'https://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n\n'
         '/*\n  Content-Security-Policy: ' + csp + '\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n'
         '  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()\n'
-        '  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin\n', encoding='utf-8')
+        '  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin\n'
+        # 02.12.2026 (скорость): стили и скрипты с ?v= по содержимому, шрифты с постоянными именами — браузер не качает их заново
+        + '\n/*.css\n  Cache-Control: public, max-age=604800, stale-while-revalidate=86400\n'
+        + '\n/*.js\n  Cache-Control: public, max-age=604800, stale-while-revalidate=86400\n'
+        + '\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n'
+        + '\n/favicon.ico\n  Cache-Control: public, max-age=604800\n', encoding='utf-8')
     # 01.12: в заголовке слова через дефис («Человек-бензопила», «Spider-Man:») не рвём по дефису
     for f in DIST.rglob('*.html'):
         h = f.read_text(encoding='utf-8')
