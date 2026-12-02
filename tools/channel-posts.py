@@ -281,19 +281,27 @@ def tip(today):
 
 
 def card_for(key, titles, today):
-    """Картинка только к крупным постам: новый тайтл, серия к большому релизу, вырос шум. Остальным не нужна."""
+    """Картинка внутри крупных постов (02.12, Антон: «с изюминкой, чтобы менялось, к посту»): вид по типу поста, данные — прогноз на сегодня.
+    новый тайтл и «шепчутся» → погода; «утекает»/«знают все» и «3 дня в прокате» → лента с размытым спойлером; 10 дней и завтра → отсчёт."""
     by = {t['slug']: t for t in titles}
     k = key.split('|')
     t = by.get(k[1]) if len(k) > 1 else None
     if k[0] not in ('new', 'big', 'level') or not t:
         return None
-    lv, ac = level(t, today)
-    rd = pdate((t.get('release') or {}).get('date'))
-    dates = ([('Виходить', dstr(rd.isoformat()))] if rd and rd >= today else []) + ([('Спокійно з', dstr(ac))] if ac else [])
-    MW = {'games': 'Нова гра на сайті', 'movies': 'Новий фільм на сайті', 'tv': 'Новий серіал на сайті', 'anime': 'Нове аніме на сайті'}
-    kind = {'new': MW.get(t['media'], 'Новий тайтл на сайті'), 'level': 'Спойлерять уже зараз' if k[2] in ('leaking', 'everyone_knows') else 'Про це почали шепотітися',
-            'big': {'T-10': 'До виходу 10 днів', 'T-1': 'Вже завтра', 'T+3': 'Вже 3 дні як вийшло'}.get(k[-1], '')}[k[0]]
-    return kind, name(t), (k[2] if k[0] == 'level' else lv), dates
+    forecast.level_now(t, today)
+    if k[0] == 'big':
+        style = 'feed' if k[-1] == 'T+3' else 'count'
+    elif k[0] == 'level':
+        style = 'feed' if k[2] in ('leaking', 'everyone_knows') else 'weather'
+    else:
+        style = 'weather'
+    if not ((t.get('intel') or {}).get('threat') or {}).get('all_clear'):
+        return None   # без прогноза картинке нечего показать
+    import importlib.util
+    m = importlib.util.spec_from_file_location('channel_card', R / 'tools/channel-card.py'); card = importlib.util.module_from_spec(m); m.loader.exec_module(card)
+    if style == 'count' and not card.spec_from_title(t, style, today, name(t))['release']:
+        return None
+    return card.spec_from_title(t, style, today, name(t))
 
 
 def send_photo(tok, chat, png, caption):
@@ -350,7 +358,7 @@ def main():
         if text.startswith(POLL):
             q = json.loads(text[len(POLL):])
             text = '📊 ' + q['question'] + '\n' + '\n'.join('  ○ ' + o for o in q['options'])
-        print(f'--- {key}' + ('  [картинка]' if card_for(key, TITLES, today) else '') + f'\n{text}\n')
+        print(f'--- {key}' + (f"  [картинка: {card_for(key, TITLES, today)['style']}]" if card_for(key, TITLES, today) else '') + f'\n{text}\n')
     if not a.send:
         return
     tok, chat = os.environ.get('TELEGRAM_BOT_TOKEN'), os.environ.get('TELEGRAM_CHANNEL_ID')
@@ -363,7 +371,7 @@ def main():
         elif CARDS and (spec := card_for(key, TITLES, today)) and len(tg_html(text)) <= 1024:
             import importlib.util
             m = importlib.util.spec_from_file_location('card', R / 'tools/channel-card.py'); card = importlib.util.module_from_spec(m); m.loader.exec_module(card)
-            req = send_photo(tok, chat, card.card_png(*spec, R / 'out' / 'channel-card.png'), tg_html(text))
+            req = send_photo(tok, chat, card.card_png(spec, R / 'out' / 'channel-card.png'), tg_html(text))
         else:
             req = urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendMessage', data=json.dumps({'chat_id': chat, 'text': tg_html(text), 'parse_mode': 'HTML', 'link_preview_options': {'is_disabled': True}}).encode(), headers={'content-type': 'application/json'})
         try:
