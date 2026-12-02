@@ -168,6 +168,33 @@ def main():
         if u not in sm_urls and 'noindex' not in d.meta_robots: B('R14', f'{u}: нет в sitemap')
         if u in sm_urls and 'noindex' in d.meta_robots: B('R14', f'{u}: noindex, но в sitemap')
 
+    # R20 смысл (03.12.2026, после разбора Гемини: «нахуя нам сотни проверок, если такое проходит»). Блокирует выкладку.
+    import html as _h
+    for u, (f, raw, d) in pages.items():
+        txt = _h.unescape(re.sub(r'<[^>]+>', ' ', raw))
+        if re.search(r'\b(in|:)\s+(Global|Worldwide|World)\b', txt) and re.search(r'premiere|прем|premiera|estreia', txt, re.I):
+            m = re.search(r'.{0,40}\b(in|:)\s+(Global|Worldwide|World)\b.{0,10}', txt)
+            if m and re.search(r'premiere|прем|premiera|estreia', m.group(0), re.I): B('R20', f'{u}: «премьера в Global» — для всего мира своя фраза: «{m.group(0).strip()}»')
+        if re.search(r'Spoiler index|GTA 6 guide|Mute lists</a>', raw) and re.search(r'<header', raw): B('R20', f'{u}: старая шапка/подвал сайта')
+        for row in re.findall(r'<tr class="lv-[^"]+">.*?</tr>', raw, re.S):
+            cells = re.findall(r'<td>(.*?)</td>', row, re.S)
+            if len(cells) >= 4:
+                ct = lambda c: re.sub(r'\s+', ' ', _h.unescape(re.sub(r'<[^>]+>', ' ', c))).strip()
+                nxt, clr = ct(cells[2]), ct(cells[3])
+                if re.match(r'^\S+ \d+ · \S+$', nxt) and nxt.split(' · ')[1] in ('out', 'вихід', 'выход', 'premiera', 'lançamento'):
+                    B('R20', f'{u}: «следующая опасность» без страны: «{nxt}»')
+                if 'PC' in clr or 'ПК' in clr:
+                    if not re.search(r'Game|Игра|Гра|Gra|Jogo', ct(cells[0])): B('R20', f'{u}: подпись про ПК у не-игры: «{ct(cells[0])[:40]}»')
+        if 'class="cv-bar">' in raw and re.search(r'class="cv-bar">[^<]+<', raw): B('R20', f'{u}: надпись обложки попала в текст страницы (описание в поиске)')
+    # следующая опасность позже «всё чисто» — по данным, на всех тайтлах
+    for t in titles:
+        th = (t.get('intel') or {}).get('threat') or {}
+        for x in (t.get('intel') or {}).get('facts', []):
+            if x['type'] == 'release_country' and x.get('date') and not (x.get('place') or '').strip():
+                W('R20w', f"{t['slug']}: выход {x['date']} без страны/платформы ({(x.get('note') or '')[:50]}) — на сайте не показывается")
+        if not t['release'].get('date') and not (t.get('run') or {}).get('state') and t['media'] in ('tv', 'anime'):
+            W('R20w', f"{t['slug']}: нет даты и нет «идёт/закончился» — в каталоге будет «даты нет»")
+
     # R09 + R15: сравнение с прошлой сборкой
     redirects = {l.split()[0] for l in (DIST / '_redirects').read_text(encoding='utf-8').splitlines() if l and not l.startswith('#')}
     now = {u: {'h': hashlib.sha256(re.sub(r'\s+', ' ', ' '.join(d.main_text)).encode()).hexdigest()[:16],

@@ -15,7 +15,10 @@ def L(lang):
     return _FC.get(lang) or _FC['en']
 
 LEVELS = [('quiet', 'Quiet'), ('whispers', 'Whispers'), ('leaking', 'Leaking'), ('everyone_knows', 'Everyone knows')]
-MAIN = {'united states', 'us', 'usa', 'worldwide', ''}
+MAIN = {'united states', 'us', 'usa', 'worldwide', 'global', 'world', ''}
+GLOBAL = {'worldwide', 'global', 'world', 'international', 'everywhere'}   # 03.12: «world premiere in Global» (Гемини)
+is_global = lambda pl: (pl or '').strip().lower() in GLOBAL
+is_pc = lambda pl: 'pc' in (pl or '').lower().replace('-', ' ').split() or (pl or '').strip().lower() in ('pc', 'windows', 'steam')
 
 
 def _d(iso):
@@ -54,12 +57,14 @@ def _items(t, facts, today, lang='en'):
             continue
         when = f_(dt) if dt else l['announced']
         if ty == 'world_premiere':
-            out.append((dt or '0', (l['world_in'].format(when=when, p=escape(pl)) if pl else l['world'].format(when=when)), l['world_s']))
+            out.append((dt or '0', (l['world_in'].format(when=when, p=escape(pl)) if pl and not is_global(pl) else l['world'].format(when=when)), l['world_s']))
         elif ty == 'review_embargo':
             out.append((dt or '0', l['review'].format(when=when), l['review_s']))
         elif ty == 'social_embargo':
             out.append((dt or '0', l['social'].format(when=when), l['social_s']))
         elif ty == 'early_screening':
+            if not dt and any(g['type'] == 'early_screening' and g.get('date') for g in facts):
+                continue   # 03.12: «Announced · early screenings» рядом с датированными показами — дубль
             if dt and rel and _d(dt) and _d(rel) and (_d(rel) - _d(dt)).days > 10:
                 continue   # ранний показ дальше 10 дней до выхода — узкий зал, не волна (Dune, 28.11)
             out.append((dt or '0', (l['early_in'].format(when=when, p=escape(pl)) if pl else l['early'].format(when=when)), l['early_s']))
@@ -129,9 +134,14 @@ def render(t, chips, cta_href, lang='en', today=None, cta_text=None):
     items = _items(t, facts, today, lang)
     lis = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for _, a, b in items) or f"<li><b>{l['nothing']}</b><span>{l['nothing_s']}</span></li>"
     rows = []
-    for f in sorted([f for f in facts if f['type'] == 'release_country' and f.get('date')], key=lambda f: f['date']):
+    for f in sorted([f for f in facts if f['type'] == 'release_country' and f.get('date') and (f.get('place') or '').strip()], key=lambda f: f['date']):
         if len(rows) < 3 and f['place'] not in [r[0] for r in rows]:
             rows.append((f['place'], f_(f['date'])))
+    # 03.12 (Гемини): страна раньше главного выхода — с подписью «Раньше всех», иначе «Czech Republic» выглядит как ошибка
+    if len(rows) > 1 and rel:
+        f0 = min((f for f in facts if f['type'] == 'release_country' and f.get('place') == rows[0][0] and f.get('date')), key=lambda f: f['date'])
+        if f0['date'] < rel and rows[0][0].lower() not in MAIN:
+            rows[0] = (l['earliest'].format(p=rows[0][0]), rows[0][1])
     hosts = sorted({s['host'] for f in facts for s in f.get('sources', []) if s.get('host')})
     dl = ''.join(f'<div><dt>{escape(p)}</dt><dd>{d}</dd></div>' for p, d in rows)
     dl += f'<div><dt>{l["checked"]}</dt><dd>{f_(intel.get("checked", ""))} · {l["sources_n"].format(n=len(hosts))}</dd></div>'
@@ -300,19 +310,23 @@ def home_rows(titles, href_of, today=None, lang='en'):
         for x in sorted([x for x in it.get('facts', []) if x.get('date') and x['type'] in EVN and _d(x['date']) and _d(x['date']) >= today], key=lambda x: x['date']):
             if x['type'] == 'early_screening' and (rel - _d(x['date'])).days > 10:
                 continue
+            pl = (x.get('place') or '').strip()
+            if x['type'] in ('release_country', 'platform_later') and not pl:
+                continue   # 03.12: «Dec 11 · out» без страны (у GTA 6 это был саундтрек) — не событие опасности
+            if _d(x['date']) > _d(th['all_clear']) and x['type'] != 'platform_later':
+                continue   # 03.12: следующая опасность не может быть позже «всё чисто»
             if abs((_d(x['date']) - rel).days) <= 30 or x['type'] == 'platform_later':
-                pl = x.get('place', '')
                 if x['type'] == 'platform_later':
                     lab = l['plat_rel'].format(p=pl)
                 elif pl and x['type'] in ('release_country', 'world_premiere'):
-                    lab = l['evn'][x['type']] + (l['worldwide'] if pl.lower() == 'worldwide' else l['in_p'].format(p=pl))
+                    lab = l['evn'][x['type']] if (x['type'] == 'world_premiere' and is_global(pl)) else l['evn'][x['type']] + (l['worldwide'] if is_global(pl) else l['in_p'].format(p=pl))
                 else:
                     lab = l['evn'][x['type']]
                 nxt = (_d(x['date']), lab)
                 break
         rows.append(dict(name=t['names'].get(lang) or t['names']['en'], href=href_of(t), media=l['media'].get(t['media'], t['media']), rel=rel, lv=th['level'],
                          wh=_d(th['whispers_from']), lk=max(_d(th['leaking_from']), rel - timedelta(days=30)), ek=_d(th['everyone_knows_from']),
-                         clear=_d(th['all_clear']), nxt=nxt, pc=any(x['type'] == 'platform_later' for x in it.get('facts', []))))
+                         clear=_d(th['all_clear']), nxt=nxt, pc=t['media'] == 'games' and any(x['type'] == 'platform_later' and is_pc(x.get('place')) for x in it.get('facts', []))))   # 03.12: «PC players» только у игр с выходом на ПК
     order = {'leaking': 0, 'whispers': 1, 'quiet': 2, 'everyone_knows': 3}
     rows.sort(key=lambda r: (order.get(r['lv'], 9), r['rel']))
     return rows
@@ -326,13 +340,16 @@ def home_html(rows, today=None, lang='en'):
     LVN = dict(zip([k for k, _ in LEVELS], l['levels']))
     today = today or date.today()
     f = lambda d: fmtd(d, lang)
-    nx = lambda r: f"{f(r['nxt'][0])} · {escape(r['nxt'][1])}" if r['nxt'] else l['all_clear_d'].format(d=f(r['clear']))
-    bar = lambda r: ''.join(f'<i class="b-{k}{" on" if k == r["lv"] else ""}"></i>' for k, _ in LEVELS)
+    nx = lambda r: f"{f(r['nxt'][0])} · {escape(r['nxt'][1])}" if r['nxt'] else '<span class="muted" aria-label="—">—</span>'   # 03.12: не дублировать соседнюю колонку «всё чисто"
+    KI = [k for k, _ in LEVELS]
+    bar = lambda r: ''.join(f'<i class="b-{k}{" on" if i <= KI.index(r["lv"]) else ""}"></i>' for i, k in enumerate(KI))   # 03.12: шкала заполняется по нарастающей
+    sep = lambda i, r: (f'<tr class="hm-sep"><th colspan="5" scope="rowgroup">{escape(l["out_sep"])}</th></tr>'
+                        if r['lv'] == 'everyone_knows' and (i == 0 or rows[i - 1]['lv'] != 'everyone_knows') else '')   # 03.12: вышедшее — отдельной группой
     tr = ''.join(
-        f'<tr class="lv-{r["lv"]}"><td><a href="{r["href"]}"><b>{escape(r["name"])}</b></a><span class="muted">{r["media"]} · {l["out_d"].format(d=f(r["rel"]))}</span></td>'
+        sep(i, r) + f'<tr class="lv-{r["lv"]}"><td><a href="{r["href"]}"><b>{escape(r["name"])}</b></a><span class="muted">{r["media"]} · {l["out_d"].format(d=f(r["rel"]))}</span></td>'
         f'<td><span class="lvl">{LVN[r["lv"]]}</span><span class="bar">{bar(r)}</span></td><td>{nx(r)}</td>'
         f'<td><b>{f(r["clear"])}</b>{"<span class=muted>" + l["pc_later"] + "</span>" if r["pc"] else ""}</td><td><a class="hm-go" href="{r["href"]}">{l["mute_it"]}</a></td></tr>'
-        for r in rows)
+        for i, r in enumerate(rows))
     start = today - timedelta(days=today.weekday()); span = 49
     pct = lambda d: max(0.0, min(100.0, (d - start).days / span * 100))
     axis = ''.join(f'<span style="left:{pct(start + timedelta(days=7 * w)):.2f}%">{f(start + timedelta(days=7 * w))}</span>' for w in range(0, 7, 2))

@@ -294,10 +294,11 @@ main.ms-pg{max-width:1320px;padding:24px 32px 64px}
 .hm-h p{margin:0;font-size:14px}
 .hm-a .bar{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;width:120px}
 .hm-a .bar i{height:6px;border-radius:3px;background:var(--line)}
-.hm-a .bar i.on.b-quiet{background:var(--text)}
-.hm-a .bar i.on.b-whispers,.hm-a .b-whispers{background:var(--signal)}
-.hm-a .bar i.on.b-leaking,.hm-a .b-leaking{background:var(--accent)}
-.hm-a .bar i.on.b-everyone_knows,.hm-a .b-everyone_knows{background:var(--muted)}
+/* 03.12: шкала по нарастающей, цвет — по уровню строки (тихо → шепчутся → утекает → все знают = «закрашено целиком») */
+.hm-a .lv-quiet .bar i.on{background:var(--muted)}
+.hm-a .lv-whispers .bar i.on{background:color-mix(in srgb,var(--signal) 55%,var(--line))}
+.hm-a .lv-leaking .bar i.on{background:var(--signal)}
+.hm-a .lv-everyone_knows .bar i.on{background:var(--text)}
 .hm-a .bar i:not(.on){background:var(--line)}
 .hm-table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .hm-table th{font:600 12px/1 var(--mono);color:var(--muted);text-align:left;padding:14px 16px;border-bottom:1px solid var(--line)}
@@ -306,10 +307,13 @@ main.ms-pg{max-width:1320px;padding:24px 32px 64px}
 .hm-table td span.muted{display:block;font-size:13px;margin-top:2px}
 .hm-table td a{color:inherit;text-decoration:none}
 .hm-a .lvl{display:inline-block;font-weight:700;margin-bottom:6px;padding:2px 8px;border-radius:6px}
-.hm-a .lv-leaking .lvl{background:var(--accent);color:var(--bg)}
-.hm-a .lv-whispers .lvl{background:var(--signal);color:var(--on-signal)}
-.hm-table .lvl{display:table;padding-left:0}.hm-table .lv-leaking .lvl,.hm-table .lv-whispers .lvl{padding-left:8px}
-.hm-go{display:inline-block;padding:9px 14px;border-radius:8px;background:var(--accent);color:var(--bg)!important;font-weight:700;font-size:14px;white-space:nowrap}
+.hm-a .lv-quiet .lvl{color:var(--muted);font-weight:600}
+.hm-a .lv-whispers .lvl{background:transparent;color:var(--text);box-shadow:inset 0 0 0 2px var(--signal)}
+.hm-a .lv-leaking .lvl{background:var(--signal);color:var(--on-signal)}
+.hm-a .lv-everyone_knows .lvl{background:var(--text);color:var(--bg)}
+.hm-table .lvl{display:table;padding-left:0}.hm-table .lv-leaking .lvl,.hm-table .lv-whispers .lvl,.hm-table .lv-everyone_knows .lvl{padding-left:8px}
+.hm-go{display:inline-block;padding:8px 13px;border-radius:8px;background:transparent;color:var(--text)!important;box-shadow:inset 0 0 0 1px var(--line);font-weight:700;font-size:14px;white-space:nowrap;text-decoration:none}
+.hm-go:hover{background:var(--accent);color:var(--on-accent)!important;box-shadow:none}   /* 03.12: кнопка не спорит со статусом */
 .hm-a a:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
 .hm-m{display:none}
 .sw{display:inline-block;width:12px;height:8px;border-radius:2px;margin:0 4px 0 8px;vertical-align:middle}
@@ -544,3 +548,13 @@ main.ms-home>.ms-depth{margin-top:0}
   .hw-log>div{grid-template-columns:110px minmax(0,1fr)}
   .hw-perm tbody th{width:38%;padding-right:12px}
 }
+/* 03.12: надпись на обложке — декор, не текст страницы (не попадает в описания поиска) */
+.cv-bar[data-t]::after{content:attr(data-t)}
+/* 03.12: отрезки на телефонной шкале — те же цвета по нарастающей */
+.hm-a .m-track i.b-whispers{background:color-mix(in srgb,var(--signal) 55%,var(--line))}
+.hm-a .m-track i.b-leaking{background:var(--signal)}
+.hm-a .m-track i.b-everyone_knows{background:var(--text)}
+.hm-table .hm-sep th{text-align:left;font:600 13px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);padding:20px 16px 8px;border-bottom:1px solid var(--line)}
+/* 03.12: карточка «Всё чисто» не тянется под соседнюю колонку (пустая дыра в середине) */
+.ms-pane .fc.fc2 .fc-clear{align-self:start}
+.ms-pane .fc.fc2 .fc-facts{margin-top:var(--s4)}

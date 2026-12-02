@@ -10,7 +10,7 @@
 {% if g.h %}<h2 class="ms-hub-h2">{{ g.h }}</h2>{% endif %}
 {% if g.cards %}
 <ul class="ms-covers">
-{% for t in g.cards %}<li><a class="cv cv-{{ t.kind }} ms-card" href="{{ t.href }}"><span class="cv-tag"><i class="{{ 'ok' if t.confirmed else '' }}"></i>{{ t.tag }}</span><span class="cv-h">{{ t.name }}</span><span class="cv-line"><span class="cv-bar">{{ click }}</span></span></a></li>
+{% for t in g.cards %}<li><a class="cv cv-{{ t.kind }} ms-card" href="{{ t.href }}"><span class="cv-tag"><i class="{{ 'ok' if t.confirmed else '' }}"></i>{{ t.tag }}</span><span class="cv-h">{{ t.name }}</span><span class="cv-line"><span class="cv-bar" aria-hidden="true" data-t="{{ click }}"></span></span></a></li>
 {% endfor %}</ul>
 {% else %}<p class="muted">{{ none }}</p>{% endif %}
 {% endfor %}
