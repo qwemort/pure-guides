@@ -55,6 +55,7 @@
  <ul class="ms-cat-grid">{% for m in media %}<li><a class="ms-tile tg-{{ m.k }}" href="{{ m.href }}"><span class="ms-tlabel">{{ m.label }}</span><span class="ms-tcount">{{ m.count }}</span></a></li>{% endfor %}</ul>
  <p class="ms-pulse muted">{{ pulse }}</p>
 </section>
+{% include '_depth.html' %}
 {% endblock %}
 
 {% block scripts %}<script src="/ms-home.js" defer></script>{% endblock %}

@@ -27,6 +27,16 @@ LABELS = {x['code']: x['label'] for x in json.loads((R / 'data/title-words.json'
 HUBS = json.loads((R / 'i18n/ms-hubs.json').read_text(encoding='utf-8'))['strings']
 GUIDES = json.loads((SITE / 'content/guides.json').read_text(encoding='utf-8'))
 PAGES = json.loads((SITE / 'content/pages.json').read_text(encoding='utf-8'))
+# 02.12.2026: углубление тонких страниц (календарь, главная, /extension/) — блоки и вопросы внизу, старые тексты не тронуты
+DEPTH = json.loads((SITE / 'content/depth.json').read_text(encoding='utf-8'))
+
+
+def depth_kw(slug, lang):
+    d = DEPTH.get(slug, {}).get(lang)
+    if not d:
+        return {'depth': None, 'depth_ld': ''}
+    ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in d.get('faq', [])]}
+    return {'depth': d, 'depth_ld': json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}
 FACTS = json.loads((R / 'data/facts.json').read_text(encoding='utf-8'))
 VOCAB = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']
 env = Environment(loader=FileSystemLoader(SITE / 'templates'), autoescape=True, undefined=StrictUndefined,
@@ -106,6 +116,7 @@ def service_pages(titles, sitemap):
              buttons=[{'cls': 'ms-btn', 'href': CHR, 'label': E['chrome']}, {'cls': 'ms-ghost', 'href': FFX, 'label': E['firefox']},
                       {'cls': 'ms-ghost', 'href': FACTS['links']['source'], 'label': E['source']}],
              small=E['phone'], side_h=U['all_guides'], side_links=glinks, side_note='', side_btn=None,
+             **depth_kw('extension', lang),
              jsonld=json.dumps({'@context': 'https://schema.org', '@type': 'SoftwareApplication', 'name': 'Pure Spoiler Blocker',
                                 'applicationCategory': 'BrowserApplication', 'operatingSystem': 'Chrome, Firefox',
                                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'url': BASE + f'{P}/extension/'}, ensure_ascii=False))
@@ -197,7 +208,7 @@ def hubs(titles, sitemap):
             if c['d'] and c['d'] >= today - dt.timedelta(days=7):
                 months.setdefault((c['d'].year, c['d'].month), []).append({**c, 'date': titlepage.fmt(s, c['d']), 'media': HUBS[lang][t['media'] + '_h']})
         ml = [{'label': f"{s['months'][m - 1]} {y}", 'rows': sorted(r, key=lambda x: x['d'])} for (y, m), r in sorted(months.items())]
-        page('calendar', Hs['cal_h'], Hs['cal_p'], [], tpl='calendar.html', months=ml, unconf=Hs['unconf'])
+        page('calendar', Hs['cal_h'], Hs['cal_p'], [], tpl='calendar.html', months=ml, unconf=Hs['unconf'], **depth_kw('calendar', lang))
         home_page(lang, s, Hs, live, cards, today, titles)
         sitemap.setdefault(lang, []).append((BASE + prefix(lang) + '/', None))
 
@@ -269,7 +280,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
         danger_html=danger, feed=feed, tg=(TG_SITE if lang == 'uk' else ''),
         index=json.dumps(index, ensure_ascii=False).replace('</', '<\\/'), chips=chips, radar=radar, cal=cal, media=media, pulse=pulse, guides=guides,
         filters=[{'k': 'all', 'label': T['all']}, {'k': 'g', 'label': T['g']}, {'k': 'mt', 'label': T['mt']}, {'k': 'an', 'label': T['an']}],
-        req_href=f'{P}/request/', ext_href=f'{P}/extension/', guides_href=f'{P}/guides/', cal_href=f'{P}/calendar/')
+        req_href=f'{P}/request/', ext_href=f'{P}/extension/', guides_href=f'{P}/guides/', cal_href=f'{P}/calendar/', **depth_kw('home', lang))
     write(home(lang), html)
 
 
