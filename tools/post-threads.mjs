@@ -28,8 +28,10 @@ if (process.argv.includes('--publish')) {
   console.log(`опубликовано в Threads @${me.username}: ${p.id}`);
   // 02.12.2026, Антон: «раз в 2-3 поста канал упоминать». Только пост дня (uk), env CHANNEL_EVERY=3:
   // каждый 3-й пост в комментарий добавляется ссылка на Telegram-канал (своя ссылка «threads» — считаем, сколько пришло).
+  // 02.12.2026, Антон: «в третс чередуем пост без ссылки, пост с ссылкой» — цель подписки на Антона, а не клики.
+  if (process.env.NO_LINKS === '1') { links.length = 0; console.log('сегодня пост без ссылки (чередование)'); }
   const every = Number(process.env.CHANNEL_EVERY || 0);
-  if (every > 0) {
+  if (every > 0 && process.env.NO_LINKS !== '1') {
     const cf = path.join(ROOT, 'queue', 'channel-mention.json');
     let n = 0; try { n = JSON.parse(fs.readFileSync(cf, 'utf8')).n || 0; } catch {}
     n++; fs.mkdirSync(path.dirname(cf), { recursive: true }); fs.writeFileSync(cf, JSON.stringify({ n }) + '\n');
