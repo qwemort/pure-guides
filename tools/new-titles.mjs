@@ -156,6 +156,35 @@ async function entities(ids, props = 'labels|claims|sitelinks') {
 }
 const claimIds = (e, p) => ((e?.claims?.[p]) || []).filter((c) => c.rank !== 'deprecated').map((c) => c.mainsnak?.datavalue?.value?.id).filter(Boolean);
 const claimYear = (e, p) => { const v = ((e?.claims?.[p]) || [])[0]?.mainsnak?.datavalue?.value?.time; return v ? v.slice(1, 5) : ''; };
+// 02.12.2026, Антон: «новые тайтлы (до 3 в неделю) проходят огромнейшую проверку». Дата выхода — из Wikidata/AniList;
+// здесь второй, независимый источник: английская Википедия должна называть ту же дату (день или хотя бы месяц и год).
+// Не подтвердилась — тайтл не предлагаем (лучше пропустить, чем выложить неверную дату).
+const MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+async function wikiText(c) {
+  let title = c.article;
+  if (!title) {
+    const s = await getJson(`https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit=1&srsearch=${encodeURIComponent(`${c.name} ${(c.date || '').slice(0, 4)}`)}`);
+    title = s?.query?.search?.[0]?.title || '';
+  }
+  if (!title) return '';
+  const j = await getJson(`https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&redirects=1&titles=${encodeURIComponent(title)}`);
+  const p = Object.values(j?.query?.pages || {})[0];
+  return p?.extract || '';
+}
+async function dateCheck(c) {
+  if (!c.date) return { ok: true, why: 'уже идёт (AniList), дата старта в прошлом' };
+  const [y, m, d] = c.date.split('-').map(Number);
+  if (c.date < TODAY) return { ok: false, why: `дата ${c.date} уже прошла, а тайтл отмечен как будущий` };
+  let txt = '';
+  try { txt = await wikiText(c); } catch { /* сеть */ }
+  if (!txt) return { ok: false, why: 'нет статьи в английской Википедии — дату нечем подтвердить' };
+  const M = MONTHS_EN[m - 1];
+  if (new RegExp(`\\b(${M} ${d}, ${y}|${d} ${M} ${y})\\b`).test(txt)) return { ok: true, why: `Википедия подтверждает ${c.date}` };
+  if (new RegExp(`\\b${M}\\s+${y}\\b`).test(txt)) return { ok: true, why: `Википедия подтверждает ${M} ${y} (без дня)` };
+  const other = (txt.match(new RegExp(`\\b(${MONTHS_EN.join('|')}) \\d{1,2}, ${y}\\b`)) || [])[0];
+  return { ok: false, why: `Википедия не называет ${c.date}${other ? ` (там, например, «${other}»)` : ''}` };
+}
+
 async function factSheet(c) {
   const F = { name: c.name, media: c.media, film: Boolean(c.film), release_date: c.date || '', platforms: [], made_by: [], directed_by: [], based_on: [], series: [], follows: [], network: [], source: '', episodes: '', years: [] };
   const names = {};
@@ -326,6 +355,9 @@ for (const c of ranked) {
   if (made.length >= MAX) break;
   if ((perMedia[c.media] || 0) >= 2) continue;
   say(`\n## ${c.name}`);
+  const dc = await dateCheck(c);
+  say(`  дата: ${dc.why}`);
+  if (!dc.ok) { skipped.push(`${c.name}: ${dc.why}`); continue; }
   let F, names;
   try { ({ F, names } = await factSheet(c)); } catch (e) { skipped.push(`${c.name}: справка не собралась (${e.message})`); say(`  справка: ${e.message}`); continue; }
   let slug = slugify(names.en || c.name);
