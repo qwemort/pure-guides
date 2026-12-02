@@ -64,7 +64,8 @@
     "feed_pl": {}
    },
    "ended": "ENDED",
-   "tba": "DATE TBA"
+   "tba": "DATE TBA",
+   "earliest": "earliest"
   },
   "ru": {
    "games_h": "Игры",
@@ -140,7 +141,8 @@
     }
    },
    "ended": "ЗАВЕРШЁН",
-   "tba": "ДАТЫ НЕТ"
+   "tba": "ДАТЫ НЕТ",
+   "earliest": "раньше всех"
   },
   "uk": {
    "games_h": "Ігри",
@@ -216,7 +218,8 @@
     }
    },
    "ended": "ЗАВЕРШЕНО",
-   "tba": "ДАТИ НЕМАЄ"
+   "tba": "ДАТИ НЕМАЄ",
+   "earliest": "найраніше"
   },
   "pl": {
    "games_h": "Gry",
@@ -292,7 +295,8 @@
     }
    },
    "ended": "ZAKOŃCZONY",
-   "tba": "BRAK DATY"
+   "tba": "BRAK DATY",
+   "earliest": "najwcześniej"
   },
   "pt-BR": {
    "games_h": "Jogos",
@@ -368,7 +372,8 @@
     }
    },
    "ended": "ENCERRADO",
-   "tba": "SEM DATA"
+   "tba": "SEM DATA",
+   "earliest": "primeira exibição"
   }
  }
 }

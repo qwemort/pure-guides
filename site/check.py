@@ -195,6 +195,54 @@ def main():
         if not t['release'].get('date') and not (t.get('run') or {}).get('state') and t['media'] in ('tv', 'anime'):
             W('R20w', f"{t['slug']}: нет даты и нет «идёт/закончился» — в каталоге будет «даты нет»")
 
+    # R21 одна правда о дате (03.12.2026, контроль №2): у тайтла везде (каталоги, календарь, главная) та же главная дата, что на его странице.
+    #     Самый ранний показ в мире можно показать только с подписью («раньше всех»), не вместо главной даты.
+    import datetime as _dt
+    today = _dt.date.today()
+    href_t = {}
+    for t in titles:
+        for lg in C['wave0']:
+            href_t[('' if lg == 'en' else '/' + lg.lower()) + f"/{t['media']}/{t['slug']}/"] = t
+    day = lambda iso: int(iso[8:10])
+    pats = [(r'<a class="cv [^"]*ms-card" href="([^"]+)"><span class="cv-tag"><i[^>]*></i>([^<]+)</span>', 'каталог'),
+            (r'<span class="ms-st[^"]*">([^<]+)</span></span><a href="([^"]+)">', 'календарь'),
+            (r'<tr class="lv-[^"]+"><td><a href="([^"]+)"><b>[^<]*</b></a><span class="muted">([^<]+)</span>', 'главная')]
+    for u, (f, raw, d) in pages.items():
+        for rx, where in pats:
+            for m in re.finditer(rx, raw):
+                a, b = m.group(1), m.group(2)
+                href, shown = (b, a) if where == 'календарь' else (a, b)
+                t = href_t.get(href)
+                if not t or not t['release'].get('date'): continue
+                nums = [int(x) for x in re.findall(r'\b(\d{1,2})\b', shown)]
+                if nums and day(t['release']['date']) not in nums:
+                    B('R21', f"{u} ({where}): у «{t['names']['en']}» дата «{shown.strip()}», а на его странице {t['release']['date']}")
+    # R22 порядок времени (03.12.2026, контроль №3): даты угрозы идут по порядку, статус не противоречит сегодняшнему дню,
+    #     «Скоро выйдет» — только будущее, «Уже вышло» — только прошедшее.
+    for t in titles:
+        th = (t.get('intel') or {}).get('threat') or {}
+        rel = t['release'].get('date')
+        seq = [(k, th.get(k)) for k in ('whispers_from', 'leaking_from', 'everyone_knows_from', 'all_clear') if th.get(k)]
+        for (k1, d1), (k2, d2) in zip(seq, seq[1:]):
+            if d1 > d2: B('R22', f"{t['slug']}: {k1} {d1} позже {k2} {d2}")
+        if rel and th.get('all_clear') and th['all_clear'] < rel: B('R22', f"{t['slug']}: «всё чисто» {th['all_clear']} раньше выхода {rel}")
+        lv = th.get('level')
+        if rel and lv == 'everyone_knows' and rel > today.isoformat() and (t['release'].get('first_anywhere') or rel) > today.isoformat():
+            B('R22', f"{t['slug']}: «все знают», а выход только {rel}")
+        if rel and lv == 'quiet' and rel <= today.isoformat() and th.get('all_clear', '9') > today.isoformat():
+            B('R22', f"{t['slug']}: «тихо», а уже вышел {rel}")
+        run = (t.get('run') or {}).get('state')
+        if run == 'ended' and lv in ('whispers', 'leaking') and not (rel and rel >= today.isoformat()):
+            W('R22w', f"{t['slug']}: закончился, но уровень «{lv}» — проверить разведку")
+    for u, (f, raw, d) in pages.items():
+        kind = 'up' if re.search(r'/upcoming/$', u) else 'out' if re.search(r'/out-now/$', u) else None
+        if not kind: continue
+        for href in re.findall(r'<a class="cv [^"]*ms-card" href="([^"]+)"', raw):
+            t = href_t.get(href); rel = t and t['release'].get('date')
+            if not rel: continue
+            if kind == 'up' and rel < today.isoformat(): B('R22', f"{u}: «{t['names']['en']}» уже вышел ({rel}), а стоит в «Скоро выйдет»")
+            if kind == 'out' and rel >= today.isoformat(): B('R22', f"{u}: «{t['names']['en']}» выходит {rel}, а стоит в «Уже вышло»")
+
     # R09 + R15: сравнение с прошлой сборкой
     redirects = {l.split()[0] for l in (DIST / '_redirects').read_text(encoding='utf-8').splitlines() if l and not l.startswith('#')}
     now = {u: {'h': hashlib.sha256(re.sub(r'\s+', ' ', ' '.join(d.main_text)).encode()).hexdigest()[:16],

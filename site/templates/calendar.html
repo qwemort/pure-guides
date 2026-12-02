@@ -9,7 +9,7 @@
 {% for m in months %}
 <section class="ms-cal"><h2 class="ms-hub-h2">{{ m.label }}</h2>
 <ol class="ms-cal-list">
-{% for r in m.rows %}<li><span class="ms-cal-d"><span class="ms-st{{ ' ok' if r.confirmed else '' }}">{{ r.date }}</span></span><a href="{{ r.href }}">{{ r.name }}</a><span class="ms-cal-k">{{ r.media }}</span>{% if not r.confirmed %}<span class="ms-cal-k muted">{{ unconf }}</span>{% endif %}</li>
+{% for r in m.rows %}<li><span class="ms-cal-d"><span class="ms-st{{ ' ok' if r.confirmed else '' }}">{{ r.date }}</span></span><a href="{{ r.href }}">{{ r.name }}</a><span class="ms-cal-k">{{ r.media }}{% if r.first %} · {{ earliest }} {{ r.first }}{% endif %}</span>{% if not r.confirmed %}<span class="ms-cal-k muted">{{ unconf }}</span>{% endif %}</li>
 {% endfor %}</ol></section>
 {% else %}<p class="muted">{{ none }}</p>
 {% endfor %}

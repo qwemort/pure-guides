@@ -214,11 +214,13 @@ def hubs(titles, sitemap):
         def card(t):
             d = t['release'].get('date')
             first = t['release'].get('first_anywhere')
-            dd = dt.date.fromisoformat(min(d, first) if (d and first) else d) if d else None
+            dd = dt.date.fromisoformat(d) if d else None   # 03.12 (R21): везде одна главная дата, как на странице тайтла
+            fd = dt.date.fromisoformat(first) if (d and first and first < d) else None   # самый ранний показ — подписью, не вместо даты
             st = (t.get('run') or {}).get('state')   # 03.12 (Гемини): «ONGOING» стоял у всего без даты (Zelda-слух, законченные)
             tag = titlepage.fmt(s, dd, False, True).upper() if dd else Hs['ongoing'] if st == 'ongoing' else Hs['ended'] if st == 'ended' else Hs['tba']
             return {'href': f"{prefix(lang)}/{t['media']}/{t['slug']}/", 'name': t['names'].get(lang) or t['names']['en'],
-                    'kind': t['legacy'].get('kind', 'film'), 'tag': tag, 'confirmed': t['release'].get('status') == 'confirmed', 'd': dd}
+                    'kind': t['legacy'].get('kind', 'film'), 'tag': tag, 'confirmed': t['release'].get('status') == 'confirmed', 'd': dd,
+                    'first': titlepage.fmt(s, fd) if fd else ''}
         cards = [card(t) for t in live]
         up = sorted((c for c in cards if c['d'] and c['d'] >= today), key=lambda c: c['d'])
         out = sorted((c for c in cards if c['d'] and today - dt.timedelta(days=30) <= c['d'] < today), key=lambda c: c['d'], reverse=True)
@@ -245,7 +247,7 @@ def hubs(titles, sitemap):
             if c['d'] and c['d'] >= today - dt.timedelta(days=7):
                 months.setdefault((c['d'].year, c['d'].month), []).append({**c, 'date': titlepage.fmt(s, c['d']), 'media': HUBS[lang][t['media'] + '_h']})
         ml = [{'label': f"{s['months'][m - 1]} {y}", 'rows': sorted(r, key=lambda x: x['d'])} for (y, m), r in sorted(months.items())]
-        page('calendar', Hs['cal_h'], Hs['cal_p'], [], tpl='calendar.html', months=ml, unconf=Hs['unconf'], **depth_kw('calendar', lang))
+        page('calendar', Hs['cal_h'], Hs['cal_p'], [], tpl='calendar.html', months=ml, unconf=Hs['unconf'], earliest=Hs['earliest'], **depth_kw('calendar', lang))
         home_page(lang, s, Hs, live, cards, today, titles)
         sitemap.setdefault(lang, []).append((BASE + prefix(lang) + '/', None))
 

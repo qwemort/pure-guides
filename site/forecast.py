@@ -202,6 +202,11 @@ def level_now(t, today=None):
     if not th:
         return
     today = (today or date.today()).isoformat()
+    # 03.12 (R22): ступени идут по порядку. Ранняя утечка двигает «утекает» вперёд — тогда и «шепчутся» не позже неё.
+    ks = [k for k in ('whispers_from', 'leaking_from', 'everyone_knows_from', 'all_clear') if th.get(k)]
+    for i in range(len(ks) - 2, -1, -1):
+        if th[ks[i]] > th[ks[i + 1]]:
+            th[ks[i]] = th[ks[i + 1]]
     leak = any(f['type'] in ('leak', 'merch_leak') for f in (t.get('intel') or {}).get('facts', []))
     if today >= th['all_clear']:
         lv = 'archive'
