@@ -983,7 +983,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-02",
     "facts": [
       {
         "type": "leak",
@@ -1009,6 +1009,20 @@
             "host": "ign.com",
             "url": "https://www.ign.com/articles/gta-6-leak-seemingly-reveals-full-track-list-days-before-launch",
             "quote": "The full track list for Grand Theft Auto VI: The Album seems to have leaked online just days before GTA 6 's launch."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2026-11-15",
+        "place": "",
+        "note": "Double LP vinyl leaked via video",
+        "sources": [
+          {
+            "host": "ign.com",
+            "url": "https://www.ign.com/articles/gta-6-leak-seemingly-reveals-full-track-list-days-before-launch",
+            "quote": "The latest breach arrived in the form of a video shared on social media from what appears to be a Barnes & Noble-like retailer. The main clip being passed around is still up hours later and shows the front, back, and spines of the Grand The"
           }
         ],
         "status": "reported"
@@ -1052,6 +1066,34 @@
         "status": "confirmed"
       },
       {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "United States",
+        "note": "Official launch date",
+        "sources": [
+          {
+            "host": "techjuice.pk",
+            "url": "https://www.techjuice.pk/gta-6-sales-surge-past-1-65-billion-on-pre-orders-alone/",
+            "quote": "Grand Theft Auto VI (GTA 6) has officially launched today, November 19, after several delays and a 13-year wait."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-11",
+        "place": "",
+        "note": "Original score release date",
+        "sources": [
+          {
+            "host": "techjuice.pk",
+            "url": "https://www.techjuice.pk/gta-6-original-score-by-justice-hits-streaming-platforms-soon/",
+            "quote": "Rockstar will release the Grand Theft Auto VI (GTA 6) original score on December 11, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "platform_later",
         "date": "2027-03-31",
         "place": "PC",
@@ -1093,5 +1135,10 @@
       "all_clear": "2026-12-10",
       "first_out": "2026-11-18"
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }
