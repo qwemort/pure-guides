@@ -14,6 +14,8 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { checkText, aiJudge, allowFor, hasDictionary, norm } from './lib/spoiler-guard.mjs';
 import { sameFact, threatSig } from './lib/intel-same.mjs';
+import { tidy, fakePrecision, judgeType } from './lib/fact-sanity.mjs';   // 03.12: правдивость фактов
+import { gemini } from './lib/spoiler-guard.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const TDIR = path.join(ROOT, 'data', 'titles');
@@ -88,6 +90,15 @@ async function judgeTitle(old, nu) {
     if (f.status === 'confirmed' && hosts.size < 2) reasons.push(`«подтверждено», но источник один (${[...hosts].join(', ')}): ${RU_T[f.type]} ${ru(f.date)}`);
   }
 
+  // G1б: правдивость (03.12, tools/lib/fact-sanity.mjs) — чужой продукт, выдуманная точность, место не того вида.
+  // Робот это уже чинит сам; здесь страховка, если в файл попало мимо робота.
+  for (const f of fresh) {
+    const r = tidy(t, f);
+    if (r.drop) reasons.push(`${RU_T[f.type] || f.type} ${ru(f.date)}: ${r.drop} («${String(f.note || '').slice(0, 80)}»)`);
+    if (fakePrecision(f)) reasons.push(`${RU_T[f.type] || f.type} ${ru(f.date)}: ${fakePrecision(f)} («${String(f.note || '').slice(0, 80)}»)`);
+    for (const h of r.hold) reasons.push(`${RU_T[f.type] || f.type} ${ru(f.date)}: ${h} («${String(f.note || '').slice(0, 80)}»)`);
+  }
+
   // G2: тексты, которые увидит посетитель (только новое)
   const forAi = [];
   for (const f of fresh) {
@@ -155,6 +166,22 @@ async function judgeTitle(old, nu) {
     }
   }
 
+  // G4б: ИИ-судья типа события (03.12): тот ли это продукт и то ли событие. Только запрещает; недоступен — решили правила G1б.
+  let aiType = 'не нужен';
+  const typed = fresh.filter((f) => f.type !== 'leak' && f.type !== 'merch_leak');
+  if (typed.length && !reasons.length && !NO_AI) {
+    const r = await judgeType(gemini, t, typed);
+    if (!r) aiType = 'недоступен';
+    else {
+      aiType = 'проверил';
+      for (const x of r.items) {
+        const f = typed[x.i]; if (!f) continue;
+        if (x.same_work === false) reasons.push(`ИИ-судья: ${RU_T[f.type] || f.type} ${ru(f.date)} — это не сам тайтл (${x.why || 'другой продукт'}): «${String(f.note || '').slice(0, 80)}»`);
+        else if (x.type_ok === false) reasons.push(`ИИ-судья: ${RU_T[f.type] || f.type} ${ru(f.date)} — это не «${RU_T[f.type] || f.type}» (${x.why || 'другое событие'}): «${String(f.note || '').slice(0, 80)}»`);
+      }
+    }
+  }
+
   // сводка для Telegram по-человечески
   const lines = [];
   const nu2 = new Map(facts.map((f) => [fk(f), f]));
@@ -172,10 +199,13 @@ async function judgeTitle(old, nu) {
   // 01.12: есть ли изменение по смыслу? Нет — это шум: файл возвращается как был и в счёт «сколько тайтлов» не идёт
   const wk = (x) => (x ? JSON.stringify([x.official_day, x.leak_day || '', x.scan_day || '', x.break_until || '', x.platform || '']) : '');
   const runChanged = JSON.stringify(old?.run || null) !== JSON.stringify(nu.run || null);   // завершён или нет: тоже по смыслу
-  const meaningful = AUDIT || !old || runChanged || fresh.length > 0 || gone.length > 0 || threatSig(th) !== threatSig(old?.intel?.threat) || wk(w) !== wk(ow)
+  // 03.12: стёртая выдуманная дата («в 2027» → 1 января) — изменение по смыслу, иначе ворота вернули бы ложную дату как «шум»
+  const stripped = facts.filter((f) => !f.date).map((f) => twin(f)).filter((o) => o && o.date && fakePrecision(o));
+  for (const o of stripped.slice(0, 3)) lines.push(`✎ ${ru(o.date)} · ${RU_T[o.type]}: дата стёрта — выдумана из года/квартала («${String(o.note || '').slice(0, 60)}»)`);
+  const meaningful = AUDIT || !old || runChanged || fresh.length > 0 || gone.length > 0 || stripped.length > 0 || threatSig(th) !== threatSig(old?.intel?.threat) || wk(w) !== wk(ow)
     || (c ? `${c.mid}/${c.post}` : '') !== (oc ? `${oc.mid}/${oc.post}` : '');
   const weeklySig = w && (!ow || ow.official_day !== w.official_day || ow.platform !== w.platform) ? `${w.official_day}|${w.platform}` : '';
-  return { meaningful, slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai };
+  return { meaningful, slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai: aiType === 'не нужен' ? ai : `${ai}; тип: ${aiType}` };
 }
 
 // ---------- запуск

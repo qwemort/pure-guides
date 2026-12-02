@@ -358,25 +358,6 @@
         "status": "reported"
       },
       {
-        "type": "early_screening",
-        "date": "2026-12-19",
-        "place": "Japan",
-        "note": "Jujutsu Kaisen stage and updates scheduled at Jump Festa 2027",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/jujutsu-kaisen-season-4-new-illustrations-jump-festa-2027/",
-            "quote": "As far as Jujutsu Kaisen goes, its stage is going to be on December 19, 2026, alongside other hits like Kagurabachi, Sakamoto Days, My Hero Academia, Naruto, World Trigger, and many more."
-          },
-          {
-            "host": "comicbook.com",
-            "url": "https://comicbook.com/anime/news/jujutsu-kaisen-gives-the-anime-a-cool-makeover-ahead-of-jump-festa-2027-update/",
-            "quote": "Taking place over the December 19-20 weekend in Japan , this is where fans get the first major updates for all of the new projects now in the works for the coming year and beyond."
-          }
-        ],
-        "status": "confirmed"
-      },
-      {
         "type": "merch_leak",
         "date": "2027-04-01",
         "place": "Japan",

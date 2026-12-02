@@ -330,22 +330,8 @@
     "checked": "2026-12-01",
     "facts": [
       {
-        "type": "release_country",
-        "date": "2026-12-31",
-        "place": "Japan",
-        "note": "Solo Leveling: Karma game releasing in Japan and South Korea in 2026",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/solo-leveling-karma-delayed/",
-            "quote": "Solo Leveling Karma Is Releasing In Japan And Korea In 2026"
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "world_premiere",
-        "date": "2027-01-01",
+        "date": "",
         "place": "",
         "note": "Movie scheduled for 2027 release",
         "sources": [
@@ -358,22 +344,8 @@
         "status": "reported"
       },
       {
-        "type": "platform_later",
-        "date": "2027-06-30",
-        "place": "United States",
-        "note": "International version of Solo Leveling: Karma game delayed to mid-2027",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/solo-leveling-karma-cancels-release-2026/",
-            "quote": "It seems Solo Leveling: Karma will be released for U.S. fans in mid-2027."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "release_country",
-        "date": "2027-06-30",
+        "date": "",
         "place": "South Korea",
         "note": "Solo Leveling: Karma set for first half of 2027 in Korea and Japan",
         "sources": [
@@ -387,7 +359,7 @@
       },
       {
         "type": "world_premiere",
-        "date": "2028-01-01",
+        "date": "",
         "place": "",
         "note": "Season 3 targeted between 2027 and 2028",
         "sources": [
@@ -408,20 +380,6 @@
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "platform_later",
-        "date": "",
-        "place": "South Korea",
-        "note": "Live-action series reportedly targeting a 2028 release window",
-        "sources": [
-          {
-            "host": "comicbook.com",
-            "url": "https://comicbook.com/anime/news/new-solo-leveling-live-action-series-just-took-a-promising-step-closer-to-release/",
-            "quote": "Netflix's Solo Leveling Live-Action Is Reportedly Targeting a 2028 Release Window"
-          }
-        ],
-        "status": "reported"
       },
       {
         "type": "release_country",
@@ -476,14 +434,7 @@
         "status": "reported"
       }
     ],
-    "threat": {
-      "level": "quiet",
-      "whispers_from": "2027-12-18",
-      "leaking_from": "2027-12-29",
-      "everyone_knows_from": "2028-01-09",
-      "all_clear": "2028-01-22",
-      "first_out": "2028-01-01"
-    },
+    "threat": null,
     "weekly": {
       "official_day": "wednesday",
       "platform": "KakaoPage (manga)",

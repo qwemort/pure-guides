@@ -314,22 +314,7 @@
   ],
   "intel": {
     "checked": "2026-12-01",
-    "facts": [
-      {
-        "type": "early_screening",
-        "date": "2026-09-15",
-        "place": "Bath, England",
-        "note": "First-look photos shown at Jane Austen Festival",
-        "sources": [
-          {
-            "host": "readersfusion.com",
-            "url": "https://www.readersfusion.com/entertainment/pride-and-prejudice-netflix-release-date-cast-episodes-how-to-watch/",
-            "quote": "First-look photos of the Bennets and their suitors were shown at the Jane Austen Festival in Bath in September, where Alderton announced the December 3 date."
-          }
-        ],
-        "status": "reported"
-      }
-    ],
+    "facts": [],
     "threat": null
   }
 }

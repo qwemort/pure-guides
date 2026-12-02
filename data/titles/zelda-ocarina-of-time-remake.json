@@ -374,20 +374,6 @@
           }
         ],
         "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "",
-        "place": "",
-        "note": "Preloads began on October 29",
-        "sources": [
-          {
-            "host": "beebom.com",
-            "url": "https://beebom.com/the-legend-of-zelda-ocarina-of-time-remake-release-time-date/",
-            "quote": "Preloads for The Legend of Zelda: Ocarina of Time Remake began on October 29, a week before its November 5 release."
-          }
-        ],
-        "status": "reported"
       }
     ],
     "threat": null

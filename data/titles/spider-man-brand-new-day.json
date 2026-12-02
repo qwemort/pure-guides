@@ -800,20 +800,6 @@
           }
         ],
         "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-12-04",
-        "place": "",
-        "note": "Re-release with new footage in theaters",
-        "sources": [
-          {
-            "host": "ign.com",
-            "url": "https://www.ign.com/articles/spider-man-brand-new-day-re-release-with-new-footage-sets-december-release-date-tickets-on-sale-this-week",
-            "quote": "when the re-release arrives December 4, 2026."
-          }
-        ],
-        "status": "reported"
       }
     ],
     "threat": {

@@ -11,6 +11,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { mergeFacts, sameFact, threatSig } from './lib/intel-same.mjs';
+import { tidyAll } from './lib/fact-sanity.mjs';
+import { threat as threatOf } from './lib/threat.mjs';   // 03.12: вынесено в общий модуль   // 03.12: правдивость фактов
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const TDIR = path.join(ROOT, 'data', 'titles');
@@ -237,6 +239,8 @@ async function intelFor(t) {
   const groups = new Map(mergeFacts(keepOld, [...fromNews, ...fromWd]).map((g, i) => [i, g]));
   const out = [...groups.values()].map(({ quote, url, host: h, status, ...g }) => ({ ...g, status: new Set(g.sources.map((x) => x.host)).size >= 2 ? 'confirmed' : 'reported' }))   // «подтверждено» = два разных сайта
     .sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999'));
+  // 03.12: правдивость (tools/lib/fact-sanity.mjs): чужой продукт убираем, выдуманную из года дату стираем, место «другой платформы» чиним
+  { const r = tidyAll(t, out); for (const x of r.log) say(`  ✎ ${x.what}: ${x.f.type} ${x.f.date || '—'} ${x.f.place || ''} «${(x.f.note || '').slice(0, 70)}» — ${x.why}`); out.splice(0, out.length, ...r.facts); }
   say(`  фактов прошло проверку: ${out.length} (отброшено ${facts.length - ok.length})`);
   for (const f of out) say(`  · ${f.date || '—'} ${f.type} ${f.place} — ${f.note} [${f.status}, ${f.sources.map((s) => s.host).join(', ')}]`);
   let weekly = /^(anime|tv)/.test(t.media || '') ? await weeklyFor(t, docs) : null;
@@ -252,7 +256,7 @@ async function intelFor(t) {
   if (credits) { credits.status = new Set(credits.sources.map((x) => x.host)).size >= 2 ? 'confirmed' : 'reported'; credits.checked = credits.checked && oc === credits ? credits.checked : TODAY; say(`  титры: в середине ${credits.mid ?? '?'}, после ${credits.post ?? '?'} [${credits.status}, ${credits.sources.map((x) => x.host).join(', ')}]`); }
   const safe = await safePlaces(t);
   const keepSafe = safe === null ? t.intel?.safe : safe;   // сеть упала — оставляем прошлую проверку
-  return { checked: TODAY, facts: out, threat: threat(t, out, t.intel?.threat), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})), ...(keepSafe?.length ? { safe: keepSafe } : {}), ...(credits ? { credits } : {}) };
+  return { checked: TODAY, facts: out, threat: threatOf(t, out, t.intel?.threat, TODAY), ...(weekly ? { weekly } : (t.intel?.weekly ? { weekly: t.intel.weekly } : {})), ...(keepSafe?.length ? { safe: keepSafe } : {}), ...(credits ? { credits } : {}) };
 }
 
 // учёба: каждый прочитанный сайт и каждый запрос получают отметку, принесли ли они проверенный факт
@@ -387,32 +391,6 @@ async function creditsFor(t) {
   return { mid, post, sources: [...srcs.values()] };
 }
 
-// Уровень угрозы: окно 14 до / 21 после (Антон 28.11) + поправки по реальным событиям
-// 01.12: «шёпот с» при утечке больше не сдвигается каждый день на «сегодня» (это был шум в каждом запуске)
-function threat(t, facts, old) {
-  let rel = t.release?.date;
-  if (!DAY.test(rel || '')) {   // даты в карточке нет — подтверждённая роботом дата выхода (2+ источника), если есть
-    const c = facts.filter((f) => ['release_country', 'world_premiere'].includes(f.type) && f.status === 'confirmed' && DAY.test(f.date || '') && f.date >= TODAY).map((f) => f.date).sort()[0];
-    if (!c) return null;
-    rel = c;
-  }
-  const add = (iso, n) => new Date(Date.parse(iso) + n * 864e5).toISOString().slice(0, 10);
-  const dated = facts.filter((f) => f.date);
-  const near = (d) => Math.abs(Date.parse(d) - Date.parse(rel)) / 864e5 <= 30;
-  // ранний показ (IMAX-превью, фан-показ) — только если не раньше чем за 10 дней: дальше это узкий зал, а не волна (Dune, 28.11)
-  const counts = (f) => f.type === 'early_screening' ? (Date.parse(rel) - Date.parse(f.date)) / 864e5 <= 10 : near(f.date);
-  const firstOut = [...dated.filter((f) => ['world_premiere', 'early_screening', 'release_country', 'social_embargo', 'review_embargo'].includes(f.type) && counts(f)).map((f) => f.date), rel].sort()[0];
-  const leaking = [add(rel, -3), firstOut].sort()[0];
-  const whispers = add(rel, -14);
-  const clear = add(rel, 21);
-  const hasLeak = facts.some((f) => f.type === 'leak' || f.type === 'merch_leak');
-  let level = 'quiet';
-  if (TODAY >= clear) level = 'archive';
-  else if (TODAY >= add(rel, 8)) level = 'everyone_knows';
-  else if (TODAY >= leaking) level = 'leaking';
-  else if (TODAY >= whispers || hasLeak) level = 'whispers';
-  return { level, whispers_from: hasLeak && TODAY < whispers ? (DAY.test(old?.whispers_from || '') && old.whispers_from <= TODAY ? old.whispers_from : TODAY) : whispers, leaking_from: leaking, everyone_knows_from: add(rel, 8), all_clear: clear, first_out: firstOut };
-}
 
 // ---------- завершён ли тайтл (01.12.2026, Антон про «Атаку титанов»: «вышла давно, а сайт пишет 7 декабря»)
 // Wikidata: P582 = дата конца (в прошлом: ended), P577/P580 в будущем: upcoming, иначе ongoing. Ручную пометку (source: manual) не трогаем.

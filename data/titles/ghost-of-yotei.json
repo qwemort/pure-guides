@@ -317,35 +317,6 @@
     "checked": "2026-11-28",
     "facts": [
       {
-        "type": "release_country",
-        "date": "2026-10-01",
-        "place": "PlayStation 5",
-        "note": "Complete Edition and expansion release date",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/news/videos/ghost-y-tei-complete-edition-182455120.html",
-            "quote": "Ghost of Yōtei Complete Edition for PS5, adding a narrative expansion and new mode ahead of its October 1, 2026 release."
-          },
-          {
-            "host": "collider.com",
-            "url": "https://collider.com/ghost-of-yotei-dlc-echoes-of-sekigahara-release-date-october-2026/",
-            "quote": "the first big Ghost of Yōtei DLC, Echoes of Sekigahara , is set to be released on October 1"
-          },
-          {
-            "host": "gosugamers.net",
-            "url": "https://www.gosugamers.net/entertainment/news/78955-ghost-of-yotei-complete-edition-announced-with-story-expansion-new-survival-mode-and-more",
-            "quote": "Ghost of Yōtei: Echoes of Sekigahara Platform: PlayStation 5 Release date: 1 October, 2026"
-          },
-          {
-            "host": "dualshockers.com",
-            "url": "https://www.dualshockers.com/ghost-of-yotei-story-expansion-gets-surprise-release-date/",
-            "quote": "Both Echoes of Sekigahara and Most Wanted are set to release on October 1 of this year."
-          }
-        ],
-        "status": "confirmed"
-      },
-      {
         "type": "leak",
         "date": "",
         "place": "PC",
