@@ -16,6 +16,14 @@
    "kind": "question",
    "key": "question:2026-12-01",
    "mention": false
+  },
+  {
+   "date": "2026-12-02",
+   "threads_id": "18137112160774016",
+   "text": "відкриваєш стрічку просто подивити котиків а там фінал нового серіалу від людини яка догледіла раніше",
+   "kind": "relatable",
+   "key": "relatable:2026-12-02",
+   "mention": false
   }
  ],
  "weights": {
