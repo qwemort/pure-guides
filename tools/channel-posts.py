@@ -164,25 +164,32 @@ def posts_for(titles, today):
         th = (t.get('intel') or {}).get('threat') or {}
         ac, lk = th.get('all_clear'), th.get('leaking_from')
         if off == 10:
-            ev = sorted(((pdate(x['date']), x) for x in (t.get('intel') or {}).get('facts') or [] if x.get('type') in KINDS and pdate(x.get('date')) and today <= pdate(x['date']) <= rd), key=lambda p: p[0])
-            seen, rows = set(), []
-            for d, x in ev:
-                k = (d, x['type'])
-                if k in seen or d == rd:   # в день выхода — только строка «вихід»
-                    continue
-                seen.add(k)
-                pl = x.get('place') or ''
-                pl = PLACES.get(pl, pl) if pl and '.' not in pl and pl.lower() not in ('global', 'worldwide') and x['type'] in ('early_screening', 'world_premiere') else ''
-                rows.append(f"{dstr(d.isoformat())}: {KINDS[x['type']].lower()}{f' ({pl})' if pl else ''}")
-            rows.append(f"{dstr(rd.isoformat())}: вихід")
-            tail = (('Спойлери вже трапляються в стрічках. ' if lk <= today.isoformat() else f"З {dstr(lk)} спойлери вже будуть у стрічках. ") if lk else '') + (f"Спокійно в соцмережах буде з {dstr(ac)}" if ac else '')
-            P.append((1, f"big|{t['slug']}|T-10", post(f"До «{name(t)}» 10 днів. Коли полетять спойлери", '\n'.join(rows[:7]), tail or DO(t), link(t))))
+            same.setdefault(10, []).append(t)
         elif off in (1, 0, -3):   # 0 = день выхода (02.12, Антон: «большие релизы в день релиза получают свой пост»)
             same.setdefault(off, []).append(t)
     for off, ts in same.items():
         t = ts[0]
         nm = ' і '.join(f'«{name(x)}»' for x in ts)
         many = len(ts) > 1
+        if off == 10:   # T-10: расписание событий до выхода (02.12: два релиза в один день — один пост на оба)
+            seen, rows = set(), []
+            for x in ts:
+                rd = pdate(x['release']['date'])
+                for d, f in sorted(((pdate(f['date']), f) for f in (x.get('intel') or {}).get('facts') or [] if f.get('type') in KINDS and pdate(f.get('date')) and today <= pdate(f['date']) < rd), key=lambda p: p[0]):
+                    if (x['slug'], d, f['type']) in seen:
+                        continue
+                    seen.add((x['slug'], d, f['type']))
+                    pl = f.get('place') or ''
+                    pl = PLACES.get(pl, pl) if pl and '.' not in pl and pl.lower() not in ('global', 'worldwide') and f['type'] in ('early_screening', 'world_premiere') else ''
+                    rows.append((d, f"{dstr(d.isoformat())}: {KINDS[f['type']].lower()}{f' ({pl})' if pl else ''}{f', {name(x)}' if many else ''}"))
+            rd = pdate(t['release']['date'])
+            rows = [r for _, r in sorted(rows, key=lambda r: r[0])][:7] + [f"{dstr(rd.isoformat())}: вихід"]
+            th = (t.get('intel') or {}).get('threat') or {}
+            lk = min((((x.get('intel') or {}).get('threat') or {}).get('leaking_from') or '9999') for x in ts)
+            ac = max((((x.get('intel') or {}).get('threat') or {}).get('all_clear') or '') for x in ts)
+            tail = (('Спойлери вже трапляються в стрічках. ' if lk <= today.isoformat() else f"З {dstr(lk)} спойлери вже будуть у стрічках. ") if lk != '9999' else '') + (f"Спокійно в соцмережах буде з {dstr(ac)}" if ac else '')
+            P.append((1, f"big|{'+'.join(x['slug'] for x in ts)}|T-10", post(f"До {nm} 10 днів. Коли полетять спойлери", '\n'.join(rows), tail or DO(t, ts[1:]), link(t) if not many else f'{BASE}/calendar/')))
+            continue
         if off == 0:
             ac = min(((x.get('intel') or {}).get('threat') or {}).get('all_clear') or '9999' for x in ts)
             c = (t.get('intel') or {}).get('credits') or {}
