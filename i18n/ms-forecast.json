@@ -180,7 +180,9 @@
    "season_note": "All {n} episodes are out, the last one on {d}. The next season has no date yet: the forecast starts when it is announced.",
    "why_leaks_plain": "Leaks are already out.",
    "date_y": "{m} {d}, {y}",
-   "why_end": "This one is finished, so there is nothing new to expect. Old spoilers are still everywhere."
+   "why_end": "This one is finished, so there is nothing new to expect. Old spoilers are still everywhere.",
+   "out_sep": "Already out: spoilers are everywhere until the all-clear date",
+   "earliest": "Earliest: {p}"
   },
   "ru": {
    "levels": [
@@ -361,7 +363,9 @@
    "season_note": "Все {n} серий вышли, последняя {d}. У следующего сезона даты нет: прогноз начнётся, когда её объявят.",
    "why_leaks_plain": "Утечки уже в сети.",
    "date_y": "{d} {m} {y}",
-   "why_end": "Тайтл завершён, нового ждать не стоит. Старые спойлеры по-прежнему повсюду."
+   "why_end": "Тайтл завершён, нового ждать не стоит. Старые спойлеры по-прежнему повсюду.",
+   "out_sep": "Уже вышли: спойлеры везде до даты «безопасно»",
+   "earliest": "Раньше всех: {p}"
   },
   "uk": {
    "levels": [
@@ -542,7 +546,9 @@
    "season_note": "Усі {n} серій вийшли, остання {d}. У наступного сезону дати немає: прогноз почнеться, коли її оголосять.",
    "why_leaks_plain": "Витоки вже в мережі.",
    "date_y": "{d} {m} {y}",
-   "why_end": "Тайтл завершено, нового чекати не варто. Старі спойлери досі всюди."
+   "why_end": "Тайтл завершено, нового чекати не варто. Старі спойлери досі всюди.",
+   "out_sep": "Вже вийшли: спойлери всюди до дати «безпечно»",
+   "earliest": "Найраніше: {p}"
   },
   "pl": {
    "levels": [
@@ -723,7 +729,9 @@
    "season_note": "Wszystkie odcinki ({n}) wyszły, ostatni {d}. Następny sezon nie ma daty: prognoza ruszy, gdy ją ogłoszą.",
    "why_leaks_plain": "Przecieki są już w sieci.",
    "date_y": "{d} {m} {y}",
-   "why_end": "Ten tytuł jest zakończony, nic nowego nie nadejdzie. Stare spoilery są nadal wszędzie."
+   "why_end": "Ten tytuł jest zakończony, nic nowego nie nadejdzie. Stare spoilery są nadal wszędzie.",
+   "out_sep": "Już wyszły: spoilery są wszędzie do daty „bezpiecznie”",
+   "earliest": "Najwcześniej: {p}"
   },
   "pt-BR": {
    "levels": [
@@ -904,7 +912,9 @@
    "season_note": "Todos os {n} episódios saíram, o último em {d}. A próxima temporada ainda não tem data: a previsão começa quando for anunciada.",
    "why_leaks_plain": "Os vazamentos já estão na rede.",
    "date_y": "{d} {m} {y}",
-   "why_end": "Este título já terminou, não há nada novo a esperar. Os spoilers antigos continuam por toda parte."
+   "why_end": "Este título já terminou, não há nada novo a esperar. Os spoilers antigos continuam por toda parte.",
+   "out_sep": "Já lançados: spoilers em toda parte até a data de liberação",
+   "earliest": "Primeiro: {p}"
   }
  }
 }

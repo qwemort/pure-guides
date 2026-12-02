@@ -204,7 +204,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
  </div>
 </div>
 <aside class="ms-rail">
- <div class="cv cv-{t["legacy"].get("kind", "film")} ms-cv" aria-hidden="true"><div class="cv-tag"><i></i>{esc(cover_tag)}</div><div class="cv-h">{cover}</div><div class="cv-line">{esc(u["cover_line"])} <span class="cv-bar">{esc(S["click"])}</span></div></div>
+ <div class="cv cv-{t["legacy"].get("kind", "film")} ms-cv" aria-hidden="true"><div class="cv-tag"><i></i>{esc(cover_tag)}</div><div class="cv-h">{cover}</div><div class="cv-line">{esc(u["cover_line"])} <span class="cv-bar" data-t="{esc(S["click"])}"></span></div></div>
  <div class="t-date ms-dates-card" id="release-timeline">{table}{bar}</div>
  <div class="t-ext ms-ext"><h3>{esc(S["ext_h"])}</h3>
   <div class="t-demo">{esc(u["demo"])}<span class="veil">{S["ext_veil"].format(name=esc(name))}</span></div>

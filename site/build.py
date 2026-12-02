@@ -215,7 +215,8 @@ def hubs(titles, sitemap):
             d = t['release'].get('date')
             first = t['release'].get('first_anywhere')
             dd = dt.date.fromisoformat(min(d, first) if (d and first) else d) if d else None
-            tag = titlepage.fmt(s, dd, False, True).upper() if dd else Hs['ongoing']
+            st = (t.get('run') or {}).get('state')   # 03.12 (Гемини): «ONGOING» стоял у всего без даты (Zelda-слух, законченные)
+            tag = titlepage.fmt(s, dd, False, True).upper() if dd else Hs['ongoing'] if st == 'ongoing' else Hs['ended'] if st == 'ended' else Hs['tba']
             return {'href': f"{prefix(lang)}/{t['media']}/{t['slug']}/", 'name': t['names'].get(lang) or t['names']['en'],
                     'kind': t['legacy'].get('kind', 'film'), 'tag': tag, 'confirmed': t['release'].get('status') == 'confirmed', 'd': dd}
         cards = [card(t) for t in live]
@@ -417,6 +418,18 @@ def main():
         body = ''.join(f'<url><loc>{escape(u)}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + '</url>\n' for u, d in urls)
         (DIST / f'sitemap-{ucode(lang)}.xml').write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '</urlset>\n', encoding='utf-8')
+    # 03.12 (Гемини): /s/ и /bye/ были со старой шапкой и подвалом (Spoiler index, GTA 6 guide). Берём их с готовой /about/.
+    import re as _rh
+    ab = (DIST / 'about' / 'index.html').read_text(encoding='utf-8')
+    hd, ft = (_rh.search(r'<%s class="%s">.*?</%s>' % (t, c, t), ab, _rh.S).group(0) for t, c in (('header', 'top'), ('footer', 'foot')))
+    css = _rh.search(r'<link rel="stylesheet" href="/site\.css[^"]*">', ab).group(0)
+    for d in ('s', 'bye'):
+        f = DIST / d / 'index.html'
+        h = f.read_text(encoding='utf-8')
+        h = _rh.sub(r'<header class="top">.*?</header>', lambda m: hd, h, count=1, flags=_rh.S)
+        h = _rh.sub(r'<footer class="foot">.*?</footer>', lambda m: ft, h, count=1, flags=_rh.S)
+        h = h.replace('<link rel="stylesheet" href="../style.css">', css)
+        f.write_text(h, encoding='utf-8')
     (DIST / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<sitemap><loc>{BASE}/sitemap-{ucode(l)}.xml</loc></sitemap>\n' for l in sitemap) + '</sitemapindex>\n', encoding='utf-8')
     # robots: явно пускаем поисковики и ИИ-поиск
