@@ -45,6 +45,9 @@ def DO(t):
     w = ((t.get('words') or {}).get('uk') or {}).get('basic') or [name(t).lower()]
     return DOS[sum(map(ord, t['slug'])) % 3].format(n=w[0])
 LINK = ''
+# Картинки к крупным постам (tools/channel-card.py) — включаются переменной CHANNEL_CARDS=1 (после «да» Антона по виду)
+CARDS = os.environ.get('CHANNEL_CARDS') == '1'
+TITLES = []
 POSTED_F = R / 'data/channel-posted.json'
 GUIDES = json.loads((R / 'site/content/guides.json').read_text(encoding='utf-8'))['guides']
 
@@ -277,6 +280,34 @@ def tip(today):
     return (9, f'tip|{today.isoformat()}', post(TIPH.get(k, G['h1']), steps, 'так нову серію чи фільм не зіпсують чужі пости й коментарі, поки сам не подивишся', f'{BASE}/guides/{k}/'))
 
 
+def card_for(key, titles, today):
+    """Картинка только к крупным постам: новый тайтл, серия к большому релизу, вырос шум. Остальным не нужна."""
+    by = {t['slug']: t for t in titles}
+    k = key.split('|')
+    t = by.get(k[1]) if len(k) > 1 else None
+    if k[0] not in ('new', 'big', 'level') or not t:
+        return None
+    lv, ac = level(t, today)
+    rd = pdate((t.get('release') or {}).get('date'))
+    dates = ([('Виходить', dstr(rd.isoformat()))] if rd and rd >= today else []) + ([('Спокійно з', dstr(ac))] if ac else [])
+    MW = {'games': 'Нова гра на сайті', 'movies': 'Новий фільм на сайті', 'tv': 'Новий серіал на сайті', 'anime': 'Нове аніме на сайті'}
+    kind = {'new': MW.get(t['media'], 'Новий тайтл на сайті'), 'level': 'Спойлерять уже зараз' if k[2] in ('leaking', 'everyone_knows') else 'Про це почали шепотітися',
+            'big': {'T-10': 'До виходу 10 днів', 'T-1': 'Вже завтра', 'T+3': 'Вже 3 дні як вийшло'}.get(k[-1], '')}[k[0]]
+    return kind, name(t), (k[2] if k[0] == 'level' else lv), dates
+
+
+def send_photo(tok, chat, png, caption):
+    """sendPhoto одним multipart-запросом (без внешних библиотек)."""
+    import uuid
+    b = uuid.uuid4().hex
+    parts = []
+    for n, v in (('chat_id', chat), ('caption', caption), ('parse_mode', 'HTML')):
+        parts.append(f'--{b}\r\nContent-Disposition: form-data; name="{n}"\r\n\r\n{v}\r\n'.encode())
+    parts.append(f'--{b}\r\nContent-Disposition: form-data; name="photo"; filename="card.png"\r\nContent-Type: image/png\r\n\r\n'.encode() + Path(png).read_bytes() + b'\r\n')
+    parts.append(f'--{b}--\r\n'.encode())
+    return urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendPhoto', data=b''.join(parts), headers={'content-type': f'multipart/form-data; boundary={b}'})
+
+
 def tg_html(text):
     """01.12, Антон: голая ссылка и большая карточка сайта внизу выглядят помойно.
     Последний абзац-ссылку превращаем в короткую текстовую ссылку, карточку отключаем."""
@@ -295,7 +326,9 @@ def main():
     today = dt.date.fromisoformat(a.date) if a.date else dt.datetime.now(ZoneInfo('Europe/Kyiv')).date()   # день по Киеву, а не по UTC сервера
     done = json.loads(POSTED_F.read_text(encoding='utf-8') or '{}') if POSTED_F.exists() else {}
     posted_today = any(v == today.isoformat() for v in done.values())
-    cand = [p for p in posts_for(load(), today) if p[1] not in done]
+    global TITLES
+    TITLES = load()
+    cand = [p for p in posts_for(TITLES, today) if p[1] not in done]
     if a.only:   # ручной запуск: только нужные рубрики (tip можно и когда сегодня уже был пост)
         want = set(a.only.split(','))
         rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip', 'episodes', 'new', 'big', 'level', 'poll') else ('credits' if k.endswith('|credits') else 'event')
@@ -317,7 +350,7 @@ def main():
         if text.startswith(POLL):
             q = json.loads(text[len(POLL):])
             text = '📊 ' + q['question'] + '\n' + '\n'.join('  ○ ' + o for o in q['options'])
-        print(f'--- {key}\n{text}\n')
+        print(f'--- {key}' + ('  [картинка]' if card_for(key, TITLES, today) else '') + f'\n{text}\n')
     if not a.send:
         return
     tok, chat = os.environ.get('TELEGRAM_BOT_TOKEN'), os.environ.get('TELEGRAM_CHANNEL_ID')
@@ -327,6 +360,10 @@ def main():
         if text.startswith(POLL):
             q = json.loads(text[len(POLL):])
             req = urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendPoll', data=json.dumps({'chat_id': chat, 'question': q['question'], 'options': [{'text': o} for o in q['options']], 'is_anonymous': True}).encode(), headers={'content-type': 'application/json'})
+        elif CARDS and (spec := card_for(key, TITLES, today)) and len(tg_html(text)) <= 1024:
+            import importlib.util
+            m = importlib.util.spec_from_file_location('card', R / 'tools/channel-card.py'); card = importlib.util.module_from_spec(m); m.loader.exec_module(card)
+            req = send_photo(tok, chat, card.card_png(*spec, R / 'out' / 'channel-card.png'), tg_html(text))
         else:
             req = urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendMessage', data=json.dumps({'chat_id': chat, 'text': tg_html(text), 'parse_mode': 'HTML', 'link_preview_options': {'is_disabled': True}}).encode(), headers={'content-type': 'application/json'})
         try:
