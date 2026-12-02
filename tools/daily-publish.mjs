@@ -15,7 +15,7 @@ if (fs.existsSync(done)) { console.log('уже вышло'); process.exit(0); }
 fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
 try { fs.unlinkSync(path.join(ROOT, 'out', 'threads-result.txt')); } catch { /* нет */ }
 try {
-  execFileSync('node', ['tools/post-threads.mjs', '--post', qf, '--publish'], { cwd: ROOT, stdio: 'inherit', env: process.env });
+  execFileSync('node', ['tools/post-threads.mjs', '--post', qf, '--publish'], { cwd: ROOT, stdio: 'inherit', env: { ...process.env, CHANNEL_EVERY: '3' } });   // канал в каждом 3-м комментарии (02.12)
 } catch (e) { console.log(`публикация упала: ${e.message}`); }
 const res = fs.existsSync(path.join(ROOT, 'out', 'threads-result.txt')) ? fs.readFileSync(path.join(ROOT, 'out', 'threads-result.txt'), 'utf8') : '';
 const id = (res.match(/id (\d+)/) || [])[1];

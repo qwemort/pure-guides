@@ -26,6 +26,16 @@ if (process.argv.includes('--publish')) {
   await new Promise((s) => setTimeout(s, 35000));
   const p = await call(`${G}/${me.id}/threads_publish?${new URLSearchParams({ creation_id: c.id, access_token: T })}`, 'POST');
   console.log(`опубликовано в Threads @${me.username}: ${p.id}`);
+  // 02.12.2026, Антон: «раз в 2-3 поста канал упоминать». Только пост дня (uk), env CHANNEL_EVERY=3:
+  // каждый 3-й пост в комментарий добавляется ссылка на Telegram-канал (своя ссылка «threads» — считаем, сколько пришло).
+  const every = Number(process.env.CHANNEL_EVERY || 0);
+  if (every > 0) {
+    const cf = path.join(ROOT, 'queue', 'channel-mention.json');
+    let n = 0; try { n = JSON.parse(fs.readFileSync(cf, 'utf8')).n || 0; } catch {}
+    n++; fs.mkdirSync(path.dirname(cf), { recursive: true }); fs.writeFileSync(cf, JSON.stringify({ n }) + '\n');
+    let tg = ''; try { tg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'channel-links.json'), 'utf8')).threads || ''; } catch {}
+    if (tg && n % every === 0) { links.push(`а ще є тг канал, там бот пише, коли починаються спойлери: ${tg}`); console.log('в комментарий добавлен канал'); }
+  }
   if (links.length) {
     // 30.11.2026, Антон: ссылка — НЕ сразу, а комментарием через 30 минут (алгоритм Threads режет охват постов со ссылкой).
     // Кладём задание в queue/pending-links/; комментарий публикует tools/post-link-replies.mjs (робот tg-inbox, раз в 10 минут).
