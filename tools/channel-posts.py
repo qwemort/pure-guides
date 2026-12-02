@@ -116,6 +116,25 @@ def posts_for(titles, today):
             ('є сцена посеред титрів' if c.get('mid') and not c.get('post') else
              'є сцена після титрів, посидь до кінця' if c.get('post') and not c.get('mid') else 'є сцена посеред титрів і ще одна після них, посидь до кінця')
         P.append((2, f"{t['slug']}|credits", post(f"Чи є сцена після титрів у «{name(t)}»?", ans, 'Перевірено за кількома джерелами. Що саме в сцені, не розповідаємо. Спойлерів тут немає.', link(t))))
+    # E. «сьогодні нові серії» (02.12, Антон): серии, которые выходят сегодня по Киеву (data/episodes.json, только номер и время)
+    try:
+        EP = json.loads((R / 'data/episodes.json').read_text(encoding='utf-8')).get('titles', {})
+    except (OSError, ValueError):
+        EP = {}
+    kyiv = ZoneInfo('Europe/Kyiv')
+    by = {t['slug']: t for t in titles}
+    eps = []
+    for slug, e in EP.items():
+        if slug not in by or (e.get('total') or 0) <= 1:
+            continue
+        for num, ts in e.get('eps') or []:
+            when = dt.datetime.fromtimestamp(ts, kyiv)
+            if when.date() == today:
+                eps.append((when, by[slug], num))
+    if eps:
+        eps.sort(key=lambda x: x[0])
+        lines = '\n'.join(f"{name(t)}: {n} серія, о {w:%H:%M} за Києвом" for w, t, n in eps[:6])
+        P.append((2, f'episodes|{today.isoformat()}', post('Сьогодні виходять нові серії', lines, 'Одразу після виходу в коментарях і тіктоку пишуть, що сталося. Дивишся пізніше, заглуши слова заздалегідь', f'{BASE}/calendar/')))
     # B. «небезпечно цього тижня»
     hot = []
     for t in titles:
@@ -156,7 +175,7 @@ def tg_html(text):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,danger,soon,tip (ручной запуск)')
+    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,episodes,danger,soon,tip (ручной запуск)')
     a = ap.parse_args()
     today = dt.date.fromisoformat(a.date) if a.date else dt.datetime.now(ZoneInfo('Europe/Kyiv')).date()   # день по Киеву, а не по UTC сервера
     done = json.loads(POSTED_F.read_text(encoding='utf-8') or '{}') if POSTED_F.exists() else {}
@@ -164,9 +183,9 @@ def main():
     cand = [p for p in posts_for(load(), today) if p[1] not in done]
     if a.only:   # ручной запуск: только нужные рубрики (tip можно и когда сегодня уже был пост)
         want = set(a.only.split(','))
-        rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip') else ('credits' if k.endswith('|credits') else 'event')
+        rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip', 'episodes') else ('credits' if k.endswith('|credits') else 'event')
         cand = [p for p in cand + ([tip(today)] if 'tip' in want else []) if rub(p[1]) in want and p[1] not in done]
-    if not cand and not posted_today and tip(today)[1] not in done:
+    if not cand and not a.only and not posted_today and tip(today)[1] not in done:
         cand = [tip(today)]   # хотя бы один пост в день
     fresh = cand[:a.max]
     if not fresh:

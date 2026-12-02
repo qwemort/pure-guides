@@ -42,7 +42,7 @@ export async function answer(callbackId, text) {
 }
 // Длинный опрос: ждёт нажатий до timeout секунд. offset подтверждает уже обработанные.
 export async function updates(offset, timeout = 50) {
-  const r = await api('getUpdates', { offset, timeout, allowed_updates: ['callback_query'] }, (timeout + 15) * 1000);
+  const r = await api('getUpdates', { offset, timeout, allowed_updates: ['callback_query', 'chat_member'] }, (timeout + 15) * 1000);
   if (!r.ok) throw new Error(r.description || 'getUpdates не ответил');
   return r.result || [];
 }

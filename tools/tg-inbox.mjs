@@ -236,6 +236,28 @@ function flushLinks() {
   finally { trySh('git', ['checkout', '-q', '--detach']); }
 }
 
+// 02.12.2026, Антон: толкаем канал @pureblocksp. Telegram присылает боту (админу канала) вход/выход подписчика и ссылку,
+// по которой он пришёл (site, threads, friends… из data/channel-links.json). Пишем в память intel-memory/channel-joins.json:
+// [{d: дата, ev: join|leave, src: имя ссылки или «без ссылки»}] — сводка раз в неделю (tools/channel-stats.py).
+const joins = [];
+function joinLog(cm) {
+  if (cm.chat?.type !== 'channel') return;
+  const was = ['member', 'administrator', 'creator'].includes(cm.old_chat_member?.status);
+  const is = ['member', 'administrator', 'creator'].includes(cm.new_chat_member?.status);
+  if (was === is) return;
+  joins.push({ d: new Date((cm.date || Date.now() / 1000) * 1000).toISOString().slice(0, 10), ev: is ? 'join' : 'leave', src: cm.invite_link?.name || (is ? 'без ссылки' : '') });
+}
+function saveJoins() {
+  if (!joins.length) return;
+  const f = path.join(ROOT, 'data', 'channel-joins.json');
+  let all = [];
+  try { all = JSON.parse(execFileSync('git', ['show', 'origin/intel-memory:channel-joins.json'], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })); } catch { /* первый раз */ }
+  try { execFileSync('git', ['fetch', '-q', 'origin', 'intel-memory'], { cwd: ROOT, stdio: 'ignore' }); all = JSON.parse(execFileSync('git', ['show', 'FETCH_HEAD:channel-joins.json'], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })); } catch { /* нет файла */ }
+  fs.writeFileSync(f, JSON.stringify([...all, ...joins]) + '\n');
+  trySh('bash', ['tools/mem-save.sh', f, 'Канал: подписки']);
+  console.log(`канал: записано событий ${joins.length}`);
+}
+
 const deadline = Date.now() + MINUTES * 60e3;
 let offset;
 let handled = 0;
@@ -247,6 +269,7 @@ while (Date.now() < deadline) {
   catch (e) { console.log(`tg-inbox: ${e.message}`); if (/conflict|webhook/i.test(e.message)) break; await new Promise((s) => setTimeout(s, 5000)); continue; }
   for (const u of ups) {
     offset = u.update_id + 1;
+    if (u.chat_member) { joinLog(u.chat_member); continue; }   // 02.12: подписки на канал — по какой ссылке пришли
     const q = u.callback_query;
     if (!q) continue;
     if (String(q.from?.id) !== owner() && String(q.message?.chat?.id) !== owner()) { await answer(q.id, 'нет доступа'); continue; }
@@ -275,5 +298,6 @@ while (Date.now() < deadline) {
     await edit(q.message?.message_id, `${q.message?.text || ''}\n\n${res}${data.startsWith('mb') || data.startsWith('rb') ? ` (${arg.replace(/^(nt|intel)\//, '')})` : ''}`, keep);
   }
 }
+saveJoins();
 if (offset) { try { await updates(offset, 0); } catch { /* подтверждение не прошло — повторится в следующий раз, действия идемпотентны */ } }
 console.log(`tg-inbox: обработано нажатий ${handled}`);
