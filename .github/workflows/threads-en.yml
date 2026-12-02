@@ -1,9 +1,9 @@
 name: threads-en
 # Переводит новые посты укр. Threads на английский аккаунт (GitHub Models, бесплатно). Публикует только если переменная репозитория
 # THREADS_EN_PUBLISH = true (или запуск вручную с publish=true). Иначе черновик в сводке запуска.
+# Время (02.12, Антон: «постилось по англ времени наилучше»): будильник pure-cron запускает в 12:00 по Нью-Йорку
+# (обед в США, вечер в Британии) с publish=true; GitHub-расписания нет.
 on:
-  schedule:
-    - cron: '35 */3 * * *'
   workflow_dispatch:
     inputs:
       publish: { description: 'Опубликовать (true) или черновик (false)', default: 'false' }
