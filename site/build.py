@@ -75,6 +75,7 @@ def footer(hl):
          + [{'href': f'{P}/guides/', 'label': F['guides']}, {'href': f'{P}/extension/', 'label': F['ext']}]
          + ([{'href': '/streamers/', 'label': 'For streamers and mods'}] if hl == 'en' else [])},
         {'h': F['proj'], 'links': [{'href': f'{P}/about/', 'label': F['about']}, {'href': f'{P}/methodology/', 'label': F['method']},
+                                   {'href': f'{P}/extension/how-it-works/', 'label': HOW[hl]['h1']},
                                    {'href': f'{P}/privacy/', 'label': F['privacy']}, {'href': f'{P}/collab/', 'label': F['collab']}, {'href': f'{P}/request/', 'label': F['request']}]},
     ]
 
@@ -114,12 +115,14 @@ def service_pages(titles, sitemap):
         E = PAGES['extension'][lang]
         emit('extension', 'page.html', E['h1'], E['title'], E['lead'], lead=E['lead'], steps=[], notes=[], blocks=[[str(x).replace('{ext_n}', str(len(titlepage.EXT)) if titlepage.EXT is not None else '60') for x in b] for b in E['blocks']],
              buttons=[{'cls': 'ms-btn', 'href': CHR, 'label': E['chrome']}, {'cls': 'ms-ghost', 'href': FFX, 'label': E['firefox']},
+                      {'cls': 'ms-ghost', 'href': f'{P}/extension/how-it-works/', 'label': HOW[lang]['h1']},
                       {'cls': 'ms-ghost', 'href': FACTS['links']['source'], 'label': E['source']}],
              small=E['phone'], side_h=U['all_guides'], side_links=glinks, side_note='', side_btn=None,
              **depth_kw('extension', lang),
              jsonld=json.dumps({'@context': 'https://schema.org', '@type': 'SoftwareApplication', 'name': 'Pure Spoiler Blocker',
                                 'applicationCategory': 'BrowserApplication', 'operatingSystem': 'Chrome, Firefox',
                                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'url': BASE + f'{P}/extension/'}, ensure_ascii=False))
+        howitworks(lang, emit, E)
         for slug in ('about', 'methodology', 'privacy', 'collab'):
             X = PAGES[slug][lang]
             emit(slug, 'page.html', X['h1'], X['title'], X['lead'], lead=X['lead'], steps=[], notes=[],
@@ -129,6 +132,39 @@ def service_pages(titles, sitemap):
         emit('request', 'request.html', Rq['h1'], Rq['title'], Rq['lead'], lead=Rq['lead'], steps=[], notes=[], blocks=[], buttons=[], small='',
              R=Rq, turnstile_key=C.get('turnstile_sitekey', ''), side_h=PAGES['footer'][lang]['proj'],
              side_links=[l for l in footer(lang)[2]['links'] if not l['href'].endswith('/request/')], side_note='', side_btn=None)
+
+
+HOW = json.loads((SITE / 'content/howitworks.json').read_text(encoding='utf-8'))
+
+
+def howitworks(lang, emit, E):
+    """/extension/how-it-works/ (план Е.1, 02.12): доказательства для людей и ИИ. Цифры только из данных роботов."""
+    import datetime as dt
+    T, P = HOW[lang], prefix(lang)
+    pp = json.loads((R / 'data/privacy-proof.json').read_text(encoding='utf-8'))
+    el = json.loads((R / 'data/extension-lists.json').read_text(encoding='utf-8'))
+    wt = pp.get('word_tests') or None
+    date = titlepage.fmt(S(lang), dt.date.fromisoformat(pp['date']), long=True, year=True)
+    v = {'date': date, 'version': pp['version'], 'req': pp['extension_requests'], 'lists': len(el['slugs']), 'lists_version': el['version'],
+         'passed': wt['passed'] if wt else '', 'failed': wt['failed'] if wt else ''}
+    f = lambda s: s.format(**v)
+    proof = {'req': pp['extension_requests'], 'checked': f(T['v_checked']), 'tests': f(T['v_tests']) if wt else '',
+             'lists': f(T['v_lists']), 'report': 'https://github.com/qwemort/pure-guides/blob/main/privacy-proof/README.md',
+             'log': pp.get('run_url') or '', 'code': FACTS['links']['source']}
+    url = BASE + f'{P}/extension/how-it-works/'
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', '@id': url, 'url': url, 'name': T['title'], 'inLanguage': lang, 'dateModified': pp['date'],
+         'about': {'@id': BASE + '/extension/#app'}},
+        {'@type': 'SoftwareApplication', '@id': BASE + '/extension/#app', 'name': 'Pure Spoiler Blocker',
+         'applicationCategory': 'BrowserApplication', 'operatingSystem': 'Chrome, Firefox, Firefox for Android',
+         'softwareVersion': pp['version'], 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+         'license': 'https://polyformproject.org/licenses/shield/1.0.0/', 'url': BASE + '/extension/',
+         'sameAs': [FACTS['links']['chrome'], FACTS['links']['firefox'], FACTS['links']['source']]}]}
+    emit('extension/how-it-works', 'howitworks.html', T['h1'], T['title'], f(T['desc']),
+         parent={'href': f'{P}/extension/', 'label': E['h1']}, T=T, proof=proof, lead=T['lead'],
+         lists_ext=f(T['lists_ext']), tests_p=f(T['tests_p']) if wt else '', code_p=f(T['code_p']),
+         method_href=f'{P}/methodology/', ext_href=f'{P}/extension/',
+         jsonld=json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'))
 
 
 def common(lang, page_langs, path_of):

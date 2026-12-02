@@ -27,6 +27,11 @@ jobs:
           npx playwright install --with-deps chromium
           python3 ext/shield/tools/build.py >/dev/null
           echo "SHIELD_SHA=$(git -C ext/shield rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Word tests
+        run: |
+          mkdir -p out
+          node ext/shield/tests/words-test.mjs | grep -E '^[0-9]+ passed, [0-9]+ failed' | tail -1 > out/word-tests.txt || true
+          cat out/word-tests.txt
       - name: Check
         run: |
           node tools/privacy-proof.mjs --ext ext/shield/release/chrome | tee -a "$GITHUB_STEP_SUMMARY"

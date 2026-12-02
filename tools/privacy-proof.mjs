@@ -61,11 +61,11 @@ await sw.evaluate(async () => {
 const visited = [];
 const PAGES = [
   ['YouTube', 'https://www.youtube.com/results?search_query=gta+6'],
-  ['YouTube (главная)', 'https://www.youtube.com/'],
+  ['YouTube home', 'https://www.youtube.com/'],
   ['Reddit', 'https://www.reddit.com/r/GTA6/'],
   ['X', 'https://x.com/search?q=gta%206'],
-  ['окно расширения', `chrome-extension://${extId}/popup.html`],
-  ['приветствие расширения', `chrome-extension://${extId}/welcome.html`],
+  ['extension popup', `chrome-extension://${extId}/popup.html`],
+  ['extension welcome page', `chrome-extension://${extId}/welcome.html`],
 ];
 for (const [label, url] of PAGES) {
   const p = await ctx.newPage();
@@ -84,10 +84,13 @@ await ctx.close().catch(() => {});
 const today = new Date().toISOString().slice(0, 10);
 const uniq = [...new Map(hits.map((h) => [h.from + h.url, h])).values()];
 const ok = probeSeen && uniq.length === 0;
-const rec = { date: today, version, source_commit: SRC_SHA, probe_detected: probeSeen, pages: visited, extension_requests: uniq.length, requests: uniq.slice(0, 50) };
+// Тесты слов на том же коммите (workflow кладёт итог в out/word-tests.txt: «225 passed, 0 failed»)
+let tests = null;
+try { const m = fs.readFileSync(path.join(ROOT, 'out', 'word-tests.txt'), 'utf8').match(/(\d+) passed, (\d+) failed/); if (m) tests = { passed: +m[1], failed: +m[2] }; } catch (e) { tests = null; }
+const run = process.env.GITHUB_RUN_ID ? `https://github.com/qwemort/pure-guides/actions/runs/${process.env.GITHUB_RUN_ID}` : '';
+const rec = { date: today, version, source_commit: SRC_SHA, probe_detected: probeSeen, pages: visited, extension_requests: uniq.length, requests: uniq.slice(0, 50), word_tests: tests, run_url: run };
 fs.writeFileSync(path.join(ROOT, 'data', 'privacy-proof.json'), JSON.stringify(rec, null, 1) + '\n');
 fs.mkdirSync(path.join(ROOT, 'privacy-proof'), { recursive: true });
-const run = process.env.GITHUB_RUN_ID ? `https://github.com/qwemort/pure-guides/actions/runs/${process.env.GITHUB_RUN_ID}` : '';
 fs.writeFileSync(path.join(ROOT, 'privacy-proof', 'README.md'),
 `# Pure Spoiler Blocker: network check
 
@@ -102,7 +105,7 @@ How it works (every week, automatically, code: [tools/privacy-proof.mjs](../tool
 3. With a spoiler shield turned on, the browser opens: ${visited.join(', ') || 'no pages (sites were unreachable)'}.
 4. Every request started by the extension is counted: from its background script, from its code running on those pages (detected by the call stack), and from its own windows.
 
-Requests by the extension: **${uniq.length}**${uniq.length ? '\n\n' + uniq.slice(0, 20).map((h) => `- ${h.from}: ${h.url}`).join('\n') : ''}
+Requests by the extension: **${uniq.length}**${tests ? `\n\nWord-matching tests on the same source: **${tests.passed} passed, ${tests.failed} failed** ([tests/words-test.mjs](https://github.com/qwemort/pure-spoiler-shield/blob/main/tests/words-test.mjs)).` : ''}${uniq.length ? '\n\n' + uniq.slice(0, 20).map((h) => `- ${h.from}: ${h.url}`).join('\n') : ''}
 
 Pages themselves (YouTube, Reddit, X) of course make their own requests; those are not the extension's and are not counted.
 `);
