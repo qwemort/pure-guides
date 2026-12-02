@@ -24,6 +24,7 @@ jobs:
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}   # личка Антона: что не пустил сторож
       ONLY: ${{ github.event.inputs.only }}
       CHANNEL_CARDS: ${{ vars.CHANNEL_CARDS }}   # картинки включены (02.12, Антон); выключить: переменная репозитория CHANNEL_CARDS=0
       DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry != '0' && '1' || '0' }}
@@ -36,10 +37,15 @@ jobs:
       - name: Браузер для картинок (только если картинки включены)
         if: env.CHANNEL_CARDS != '0' && env.DRY != '1'
         run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      - name: Самопроверка сторожа (плохие посты ловятся, настоящие проходят)
+        run: python3 tools/channel-guard-test.py | tail -3
       - name: Пост
         run: |
           if [ "$DRY" = 1 ] || [ -z "$TELEGRAM_CHANNEL_ID" ]; then python3 tools/channel-posts.py | tee -a "$GITHUB_STEP_SUMMARY"; [ -z "$TELEGRAM_CHANNEL_ID" ] && echo 'нет TELEGRAM_CHANNEL_ID: показал, не отправил'; exit 0; fi
           python3 tools/channel-posts.py --send --max 1 ${ONLY:+--only "$ONLY"}
+      - name: Что не пустил сторож — Антону
+        if: always() && hashFiles('out/channel-guard.txt') != ''
+        run: node tools/notify.mjs "$(cat out/channel-guard.txt)" || true
       - name: Запомнить отправленное
         if: always() && env.DRY != '1' && env.TELEGRAM_CHANNEL_ID != ''
         run: "MEM_STRICT=1 bash tools/mem-save.sh data/channel-posted.json 'Канал: что уже постили'"

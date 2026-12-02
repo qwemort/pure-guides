@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import titlepage
 import exports
 import forecast
+import places as PL   # 03.12: места на языке страницы
 import tabs
 import streamers
 
@@ -214,11 +215,13 @@ def hubs(titles, sitemap):
         def card(t):
             d = t['release'].get('date')
             first = t['release'].get('first_anywhere')
-            dd = dt.date.fromisoformat(min(d, first) if (d and first) else d) if d else None
+            dd = dt.date.fromisoformat(d) if d else None   # 03.12 (R21): везде одна главная дата, как на странице тайтла
+            fd = dt.date.fromisoformat(first) if (d and first and first < d) else None   # самый ранний показ — подписью, не вместо даты
             st = (t.get('run') or {}).get('state')   # 03.12 (Гемини): «ONGOING» стоял у всего без даты (Zelda-слух, законченные)
             tag = titlepage.fmt(s, dd, False, True).upper() if dd else Hs['ongoing'] if st == 'ongoing' else Hs['ended'] if st == 'ended' else Hs['tba']
             return {'href': f"{prefix(lang)}/{t['media']}/{t['slug']}/", 'name': t['names'].get(lang) or t['names']['en'],
-                    'kind': t['legacy'].get('kind', 'film'), 'tag': tag, 'confirmed': t['release'].get('status') == 'confirmed', 'd': dd}
+                    'kind': t['legacy'].get('kind', 'film'), 'tag': tag, 'confirmed': t['release'].get('status') == 'confirmed', 'd': dd,
+                    'first': titlepage.fmt(s, fd) if fd else ''}
         cards = [card(t) for t in live]
         up = sorted((c for c in cards if c['d'] and c['d'] >= today), key=lambda c: c['d'])
         out = sorted((c for c in cards if c['d'] and today - dt.timedelta(days=30) <= c['d'] < today), key=lambda c: c['d'], reverse=True)
@@ -245,7 +248,7 @@ def hubs(titles, sitemap):
             if c['d'] and c['d'] >= today - dt.timedelta(days=7):
                 months.setdefault((c['d'].year, c['d'].month), []).append({**c, 'date': titlepage.fmt(s, c['d']), 'media': HUBS[lang][t['media'] + '_h']})
         ml = [{'label': f"{s['months'][m - 1]} {y}", 'rows': sorted(r, key=lambda x: x['d'])} for (y, m), r in sorted(months.items())]
-        page('calendar', Hs['cal_h'], Hs['cal_p'], [], tpl='calendar.html', months=ml, unconf=Hs['unconf'], **depth_kw('calendar', lang))
+        page('calendar', Hs['cal_h'], Hs['cal_p'], [], tpl='calendar.html', months=ml, unconf=Hs['unconf'], earliest=Hs['earliest'], **depth_kw('calendar', lang))
         home_page(lang, s, Hs, live, cards, today, titles)
         sitemap.setdefault(lang, []).append((BASE + prefix(lang) + '/', None))
 
@@ -288,7 +291,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     cal = sorted(({**c, 'date': titlepage.fmt(s, c['d']), 'media': Hs[t['media'] + '_h'], 'f': fmap[t['media']]}
                   for c, t in zip(cards, live) if c['d'] and 0 <= (c['d'] - today).days <= 30), key=lambda r: r['d'])[:8]
     # ГДЕСПОЙЛЕР.net: лента фактов «что и когда утекло / показали раньше срока» из intel (только тип, дата, тайтл: без текста заметок)
-    kinds = T['feed_t']; fpl = T['feed_pl']; feed = []
+    kinds = T['feed_t']; feed = []
     for c, t in zip(cards, live):
         if (t.get('run') or {}).get('state') == 'ended': continue   # завершённым тайтлам ленту не показываем
         for x in ((t.get('intel') or {}).get('facts') or []):
@@ -297,7 +300,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
             except ValueError: continue   # «2026-12-00»: день неизвестен (R18 это разрешает), в ленту не ставим
             if -45 <= (fd - today).days <= 14:
                 pl = x.get('place') or ''
-                news = kinds[x['type']] + (': ' + fpl.get(pl, pl) if pl and '.' not in pl and x['type'] in ('early_screening', 'world_premiere') else '')
+                news = kinds[x['type']] + (': ' + PL.loc(pl, lang) if PL.loc(pl, lang) and x['type'] in ('early_screening', 'world_premiere') else '')
                 feed.append({'d': fd, 'date': titlepage.fmt(s, fd, False, True), 'name': c['name'], 'href': c['href'], 'news': news, 'ok': x.get('status') == 'confirmed'})
     feed = sorted({(f['d'], f['href'], f['news']): f for f in feed}.values(), key=lambda f: (f['d'], f['name']), reverse=True)[:40]
     index = []
