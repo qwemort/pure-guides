@@ -271,6 +271,6 @@
  "cr_soon": "Fica claro depois das primeiras sessões (por volta de {date}). Aqui vai aparecer um simples “sim” ou “não”, sem detalhes, para você não precisar pesquisar e cair num resumo.",
  "cr_src": "Fontes: {hosts}",
  "cr_title": "{name}: tem cena pós-créditos? Resposta sem spoilers",
- "cr_desc": "Cena pós-créditos em {name}: {answer}",
+ "cr_desc": "{answer} E mais: como não esbarrar em spoilers antes de assistir.",
  "cr_one": "Por enquanto só uma fonte diz isso, estamos esperando uma segunda."
 }
