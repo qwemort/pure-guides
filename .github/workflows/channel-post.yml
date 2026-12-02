@@ -25,7 +25,7 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
       ONLY: ${{ github.event.inputs.only }}
-      CHANNEL_CARDS: ${{ vars.CHANNEL_CARDS }}   # картинки к крупным постам: переменная репозитория CHANNEL_CARDS=1 (после «да» Антона)
+      CHANNEL_CARDS: ${{ vars.CHANNEL_CARDS }}   # картинки включены (02.12, Антон); выключить: переменная репозитория CHANNEL_CARDS=0
       DRY: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry != '0' && '1' || '0' }}
     steps:
       - uses: actions/checkout@v5
@@ -34,7 +34,7 @@ jobs:
           git fetch -q origin intel-memory || exit 0
           git show origin/intel-memory:channel-posted.json > data/channel-posted.json 2>/dev/null || rm -f data/channel-posted.json
       - name: Браузер для картинок (только если картинки включены)
-        if: env.CHANNEL_CARDS == '1' && env.DRY != '1'
+        if: env.CHANNEL_CARDS != '0' && env.DRY != '1'
         run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
       - name: Пост
         run: |
