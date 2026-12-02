@@ -18,7 +18,7 @@ on:
         required: false
         default: '0'
   pull_request:   # самопроверка, когда меняют робота или ворота: проба на двух тайтлах, без выкладки и сообщений
-    paths: ['tools/title-intel.mjs', 'tools/intel-gate.mjs', 'tools/lib/spoiler-guard.mjs', '.github/workflows/title-intel.yml']
+    paths: ['tools/title-intel.mjs', 'tools/intel-gate.mjs', 'tools/lib/spoiler-guard.mjs', 'tools/lib/fact-sanity.mjs', 'tools/lib/threat.mjs', '.github/workflows/title-intel.yml']
 permissions:
   contents: write
   pull-requests: write

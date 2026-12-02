@@ -171,6 +171,8 @@ def main():
     import subprocess   # R24: сначала самопроверка проверок смысла на подставных страницах (tools/meaning-test.py)
     st = subprocess.run([sys.executable, str(R / 'tools/meaning-test.py')], capture_output=True, text=True)
     if st.returncode: B('R24', 'самопроверка проверок смысла не прошла: ' + (st.stdout.strip().splitlines() or ['?'])[-1] + ' (python3 tools/meaning-test.py)')
+    st2 = subprocess.run(['node', str(R / 'tools/fact-sanity-test.mjs')], capture_output=True, text=True)   # 03.12: правила правдивости фактов
+    if st2.returncode: B('R24', 'самопроверка правдивости фактов не прошла: ' + (st2.stdout.strip().splitlines() or ['?'])[-1] + ' (node tools/fact-sanity-test.mjs)')
     import meaning; meaning.check(pages, titles, C['wave0'], B, W)   # R20–R24: смысл, даты, порядок времени, язык (site/meaning.py)
 
     # R09 + R15: сравнение с прошлой сборкой

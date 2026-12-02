@@ -332,7 +332,7 @@
       {
         "type": "platform_later",
         "date": "2026-10-20",
-        "place": "United States",
+        "place": "Crunchyroll",
         "note": "English dub for the Elbaph arc premieres on Crunchyroll",
         "sources": [
           {
@@ -363,36 +363,8 @@
         "status": "confirmed"
       },
       {
-        "type": "release_country",
-        "date": "2026-11-29",
-        "place": "United States",
-        "note": "Chapter 1200 officially released on Manga Plus and Viz Media",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/one-piece-chapter-1200-release-date-spoilers-preview/",
-            "quote": "One Piece chapter 1200 will be released officially on November 29, 2026, in Shueisha's Weekly Shonen Jump Issue 53."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-12-06",
-        "place": "United States",
-        "note": "Chapter 1201 official English release date",
-        "sources": [
-          {
-            "host": "fandomwire.com",
-            "url": "https://fandomwire.com/one-piece-chapter-1201-release-date-guide/",
-            "quote": "the English chapter arriving on Sunday, December 6, 2026, and the Japanese release following on Monday, December 7, at midnight JST."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "platform_later",
-        "date": "2027-02-01",
+        "date": "",
         "place": "Netflix",
         "note": "Wit Studio's THE ONE PIECE remake debuts in February 2027",
         "sources": [
@@ -412,7 +384,7 @@
       {
         "type": "platform_later",
         "date": "2027-02-01",
-        "place": "United States",
+        "place": "Netflix",
         "note": "The One Piece remake series to premiere on Netflix",
         "sources": [
           {
@@ -425,7 +397,7 @@
       },
       {
         "type": "release_country",
-        "date": "2027-06-01",
+        "date": "",
         "place": "Japan",
         "note": "One Piece Film: God Valley opens in Japan next summer",
         "sources": [
@@ -439,7 +411,7 @@
       },
       {
         "type": "merch_leak",
-        "date": "2027-08-01",
+        "date": "",
         "place": "",
         "note": "LEGO One Piece sets reportedly releasing August 2027",
         "sources": [

@@ -315,36 +315,7 @@
   ],
   "intel": {
     "checked": "2026-11-28",
-    "facts": [
-      {
-        "type": "platform_later",
-        "date": "2025-03-21",
-        "place": "Apple TV",
-        "note": "Apple TV announced a Severance Season 3 renewal",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/severance-season-3-release-date-143000541.html",
-            "quote": "Apple TV announced a Severance Season 3 renewal on Friday, March 21, one day after Season 2's finale dropped."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "2026-07-21",
-        "place": "New Jersey",
-        "note": "Severance Season 3 production reportedly kicked off in late July 2026",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/severance-season-3-release-date-143000541.html",
-            "quote": "Yes! Severance Season 3 production reportedly kicked off in late July 2026."
-          }
-        ],
-        "status": "reported"
-      }
-    ],
+    "facts": [],
     "threat": null
   },
   "run": {

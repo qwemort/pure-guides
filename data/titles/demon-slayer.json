@@ -359,7 +359,7 @@
       {
         "type": "platform_later",
         "date": "2026-07-28",
-        "place": "United States",
+        "place": "Crunchyroll",
         "note": "Infinity Castle Part 1 released on Crunchyroll in July.",
         "sources": [
           {
@@ -387,7 +387,7 @@
       {
         "type": "platform_later",
         "date": "2026-07-29",
-        "place": "United States",
+        "place": "Crunchyroll",
         "note": "Crunchyroll streaming release for US audiences.",
         "sources": [
           {
@@ -401,7 +401,7 @@
       {
         "type": "platform_later",
         "date": "2026-09-28",
-        "place": "United States",
+        "place": "Netflix",
         "note": "Infinity Castle Part 1 coming to Netflix on September 28.",
         "sources": [
           {
@@ -420,41 +420,13 @@
       {
         "type": "platform_later",
         "date": "2026-10-13",
-        "place": "North America",
+        "place": "Prime Video",
         "note": "All four seasons of Demon Slayer available on Prime Video.",
         "sources": [
           {
             "host": "gamerant.com",
             "url": "https://gamerant.com/demon-slayer-prime-video-2026-release/",
             "quote": "All four seasons of the Demon Slayer anime... are now available to watch on Prime Video... went live on October 13, 2026."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "early_screening",
-        "date": "2026-12-19",
-        "place": "",
-        "note": "Demon Slayer featured at Jump Festa 2027 Super Stage Red",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/demon-slayer-infinity-castle-part-2-us-release-update/",
-            "quote": "This event will specifically take place on December 19, 2026, and it is here that we will finally get the release date of Demon Slayer: Infinity Castle Part 2."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "early_screening",
-        "date": "2026-12-20",
-        "place": "",
-        "note": "Demon Slayer panel at Jump Festa 2027",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/demon-slayer-infinity-castle-part-2-update-december-20/",
-            "quote": "It has been confirmed that Demon Slayer will get its own panel at Jump Festa 2027 on Day 2 of the event, which is on December 20, 2026."
           }
         ],
         "status": "reported"

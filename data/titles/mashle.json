@@ -347,25 +347,6 @@
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "release_country",
-        "date": "2027-03-19",
-        "place": "Japan",
-        "note": "Live-action movie release date in Japan",
-        "sources": [
-          {
-            "host": "comicbook.com",
-            "url": "https://comicbook.com/anime/news/new-mashle-live-action-movie-reveals-best-look-at-its-hero-yet/",
-            "quote": "The movie will hit the Japanese theatres on March 19th, 2027."
-          },
-          {
-            "host": "fandomwire.com",
-            "url": "https://fandomwire.com/mashle-magic-and-muscles-live-action-trailer-release-date-harry-potter-rival/",
-            "quote": "the adaptation will premiere on March 19, 2027, with Toho handling Japanese distribution."
-          }
-        ],
-        "status": "confirmed"
       }
     ],
     "threat": {

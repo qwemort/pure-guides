@@ -339,41 +339,13 @@
       {
         "type": "platform_later",
         "date": "2026-10-04",
-        "place": "Japan",
+        "place": "Prime Video",
         "note": "Available on additional platforms after Prime Video exclusive window",
         "sources": [
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/overgeared-episode-1-release-date-090000000.html",
             "quote": "After the expiration of exclusive rights for Prime Video, Overgeared Episode 1 will be made available to additional companies on October 4."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-26",
-        "place": "South Korea, Taiwan, Hong Kong, and Macao",
-        "note": "MMORPG Overgeared launches across specified regions",
-        "sources": [
-          {
-            "host": "invenglobal.com",
-            "url": "https://www.invenglobal.com/articles/28217/nexons-new-mmorpg-overgeared-launches-november-26",
-            "quote": "Nexon's new MMORPG 'Overgeared' will officially launch at midnight on November 26."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-26",
-        "place": "South Korea",
-        "note": "MMORPG game launch in South Korea, Taiwan, Hong Kong, and Macau",
-        "sources": [
-          {
-            "host": "invenglobal.com",
-            "url": "https://www.invenglobal.com/articles/29143/nexon-officially-launches-temppal-overgeared-on-pc-and-mobile",
-            "quote": "Nexon officially launched the MMORPG Temppal: Overgeared, developed by GrayGames, in Korea, Taiwan, Hong Kong, and Macau at midnight on November 26."
           }
         ],
         "status": "reported"

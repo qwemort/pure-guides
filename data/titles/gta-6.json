@@ -1080,22 +1080,8 @@
         "status": "reported"
       },
       {
-        "type": "release_country",
-        "date": "2026-12-11",
-        "place": "",
-        "note": "Original score physical editions and streaming release",
-        "sources": [
-          {
-            "host": "techjuice.pk",
-            "url": "https://www.techjuice.pk/gta-6-original-score-by-justice-hits-streaming-platforms-soon/",
-            "quote": "Rockstar will release the Grand Theft Auto VI (GTA 6) original score on December 11, 2026."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "platform_later",
-        "date": "2027-03-31",
+        "date": "",
         "place": "PC",
         "note": "Reportedly a PC release in Q1 2027",
         "sources": [
