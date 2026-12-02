@@ -1,16 +1,21 @@
 {
- "date": "2026-11-29",
- "version": "1.4.1",
- "source_commit": "f50601bd798ec2d73c04e7bfbddb6cf9a6321796",
+ "date": "2026-12-02",
+ "version": "1.5.0",
+ "source_commit": "1fdc82f510fa2d4ed1858c338688f0f515ff3d42",
  "probe_detected": true,
  "pages": [
   "YouTube",
-  "YouTube (главная)",
+  "YouTube home",
   "Reddit",
   "X",
-  "окно расширения",
-  "приветствие расширения"
+  "extension popup",
+  "extension welcome page"
  ],
  "extension_requests": 0,
- "requests": []
+ "requests": [],
+ "word_tests": {
+  "passed": 225,
+  "failed": 0
+ },
+ "run_url": "https://github.com/qwemort/pure-guides/actions/runs/46989795597"
 }
