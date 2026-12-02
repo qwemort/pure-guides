@@ -168,80 +168,10 @@ def main():
         if u not in sm_urls and 'noindex' not in d.meta_robots: B('R14', f'{u}: нет в sitemap')
         if u in sm_urls and 'noindex' in d.meta_robots: B('R14', f'{u}: noindex, но в sitemap')
 
-    # R20 смысл (03.12.2026, после разбора Гемини: «нахуя нам сотни проверок, если такое проходит»). Блокирует выкладку.
-    import html as _h
-    for u, (f, raw, d) in pages.items():
-        txt = _h.unescape(re.sub(r'<[^>]+>', ' ', raw))
-        if re.search(r'\b(in|:)\s+(Global|Worldwide|World)\b', txt) and re.search(r'premiere|прем|premiera|estreia', txt, re.I):
-            m = re.search(r'.{0,40}\b(in|:)\s+(Global|Worldwide|World)\b.{0,10}', txt)
-            if m and re.search(r'premiere|прем|premiera|estreia', m.group(0), re.I): B('R20', f'{u}: «премьера в Global» — для всего мира своя фраза: «{m.group(0).strip()}»')
-        if re.search(r'Spoiler index|GTA 6 guide|Mute lists</a>', raw) and re.search(r'<header', raw): B('R20', f'{u}: старая шапка/подвал сайта')
-        for row in re.findall(r'<tr class="lv-[^"]+">.*?</tr>', raw, re.S):
-            cells = re.findall(r'<td>(.*?)</td>', row, re.S)
-            if len(cells) >= 4:
-                ct = lambda c: re.sub(r'\s+', ' ', _h.unescape(re.sub(r'<[^>]+>', ' ', c))).strip()
-                nxt, clr = ct(cells[2]), ct(cells[3])
-                if re.match(r'^\S+ \d+ · \S+$', nxt) and nxt.split(' · ')[1] in ('out', 'вихід', 'выход', 'premiera', 'lançamento'):
-                    B('R20', f'{u}: «следующая опасность» без страны: «{nxt}»')
-                if 'PC' in clr or 'ПК' in clr:
-                    if not re.search(r'Game|Игра|Гра|Gra|Jogo', ct(cells[0])): B('R20', f'{u}: подпись про ПК у не-игры: «{ct(cells[0])[:40]}»')
-        if 'class="cv-bar">' in raw and re.search(r'class="cv-bar">[^<]+<', raw): B('R20', f'{u}: надпись обложки попала в текст страницы (описание в поиске)')
-    # следующая опасность позже «всё чисто» — по данным, на всех тайтлах
-    for t in titles:
-        th = (t.get('intel') or {}).get('threat') or {}
-        for x in (t.get('intel') or {}).get('facts', []):
-            if x['type'] == 'release_country' and x.get('date') and not (x.get('place') or '').strip():
-                W('R20w', f"{t['slug']}: выход {x['date']} без страны/платформы ({(x.get('note') or '')[:50]}) — на сайте не показывается")
-        if not t['release'].get('date') and not (t.get('run') or {}).get('state') and t['media'] in ('tv', 'anime'):
-            W('R20w', f"{t['slug']}: нет даты и нет «идёт/закончился» — в каталоге будет «даты нет»")
-
-    # R21 одна правда о дате (03.12.2026, контроль №2): у тайтла везде (каталоги, календарь, главная) та же главная дата, что на его странице.
-    #     Самый ранний показ в мире можно показать только с подписью («раньше всех»), не вместо главной даты.
-    import datetime as _dt
-    today = _dt.date.today()
-    href_t = {}
-    for t in titles:
-        for lg in C['wave0']:
-            href_t[('' if lg == 'en' else '/' + lg.lower()) + f"/{t['media']}/{t['slug']}/"] = t
-    day = lambda iso: int(iso[8:10])
-    pats = [(r'<a class="cv [^"]*ms-card" href="([^"]+)"><span class="cv-tag"><i[^>]*></i>([^<]+)</span>', 'каталог'),
-            (r'<span class="ms-st[^"]*">([^<]+)</span></span><a href="([^"]+)">', 'календарь'),
-            (r'<tr class="lv-[^"]+"><td><a href="([^"]+)"><b>[^<]*</b></a><span class="muted">([^<]+)</span>', 'главная')]
-    for u, (f, raw, d) in pages.items():
-        for rx, where in pats:
-            for m in re.finditer(rx, raw):
-                a, b = m.group(1), m.group(2)
-                href, shown = (b, a) if where == 'календарь' else (a, b)
-                t = href_t.get(href)
-                if not t or not t['release'].get('date'): continue
-                nums = [int(x) for x in re.findall(r'\b(\d{1,2})\b', shown)]
-                if nums and day(t['release']['date']) not in nums:
-                    B('R21', f"{u} ({where}): у «{t['names']['en']}» дата «{shown.strip()}», а на его странице {t['release']['date']}")
-    # R22 порядок времени (03.12.2026, контроль №3): даты угрозы идут по порядку, статус не противоречит сегодняшнему дню,
-    #     «Скоро выйдет» — только будущее, «Уже вышло» — только прошедшее.
-    for t in titles:
-        th = (t.get('intel') or {}).get('threat') or {}
-        rel = t['release'].get('date')
-        seq = [(k, th.get(k)) for k in ('whispers_from', 'leaking_from', 'everyone_knows_from', 'all_clear') if th.get(k)]
-        for (k1, d1), (k2, d2) in zip(seq, seq[1:]):
-            if d1 > d2: B('R22', f"{t['slug']}: {k1} {d1} позже {k2} {d2}")
-        if rel and th.get('all_clear') and th['all_clear'] < rel: B('R22', f"{t['slug']}: «всё чисто» {th['all_clear']} раньше выхода {rel}")
-        lv = th.get('level')
-        if rel and lv == 'everyone_knows' and rel > today.isoformat() and (t['release'].get('first_anywhere') or rel) > today.isoformat():
-            B('R22', f"{t['slug']}: «все знают», а выход только {rel}")
-        if rel and lv == 'quiet' and rel <= today.isoformat() and th.get('all_clear', '9') > today.isoformat():
-            B('R22', f"{t['slug']}: «тихо», а уже вышел {rel}")
-        run = (t.get('run') or {}).get('state')
-        if run == 'ended' and lv in ('whispers', 'leaking') and not (rel and rel >= today.isoformat()):
-            W('R22w', f"{t['slug']}: закончился, но уровень «{lv}» — проверить разведку")
-    for u, (f, raw, d) in pages.items():
-        kind = 'up' if re.search(r'/upcoming/$', u) else 'out' if re.search(r'/out-now/$', u) else None
-        if not kind: continue
-        for href in re.findall(r'<a class="cv [^"]*ms-card" href="([^"]+)"', raw):
-            t = href_t.get(href); rel = t and t['release'].get('date')
-            if not rel: continue
-            if kind == 'up' and rel < today.isoformat(): B('R22', f"{u}: «{t['names']['en']}» уже вышел ({rel}), а стоит в «Скоро выйдет»")
-            if kind == 'out' and rel >= today.isoformat(): B('R22', f"{u}: «{t['names']['en']}» выходит {rel}, а стоит в «Уже вышло»")
+    import subprocess   # R24: сначала самопроверка проверок смысла на подставных страницах (tools/meaning-test.py)
+    st = subprocess.run([sys.executable, str(R / 'tools/meaning-test.py')], capture_output=True, text=True)
+    if st.returncode: B('R24', 'самопроверка проверок смысла не прошла: ' + (st.stdout.strip().splitlines() or ['?'])[-1] + ' (python3 tools/meaning-test.py)')
+    import meaning; meaning.check(pages, titles, C['wave0'], B, W)   # R20–R24: смысл, даты, порядок времени, язык (site/meaning.py)
 
     # R09 + R15: сравнение с прошлой сборкой
     redirects = {l.split()[0] for l in (DIST / '_redirects').read_text(encoding='utf-8').splitlines() if l and not l.startswith('#')}

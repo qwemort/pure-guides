@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import titlepage
 import exports
 import forecast
+import places as PL   # 03.12: места на языке страницы
 import tabs
 import streamers
 
@@ -290,7 +291,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     cal = sorted(({**c, 'date': titlepage.fmt(s, c['d']), 'media': Hs[t['media'] + '_h'], 'f': fmap[t['media']]}
                   for c, t in zip(cards, live) if c['d'] and 0 <= (c['d'] - today).days <= 30), key=lambda r: r['d'])[:8]
     # ГДЕСПОЙЛЕР.net: лента фактов «что и когда утекло / показали раньше срока» из intel (только тип, дата, тайтл: без текста заметок)
-    kinds = T['feed_t']; fpl = T['feed_pl']; feed = []
+    kinds = T['feed_t']; feed = []
     for c, t in zip(cards, live):
         if (t.get('run') or {}).get('state') == 'ended': continue   # завершённым тайтлам ленту не показываем
         for x in ((t.get('intel') or {}).get('facts') or []):
@@ -299,7 +300,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
             except ValueError: continue   # «2026-12-00»: день неизвестен (R18 это разрешает), в ленту не ставим
             if -45 <= (fd - today).days <= 14:
                 pl = x.get('place') or ''
-                news = kinds[x['type']] + (': ' + fpl.get(pl, pl) if pl and '.' not in pl and x['type'] in ('early_screening', 'world_premiere') else '')
+                news = kinds[x['type']] + (': ' + PL.loc(pl, lang) if PL.loc(pl, lang) and x['type'] in ('early_screening', 'world_premiere') else '')
                 feed.append({'d': fd, 'date': titlepage.fmt(s, fd, False, True), 'name': c['name'], 'href': c['href'], 'news': news, 'ok': x.get('status') == 'confirmed'})
     feed = sorted({(f['d'], f['href'], f['news']): f for f in feed}.values(), key=lambda f: (f['d'], f['name']), reverse=True)[:40]
     index = []

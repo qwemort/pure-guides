@@ -1,0 +1,844 @@
+{
+ "_note": "Места из фактов разведки → 4 языка (сайт и канал). Единый источник с 03.12.2026; R23 в site/check.py блокирует место без перевода на uk/ru/pl/pt-BR страницах. Бренды и платформы не переводятся. Добавляя страну — все 4 языка.",
+ "places": {
+  "Anime Expo": {
+   "uk": "Anime Expo",
+   "ru": "Anime Expo",
+   "pl": "Anime Expo",
+   "pt-BR": "Anime Expo"
+  },
+  "Argentina": {
+   "uk": "Аргентина",
+   "ru": "Аргентина",
+   "pl": "Argentyna",
+   "pt-BR": "Argentina"
+  },
+  "Asia": {
+   "uk": "Азія",
+   "ru": "Азия",
+   "pl": "Azja",
+   "pt-BR": "Ásia"
+  },
+  "Australia": {
+   "uk": "Австралія",
+   "ru": "Австралия",
+   "pl": "Australia",
+   "pt-BR": "Austrália"
+  },
+  "Australia and New Zealand": {
+   "uk": "Австралія й Нова Зеландія",
+   "ru": "Австралия и Новая Зеландия",
+   "pl": "Australia i Nowa Zelandia",
+   "pt-BR": "Austrália e Nova Zelândia"
+  },
+  "Austria": {
+   "uk": "Австрія",
+   "ru": "Австрия",
+   "pl": "Austria",
+   "pt-BR": "Áustria"
+  },
+  "Bahrain": {
+   "uk": "Бахрейн",
+   "ru": "Бахрейн",
+   "pl": "Bahrajn",
+   "pt-BR": "Bahrein"
+  },
+  "Bangladesh": {
+   "uk": "Бангладеш",
+   "ru": "Бангладеш",
+   "pl": "Bangladesz",
+   "pt-BR": "Bangladesh"
+  },
+  "Bath, England": {
+   "uk": "Бат, Англія",
+   "ru": "Бат, Англия",
+   "pl": "Bath, Anglia",
+   "pt-BR": "Bath, Inglaterra"
+  },
+  "Belarus": {
+   "uk": "Білорусь",
+   "ru": "Беларусь",
+   "pl": "Białoruś",
+   "pt-BR": "Bielorrússia"
+  },
+  "Belgium": {
+   "uk": "Бельгія",
+   "ru": "Бельгия",
+   "pl": "Belgia",
+   "pt-BR": "Bélgica"
+  },
+  "Berlin": {
+   "uk": "Берлін",
+   "ru": "Берлин",
+   "pl": "Berlin",
+   "pt-BR": "Berlim"
+  },
+  "Berlin International Film Festival": {
+   "uk": "Берлінале",
+   "ru": "Берлинале",
+   "pl": "Berlinale",
+   "pt-BR": "Berlinale"
+  },
+  "Bolivia": {
+   "uk": "Болівія",
+   "ru": "Боливия",
+   "pl": "Boliwia",
+   "pt-BR": "Bolívia"
+  },
+  "Brazil": {
+   "uk": "Бразилія",
+   "ru": "Бразилия",
+   "pl": "Brazylia",
+   "pt-BR": "Brasil"
+  },
+  "Bulgaria": {
+   "uk": "Болгарія",
+   "ru": "Болгария",
+   "pl": "Bułgaria",
+   "pt-BR": "Bulgária"
+  },
+  "Canada": {
+   "uk": "Канада",
+   "ru": "Канада",
+   "pl": "Kanada",
+   "pt-BR": "Canadá"
+  },
+  "Cannes": {
+   "uk": "Канни",
+   "ru": "Канны",
+   "pl": "Cannes",
+   "pt-BR": "Cannes"
+  },
+  "Cannes Film Festival": {
+   "uk": "Каннський кінофестиваль",
+   "ru": "Каннский кинофестиваль",
+   "pl": "festiwal w Cannes",
+   "pt-BR": "Festival de Cannes"
+  },
+  "Chile": {
+   "uk": "Чилі",
+   "ru": "Чили",
+   "pl": "Chile",
+   "pt-BR": "Chile"
+  },
+  "China": {
+   "uk": "Китай",
+   "ru": "Китай",
+   "pl": "Chiny",
+   "pt-BR": "China"
+  },
+  "Colombia": {
+   "uk": "Колумбія",
+   "ru": "Колумбия",
+   "pl": "Kolumbia",
+   "pt-BR": "Colômbia"
+  },
+  "Costa Rica": {
+   "uk": "Коста-Рика",
+   "ru": "Коста-Рика",
+   "pl": "Kostaryka",
+   "pt-BR": "Costa Rica"
+  },
+  "Croatia": {
+   "uk": "Хорватія",
+   "ru": "Хорватия",
+   "pl": "Chorwacja",
+   "pt-BR": "Croácia"
+  },
+  "Cyprus": {
+   "uk": "Кіпр",
+   "ru": "Кипр",
+   "pl": "Cypr",
+   "pt-BR": "Chipre"
+  },
+  "Czech Republic": {
+   "uk": "Чехія",
+   "ru": "Чехия",
+   "pl": "Czechy",
+   "pt-BR": "Tchéquia"
+  },
+  "Czechia": {
+   "uk": "Чехія",
+   "ru": "Чехия",
+   "pl": "Czechy",
+   "pt-BR": "Tchéquia"
+  },
+  "Denmark": {
+   "uk": "Данія",
+   "ru": "Дания",
+   "pl": "Dania",
+   "pt-BR": "Dinamarca"
+  },
+  "Dominican Republic": {
+   "uk": "Домініканська Республіка",
+   "ru": "Доминиканская Республика",
+   "pl": "Dominikana",
+   "pt-BR": "República Dominicana"
+  },
+  "Ecuador": {
+   "uk": "Еквадор",
+   "ru": "Эквадор",
+   "pl": "Ekwador",
+   "pt-BR": "Equador"
+  },
+  "Egypt": {
+   "uk": "Єгипет",
+   "ru": "Египет",
+   "pl": "Egipt",
+   "pt-BR": "Egito"
+  },
+  "England": {
+   "uk": "Англія",
+   "ru": "Англия",
+   "pl": "Anglia",
+   "pt-BR": "Inglaterra"
+  },
+  "Estonia": {
+   "uk": "Естонія",
+   "ru": "Эстония",
+   "pl": "Estonia",
+   "pt-BR": "Estônia"
+  },
+  "Europe": {
+   "uk": "Європа",
+   "ru": "Европа",
+   "pl": "Europa",
+   "pt-BR": "Europa"
+  },
+  "Finland": {
+   "uk": "Фінляндія",
+   "ru": "Финляндия",
+   "pl": "Finlandia",
+   "pt-BR": "Finlândia"
+  },
+  "France": {
+   "uk": "Франція",
+   "ru": "Франция",
+   "pl": "Francja",
+   "pt-BR": "França"
+  },
+  "Georgia": {
+   "uk": "Грузія",
+   "ru": "Грузия",
+   "pl": "Gruzja",
+   "pt-BR": "Geórgia"
+  },
+  "Germany": {
+   "uk": "Німеччина",
+   "ru": "Германия",
+   "pl": "Niemcy",
+   "pt-BR": "Alemanha"
+  },
+  "Greece": {
+   "uk": "Греція",
+   "ru": "Греция",
+   "pl": "Grecja",
+   "pt-BR": "Grécia"
+  },
+  "Guatemala": {
+   "uk": "Гватемала",
+   "ru": "Гватемала",
+   "pl": "Gwatemala",
+   "pt-BR": "Guatemala"
+  },
+  "Hollywood": {
+   "uk": "Голлівуд",
+   "ru": "Голливуд",
+   "pl": "Hollywood",
+   "pt-BR": "Hollywood"
+  },
+  "Hong Kong": {
+   "uk": "Гонконг",
+   "ru": "Гонконг",
+   "pl": "Hongkong",
+   "pt-BR": "Hong Kong"
+  },
+  "Hungary": {
+   "uk": "Угорщина",
+   "ru": "Венгрия",
+   "pl": "Węgry",
+   "pt-BR": "Hungria"
+  },
+  "Iceland": {
+   "uk": "Ісландія",
+   "ru": "Исландия",
+   "pl": "Islandia",
+   "pt-BR": "Islândia"
+  },
+  "India": {
+   "uk": "Індія",
+   "ru": "Индия",
+   "pl": "Indie",
+   "pt-BR": "Índia"
+  },
+  "Indonesia": {
+   "uk": "Індонезія",
+   "ru": "Индонезия",
+   "pl": "Indonezja",
+   "pt-BR": "Indonésia"
+  },
+  "Ireland": {
+   "uk": "Ірландія",
+   "ru": "Ирландия",
+   "pl": "Irlandia",
+   "pt-BR": "Irlanda"
+  },
+  "Israel": {
+   "uk": "Ізраїль",
+   "ru": "Израиль",
+   "pl": "Izrael",
+   "pt-BR": "Israel"
+  },
+  "Italy": {
+   "uk": "Італія",
+   "ru": "Италия",
+   "pl": "Włochy",
+   "pt-BR": "Itália"
+  },
+  "Japan": {
+   "uk": "Японія",
+   "ru": "Япония",
+   "pl": "Japonia",
+   "pt-BR": "Japão"
+  },
+  "Jordan": {
+   "uk": "Йорданія",
+   "ru": "Иордания",
+   "pl": "Jordania",
+   "pt-BR": "Jordânia"
+  },
+  "Kazakhstan": {
+   "uk": "Казахстан",
+   "ru": "Казахстан",
+   "pl": "Kazachstan",
+   "pt-BR": "Cazaquistão"
+  },
+  "Kuwait": {
+   "uk": "Кувейт",
+   "ru": "Кувейт",
+   "pl": "Kuwejt",
+   "pt-BR": "Kuwait"
+  },
+  "Latin America": {
+   "uk": "Латинська Америка",
+   "ru": "Латинская Америка",
+   "pl": "Ameryka Łacińska",
+   "pt-BR": "América Latina"
+  },
+  "Latvia": {
+   "uk": "Латвія",
+   "ru": "Латвия",
+   "pl": "Łotwa",
+   "pt-BR": "Letônia"
+  },
+  "Lebanon": {
+   "uk": "Ліван",
+   "ru": "Ливан",
+   "pl": "Liban",
+   "pt-BR": "Líbano"
+  },
+  "Lithuania": {
+   "uk": "Литва",
+   "ru": "Литва",
+   "pl": "Litwa",
+   "pt-BR": "Lituânia"
+  },
+  "London": {
+   "uk": "Лондон",
+   "ru": "Лондон",
+   "pl": "Londyn",
+   "pt-BR": "Londres"
+  },
+  "Los Angeles": {
+   "uk": "Лос-Анджелес",
+   "ru": "Лос-Анджелес",
+   "pl": "Los Angeles",
+   "pt-BR": "Los Angeles"
+  },
+  "Luxembourg": {
+   "uk": "Люксембург",
+   "ru": "Люксембург",
+   "pl": "Luksemburg",
+   "pt-BR": "Luxemburgo"
+  },
+  "Macao": {
+   "uk": "Макао",
+   "ru": "Макао",
+   "pl": "Makau",
+   "pt-BR": "Macau"
+  },
+  "Malaysia": {
+   "uk": "Малайзія",
+   "ru": "Малайзия",
+   "pl": "Malezja",
+   "pt-BR": "Malásia"
+  },
+  "Malta": {
+   "uk": "Мальта",
+   "ru": "Мальта",
+   "pl": "Malta",
+   "pt-BR": "Malta"
+  },
+  "Mexico": {
+   "uk": "Мексика",
+   "ru": "Мексика",
+   "pl": "Meksyk",
+   "pt-BR": "México"
+  },
+  "Moldova": {
+   "uk": "Молдова",
+   "ru": "Молдова",
+   "pl": "Mołdawia",
+   "pt-BR": "Moldávia"
+  },
+  "Mongolia": {
+   "uk": "Монголія",
+   "ru": "Монголия",
+   "pl": "Mongolia",
+   "pt-BR": "Mongólia"
+  },
+  "Morocco": {
+   "uk": "Марокко",
+   "ru": "Марокко",
+   "pl": "Maroko",
+   "pt-BR": "Marrocos"
+  },
+  "Nepal": {
+   "uk": "Непал",
+   "ru": "Непал",
+   "pl": "Nepal",
+   "pt-BR": "Nepal"
+  },
+  "Netherlands": {
+   "uk": "Нідерланди",
+   "ru": "Нидерланды",
+   "pl": "Holandia",
+   "pt-BR": "Países Baixos"
+  },
+  "New Jersey": {
+   "uk": "Нью-Джерсі",
+   "ru": "Нью-Джерси",
+   "pl": "New Jersey",
+   "pt-BR": "Nova Jersey"
+  },
+  "New York": {
+   "uk": "Нью-Йорк",
+   "ru": "Нью-Йорк",
+   "pl": "Nowy Jork",
+   "pt-BR": "Nova York"
+  },
+  "New York City": {
+   "uk": "Нью-Йорк",
+   "ru": "Нью-Йорк",
+   "pl": "Nowy Jork",
+   "pt-BR": "Nova York"
+  },
+  "New York Film Festival": {
+   "uk": "Нью-Йоркський кінофестиваль",
+   "ru": "Нью-Йоркский кинофестиваль",
+   "pl": "festiwal filmowy w Nowym Jorku",
+   "pt-BR": "Festival de Cinema de Nova York"
+  },
+  "New Zealand": {
+   "uk": "Нова Зеландія",
+   "ru": "Новая Зеландия",
+   "pl": "Nowa Zelandia",
+   "pt-BR": "Nova Zelândia"
+  },
+  "Nigeria": {
+   "uk": "Нігерія",
+   "ru": "Нигерия",
+   "pl": "Nigeria",
+   "pt-BR": "Nigéria"
+  },
+  "North America": {
+   "uk": "Північна Америка",
+   "ru": "Северная Америка",
+   "pl": "Ameryka Północna",
+   "pt-BR": "América do Norte"
+  },
+  "North Macedonia": {
+   "uk": "Північна Македонія",
+   "ru": "Северная Македония",
+   "pl": "Macedonia Północna",
+   "pt-BR": "Macedônia do Norte"
+  },
+  "Norway": {
+   "uk": "Норвегія",
+   "ru": "Норвегия",
+   "pl": "Norwegia",
+   "pt-BR": "Noruega"
+  },
+  "Oman": {
+   "uk": "Оман",
+   "ru": "Оман",
+   "pl": "Oman",
+   "pt-BR": "Omã"
+  },
+  "Online": {
+   "uk": "онлайн",
+   "ru": "онлайн",
+   "pl": "online",
+   "pt-BR": "online"
+  },
+  "PC": {
+   "uk": "ПК",
+   "ru": "ПК",
+   "pl": "PC",
+   "pt-BR": "PC"
+  },
+  "Pakistan": {
+   "uk": "Пакистан",
+   "ru": "Пакистан",
+   "pl": "Pakistan",
+   "pt-BR": "Paquistão"
+  },
+  "Panama": {
+   "uk": "Панама",
+   "ru": "Панама",
+   "pl": "Panama",
+   "pt-BR": "Panamá"
+  },
+  "Paraguay": {
+   "uk": "Парагвай",
+   "ru": "Парагвай",
+   "pl": "Paragwaj",
+   "pt-BR": "Paraguai"
+  },
+  "Paris": {
+   "uk": "Париж",
+   "ru": "Париж",
+   "pl": "Paryż",
+   "pt-BR": "Paris"
+  },
+  "People's Republic of China": {
+   "uk": "Китай",
+   "ru": "Китай",
+   "pl": "Chiny",
+   "pt-BR": "China"
+  },
+  "Peru": {
+   "uk": "Перу",
+   "ru": "Перу",
+   "pl": "Peru",
+   "pt-BR": "Peru"
+  },
+  "Philippines": {
+   "uk": "Філіппіни",
+   "ru": "Филиппины",
+   "pl": "Filipiny",
+   "pt-BR": "Filipinas"
+  },
+  "Poland": {
+   "uk": "Польща",
+   "ru": "Польша",
+   "pl": "Polska",
+   "pt-BR": "Polônia"
+  },
+  "Portugal": {
+   "uk": "Португалія",
+   "ru": "Португалия",
+   "pl": "Portugalia",
+   "pt-BR": "Portugal"
+  },
+  "Puerto Rico": {
+   "uk": "Пуерто-Рико",
+   "ru": "Пуэрто-Рико",
+   "pl": "Portoryko",
+   "pt-BR": "Porto Rico"
+  },
+  "Qatar": {
+   "uk": "Катар",
+   "ru": "Катар",
+   "pl": "Katar",
+   "pt-BR": "Catar"
+  },
+  "Romania": {
+   "uk": "Румунія",
+   "ru": "Румыния",
+   "pl": "Rumunia",
+   "pt-BR": "Romênia"
+  },
+  "Russia": {
+   "uk": "Росія",
+   "ru": "Россия",
+   "pl": "Rosja",
+   "pt-BR": "Rússia"
+  },
+  "Saudi Arabia": {
+   "uk": "Саудівська Аравія",
+   "ru": "Саудовская Аравия",
+   "pl": "Arabia Saudyjska",
+   "pt-BR": "Arábia Saudita"
+  },
+  "Seoul": {
+   "uk": "Сеул",
+   "ru": "Сеул",
+   "pl": "Seul",
+   "pt-BR": "Seul"
+  },
+  "Serbia": {
+   "uk": "Сербія",
+   "ru": "Сербия",
+   "pl": "Serbia",
+   "pt-BR": "Sérvia"
+  },
+  "Singapore": {
+   "uk": "Сінгапур",
+   "ru": "Сингапур",
+   "pl": "Singapur",
+   "pt-BR": "Singapura"
+  },
+  "Slovakia": {
+   "uk": "Словаччина",
+   "ru": "Словакия",
+   "pl": "Słowacja",
+   "pt-BR": "Eslováquia"
+  },
+  "Slovenia": {
+   "uk": "Словенія",
+   "ru": "Словения",
+   "pl": "Słowenia",
+   "pt-BR": "Eslovênia"
+  },
+  "South Africa": {
+   "uk": "ПАР",
+   "ru": "ЮАР",
+   "pl": "RPA",
+   "pt-BR": "África do Sul"
+  },
+  "South Korea": {
+   "uk": "Південна Корея",
+   "ru": "Южная Корея",
+   "pl": "Korea Południowa",
+   "pt-BR": "Coreia do Sul"
+  },
+  "South Korea, Taiwan, Hong Kong, and Macao": {
+   "uk": "Південна Корея, Тайвань, Гонконг і Макао",
+   "ru": "Южная Корея, Тайвань, Гонконг и Макао",
+   "pl": "Korea Południowa, Tajwan, Hongkong i Makau",
+   "pt-BR": "Coreia do Sul, Taiwan, Hong Kong e Macau"
+  },
+  "Spain": {
+   "uk": "Іспанія",
+   "ru": "Испания",
+   "pl": "Hiszpania",
+   "pt-BR": "Espanha"
+  },
+  "Sri Lanka": {
+   "uk": "Шрі-Ланка",
+   "ru": "Шри-Ланка",
+   "pl": "Sri Lanka",
+   "pt-BR": "Sri Lanka"
+  },
+  "Sundance Film Festival": {
+   "uk": "фестиваль «Санденс»",
+   "ru": "фестиваль «Сандэнс»",
+   "pl": "festiwal Sundance",
+   "pt-BR": "Festival de Sundance"
+  },
+  "Sweden": {
+   "uk": "Швеція",
+   "ru": "Швеция",
+   "pl": "Szwecja",
+   "pt-BR": "Suécia"
+  },
+  "Switzerland": {
+   "uk": "Швейцарія",
+   "ru": "Швейцария",
+   "pl": "Szwajcaria",
+   "pt-BR": "Suíça"
+  },
+  "Sydney": {
+   "uk": "Сідней",
+   "ru": "Сидней",
+   "pl": "Sydney",
+   "pt-BR": "Sydney"
+  },
+  "TCL Chinese Theatre in Hollywood": {
+   "uk": "кінотеатр TCL Chinese у Голлівуді",
+   "ru": "кинотеатр TCL Chinese в Голливуде",
+   "pl": "kino TCL Chinese w Hollywood",
+   "pt-BR": "TCL Chinese Theatre em Hollywood"
+  },
+  "Taiwan": {
+   "uk": "Тайвань",
+   "ru": "Тайвань",
+   "pl": "Tajwan",
+   "pt-BR": "Taiwan"
+  },
+  "Telluride": {
+   "uk": "Теллурайд",
+   "ru": "Теллурайд",
+   "pl": "Telluride",
+   "pt-BR": "Telluride"
+  },
+  "Telluride Film Festival": {
+   "uk": "кінофестиваль у Теллурайді",
+   "ru": "кинофестиваль в Теллурайде",
+   "pl": "festiwal w Telluride",
+   "pt-BR": "Festival de Telluride"
+  },
+  "Thailand": {
+   "uk": "Таїланд",
+   "ru": "Таиланд",
+   "pl": "Tajlandia",
+   "pt-BR": "Tailândia"
+  },
+  "Theaters": {
+   "uk": "кінотеатри",
+   "ru": "кинотеатры",
+   "pl": "kina",
+   "pt-BR": "cinemas"
+  },
+  "Tokyo": {
+   "uk": "Токіо",
+   "ru": "Токио",
+   "pl": "Tokio",
+   "pt-BR": "Tóquio"
+  },
+  "Toronto": {
+   "uk": "Торонто",
+   "ru": "Торонто",
+   "pl": "Toronto",
+   "pt-BR": "Toronto"
+  },
+  "Toronto International Film Festival": {
+   "uk": "Торонтський кінофестиваль",
+   "ru": "Торонтский кинофестиваль",
+   "pl": "festiwal w Toronto",
+   "pt-BR": "Festival de Toronto"
+  },
+  "Turkey": {
+   "uk": "Туреччина",
+   "ru": "Турция",
+   "pl": "Turcja",
+   "pt-BR": "Turquia"
+  },
+  "Türkiye": {
+   "uk": "Туреччина",
+   "ru": "Турция",
+   "pl": "Turcja",
+   "pt-BR": "Turquia"
+  },
+  "UAE": {
+   "uk": "ОАЕ",
+   "ru": "ОАЭ",
+   "pl": "ZEA",
+   "pt-BR": "Emirados Árabes"
+  },
+  "Ukraine": {
+   "uk": "Україна",
+   "ru": "Украина",
+   "pl": "Ukraina",
+   "pt-BR": "Ucrânia"
+  },
+  "United Arab Emirates": {
+   "uk": "ОАЕ",
+   "ru": "ОАЭ",
+   "pl": "ZEA",
+   "pt-BR": "Emirados Árabes"
+  },
+  "United Kingdom": {
+   "uk": "Британія",
+   "ru": "Великобритания",
+   "pl": "Wielka Brytania",
+   "pt-BR": "Reino Unido"
+  },
+  "United States": {
+   "uk": "США",
+   "ru": "США",
+   "pl": "USA",
+   "pt-BR": "EUA"
+  },
+  "United States and United Kingdom": {
+   "uk": "США й Британія",
+   "ru": "США и Великобритания",
+   "pl": "USA i Wielka Brytania",
+   "pt-BR": "EUA e Reino Unido"
+  },
+  "Uruguay": {
+   "uk": "Уругвай",
+   "ru": "Уругвай",
+   "pl": "Urugwaj",
+   "pt-BR": "Uruguai"
+  },
+  "Venezuela": {
+   "uk": "Венесуела",
+   "ru": "Венесуэла",
+   "pl": "Wenezuela",
+   "pt-BR": "Venezuela"
+  },
+  "Venice": {
+   "uk": "Венеція",
+   "ru": "Венеция",
+   "pl": "Wenecja",
+   "pt-BR": "Veneza"
+  },
+  "Venice Film Festival": {
+   "uk": "Венеційський кінофестиваль",
+   "ru": "Венецианский кинофестиваль",
+   "pl": "festiwal w Wenecji",
+   "pt-BR": "Festival de Veneza"
+  },
+  "Vietnam": {
+   "uk": "Вʼєтнам",
+   "ru": "Вьетнам",
+   "pl": "Wietnam",
+   "pt-BR": "Vietnã"
+  },
+  "Windows": {
+   "uk": "ПК",
+   "ru": "ПК",
+   "pl": "PC",
+   "pt-BR": "PC"
+  }
+ },
+ "brands": [
+  "AMC",
+  "Amazon Prime Video",
+  "Anime Expo",
+  "Apple TV",
+  "Apple TV+",
+  "Cinemark",
+  "Cineworld",
+  "Comic-Con",
+  "Crunchyroll",
+  "Disney+",
+  "FOX",
+  "Fox",
+  "Gamescom",
+  "HBO",
+  "HBO Max",
+  "Hulu",
+  "IMAX",
+  "Max",
+  "Netflix",
+  "New York Comic Con",
+  "Nintendo Switch",
+  "Nintendo Switch 2",
+  "PS5",
+  "Paramount+",
+  "Paramount+ Premium",
+  "Peacock",
+  "PlayStation 5",
+  "PlayStation 5 and Xbox Series X/S",
+  "Prime Video",
+  "Regal",
+  "San Diego Comic-Con",
+  "Steam",
+  "Summer Game Fest",
+  "The Game Awards",
+  "Tokyo Game Show",
+  "Xbox Series X/S",
+  "YouTube"
+ ],
+ "global": [
+  "worldwide",
+  "Worldwide",
+  "global",
+  "Global",
+  "world",
+  "World"
+ ]
+}

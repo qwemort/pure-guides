@@ -15,6 +15,7 @@ def L(lang):
     return _FC.get(lang) or _FC['en']
 
 LEVELS = [('quiet', 'Quiet'), ('whispers', 'Whispers'), ('leaking', 'Leaking'), ('everyone_knows', 'Everyone knows')]
+import places as PL   # 03.12: места на языке страницы (data/places.json)
 MAIN = {'united states', 'us', 'usa', 'worldwide', 'global', 'world', ''}
 GLOBAL = {'worldwide', 'global', 'world', 'international', 'everywhere'}   # 03.12: «world premiere in Global» (Гемини)
 is_global = lambda pl: (pl or '').strip().lower() in GLOBAL
@@ -49,15 +50,16 @@ def _items(t, facts, today, lang='en'):
     out = []
     early = {}
     for f in facts:
-        if f['type'] == 'release_country' and f.get('date') and rel and f['date'] < rel and f.get('place', '').lower() not in MAIN:
-            early.setdefault(f['date'], []).append(f['place'])
+        if f['type'] == 'release_country' and f.get('date') and rel and f['date'] < rel and f.get('place', '').lower() not in MAIN and not PL.junk(f.get('place')):
+            early.setdefault(f['date'], []).append(PL.loc(f['place'], lang))
     for f in facts:
-        dt, ty, pl = f.get('date', ''), f['type'], f.get('place', '')
+        dt, ty, raw = f.get('date', ''), f['type'], f.get('place', '')
+        pl = PL.loc(raw, lang)
         if dt and _d(dt) and _d(dt) < today:
             continue
         when = f_(dt) if dt else l['announced']
         if ty == 'world_premiere':
-            out.append((dt or '0', (l['world_in'].format(when=when, p=escape(pl)) if pl and not is_global(pl) else l['world'].format(when=when)), l['world_s']))
+            out.append((dt or '0', (l['world_in'].format(when=when, p=escape(pl)) if pl and not is_global(raw) else l['world'].format(when=when)), l['world_s']))
         elif ty == 'review_embargo':
             out.append((dt or '0', l['review'].format(when=when), l['review_s']))
         elif ty == 'social_embargo':
@@ -69,7 +71,7 @@ def _items(t, facts, today, lang='en'):
                 continue   # ранний показ дальше 10 дней до выхода — узкий зал, не волна (Dune, 28.11)
             out.append((dt or '0', (l['early_in'].format(when=when, p=escape(pl)) if pl else l['early'].format(when=when)), l['early_s']))
         elif ty == 'platform_later':
-            out.append((dt or '0', f"{when} · {escape(pl or l['later_def'])}", escape(f.get('note', ''))))
+            out.append((dt or '0', f"{when} · {escape(pl or l['later_def'])}", escape(f.get('note', '')) if lang == 'en' else ''))   # 03.12: заметки разведки только английские
         elif ty in ('leak', 'merch_leak'):
             if dt and _d(dt) and (today - _d(dt)).days > 180: continue
             out.append(('0', l['now_merch'] if ty == 'merch_leak' else l['now_leaks'], escape(f.get('note', '')) if lang == 'en' else ''))
@@ -134,16 +136,16 @@ def render(t, chips, cta_href, lang='en', today=None, cta_text=None):
     items = _items(t, facts, today, lang)
     lis = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for _, a, b in items) or f"<li><b>{l['nothing']}</b><span>{l['nothing_s']}</span></li>"
     rows = []
-    for f in sorted([f for f in facts if f['type'] == 'release_country' and f.get('date') and (f.get('place') or '').strip()], key=lambda f: f['date']):
-        if len(rows) < 3 and f['place'] not in [r[0] for r in rows]:
-            rows.append((f['place'], f_(f['date'])))
+    for f in sorted([f for f in facts if f['type'] == 'release_country' and f.get('date') and not PL.junk(f.get('place'))], key=lambda f: f['date']):
+        if len(rows) < 3 and f['place'] not in [r[2] for r in rows]:
+            rows.append((PL.loc(f['place'], lang), f_(f['date']), f['place']))
     # 03.12 (Гемини): страна раньше главного выхода — с подписью «Раньше всех», иначе «Czech Republic» выглядит как ошибка
     if len(rows) > 1 and rel:
-        f0 = min((f for f in facts if f['type'] == 'release_country' and f.get('place') == rows[0][0] and f.get('date')), key=lambda f: f['date'])
-        if f0['date'] < rel and rows[0][0].lower() not in MAIN:
-            rows[0] = (l['earliest'].format(p=rows[0][0]), rows[0][1])
+        f0 = min((f for f in facts if f['type'] == 'release_country' and f.get('place') == rows[0][2] and f.get('date')), key=lambda f: f['date'])
+        if f0['date'] < rel and rows[0][2].lower() not in MAIN:
+            rows[0] = (l['earliest'].format(p=rows[0][0]), rows[0][1], rows[0][2])
     hosts = sorted({s['host'] for f in facts for s in f.get('sources', []) if s.get('host')})
-    dl = ''.join(f'<div><dt>{escape(p)}</dt><dd>{d}</dd></div>' for p, d in rows)
+    dl = ''.join(f'<div><dt>{escape(p)}</dt><dd>{d}</dd></div>' for p, d, _ in rows)
     dl += f'<div><dt>{l["checked"]}</dt><dd>{f_(intel.get("checked", ""))} · {l["sources_n"].format(n=len(hosts))}</dd></div>'
     src = ' · '.join(f'<a href="{escape(s["url"])}" rel="nofollow noopener">{escape(s["host"])}</a>'
                      for s in {s['host']: s for f in facts for s in f.get('sources', []) if s.get('url')}.values())
@@ -315,7 +317,8 @@ def home_rows(titles, href_of, today=None, lang='en'):
         for x in sorted([x for x in it.get('facts', []) if x.get('date') and x['type'] in EVN and _d(x['date']) and _d(x['date']) >= today], key=lambda x: x['date']):
             if x['type'] == 'early_screening' and (rel - _d(x['date'])).days > 10:
                 continue
-            pl = (x.get('place') or '').strip()
+            raw = (x.get('place') or '').strip()
+            pl = PL.loc(raw, lang)
             if x['type'] in ('release_country', 'platform_later') and not pl:
                 continue   # 03.12: «Dec 11 · out» без страны (у GTA 6 это был саундтрек) — не событие опасности
             if _d(x['date']) > _d(th['all_clear']) and x['type'] != 'platform_later':
@@ -324,7 +327,7 @@ def home_rows(titles, href_of, today=None, lang='en'):
                 if x['type'] == 'platform_later':
                     lab = l['plat_rel'].format(p=pl)
                 elif pl and x['type'] in ('release_country', 'world_premiere'):
-                    lab = l['evn'][x['type']] if (x['type'] == 'world_premiere' and is_global(pl)) else l['evn'][x['type']] + (l['worldwide'] if is_global(pl) else l['in_p'].format(p=pl))
+                    lab = l['evn'][x['type']] if (x['type'] == 'world_premiere' and is_global(raw)) else l['evn'][x['type']] + (l['worldwide'] if is_global(raw) else l['in_p'].format(p=pl))
                 else:
                     lab = l['evn'][x['type']]
                 nxt = (_d(x['date']), lab)

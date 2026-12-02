@@ -60,8 +60,7 @@
      "early_screening": "Early screening",
      "review_embargo": "Reviews go live",
      "world_premiere": "World premiere"
-    },
-    "feed_pl": {}
+    }
    },
    "ended": "ENDED",
    "tba": "DATE TBA",
@@ -126,18 +125,6 @@
      "early_screening": "Ранний показ",
      "review_embargo": "Открываются рецензии",
      "world_premiere": "Мировая премьера"
-    },
-    "feed_pl": {
-     "Australia": "Австралия",
-     "India": "Индия",
-     "Japan": "Япония",
-     "London": "Лондон",
-     "Los Angeles": "Лос-Анджелес",
-     "New York City": "Нью-Йорк",
-     "United Arab Emirates": "ОАЭ",
-     "United Kingdom": "Великобритания",
-     "United States": "США",
-     "United States and United Kingdom": "США и Великобритания"
     }
    },
    "ended": "ЗАВЕРШЁН",
@@ -203,18 +190,6 @@
      "early_screening": "Ранній показ",
      "review_embargo": "Відкриваються рецензії",
      "world_premiere": "Світова прем’єра"
-    },
-    "feed_pl": {
-     "Australia": "Австралія",
-     "India": "Індія",
-     "Japan": "Японія",
-     "London": "Лондон",
-     "Los Angeles": "Лос-Анджелес",
-     "New York City": "Нью-Йорк",
-     "United Arab Emirates": "ОАЕ",
-     "United Kingdom": "Британія",
-     "United States": "США",
-     "United States and United Kingdom": "США й Британія"
     }
    },
    "ended": "ЗАВЕРШЕНО",
@@ -280,18 +255,6 @@
      "early_screening": "Wczesny pokaz",
      "review_embargo": "Odblokowanie recenzji",
      "world_premiere": "Światowa premiera"
-    },
-    "feed_pl": {
-     "Australia": "Australia",
-     "India": "Indie",
-     "Japan": "Japonia",
-     "London": "Londyn",
-     "Los Angeles": "Los Angeles",
-     "New York City": "Nowy Jork",
-     "United Arab Emirates": "ZEA",
-     "United Kingdom": "Wielka Brytania",
-     "United States": "USA",
-     "United States and United Kingdom": "USA i Wielka Brytania"
     }
    },
    "ended": "ZAKOŃCZONY",
@@ -357,18 +320,6 @@
      "early_screening": "Sessão antecipada",
      "review_embargo": "Críticas liberadas",
      "world_premiere": "Estreia mundial"
-    },
-    "feed_pl": {
-     "Australia": "Austrália",
-     "India": "Índia",
-     "Japan": "Japão",
-     "London": "Londres",
-     "Los Angeles": "Los Angeles",
-     "New York City": "Nova York",
-     "United Arab Emirates": "Emirados Árabes",
-     "United Kingdom": "Reino Unido",
-     "United States": "EUA",
-     "United States and United Kingdom": "EUA e Reino Unido"
     }
    },
    "ended": "ENCERRADO",
