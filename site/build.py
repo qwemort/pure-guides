@@ -202,6 +202,13 @@ def hubs(titles, sitemap):
         sitemap.setdefault(lang, []).append((BASE + prefix(lang) + '/', None))
 
 
+# 02.12.2026, Антон: ссылка на Telegram-канал «Де спойлер?» на uk-страницах (своя ссылка-приглашение «site» — считаем, сколько пришло с сайта).
+try:
+    TG_SITE = json.loads((R / 'data/channel-links.json').read_text(encoding='utf-8')).get('site', '')
+except (OSError, ValueError):
+    TG_SITE = ''
+
+
 def home_page(lang, s, Hs, live, cards, today, titles):
     """Шаг 5: главная. Фиксированный бюджет: 6 карточек радара, ≤8 строк календаря, 4 плитки, ~45 ссылок."""
     import datetime as dt
@@ -259,7 +266,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     ctx = {**common(lang, C['wave0'], home), 'main_class': 'ms-home'}
     danger = forecast.home_html(forecast.home_rows(titles, lambda t: f"{prefix(lang if lang in title_langs(t) else 'en')}/{t['media']}/{t['slug']}/", today, lang), today, lang)   # «Опасно на этой неделе», 28.11.2026
     html = env.get_template('home.html').render(**ctx, title=T['title'], description=T['desc'], canonical=BASE + home(lang), T=T,
-        danger_html=danger, feed=feed,
+        danger_html=danger, feed=feed, tg=(TG_SITE if lang == 'uk' else ''),
         index=json.dumps(index, ensure_ascii=False).replace('</', '<\\/'), chips=chips, radar=radar, cal=cal, media=media, pulse=pulse, guides=guides,
         filters=[{'k': 'all', 'label': T['all']}, {'k': 'g', 'label': T['g']}, {'k': 'mt', 'label': T['mt']}, {'k': 'an', 'label': T['an']}],
         req_href=f'{P}/request/', ext_href=f'{P}/extension/', guides_href=f'{P}/guides/', cal_href=f'{P}/calendar/')
