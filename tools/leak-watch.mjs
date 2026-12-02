@@ -63,7 +63,7 @@ for (const x of fresh) leaks[x.t.slug] = { date: TODAY, src: x.src, url: x.url }
 if (!DRY) fs.writeFileSync(LEAKS, JSON.stringify(leaks, null, 1) + '\n');
 
 // --- пост ---
-const slot = fs.existsSync(path.join(Q, `${TODAY}.json`)) && !TEST ? '' : TODAY;   // день занят постом перед релизом → без поста (релиз важнее)
+const slot = '';   // 02.12.2026, Антон: в Threads только один пост дня (тот, что он нажимает в Telegram в 10:00). Отдельные посты о сливах выключены; leaks.json для сайта остаётся.
 const t = h.t;
 const nameEn = t.names?.en || t.slug;
 const name = t.names?.uk || nameEn;

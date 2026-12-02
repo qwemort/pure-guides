@@ -5,8 +5,6 @@
 # Воскресенье: отчёт, какие посты зашли. Английский аккаунт переводит threads-en.yml.
 name: daily-post
 on:
-  schedule:
-    - cron: '7 16 * * *'
   workflow_dispatch:
     inputs:
       step: { description: 'draft = написать, publish = выложить сегодняшний, week = отчёт', default: 'draft' }
