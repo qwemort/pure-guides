@@ -19,7 +19,8 @@ MON = ['січня','лютого','березня','квітня','травня
 # простыми словами для обычных людей (Антон 01.12: «знають усі» непонятно)
 LV = {'quiet': 'спойлерів майже немає', 'whispers': 'спойлери поки трапляються рідко', 'leaking': 'спойлери вже ходять у коментарях і відео', 'everyone_knows': 'спойлери вже скрізь: у відео, коментарях і постах'}
 H = json.loads((R / 'i18n/ms-hubs.json').read_text(encoding='utf-8'))['strings']['uk']['home']
-KINDS, PLACES = H['feed_t'], H['feed_pl']
+KINDS = H['feed_t']
+import places as PL  # noqa: E402  (03.12: места по-украински, data/places.json)
 # что это значит для человека (одна фраза на тип события)
 MEANS = {
     'review_embargo': 'частина критиків може розказати сюжет, а потім це піде по тіктоку, ютубу і коментарях',
@@ -119,7 +120,7 @@ def posts_for(titles, today):
         near.sort(key=lambda x: abs((pdate(x['date']) - today).days))
         for x in near[:1]:
             pl = x.get('place') or ''
-            pl = PLACES.get(pl, pl) if pl and '.' not in pl and x['type'] in ('early_screening', 'world_premiere') else ''
+            pl = PL.loc(pl, 'uk') if x['type'] in ('early_screening', 'world_premiere') and pl not in PL.GLOBAL else ''   # «(Global)» не пишем
             head = HEADS[x['type']].format(d=dstr(x['date']), n=name(t), p=f' ({pl})' if pl else '')
             lv, ac = level(t, today)
             now = f". до {dstr(ac)} краще не сидіти в соцмережах" if lv else ''
@@ -180,7 +181,7 @@ def posts_for(titles, today):
                         continue
                     seen.add((x['slug'], d, f['type']))
                     pl = f.get('place') or ''
-                    pl = PLACES.get(pl, pl) if pl and '.' not in pl and pl.lower() not in ('global', 'worldwide') and f['type'] in ('early_screening', 'world_premiere') else ''
+                    pl = PL.loc(pl, 'uk') if pl.lower() not in ('global', 'worldwide', 'world') and f['type'] in ('early_screening', 'world_premiere') else ''
                     rows.append((d, f"{dstr(d.isoformat())}: {KINDS[f['type']].lower()}{f' ({pl})' if pl else ''}{f', {name(x)}' if many else ''}"))
             rd = pdate(t['release']['date'])
             rows = [r for _, r in sorted(rows, key=lambda r: r[0])][:7] + [f"{dstr(rd.isoformat())}: вихід"]
@@ -461,6 +462,89 @@ def slugs_of(k):
     return set()
 
 
+# ---------- Сторож постов (03.12.2026, Антон: «эти проверки — ультракачественно»). Бот постит сам, без глаза Антона,
+# поэтому каждый пост перед отправкой сверяется с данными сайта теми же правилами, что R20–R23 на сайте. Не прошёл — не идёт,
+# бот берёт следующий, а причина уходит Антону в Telegram (out/channel-guard.txt → tools/notify.mjs в workflow).
+_MI = {m: i + 1 for i, m in enumerate(MON)}
+_EN_WORDS = re.compile(r'(?<![\w@/.])(out|release|premiere|worldwide|global|screenings?|reviews?|later|announced|None|null|undefined|TBA|PC players)(?![\w.])', re.I)
+
+
+def _known_dates(slugs, today):
+    ds = set()
+    for t in TITLES:
+        if slugs and t['slug'] not in slugs:
+            continue
+        r = t.get('release') or {}
+        for k in ('date', 'first_anywhere'):
+            if pdate(r.get(k)): ds.add(pdate(r[k]))
+        th = (t.get('intel') or {}).get('threat') or {}
+        for k in ('whispers_from', 'leaking_from', 'everyone_knows_from', 'all_clear'):
+            if pdate(th.get(k)): ds.add(pdate(th[k]))
+        for x in (t.get('intel') or {}).get('facts') or []:
+            if pdate(x.get('date')): ds.add(pdate(x['date']))
+    ep = R / 'data/episodes.json'
+    if ep.exists():
+        for v in (json.loads(ep.read_text(encoding='utf-8')).get('titles') or {}).values():
+            for k in ('next', 'last', 'airing', 'date'):
+                x = v.get(k) if isinstance(v, dict) else None
+                d = pdate((x or {}).get('date') if isinstance(x, dict) else x)
+                if d: ds.add(d)
+    return ds
+
+
+def guard(key, text, today):
+    """Список проблем поста (пусто = можно постить)."""
+    if text.startswith(POLL):
+        text = ' '.join([json.loads(text[len(POLL):])['question']] + json.loads(text[len(POLL):])['options'])
+    body = text.rsplit('\n\n', 1)[0] if text.rstrip().split('\n')[-1].startswith('http') else text
+    names = {w.lower() for t in TITLES for n in t['names'].values() for w in re.findall(r"[A-Za-z][\w'’\-]*", n)}
+    out = []
+    if re.search(r'\(\s*\)|«\s*»|\{|\}|\bNone\b|: ·|· ·', body):
+        out.append('пустое место в шаблоне')
+    for m in _EN_WORDS.finditer(body):
+        if m.group(1).lower() not in names:
+            out.append(f'английское слово «{m.group(1)}»'); break
+    for pl, tr in PL.PLACES.items():
+        if tr.get('uk') != pl and re.search(r'(?<![\w-])' + re.escape(pl) + r'(?![\w-])', body):
+            out.append(f'место не по-украински: «{pl}»'); break
+    sl = slugs_of(key)
+    known = _known_dates(sl, today) if sl else _known_dates(set(), today)
+    for d, mon in re.findall(r'(?<!\d)(\d{1,2}) (' + '|'.join(MON) + r')', body):
+        cands = {dt.date(today.year + k, _MI[mon], int(d)) for k in (-1, 0, 1) if int(d) <= 31 and _ok_day(today.year + k, _MI[mon], int(d))}
+        if sl and not (cands & known):
+            out.append(f'дата «{d} {mon}» не из данных тайтла ({",".join(sorted(sl))})'); break
+    m = re.search(r'до (\d{1,2}) (' + '|'.join(MON) + r') краще не', body)
+    if m:
+        d = dt.date(today.year, _MI[m.group(2)], int(m.group(1)))
+        if d < today - dt.timedelta(days=200): d = dt.date(today.year + 1, d.month, d.day)
+        if d < today: out.append(f'«краще не сидіти до» прошедшей даты {d}')
+    for t in TITLES:
+        if t['slug'] in sl:
+            th = (t.get('intel') or {}).get('threat') or {}
+            for x in (t.get('intel') or {}).get('facts') or []:
+                if x.get('type') == 'release_country' and not (x.get('place') or '').strip() and x.get('date') and dstr(x['date']) in body and pdate(x['date']) != pdate((t.get('release') or {}).get('date')):
+                    out.append(f'выход без страны {x["date"]} ({(x.get("note") or "")[:40]})'); break
+    return out
+
+
+def _ok_day(y, m, d):
+    try:
+        dt.date(y, m, d); return True
+    except ValueError:
+        return False
+
+
+def guarded(cand, today, log):
+    ok = []
+    for p in cand:
+        bad = guard(p[1], p[2], today)
+        if bad:
+            log.append(f"{p[1]}: {'; '.join(bad)}")
+        else:
+            ok.append(p)
+    return ok
+
+
 def pick_for_slot(cand, done, today, slot):
     """Один пост на слот: срочное → по расписанию дня → запасное. Тайтл и рубрика не чаще раза в день; вытесненная рубрика переносится на следующий слот."""
     tday = [k for k, v in done.items() if v == today.isoformat() and not k.startswith('slot|')]
@@ -490,6 +574,15 @@ def pick_for_slot(cand, done, today, slot):
     return None
 
 
+def report_guard(glog):
+    """Что сторож не пустил: в лог и в out/channel-guard.txt (workflow шлёт Антону). Одно сообщение на запуск."""
+    if not glog:
+        return
+    for g in glog: print('СТОРОЖ не пустил:', g)
+    (R / 'out').mkdir(exist_ok=True)
+    (R / 'out' / 'channel-guard.txt').write_text('🛡 Канал: сторож не пустил пост(ы), бот взял другой. Напиши Claude «глянь сторож канала».\n' + '\n'.join(glog[:5]), encoding='utf-8')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--date'); ap.add_argument('--max', type=int, default=1); ap.add_argument('--send', action='store_true')
@@ -507,7 +600,9 @@ def main():
         sim = dict(done)
         for i in range(a.plan):
             d = today + dt.timedelta(days=i)
-            cand = posts_for(TITLES, d) + [tip(d, sim)]
+            glog = []
+            cand = guarded(posts_for(TITLES, d) + [tip(d, sim)], d, glog)
+            for g in glog: print(f'  сторож {d}: {g}')
             row = []
             for sl in range(3):
                 p = pick_for_slot(cand, sim, d, sl)
@@ -521,12 +616,16 @@ def main():
         return
     if a.only:   # ручной запуск: только нужные рубрики, без расписания
         want = set(a.only.split(','))
-        fresh = [p for p in posts_for(TITLES, today) + [tip(today, done)] if rub(p[1]) in want and p[1] not in done][:a.max]
+        glog = []
+        fresh = [p for p in guarded(posts_for(TITLES, today) + [tip(today, done)], today, glog) if rub(p[1]) in want and p[1] not in done][:a.max]
+        report_guard(glog)
     else:
         if f'slot|{today.isoformat()}|{slot}' in done:
             print('этот слот уже был (догонялка не постит второй раз)'); return
-        p = pick_for_slot(posts_for(TITLES, today) + [tip(today, done)], done, today, slot)
+        glog = []
+        p = pick_for_slot(guarded(posts_for(TITLES, today) + [tip(today, done)], today, glog), done, today, slot)
         fresh = [p] if p else []
+        report_guard(glog)
     if not fresh:
         print('в этот слот писать нечего, пропускаю (воды не льём)'); return
     # 02.12.2026, Антон: ссылку чередуем — каждый второй пост без неё, если текст полезен и без перехода
@@ -570,4 +669,5 @@ def main():
     POSTED_F.write_text(json.dumps(done, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
 
-main()
+if __name__ == '__main__':
+    main()
