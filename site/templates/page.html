@@ -10,6 +10,7 @@
  {% for b in blocks %}<section><h2>{{ b[0] }}</h2><p>{{ b[1] }}</p></section>{% endfor %}
  {% if buttons %}<p class="ms-actions">{% for b in buttons %}<a class="{{ b.cls }}" href="{{ b.href }}">{{ b.label }}</a>{% endfor %}</p>{% endif %}
  {% if small %}<p class="muted">{{ small }}</p>{% endif %}
+ {% include '_depth.html' %}
  {% block extra %}{% endblock %}
 </article>
 <aside class="ms-page-side">

@@ -1,0 +1,194 @@
+{
+ "_note": "Углубление тонких страниц (02.12.2026, Антон: «если это влияет сильно, то лучше углубить»). Блоки внизу календаря, главной и /extension/; старые тексты не тронуты. Факты: уровни и даты = tools/title-intel.mjs threat() (14 дней до выхода, 3 дня до выхода или первый показ, 8 дней после, 21 день после); расширение = design-kit/PRODUCT.md. ru на «ты», uk на «ти».",
+ "calendar": {
+  "en": {
+   "sections": [
+    ["How to read the calendar", "Each row is the first release anywhere in the world: a festival premiere, an early screening or a country that gets it before the US. That is where spoilers start, so that is the date we show. A yellow mark means a source we can link confirms the date. Without it, the date is our best estimate. Open any title for its ready mute words and a short plan."],
+    ["What happens around each date", "Two weeks before release people start whispering: rumours, leaked toys, early chatter. About three days before, or from the first screening if it comes earlier, spoilers leak into comments, clips and thumbnails. From the eighth day after release everyone knows, and the ending shows up in video titles. Three weeks after release it calms down."],
+    ["Watching later?", "The “All clear” date on each page is for people who watched on release. If you plan to watch later, keep your filters on until you have seen it. Spoilers stay in comments and recommendations for months."]
+   ],
+   "faq_h": "Questions",
+   "faq": [
+    ["Why is the date earlier than in my country?", "We show the first release anywhere. If your country gets it later, spoilers reach you before your premiere, so the calendar warns you early on purpose."],
+    ["Can a date change?", "Yes. A robot checks every title daily and the page shows the day it was last checked. When a confirmed source moves a date, the calendar moves with it."],
+    ["My game or show is missing", "Ask for it with the request form. We add a few titles a week after checking the dates against several sources."]
+   ]
+  },
+  "ru": {
+   "sections": [
+    ["Как читать календарь", "В каждой строке дата первого выхода в мире: премьера на фестивале, ранний показ или страна, где выходит раньше США. Спойлеры начинаются именно там, поэтому мы показываем эту дату. Жёлтая метка значит, что дату подтверждает источник со ссылкой. Без неё это наша лучшая оценка. Открой любой тайтл: там готовые слова и короткий план."],
+    ["Что происходит вокруг даты", "За две недели до выхода начинают шептаться: слухи, утёкшие игрушки, первые разговоры. Примерно за три дня до выхода, а если первый показ раньше, то с него, спойлеры попадают в комментарии, нарезки и превью. С восьмого дня после выхода знают все, и концовка появляется прямо в названиях роликов. Через три недели после выхода становится спокойнее."],
+    ["Смотришь позже?", "Дата «Безопасно» на каждой странице для тех, кто посмотрел в день выхода. Если смотришь позже, держи фильтры включёнными, пока не посмотришь. Спойлеры месяцами живут в комментариях и рекомендациях."]
+   ],
+   "faq_h": "Вопросы",
+   "faq": [
+    ["Почему дата раньше, чем в моей стране?", "Мы показываем первый выход в мире. Если в твоей стране позже, спойлеры доберутся до тебя раньше премьеры, поэтому календарь предупреждает заранее."],
+    ["Может ли дата измениться?", "Да. Робот проверяет каждый тайтл каждый день, а на странице видно, когда была последняя проверка. Если подтверждённый источник переносит дату, календарь меняется вместе с ним."],
+    ["Моей игры или сериала нет", "Попроси через форму запроса. Мы добавляем несколько тайтлов в неделю, сверив даты с несколькими источниками."]
+   ]
+  },
+  "uk": {
+   "sections": [
+    ["Як читати календар", "У кожному рядку дата першого виходу у світі: прем’єра на фестивалі, ранній показ або країна, де виходить раніше за США. Спойлери починаються саме там, тому ми показуємо цю дату. Жовта позначка означає, що дату підтверджує джерело з посиланням. Без неї це наша найкраща оцінка. Відкрий будь-який тайтл: там готові слова й короткий план."],
+    ["Що відбувається довкола дати", "За два тижні до виходу починають шепотітися: чутки, злиті іграшки, перші розмови. Приблизно за три дні до виходу, а якщо перший показ раніше, то з нього, спойлери потрапляють у коментарі, нарізки й прев’ю. З восьмого дня після виходу знають усі, і кінцівка з’являється просто в назвах відео. Через три тижні після виходу стає спокійніше."],
+    ["Дивишся пізніше?", "Дата «Безпечно» на кожній сторінці для тих, хто подивився в день виходу. Якщо дивишся пізніше, тримай фільтри увімкненими, поки не подивишся. Спойлери місяцями живуть у коментарях і рекомендаціях."]
+   ],
+   "faq_h": "Питання",
+   "faq": [
+    ["Чому дата раніша, ніж у моїй країні?", "Ми показуємо перший вихід у світі. Якщо у твоїй країні пізніше, спойлери дістануться до тебе раніше за прем’єру, тому календар попереджає заздалегідь."],
+    ["Чи може дата змінитися?", "Так. Робот перевіряє кожен тайтл щодня, а на сторінці видно, коли була остання перевірка. Якщо підтверджене джерело переносить дату, календар змінюється разом із ним."],
+    ["Моєї гри чи серіалу немає", "Попроси через форму запиту. Ми додаємо кілька тайтлів на тиждень, звіривши дати з кількома джерелами."]
+   ]
+  },
+  "pl": {
+   "sections": [
+    ["Jak czytać kalendarz", "Każdy wiersz to pierwsza premiera na świecie: pokaz na festiwalu, wczesny seans albo kraj, w którym tytuł wychodzi przed USA. Tam zaczynają się spoilery, więc to tę datę pokazujemy. Żółty znacznik oznacza, że datę potwierdza źródło z linkiem. Bez niego to nasza najlepsza ocena. Otwórz dowolny tytuł: są tam gotowe słowa do wyciszenia i krótki plan."],
+    ["Co dzieje się wokół daty", "Dwa tygodnie przed premierą zaczynają się szepty: plotki, wyciekłe zabawki, pierwsze rozmowy. Około trzech dni przed premierą, a jeśli pierwszy pokaz jest wcześniej, to od niego, spoilery trafiają do komentarzy, klipów i miniaturek. Od ósmego dnia po premierze wiedzą wszyscy, a zakończenie pojawia się w tytułach filmików. Trzy tygodnie po premierze robi się spokojniej."],
+    ["Oglądasz później?", "Data „Bezpiecznie” na każdej stronie jest dla tych, którzy obejrzeli w dniu premiery. Jeśli oglądasz później, trzymaj filtry włączone, dopóki nie obejrzysz. Spoilery miesiącami siedzą w komentarzach i rekomendacjach."]
+   ],
+   "faq_h": "Pytania",
+   "faq": [
+    ["Dlaczego data jest wcześniejsza niż w moim kraju?", "Pokazujemy pierwszą premierę na świecie. Jeśli w twoim kraju tytuł wychodzi później, spoilery dotrą do ciebie przed premierą, dlatego kalendarz ostrzega wcześniej."],
+    ["Czy data może się zmienić?", "Tak. Robot sprawdza każdy tytuł codziennie, a strona pokazuje dzień ostatniego sprawdzenia. Gdy potwierdzone źródło przesuwa datę, kalendarz zmienia się razem z nim."],
+    ["Nie ma mojej gry ani serialu", "Poproś o niego przez formularz. Dodajemy kilka tytułów tygodniowo, po sprawdzeniu dat w kilku źródłach."]
+   ]
+  },
+  "pt-BR": {
+   "sections": [
+    ["Como ler o calendário", "Cada linha é a primeira estreia no mundo: um festival, uma sessão antecipada ou um país que recebe antes dos EUA. É ali que os spoilers começam, então é essa a data que mostramos. A marca amarela indica que uma fonte com link confirma a data. Sem ela, a data é a nossa melhor estimativa. Abra qualquer título para ver as palavras prontas para silenciar e um plano curto."],
+    ["O que acontece perto de cada data", "Duas semanas antes da estreia começam os sussurros: rumores, brinquedos vazados, primeiras conversas. Cerca de três dias antes, ou a partir da primeira sessão se ela vier antes, os spoilers chegam aos comentários, cortes e miniaturas. A partir do oitavo dia depois da estreia todo mundo sabe, e o final aparece nos títulos dos vídeos. Três semanas depois a coisa acalma."],
+    ["Vai assistir depois?", "A data de \"Tudo limpo\" em cada página vale para quem assistiu na estreia. Se você vai assistir depois, mantenha os filtros ligados até ver. Os spoilers ficam meses nos comentários e nas recomendações."]
+   ],
+   "faq_h": "Perguntas",
+   "faq": [
+    ["Por que a data é mais cedo do que no meu país?", "Mostramos a primeira estreia no mundo. Se no seu país sai depois, os spoilers chegam até você antes da sua estreia, por isso o calendário avisa antes."],
+    ["A data pode mudar?", "Sim. Um robô confere cada título todos os dias, e a página mostra o dia da última conferência. Quando uma fonte confirmada muda a data, o calendário muda junto."],
+    ["Meu jogo ou série não está aqui", "Peça pelo formulário. Adicionamos alguns títulos por semana, depois de conferir as datas em várias fontes."]
+   ]
+  }
+ },
+ "home": {
+  "en": {
+   "sections": [
+    ["What this site does", "Big releases leak before you get to them: in comments, video titles, thumbnails and recommendations. For each game, movie, show and anime here you get three answers: when spoilers start, where they come from and which words to mute so the feed stays clean. Every date is checked against sources, and the word lists never contain plot details."],
+    ["Why not just mute the title?", "Muting only the name hides trailers, news and everything else about the series, and still lets through posts that never name the title. Our lists add the spellings and the spoiler phrases around the name, so you lose the spoilers and keep the rest."]
+   ],
+   "faq_h": "Questions",
+   "faq": [
+    ["Is it free?", "Yes. The site, the word lists and the Pure Spoiler Blocker extension are free."],
+    ["Which apps can I clean up?", "On a phone: X, TikTok, Instagram, Threads and Bluesky through their muted words settings, with step by step guides. On a computer or in Firefox on Android, the extension blurs spoilers on YouTube, Reddit and X."],
+    ["What does the threat level mean?", "Quiet, whispers, leaking, everyone knows: how much of the plot is already out there today. It rises as the release gets closer and calms down about three weeks after."]
+   ]
+  },
+  "ru": {
+   "sections": [
+    ["Что делает этот сайт", "Большие релизы утекают раньше, чем ты до них доберёшься: в комментариях, названиях роликов, превью и рекомендациях. По каждой игре, фильму, сериалу и аниме здесь три ответа: когда начнутся спойлеры, откуда они придут и какие слова скрыть, чтобы лента осталась чистой. Каждая дата сверена с источниками, а в списках слов нет деталей сюжета."],
+    ["Почему не скрыть просто название?", "Если скрыть только название, пропадут трейлеры, новости и всё остальное о серии, а посты, где название не упомянуто, всё равно пройдут. В наших списках есть варианты написания и спойлерные фразы вокруг названия: спойлеры уходят, остальное остаётся."]
+   ],
+   "faq_h": "Вопросы",
+   "faq": [
+    ["Это бесплатно?", "Да. Сайт, списки слов и расширение Pure Spoiler Blocker бесплатные."],
+    ["Какие приложения можно почистить?", "На телефоне: X, TikTok, Instagram, Threads и Bluesky через настройки скрытых слов, есть пошаговые гайды. На компьютере или в Firefox на Android расширение размывает спойлеры на YouTube, Reddit и X."],
+    ["Что значит уровень угрозы?", "Тихо, шепчутся, утекает, знают все: сколько сюжета уже в сети сегодня. Уровень растёт ближе к выходу и спадает примерно через три недели после."]
+   ]
+  },
+  "uk": {
+   "sections": [
+    ["Що робить цей сайт", "Великі релізи витікають раніше, ніж ти до них дістанешся: у коментарях, назвах відео, прев’ю й рекомендаціях. Для кожної гри, фільму, серіалу й аніме тут три відповіді: коли почнуться спойлери, звідки вони прийдуть і які слова сховати, щоб стрічка лишилася чистою. Кожна дата звірена з джерелами, а в списках слів немає подробиць сюжету."],
+    ["Чому не сховати просто назву?", "Якщо сховати тільки назву, зникнуть трейлери, новини й усе інше про серію, а пости, де назви немає, однаково пройдуть. У наших списках є варіанти написання і спойлерні фрази довкола назви: спойлери зникають, решта лишається."]
+   ],
+   "faq_h": "Питання",
+   "faq": [
+    ["Це безкоштовно?", "Так. Сайт, списки слів і розширення Pure Spoiler Blocker безкоштовні."],
+    ["Які застосунки можна почистити?", "На телефоні: X, TikTok, Instagram, Threads і Bluesky через налаштування прихованих слів, є покрокові гайди. На комп’ютері або у Firefox на Android розширення розмиває спойлери на YouTube, Reddit і X."],
+    ["Що означає рівень загрози?", "Тихо, шепочуться, витікає, знають усі: скільки сюжету вже в мережі сьогодні. Рівень росте ближче до виходу й спадає приблизно через три тижні після."]
+   ]
+  },
+  "pl": {
+   "sections": [
+    ["Co robi ta strona", "Duże premiery wyciekają, zanim do nich dotrzesz: w komentarzach, tytułach filmików, miniaturkach i rekomendacjach. Dla każdej gry, filmu, serialu i anime masz tu trzy odpowiedzi: kiedy zaczną się spoilery, skąd przyjdą i jakie słowa wyciszyć, żeby feed został czysty. Każda data jest sprawdzona w źródłach, a listy słów nie zawierają szczegółów fabuły."],
+    ["Dlaczego nie wyciszyć samego tytułu?", "Wyciszenie samej nazwy ukrywa zwiastuny, newsy i wszystko inne o serii, a posty bez tytułu i tak przechodzą. Nasze listy dodają warianty pisowni i spoilerowe frazy wokół nazwy: znikają spoilery, reszta zostaje."]
+   ],
+   "faq_h": "Pytania",
+   "faq": [
+    ["Czy to za darmo?", "Tak. Strona, listy słów i rozszerzenie Pure Spoiler Blocker są darmowe."],
+    ["Które aplikacje mogę wyczyścić?", "Na telefonie: X, TikTok, Instagram, Threads i Bluesky przez ustawienia wyciszonych słów, z instrukcjami krok po kroku. Na komputerze albo w Firefoksie na Androidzie rozszerzenie rozmywa spoilery na YouTube, Reddicie i X."],
+    ["Co oznacza poziom zagrożenia?", "Cicho, szepty, wycieka, wszyscy wiedzą: ile fabuły jest już dziś w sieci. Poziom rośnie przed premierą i spada mniej więcej trzy tygodnie po niej."]
+   ]
+  },
+  "pt-BR": {
+   "sections": [
+    ["O que este site faz", "Grandes lançamentos vazam antes de você chegar neles: nos comentários, títulos de vídeos, miniaturas e recomendações. Para cada jogo, filme, série e anime aqui você tem três respostas: quando os spoilers começam, de onde vêm e quais palavras silenciar para o feed ficar limpo. Cada data é conferida em fontes, e as listas de palavras nunca trazem detalhes da história."],
+    ["Por que não silenciar só o título?", "Silenciar só o nome esconde trailers, notícias e todo o resto da franquia, e ainda deixa passar posts que nem citam o título. Nossas listas incluem as grafias e as frases de spoiler em volta do nome: somem os spoilers, fica o resto."]
+   ],
+   "faq_h": "Perguntas",
+   "faq": [
+    ["É grátis?", "Sim. O site, as listas de palavras e a extensão Pure Spoiler Blocker são grátis."],
+    ["Quais apps dá para limpar?", "No celular: X, TikTok, Instagram, Threads e Bluesky pelas configurações de palavras silenciadas, com guias passo a passo. No computador ou no Firefox para Android, a extensão desfoca spoilers no YouTube, Reddit e X."],
+    ["O que significa o nível de ameaça?", "Calmo, sussurros, vazando, todo mundo sabe: quanto da história já está por aí hoje. Ele sobe perto da estreia e acalma umas três semanas depois."]
+   ]
+  }
+ },
+ "extension": {
+  "en": {
+   "sections": [
+    ["Set up in a minute", "Install it, click the extension icon and turn on a ready list, or press “+ Add a game, show, film or anime” and type the title. From then on, matching videos, posts and comments are blurred while you scroll. Nothing else to set up, no account."],
+    ["What it cannot catch", "It reads text: titles, post text and comments. A spoiler that is only inside a picture or a video frame, with no words next to it, gets through. It also does not reach apps outside the browser, like the TikTok or Instagram app on a phone. For those, use the muted words guides."]
+   ],
+   "faq_h": "Questions",
+   "faq": [
+    ["Why does it ask to read the sites I visit?", "To find spoiler text on the page it has to read that page. The check happens inside your browser and the extension makes no network requests, so nothing about what you read is sent anywhere."],
+    ["Can I still open something it blurred?", "Yes, with two clicks. The first click asks if you are sure, so you do not open a spoiler by accident."],
+    ["Do I need to turn it off after I watch?", "No. Leave it on for the next release, or switch off the list you no longer need."]
+   ]
+  },
+  "ru": {
+   "sections": [
+    ["Настройка за минуту", "Установи, нажми на значок расширения и включи готовый список или нажми «+ Добавить игру, сериал, фильм или аниме» и введи название. Дальше подходящие ролики, посты и комментарии размываются, пока ты листаешь. Больше ничего настраивать не нужно, аккаунт не нужен."],
+    ["Что оно не поймает", "Расширение читает текст: названия, текст постов и комментарии. Спойлер, который есть только на картинке или в кадре видео без слов рядом, пройдёт. Оно также не работает в приложениях вне браузера, например в TikTok или Instagram на телефоне. Для них есть гайды по скрытым словам."]
+   ],
+   "faq_h": "Вопросы",
+   "faq": [
+    ["Зачем ему доступ к сайтам, которые я открываю?", "Чтобы найти спойлер на странице, её нужно прочитать. Проверка идёт внутри твоего браузера, расширение не делает сетевых запросов, поэтому ничего о том, что ты читаешь, никуда не уходит."],
+    ["Можно открыть то, что оно размыло?", "Да, в два клика. Первый спрашивает, уверен ли ты, чтобы не открыть спойлер случайно."],
+    ["Нужно выключать после просмотра?", "Нет. Оставь его до следующего релиза или выключи список, который больше не нужен."]
+   ]
+  },
+  "uk": {
+   "sections": [
+    ["Налаштування за хвилину", "Встанови, натисни на значок розширення й увімкни готовий список або натисни «+ Додати гру, серіал, фільм або аніме» і введи назву. Далі відповідні відео, пости й коментарі розмиваються, поки ти гортаєш. Більше нічого налаштовувати не треба, акаунт не потрібен."],
+    ["Чого воно не впіймає", "Розширення читає текст: назви, текст постів і коментарі. Спойлер, який є тільки на картинці чи в кадрі відео без слів поруч, пройде. Воно також не працює в застосунках поза браузером, наприклад у TikTok чи Instagram на телефоні. Для них є гайди з прихованих слів."]
+   ],
+   "faq_h": "Питання",
+   "faq": [
+    ["Навіщо йому доступ до сайтів, які я відкриваю?", "Щоб знайти спойлер на сторінці, її треба прочитати. Перевірка йде всередині твого браузера, розширення не робить мережевих запитів, тому нічого про те, що ти читаєш, нікуди не йде."],
+    ["Чи можна відкрити те, що воно розмило?", "Так, у два кліки. Перший питає, чи ти впевнений, щоб не відкрити спойлер випадково."],
+    ["Чи треба вимикати після перегляду?", "Ні. Залиш його до наступного релізу або вимкни список, який більше не потрібен."]
+   ]
+  },
+  "pl": {
+   "sections": [
+    ["Ustawienie w minutę", "Zainstaluj, kliknij ikonę rozszerzenia i włącz gotową listę albo naciśnij „+ Dodaj grę, serial, film lub anime” i wpisz tytuł. Od tej chwili pasujące filmiki, posty i komentarze są rozmywane, gdy przewijasz. Nic więcej nie trzeba ustawiać, konto nie jest potrzebne."],
+    ["Czego nie złapie", "Rozszerzenie czyta tekst: tytuły, treść postów i komentarze. Spoiler, który jest tylko na obrazku albo w kadrze filmu bez słów obok, przejdzie. Nie działa też w aplikacjach poza przeglądarką, na przykład w TikToku czy Instagramie na telefonie. Do nich są poradniki o wyciszonych słowach."]
+   ],
+   "faq_h": "Pytania",
+   "faq": [
+    ["Dlaczego prosi o dostęp do stron, które odwiedzam?", "Żeby znaleźć spoiler na stronie, musi ją przeczytać. Sprawdzanie odbywa się w twojej przeglądarce, a rozszerzenie nie wysyła żadnych zapytań do sieci, więc nic o tym, co czytasz, nigdzie nie trafia."],
+    ["Czy mogę otworzyć to, co rozmyło?", "Tak, dwoma kliknięciami. Pierwsze pyta, czy na pewno, żeby nie otworzyć spoilera przypadkiem."],
+    ["Czy trzeba je wyłączyć po obejrzeniu?", "Nie. Zostaw je na następną premierę albo wyłącz listę, której już nie potrzebujesz."]
+   ]
+  },
+  "pt-BR": {
+   "sections": [
+    ["Pronto em um minuto", "Instale, clique no ícone da extensão e ative uma lista pronta, ou toque em “+ Adicionar jogo, série, filme ou anime” e digite o título. A partir daí, vídeos, posts e comentários que combinam ficam desfocados enquanto você rola. Nada mais para configurar, sem conta."],
+    ["O que ela não pega", "A extensão lê texto: títulos, texto dos posts e comentários. Um spoiler que está só numa imagem ou num quadro de vídeo, sem palavras ao lado, passa. Ela também não funciona em apps fora do navegador, como o TikTok ou o Instagram no celular. Para eles, use os guias de palavras silenciadas."]
+   ],
+   "faq_h": "Perguntas",
+   "faq": [
+    ["Por que ela pede para ler os sites que eu visito?", "Para achar um spoiler na página, ela precisa ler a página. A verificação acontece dentro do seu navegador e a extensão não faz nenhuma requisição de rede, então nada sobre o que você lê é enviado para lugar nenhum."],
+    ["Dá para abrir algo que ela desfocou?", "Sim, com dois cliques. O primeiro pergunta se você tem certeza, para você não abrir um spoiler sem querer."],
+    ["Preciso desligar depois de assistir?", "Não. Deixe ligada para o próximo lançamento ou desligue a lista que você não precisa mais."]
+   ]
+  }
+ }
+}

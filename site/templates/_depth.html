@@ -1,0 +1,7 @@
+{% if depth is defined and depth %}<section class="ms-depth">
+<div class="dp-a">{% for s in depth.sections %}<h2>{{ s[0] }}</h2><p>{{ s[1] }}</p>
+{% endfor %}</div>{% if depth.faq %}
+<div class="dp-b"><h2>{{ depth.faq_h }}</h2>
+<div class="ms-faq">{% for q in depth.faq %}<details><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p></details>{% endfor %}</div></div>
+<script type="application/ld+json">{{ depth_ld | safe }}</script>{% endif %}
+</section>{% endif %}
