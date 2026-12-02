@@ -15,9 +15,7 @@ const CFG = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'da
 
 // file → настройки ручного запуска, повторяющие запуск по расписанию; post: true — публикует от имени Антона
 const JOBS = {
-  'release-posts.yml': { inputs: { dry: 'false', week: 'false' }, crons: ['47 2 * * *'] },   // только ежедневный пост (не сводку пн)
-  'scheduled-post.yml': { post: true, after: ['release-posts.yml'] },
-  'leak-watch.yml': { post: true, inputs: { dry: 'false' }, after: ['release-posts.yml'] },
+  'leak-watch.yml': { inputs: { dry: 'false' } },   // 02.12: постов больше не пишет, только data/leaks.json для сайта
   'cws-stats.yml': { inputs: { week: 'false' } },          // сводку по понедельникам скрипт включает сам
   'dom-canary.yml': {}, 'pain-radar.yml': {}, 'store-rank.yml': {}, 'store-stats.yml': {}, 'threads-stats.yml': {}, 'watchdog.yml': {},
   'anime-radar.yml': {}, 'mutelists.yml': {}, 'news.yml': {}, 'spoiler-danger.yml': {}, 'title-dates.yml': {}, 'weekly-report.yml': {},
