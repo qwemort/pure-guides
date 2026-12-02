@@ -685,35 +685,26 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-02",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-10-28",
-        "place": "United Kingdom",
-        "note": "Early fan screening held in London on Wednesday, October 28.",
+        "place": "London",
+        "note": "Early fan screening held in London",
         "sources": [
           {
             "host": "deseret.com",
             "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "Joseph Zada, left, and Whitney Peak pose for photographers upon arrival at 'The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-28",
-        "place": "London",
-        "note": "release in London",
-        "sources": [
+            "quote": "following an early fan screening in London on Wednesday."
+          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q126390739",
             "quote": ""
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
@@ -832,15 +823,29 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2026-12-29",
+        "place": "",
+        "note": "Available on digital HD VOD platforms",
+        "sources": [
+          {
+            "host": "maxblizz.com",
+            "url": "https://maxblizz.com/hunger-games-sunrise-on-the-reaping-vod-release-date/",
+            "quote": "platforms such as Amazon Prime Video , iTunes , Vudu , and Google Play Movies starting December 29, 2026 ."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
       "level": "everyone_knows",
       "whispers_from": "2026-11-06",
-      "leaking_from": "2026-10-28",
+      "leaking_from": "2026-11-12",
       "everyone_knows_from": "2026-11-28",
       "all_clear": "2026-12-11",
-      "first_out": "2026-10-28"
+      "first_out": "2026-11-12"
     },
     "credits": {
       "mid": 0,
@@ -858,5 +863,10 @@
       "status": "confirmed",
       "checked": "2026-11-30"
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
   }
 }

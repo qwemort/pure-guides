@@ -719,5 +719,10 @@
       "all_clear": "2026-12-31",
       "first_out": "2026-12-10"
     }
+  },
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "wikidata"
   }
 }

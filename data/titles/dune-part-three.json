@@ -675,7 +675,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-02",
     "facts": [
       {
         "type": "merch_leak",
@@ -687,6 +687,20 @@
             "host": "comingsoon.net",
             "url": "https://www.comingsoon.net/movies/news/2232755-dune-part-three-imax-exclusive-collection",
             "quote": "IMAX has unveiled its Dune: Part Three x IMAX merchandise collection, featuring apparel inspired by the upcoming film."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-12-02",
+        "place": "Los Angeles",
+        "note": "World premiere delayed by one day due to weather",
+        "sources": [
+          {
+            "host": "cfjctoday.com",
+            "url": "https://cfjctoday.com/2026/12/01/dune-part-three-world-premiere-postponed-due-to-l-a-flood-warnings/",
+            "quote": "The event, originally scheduled for Tuesday at TCL Chinese Theatre in Hollywood, will now take place Wednesday, December 2."
           }
         ],
         "status": "reported"
@@ -853,12 +867,17 @@
       }
     ],
     "threat": {
-      "level": "whispers",
+      "level": "leaking",
       "whispers_from": "2026-11-30",
-      "leaking_from": "2026-12-04",
+      "leaking_from": "2026-12-02",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
-      "first_out": "2026-12-04"
+      "first_out": "2026-12-02"
     }
+  },
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "wikidata"
   }
 }
