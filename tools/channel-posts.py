@@ -100,6 +100,14 @@ def post(head, p1, p2, url):
     return fx(head) + "\n\n" + fx(p1) + "\n\n" + fx(p2) + "\n\n" + url
 
 
+POLL = '\x00POLL'
+
+
+def poll(q, options):
+    """Опрос Telegram (анонимный, как всегда в каналах). В тексте поста — метка, чтобы отправка знала, что это опрос."""
+    return POLL + json.dumps({'question': q, 'options': options}, ensure_ascii=False)
+
+
 def posts_for(titles, today):
     P = []
     # A. событие дня (вчера-сегодня-завтра), один пост на тайтл
@@ -232,6 +240,27 @@ def posts_for(titles, today):
     if soon:
         lines = '\n'.join(f"{name(t)}, {dstr(d.isoformat())}" for d, t in soon[:5])
         P.append((4, f'soon|{today.isocalendar()[0]}-W{today.isocalendar()[1]:02d}', post('цього тижня виходить', lines, 'саме перед виходом спойлерів найбільше: скріншоти, реакції, обговорення. як прибрати їх зі стрічки, тут', f'{BASE}/calendar/')))
+    # P. опрос недели (02.12, план Антона: «опрос в канале раз в неделю»): пт–вс, когда свободен слот; три вида по очереди
+    wk = today.isocalendar()
+    if today.weekday() >= 4:
+        kind = wk[1] % 3
+        if kind == 0:
+            pick, seen = [], set()
+            for t in sorted(titles, key=lambda t: pdate((t.get('release') or {}).get('date')) or dt.date.max):
+                rd = pdate((t.get('release') or {}).get('date'))
+                lv, _ = level(t, today)
+                if t['slug'] in seen or not ((rd and -14 <= (rd - today).days <= 7) or lv in ('whispers', 'leaking')):
+                    continue
+                seen.add(t['slug']); pick.append(name(t)[:90])
+            for _, t, _n in eps if eps else []:
+                if t['slug'] not in seen:
+                    seen.add(t['slug']); pick.append(name(t)[:90])
+            if len(pick) >= 2:
+                P.append((3, f'poll|{wk[0]}-W{wk[1]:02d}', poll('Що дивишся або граєш цими вихідними?', pick[:6] + ['Щось інше'])))
+        elif kind == 1:
+            P.append((3, f'poll|{wk[0]}-W{wk[1]:02d}', poll('Де тебе спойлерили востаннє?', ['Тікток', 'Рілси та Instagram', 'YouTube: прев’ю й коментарі', 'Telegram-чати', 'Друзі або знайомі', 'Мене ще не спойлерили'])))
+        else:
+            P.append((3, f'poll|{wk[0]}-W{wk[1]:02d}', poll('Коли зазвичай дивишся новий фільм чи серію?', ['У перший же день', 'Протягом тижня', 'Через місяць і пізніше', 'Коли всі вже забудуть'])))
     return sorted(P, key=lambda p: p[0])
 
 
@@ -261,7 +290,7 @@ def tg_html(text):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,level,big,new,episodes,danger,soon,tip (ручной запуск)')
+    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,level,big,new,episodes,danger,soon,poll,tip (ручной запуск)')
     a = ap.parse_args()
     today = dt.date.fromisoformat(a.date) if a.date else dt.datetime.now(ZoneInfo('Europe/Kyiv')).date()   # день по Киеву, а не по UTC сервера
     done = json.loads(POSTED_F.read_text(encoding='utf-8') or '{}') if POSTED_F.exists() else {}
@@ -269,7 +298,7 @@ def main():
     cand = [p for p in posts_for(load(), today) if p[1] not in done]
     if a.only:   # ручной запуск: только нужные рубрики (tip можно и когда сегодня уже был пост)
         want = set(a.only.split(','))
-        rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip', 'episodes', 'new', 'big', 'level') else ('credits' if k.endswith('|credits') else 'event')
+        rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip', 'episodes', 'new', 'big', 'level', 'poll') else ('credits' if k.endswith('|credits') else 'event')
         cand = [p for p in cand + ([tip(today)] if 'tip' in want else []) if rub(p[1]) in want and p[1] not in done]
     if not cand and not a.only and not posted_today and tip(today)[1] not in done:
         cand = [tip(today)]   # хотя бы один пост в день
@@ -285,6 +314,9 @@ def main():
         return body
     fresh = [(p, k, nolink(k, t)) for p, k, t in fresh]
     for _, key, text in fresh:
+        if text.startswith(POLL):
+            q = json.loads(text[len(POLL):])
+            text = '📊 ' + q['question'] + '\n' + '\n'.join('  ○ ' + o for o in q['options'])
         print(f'--- {key}\n{text}\n')
     if not a.send:
         return
@@ -292,7 +324,11 @@ def main():
     if not tok or not chat:
         print('нет TELEGRAM_BOT_TOKEN или TELEGRAM_CHANNEL_ID, ничего не отправил'); sys.exit(1)
     for _, key, text in fresh:
-        req = urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendMessage', data=json.dumps({'chat_id': chat, 'text': tg_html(text), 'parse_mode': 'HTML', 'link_preview_options': {'is_disabled': True}}).encode(), headers={'content-type': 'application/json'})
+        if text.startswith(POLL):
+            q = json.loads(text[len(POLL):])
+            req = urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendPoll', data=json.dumps({'chat_id': chat, 'question': q['question'], 'options': [{'text': o} for o in q['options']], 'is_anonymous': True}).encode(), headers={'content-type': 'application/json'})
+        else:
+            req = urllib.request.Request(f'https://api.telegram.org/bot{tok}/sendMessage', data=json.dumps({'chat_id': chat, 'text': tg_html(text), 'parse_mode': 'HTML', 'link_preview_options': {'is_disabled': True}}).encode(), headers={'content-type': 'application/json'})
         try:
             r = json.load(urllib.request.urlopen(req, timeout=30))
         except urllib.error.HTTPError as e:   # 01.12: бот не админ, канал переименован и т.п. — падаем громко, сторож скажет Антону
