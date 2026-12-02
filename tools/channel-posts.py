@@ -45,8 +45,8 @@ def DO(t, more=()):
     ws = [(((x.get('words') or {}).get('uk') or {}).get('basic') or [name(x).lower()])[0] for x in (t, *more)]
     return DOS[sum(map(ord, t['slug'])) % 3].format(n='» і «'.join(ws))
 LINK = ''
-# Картинки к крупным постам (tools/channel-card.py) — включаются переменной CHANNEL_CARDS=1 (после «да» Антона по виду)
-CARDS = os.environ.get('CHANNEL_CARDS') == '1'
+# Картинки к крупным постам (tools/channel-card.py): включены (02.12, Антон: «включай»); выключить — переменная репозитория CHANNEL_CARDS=0
+CARDS = os.environ.get('CHANNEL_CARDS', '1') != '0'
 TITLES = []
 POSTED_F = R / 'data/channel-posted.json'
 GUIDES = json.loads((R / 'site/content/guides.json').read_text(encoding='utf-8'))['guides']
