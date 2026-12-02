@@ -271,6 +271,6 @@
  "cr_soon": "Będzie wiadomo po pierwszych pokazach (około {date}). Tu pojawi się zwykłe „tak” albo „nie” bez szczegółów, żeby nie trzeba było szukać i trafić na streszczenie.",
  "cr_src": "Źródła: {hosts}",
  "cr_title": "{name}: czy jest scena po napisach? Odpowiedź bez spoilerów",
- "cr_desc": "Scena po napisach w {name}: {answer}",
+ "cr_desc": "{answer} Do tego: jak nie trafić na spoilery, zanim obejrzysz.",
  "cr_one": "Na razie podaje to jedno źródło, czekamy na drugie."
 }
