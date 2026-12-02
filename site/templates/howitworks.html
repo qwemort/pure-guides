@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block main %}
+<nav class="ms-crumbs" aria-label="breadcrumb"><a href="{{ home_href }}">{{ home_label }}</a> <span aria-hidden="true">/</span> <a href="{{ parent.href }}">{{ parent.label }}</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ h1 }}</span></nav>
+<div class="ms-page">
+<article class="ms-page-main hw">
+ <h1>{{ h1 }}</h1>
+ <p class="t-lead">{{ lead }}</p>
+ <section class="hw-proof" aria-labelledby="hw-proof-h">
+  <h2 id="hw-proof-h" class="hw-proof-h">{{ T.card_h }}</h2>
+  <p class="hw-zero"><b{% if proof.req == 0 %} class="ok"{% endif %}>{{ proof.req }}</b> <span>{{ T.card_req }}</span></p>
+  <dl class="hw-log">
+   <div><dt>{{ T.k_checked }}</dt><dd>{{ proof.checked }}</dd></div>
+   {% if proof.tests %}<div><dt>{{ T.k_tests }}</dt><dd>{{ proof.tests }}</dd></div>{% endif %}
+   <div><dt>{{ T.k_lists }}</dt><dd>{{ proof.lists }}</dd></div>
+  </dl>
+  <p class="hw-links"><a href="{{ proof.report }}">{{ T.l_report }}</a>{% if proof.log %} <a href="{{ proof.log }}">{{ T.l_log }}</a>{% endif %} <a href="{{ proof.code }}">{{ T.l_code }}</a></p>
+ </section>
+
+ <section id="permissions"><h2>{{ T.perm_h }}</h2>
+  <table class="hw-perm"><thead><tr><th scope="col">{{ T.perm_k }}</th><th scope="col">{{ T.perm_v }}</th></tr></thead><tbody>
+  {% for p in T.perms %}<tr><th scope="row">{{ p[0] }}</th><td>{{ p[1] }}</td></tr>{% endfor %}
+  </tbody></table>
+  <p class="muted">{{ T.perm_note }}</p>
+ </section>
+
+ <section id="network"><h2>{{ T.net_h }}</h2>
+  <p>{{ T.net_p }}</p>
+  <p>{{ T.net_open }}</p>
+  <ul class="ms-notes">{% for s in T.net_list %}<li>{{ s }}</li>{% endfor %}</ul>
+ </section>
+
+ <section id="check"><h2>{{ T.check_h }}</h2>
+  <ol class="ms-steps">{% for s in T.check_steps %}<li>{{ s }}</li>{% endfor %}</ol>
+  <p class="muted">{{ T.check_note }}</p>
+ </section>
+
+ <section id="sites"><h2>{{ T.where_h }}</h2><p>{{ T.where_p }}</p></section>
+
+ <section id="lists"><h2>{{ T.lists_h }}</h2>
+  <p>{{ T.lists_p }}</p>
+  <p>{{ lists_ext }} <a href="{{ method_href }}">{{ T.lists_more }}</a></p>
+ </section>
+
+ {% if tests_p %}<section id="tests"><h2>{{ T.tests_h }}</h2><p>{{ tests_p }}</p></section>{% endif %}
+
+ <section id="limits"><h2>{{ T.limits_h }}</h2><p>{{ T.limits_p }}</p></section>
+
+ <section id="versions"><h2>{{ T.ver_h }}</h2>
+  <ol class="hw-ver">{% for v in T.versions %}<li><b>{{ v[0] }}</b> <span class="muted">{{ v[1] }}</span><p>{{ v[2] }}</p></li>{% endfor %}</ol>
+ </section>
+
+ <section id="code"><h2>{{ T.code_h }}</h2><p>{{ code_p }}</p>
+  <p class="ms-actions"><a class="ms-ghost" href="{{ proof.code }}">GitHub</a></p>
+ </section>
+</article>
+<aside class="ms-page-side">
+ <nav class="t-rel ms-rel" aria-label="{{ T.toc_h }}"><p class="t-kicker">{{ T.toc_h }}</p>
+  <a href="#permissions">{{ T.perm_h }}</a><a href="#network">{{ T.net_h }}</a><a href="#check">{{ T.check_h }}</a><a href="#sites">{{ T.where_h }}</a><a href="#lists">{{ T.lists_h }}</a>{% if tests_p %}<a href="#tests">{{ T.tests_h }}</a>{% endif %}<a href="#limits">{{ T.limits_h }}</a><a href="#versions">{{ T.ver_h }}</a><a href="#code">{{ T.code_h }}</a>
+ </nav>
+ <div class="ms-side-note"><p>{{ T.side_p }}</p><a class="ms-btn" href="{{ ext_href }}">{{ T.side_btn }}</a></div>
+</aside>
+</div>
+{% endblock %}
