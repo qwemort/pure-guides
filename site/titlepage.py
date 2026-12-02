@@ -170,6 +170,8 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     sec_html = ''.join(f'<section id="{x["id"]}"><h2>{esc(x["h"])}</h2>{tok(x["html"])}</section>' for x in secs)
     sec_nav = ''.join(f'<a href="#{x["id"]}">{esc(x["nav"])}</a>' for x in secs)
     h1 = S['h1'].format(name=name)
+    # 02.12: одно очень длинное слово («Сверхэкипированный») рвалось на телефоне — такому заголовку шрифт меньше
+    h1_cls = ' class="h1-long"' if max((len(w) for w in re.split(r'\s+', S['h1'].format(name=name))), default=0) > 15 else ''
     h1_html = re.sub('([«„《]?)\x00([»”》]?)', lambda m: ('<span class="nowrap">' if len(name) <= 24 else '<span>') + m.group(1) + esc(name) + m.group(2) + '</span>', esc(S['h1'].format(name='\x00')))
     cover = re.sub(r'\s?:\s', ':<br>', esc(name), count=1)
     kicker = u.get('kicker', S['kicker_film']).format(date=full.upper()).rstrip(' ·')
@@ -179,7 +181,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
 <div class="ms-col">
  <div class="ms-top">
   <p class="t-kicker">{esc(kicker)}</p>
-  <h1>{h1_html}</h1>
+  <h1{h1_cls}>{h1_html}</h1>
   <p class="t-lead ms-bluf">{u["lead"]} {esc(bluf_tail)}</p>
   <p class="ms-checked muted">{checked}{src}</p>
  </div>
