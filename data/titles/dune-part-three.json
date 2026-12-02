@@ -706,6 +706,20 @@
         "status": "reported"
       },
       {
+        "type": "world_premiere",
+        "date": "2026-12-02",
+        "place": "TCL Chinese Theatre in Hollywood",
+        "note": "World premiere postponed by one day due to L.A. flood warnings",
+        "sources": [
+          {
+            "host": "cfjctoday.com",
+            "url": "https://cfjctoday.com/2026/12/01/dune-part-three-world-premiere-postponed-due-to-l-a-flood-warnings/",
+            "quote": "Warner Bros. has delayed the world premiere of Dune: Part Three by one day due to severe flood warnings in Los Angeles. The event, originally scheduled for Tuesday at TCL Chinese Theatre in Hollywood, will now take place Wednesday, December"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-12-04",
         "place": "India",
@@ -738,6 +752,34 @@
         "date": "2026-12-15",
         "place": "United Kingdom",
         "note": "IMAX preview screenings at BFI IMAX",
+        "sources": [
+          {
+            "host": "digitalspy.com",
+            "url": "https://www.digitalspy.com/movies/a74332137/dune-3-runtime-how-long/",
+            "quote": "Preview screenings begin at BFI IMAX in IMAX 70mm from 15 December."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-15",
+        "place": "UAE",
+        "note": "IMAX previews listed for December 15 in UAE",
+        "sources": [
+          {
+            "host": "absolutegeeks.com",
+            "url": "https://www.absolutegeeks.com/tv-2/dune-part-three-lands-in-uae-cinemas-before-america-sees-it/",
+            "quote": "IMAX previews are listed for 15 December 2026 at four VOX Cinemas locations. That’s two days before the UAE release on 17 December, and three days before the film opens in the United States."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-15",
+        "place": "London",
+        "note": "Preview screenings begin at BFI IMAX",
         "sources": [
           {
             "host": "digitalspy.com",

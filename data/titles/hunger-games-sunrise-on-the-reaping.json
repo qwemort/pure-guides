@@ -691,12 +691,12 @@
         "type": "early_screening",
         "date": "2026-10-28",
         "place": "London",
-        "note": "Early fan screening held in London",
+        "note": "Early fan screening held in London.",
         "sources": [
           {
             "host": "deseret.com",
             "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "following an early fan screening in London on Wednesday."
+            "quote": "pose for photographers upon arrival at 'The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
           },
           {
             "host": "wikidata.org",
@@ -809,6 +809,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-11-20",
+        "place": "New York City",
+        "note": "World premiere held in New York City.",
+        "sources": [
+          {
+            "host": "theqgentleman.com",
+            "url": "https://www.theqgentleman.com/post/2026-11-kelvin-harrison-jr-billy-porter-and-percy-daggs-iv-join-the-hunger-games-cast-at-the-sunrise-on-the-reaping-world-premiere/",
+            "quote": "Kelvin Harrison Jr. , Billy Porter and Percy Daggs IV join the cast of The Hunger Games: Sunrise on the Reaping at its NYC world premiere."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "early_screening",

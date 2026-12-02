@@ -773,9 +773,14 @@
             "host": "tbreak.com",
             "url": "https://tbreak.com/where-to-watch-blade-runner-2099-in-the-uae-prime-video-release-date-and-price/",
             "quote": "Amazon set 25 November 2026 as the global Prime Video premiere for all eight episodes of Blade Runner 2099."
+          },
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/blade-runner-2099-trailer-premiere-160056000.html",
+            "quote": "During the show’s panel at New York Comic Con on October 10, Prime Video unveiled a new trailer and key art for the eight-episode limited series, which premieres November 25."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": {
