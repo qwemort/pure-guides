@@ -116,6 +116,49 @@ def posts_for(titles, today):
             ('є сцена посеред титрів' if c.get('mid') and not c.get('post') else
              'є сцена після титрів, посидь до кінця' if c.get('post') and not c.get('mid') else 'є сцена посеред титрів і ще одна після них, посидь до кінця')
         P.append((2, f"{t['slug']}|credits", post(f"Чи є сцена після титрів у «{name(t)}»?", ans, 'Перевірено за кількома джерелами. Що саме в сцені, не розповідаємо. Спойлерів тут немає.', link(t))))
+    # G. серия к большим релизам (data/channel-big.json): T-10 расписание, T-1 как не нарваться, T+3 спойлеры уже везде
+    try:
+        BIG = set(json.loads((R / 'data/channel-big.json').read_text(encoding='utf-8')).get('slugs', []))
+    except (OSError, ValueError):
+        BIG = set()
+    same = {}
+    for t in titles:
+        rd = pdate((t.get('release') or {}).get('date'))
+        if t['slug'] not in BIG or not rd:
+            continue
+        off = (rd - today).days
+        th = (t.get('intel') or {}).get('threat') or {}
+        ac, lk = th.get('all_clear'), th.get('leaking_from')
+        if off == 10:
+            ev = sorted(((pdate(x['date']), x) for x in (t.get('intel') or {}).get('facts') or [] if x.get('type') in KINDS and pdate(x.get('date')) and today <= pdate(x['date']) <= rd), key=lambda p: p[0])
+            seen, rows = set(), []
+            for d, x in ev:
+                k = (d, x['type'])
+                if k in seen or d == rd:   # в день выхода — только строка «вихід»
+                    continue
+                seen.add(k)
+                pl = x.get('place') or ''
+                pl = PLACES.get(pl, pl) if pl and '.' not in pl and pl.lower() not in ('global', 'worldwide') and x['type'] in ('early_screening', 'world_premiere') else ''
+                rows.append(f"{dstr(d.isoformat())}: {KINDS[x['type']].lower()}{f' ({pl})' if pl else ''}")
+            rows.append(f"{dstr(rd.isoformat())}: вихід")
+            tail = (('Спойлери вже трапляються в стрічках. ' if lk <= today.isoformat() else f"З {dstr(lk)} спойлери вже будуть у стрічках. ") if lk else '') + (f"Спокійно в соцмережах буде з {dstr(ac)}" if ac else '')
+            P.append((1, f"big|{t['slug']}|T-10", post(f"До «{name(t)}» 10 днів. Коли полетять спойлери", '\n'.join(rows[:7]), tail or DO(t['slug']), link(t))))
+        elif off in (1, -3):
+            same.setdefault(off, []).append(t)
+    for off, ts in same.items():
+        t = ts[0]
+        nm = ' і '.join(f'«{name(x)}»' for x in ts)
+        many = len(ts) > 1
+        if off == 1:
+            c = (t.get('intel') or {}).get('credits') or {}
+            cr = ('Сцени після титрів: ' + ('немає, можна йти' if not c.get('mid') and not c.get('post') else 'є, посидь до кінця')) if not many and c.get('status') == 'confirmed' else 'Чи є сцена після титрів, напишемо, щойно це буде точно відомо'
+            P.append((1, f"big|{'+'.join(x['slug'] for x in ts)}|T-1", post(f"Завтра {nm}. Як не нарватись на спойлер",
+                 'Заглуши слова сьогодні, а не після перегляду: зранку в стрічці вже будуть реакції.\nНе відкривай коментарі під трейлерами й постами про ' + ('ці фільми' if many else 'фільм') + '.\nНе вбивай назву в пошук ютуба: підказки допишуть зайве раніше, ніж натиснеш Enter', cr, link(t) if not many else f'{BASE}/')))
+        else:
+            ac = min(((x.get('intel') or {}).get('threat') or {}).get('all_clear') or '9999' for x in ts)
+            if ac == '9999':
+                continue
+            P.append((1, f"big|{'+'.join(x['slug'] for x in ts)}|T+3", post(f"{nm} вже 3 дні в прокаті", f"Тепер спойлери скрізь: у тіктоку, рілсах, коментарях і навіть у назвах відео. Так буде приблизно до {dstr(ac)}", 'Ще не дивився? Заглуши слова, поки не сходиш. Список уже готовий', link(t) if not many else f'{BASE}/')))
     # N. новый тайтл на сайте (02.12, Антон: «о каждом новом крупный пост в тг»): опубликован за последние 7 дней
     MW = {'games': 'гра', 'movies': 'фільм', 'tv': 'серіал', 'anime': 'аніме'}
     for t in titles:
@@ -191,7 +234,7 @@ def tg_html(text):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,new,episodes,danger,soon,tip (ручной запуск)')
+    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,big,new,episodes,danger,soon,tip (ручной запуск)')
     a = ap.parse_args()
     today = dt.date.fromisoformat(a.date) if a.date else dt.datetime.now(ZoneInfo('Europe/Kyiv')).date()   # день по Киеву, а не по UTC сервера
     done = json.loads(POSTED_F.read_text(encoding='utf-8') or '{}') if POSTED_F.exists() else {}
@@ -199,7 +242,7 @@ def main():
     cand = [p for p in posts_for(load(), today) if p[1] not in done]
     if a.only:   # ручной запуск: только нужные рубрики (tip можно и когда сегодня уже был пост)
         want = set(a.only.split(','))
-        rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip', 'episodes', 'new') else ('credits' if k.endswith('|credits') else 'event')
+        rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip', 'episodes', 'new', 'big') else ('credits' if k.endswith('|credits') else 'event')
         cand = [p for p in cand + ([tip(today)] if 'tip' in want else []) if rub(p[1]) in want and p[1] not in done]
     if not cand and not a.only and not posted_today and tip(today)[1] not in done:
         cand = [tip(today)]   # хотя бы один пост в день
