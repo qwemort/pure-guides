@@ -11,7 +11,7 @@ on:
         required: false
         default: '1'
       only:
-        description: 'только эти рубрики: event,credits,danger,soon,tip (пусто = как обычно)'
+        description: 'только эти рубрики: event,credits,level,big,new,episodes,danger,soon,poll,tip (пусто = как обычно)'
         required: false
         default: ''
 permissions:
