@@ -1,0 +1,35 @@
+# Ссылки-приглашения в канал @pureblocksp, отдельная на каждый источник (02.12.2026, Антон: толкаем канал).
+# Telegram сам считает, сколько людей пришло по каждой ссылке → видно, какой источник работает.
+# Запуск вручную; новые источники — в поле names. Результат: data/channel-links.json (ссылки не секрет).
+name: channel-links
+on:
+  workflow_dispatch:
+    inputs:
+      names: { description: 'источники через запятую', default: 'site,threads,friends' }
+permissions:
+  contents: write
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    env:
+      TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      CHAT: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      NAMES: ${{ github.event.inputs.names }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Создать недостающие ссылки
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, urllib.request
+          f = pathlib.Path('data/channel-links.json')
+          d = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
+          for n in [x.strip() for x in os.environ['NAMES'].split(',') if x.strip()]:
+              if n in d:
+                  continue
+              req = urllib.request.Request(f"https://api.telegram.org/bot{os.environ['TOKEN']}/createChatInviteLink",
+                  data=json.dumps({'chat_id': os.environ['CHAT'], 'name': n}).encode(), headers={'content-type': 'application/json'})
+              r = json.load(urllib.request.urlopen(req, timeout=30))
+              d[n] = r['result']['invite_link']; print(n, d[n])
+          f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+          PY
+          bash tools/push-main.sh "Канал: ссылки-приглашения по источникам" data/channel-links.json
