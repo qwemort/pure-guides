@@ -1,7 +1,7 @@
 name: spoiler-danger
 # Каждый понедельник: что выходит за неделю → страница spoiler-danger/<дата>.html, карточка, RSS,
 # оповещение поисковиков (IndexNow), пост в Threads (если включено в spoiler-danger/config.json)
-# и issue с готовыми текстами для Threads и X (чтобы Антон видел, что ушло, и мог запостить в X).
+# (issue и сообщения с текстами для Threads/X выключены 02.12.2026 по просьбе Антона).
 on:
   schedule:
     - cron: '17 7 * * 1'
@@ -64,35 +64,5 @@ jobs:
           echo "::add-mask::$(cat out/new-token.txt)"
           [ -n "$GH_TOKEN" ] || { echo "нет GH_PAT: новый токен не сохранён" > out/token-warn.txt; exit 0; }
           gh secret set THREADS_TOKEN --repo ${{ github.repository }} < out/new-token.txt
-      - name: Issue with texts for Anton
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          {
-            echo "Страница: $(jq -r .url out/post.json)"
-            echo "Картинка: $(jq -r .image out/post.json)"
-            echo
-            echo "Threads: $(cat out/threads-result.txt 2>/dev/null || echo 'не подключён (нет THREADS_TOKEN)')"
-            [ -f out/token-warn.txt ] && cat out/token-warn.txt
-            echo
-            if [ "$(jq -r '.threads_text // true' spoiler-danger/config.json)" != "false" ]; then
-              echo "### Текст для Threads"
-              echo '```'; jq -r .threads out/post.json; echo '```'
-            fi
-            echo "### Текст для X (с картинкой выше)"
-            echo '```'; jq -r .x out/post.json; echo '```'
-            echo
-            echo "Если текст звучит не как ты — ответь тут, поправим шаблоны. Issue можно закрыть."
-          } > out/issue.md
-          T="Неделя $(jq -r .slug out/post.json): тексты для Threads и X"
-          N=$(gh issue list --state open --search "in:title $(jq -r .slug out/post.json)" --json number -q '.[0].number')
-          if [ -n "$N" ]; then gh issue edit "$N" --body-file out/issue.md; else gh issue create --title "$T" --body-file out/issue.md; fi
-      - name: Telegram для Антона
-        if: success()
-        continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          [ -f out/issue.md ] || exit 0
-          node tools/notify.mjs "$(printf '🗓 Неделя %s: тексты для Threads и X\n\n%s' "$(jq -r .slug out/post.json)" "$(cat out/issue.md)")"
+      # 02.12.2026, Антон: «я тебе эту хуйню говорил выключить» — issue и Telegram с недельными текстами для Threads/X убраны.
+      # Остались: страница недели, data/candidates.json (для робота новых тайтлов) и обновление токена Threads.
