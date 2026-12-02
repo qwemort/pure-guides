@@ -15,11 +15,11 @@ if (fs.existsSync(done)) { console.log('уже вышло'); process.exit(0); }
 fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
 try { fs.unlinkSync(path.join(ROOT, 'out', 'threads-result.txt')); } catch { /* нет */ }
 try {
-  // 02.12: чередуем — один пост со ссылкой в комментарии, следующий без (счётчик в queue/link-alt.json)
+  // 02.12, Антон: «сначала учить, потом ссылкой гнать в тг» — пост без ссылки (учит), следующий со ссылкой на канал (счётчик queue/link-alt.json)
 const altF = path.join(ROOT, 'queue', 'link-alt.json');
 let alt = 0; try { alt = JSON.parse(fs.readFileSync(altF, 'utf8')).n || 0; } catch {}
 fs.writeFileSync(altF, JSON.stringify({ n: alt + 1 }) + '\n');
-execFileSync('node', ['tools/post-threads.mjs', '--post', qf, '--publish'], { cwd: ROOT, stdio: 'inherit', env: { ...process.env, CHANNEL_EVERY: '3', NO_LINKS: alt % 2 ? '1' : '0' } });   // канал в каждом 3-м посте со ссылкой (02.12)
+execFileSync('node', ['tools/post-threads.mjs', '--post', qf, '--publish'], { cwd: ROOT, stdio: 'inherit', env: { ...process.env, NO_LINKS: alt % 2 ? '1' : '0', LINK_TO_CHANNEL: alt % 2 ? '0' : '1' } });   // 02.12: день «учим» без ссылки → день со ссылкой в тг-канал
 } catch (e) { console.log(`публикация упала: ${e.message}`); }
 const res = fs.existsSync(path.join(ROOT, 'out', 'threads-result.txt')) ? fs.readFileSync(path.join(ROOT, 'out', 'threads-result.txt'), 'utf8') : '';
 const id = (res.match(/id (\d+)/) || [])[1];
