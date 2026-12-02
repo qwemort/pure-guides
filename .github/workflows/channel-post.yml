@@ -32,7 +32,6 @@ jobs:
         run: |
           git fetch -q origin intel-memory || exit 0
           git show origin/intel-memory:channel-posted.json > data/channel-posted.json 2>/dev/null || rm -f data/channel-posted.json
-          for f in channel-stats.json channel-joins.json; do git show origin/intel-memory:$f > data/$f 2>/dev/null || rm -f data/$f; done
       - name: Пост
         run: |
           if [ "$DRY" = 1 ] || [ -z "$TELEGRAM_CHANNEL_ID" ]; then python3 tools/channel-posts.py | tee -a "$GITHUB_STEP_SUMMARY"; [ -z "$TELEGRAM_CHANNEL_ID" ] && echo 'нет TELEGRAM_CHANNEL_ID: показал, не отправил'; exit 0; fi
@@ -40,11 +39,3 @@ jobs:
       - name: Запомнить отправленное
         if: always() && env.DRY != '1' && env.TELEGRAM_CHANNEL_ID != ''
         run: "MEM_STRICT=1 bash tools/mem-save.sh data/channel-posted.json 'Канал: что уже постили'"
-      - name: Счётчик подписчиков (раз в день хватает, пишем при каждом запуске) и сводка Антону по понедельникам утром
-        if: env.DRY != '1' && env.TELEGRAM_CHANNEL_ID != ''
-        continue-on-error: true
-        env:
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          python3 tools/channel-stats.py count && bash tools/mem-save.sh data/channel-stats.json 'Канал: подписчики'
-          if [ "$(TZ=Europe/Kyiv date +%u)" = 1 ] && [ "$(TZ=Europe/Kyiv date +%H)" -lt 12 ]; then python3 tools/channel-stats.py summary && node tools/tg.mjs send out/channel-week.txt '[]'; fi
