@@ -19,6 +19,8 @@ TITLES = [
       [{'type': 'platform_later', 'date': '2027-03-31', 'place': 'PC'}]),
     T('badorder', 'tv', '2026-12-20', None, {**TH, 'whispers_from': '2026-12-15', 'leaking_from': '2026-12-01'}),
     T('futureknown', 'tv', '2027-02-01', None, {**TH, 'level': 'everyone_knows', 'whispers_from': '2027-01-01', 'leaking_from': '2027-01-10', 'everyone_knows_from': '2027-02-01', 'all_clear': '2027-02-20'}),
+    T('quietout', 'tv', '2026-11-20', None, {**TH, 'level': 'quiet', 'whispers_from': '2026-12-20', 'leaking_from': '2026-12-25', 'everyone_knows_from': '2026-12-28', 'all_clear': '2027-01-20'}),
+    T('clearbefore', 'tv', '2026-12-20', None, {**TH, 'all_clear': '2026-12-10', 'everyone_knows_from': '2026-12-05'}),
     T('newplace', 'movies', '2026-12-25', None, TH, [{'type': 'release_country', 'date': '2026-12-25', 'place': 'Atlantis'}]),
 ]
 HEAD = '<header class="top"><a class="logo" href="/">mutespoilers</a></header>'
@@ -40,6 +42,7 @@ CLEAN = {
     '/movies/': pg('<ul>' + card('/movies/film/', 'DEC 18, 2026', ' aria-hidden="true" data-t="Click to show">') + '</ul>'),
     '/calendar/': pg('<ol class="ms-cal">' + cal('/movies/film/', 'Dec 18') + '</ol>'),
     '/upcoming/': pg('<ul>' + card('/movies/film/', 'DEC 18, 2026', ' data-t="x">') + '</ul>'),
+    '/uk/calendar/': pg('<ol class="ms-cal">' + cal('/uk/movies/film/', '18 груд.') + '</ol>'),
     '/uk/': pg('<section class="fc"><dl><dt>Найраніше: Чехія</dt><dd>17 груд.</dd></dl></section>'),
 }
 CLEAN_T = [t for t in TITLES if t['slug'] in ('film', 'game')]
@@ -51,6 +54,11 @@ BAD = [   # (что ломаем, страницы-замены, код и ку�
     ('надпись обложки в тексте', {'/movies/': pg('<ul>' + card('/movies/film/', 'DEC 18, 2026', '>Click to show') + '</ul>')}, 'R20', 'обложки'),
     ('каталог: ранняя дата вместо главной', {'/movies/': pg('<ul>' + card('/movies/film/', 'DEC 17, 2026', ' data-t="x">') + '</ul>')}, 'R21', 'каталог'),
     ('календарь: другая дата', {'/calendar/': pg('<ol class="ms-cal">' + cal('/movies/film/', 'Dec 17') + '</ol>')}, 'R21', 'календарь'),
+    ('каталог: тот же день, другой месяц', {'/movies/': pg('<ul>' + card('/movies/film/', 'JAN 18, 2026', ' data-t="x">') + '</ul>')}, 'R21', 'каталог'),
+    ('каталог: другой год', {'/movies/': pg('<ul>' + card('/movies/film/', 'DEC 18, 2027', ' data-t="x">') + '</ul>')}, 'R21', 'каталог'),
+    ('украинский календарь: другая дата', {'/uk/calendar/': pg('<ol class="ms-cal">' + cal('/uk/movies/film/', '17 груд.') + '</ol>')}, 'R21', 'календарь'),
+    ('дата в незнакомом формате', {'/calendar/': pg('<ol class="ms-cal">' + cal('/movies/film/', '18/12') + '</ol>')}, 'R21', 'не смог прочитать'),
+    ('вышедший в «Уже вышло» с будущей датой', {'/out-now/': pg('<ul>' + card('/movies/film/', 'DEC 18, 2026', ' data-t="x">') + '</ul>')}, 'R22', 'Уже вышло'),
     ('главная: другая дата', {'/': pg('<section class="hm-a"><table class="hm-table">' + row('/movies/film/', 'Film', 'Film · out Dec 17', '—', 'Jan 8') + '</table></section>')}, 'R21', 'главная'),
     ('вышедший в «Скоро выйдет»', {'/upcoming/': pg('<ul>' + card('/games/game/', 'NOV 19, 2026', ' data-t="x">') + '</ul>')}, 'R22', 'Скоро'),
     ('английское место на uk', {'/uk/': pg('<section class="fc"><dl><dt>Czech Republic</dt><dd>17 груд.</dd></dl></section>')}, 'R23', 'Czech Republic'),
@@ -59,6 +67,8 @@ BAD = [   # (что ломаем, страницы-замены, код и ку�
 BAD_T = [  # ошибки в данных
     ('«шепчутся» позже «утекает»', 'badorder', 'R22', 'позже'),
     ('«все знают» до выхода', 'futureknown', 'R22', 'все знают'),
+    ('«тихо», а уже вышел', 'quietout', 'R22', 'тихо'),
+    ('«всё чисто» раньше выхода', 'clearbefore', 'R22', 'раньше выхода'),
 ]
 fail = 0
 b, w, seen = run(CLEAN, CLEAN_T)

@@ -12,7 +12,7 @@ import re
 
 def check(pages, titles, wave0, B, W, today=None):
     today = today or _dt.date.today()
-    seen = {'home_rows': 0, 'cards': 0, 'cal_rows': 0, 'zones_uk': 0}
+    seen = {'home_rows': 0, 'cards': 0, 'cal_rows': 0, 'zones_uk': 0, 'dates_read': 0}
     # R20 смысл (03.12.2026, после разбора Гемини: «нахуя нам сотни проверок, если такое проходит»). Блокирует выкладку.
     import html as _h
     for u, (f, raw, d) in pages.items():
@@ -47,21 +47,56 @@ def check(pages, titles, wave0, B, W, today=None):
     for t in titles:
         for lg in wave0:
             href_t[('' if lg == 'en' else '/' + lg.lower()) + f"/{t['media']}/{t['slug']}/"] = t
-    day = lambda iso: int(iso[8:10])
+    # Месяцы всех языков сайта (как их пишут шаблоны: title.{lang}.json и строки прогноза), без точек и регистра
+    import json
+    from pathlib import Path
+    _R = Path(__file__).resolve().parent.parent
+    _fc = json.loads((_R / 'i18n/ms-forecast.json').read_text(encoding='utf-8'))['strings']
+    MON = {}
+    for lg in wave0:
+        p = _R / 'i18n' / f'title.{lg}.json'
+        S = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
+        names = {}
+        for lst in (S.get('months') or [], S.get('months_s') or [], (_fc.get(lg) or {}).get('months') or []):
+            for i, mname in enumerate(lst):
+                names[mname.lower().strip('.').strip()] = i + 1
+        MON[lg] = names
+    lang_of = lambda u: next((lg for lg in wave0 if lg != 'en' and u.startswith('/' + lg.lower() + '/')), 'en')
+
+    def read_date(shown, lg):
+        """(день, месяц, год|None) из подписи на языке страницы; None — если не прочитать."""
+        low = shown.lower()
+        dd = re.findall(r'(?<!\d)(\d{1,2})(?!\d)', low)
+        yy = re.findall(r'(?<!\d)(20\d\d)(?!\d)', low)
+        mm = None
+        for mname, i in sorted(MON.get(lg, {}).items(), key=lambda kv: -len(kv[0])):
+            if mname and re.search(r'(?<![\w])' + re.escape(mname) + r'(?![\w])', low):
+                mm = i; break
+        if not dd or not mm:
+            return None
+        return int(dd[0]), mm, int(yy[0]) if yy else None
+
     pats = [(r'<a class="cv [^"]*ms-card" href="([^"]+)"><span class="cv-tag"><i[^>]*></i>([^<]+)</span>', 'каталог'),
             (r'<span class="ms-st[^"]*">([^<]+)</span></span><a href="([^"]+)">', 'календарь'),
             (r'<tr class="lv-[^"]+"><td><a href="([^"]+)"><b>[^<]*</b></a><span class="muted">([^<]+)</span>', 'главная')]
     for u, (f, raw, d) in pages.items():
+        lg = lang_of(u)
         for rx, where in pats:
             for m in re.finditer(rx, raw):
                 a, b = m.group(1), m.group(2)
                 href, shown = (b, a) if where == 'календарь' else (a, b)
                 seen['cards' if where == 'каталог' else 'cal_rows' if where == 'календарь' else 'home_rows'] += 0 if where == 'главная' else 1
                 t = href_t.get(href)
-                if not t or not t['release'].get('date'): continue
-                nums = [int(x) for x in re.findall(r'\b(\d{1,2})\b', shown)]
-                if nums and day(t['release']['date']) not in nums:
-                    B('R21', f"{u} ({where}): у «{t['names']['en']}» дата «{shown.strip()}», а на его странице {t['release']['date']}")
+                rel = t and t['release'].get('date')
+                if not rel or not re.match(r'\d{4}-\d\d-\d\d$', rel): continue
+                if not re.search(r'\d', shown): continue   # «ДАТЫ НЕТ», «ЗАВЕРШЁН» — без даты, сверять нечего
+                got = read_date(shown, lg)
+                if got is None:
+                    B('R21', f"{u} ({where}): не смог прочитать дату «{shown.strip()}» у «{t['names']['en']}» — новый формат? обнови site/meaning.py"); continue
+                seen['dates_read'] += 1
+                want = (int(rel[8:]), int(rel[5:7]), int(rel[:4]))
+                if got[:2] != want[:2] or (got[2] and got[2] != want[2]):
+                    B('R21', f"{u} ({where}): у «{t['names']['en']}» дата «{shown.strip()}», а на его странице {rel}")
     # R22 порядок времени (03.12.2026, контроль №3): даты угрозы идут по порядку, статус не противоречит сегодняшнему дню,
     #     «Скоро выйдет» — только будущее, «Уже вышло» — только прошедшее.
     for t in titles:
@@ -126,6 +161,6 @@ def check(pages, titles, wave0, B, W, today=None):
     # R24 зрение проверок
     if pages and any(u in pages for u in ('/', '/movies/', '/calendar/')):
         for k, what in (('home_rows', 'строки «Опасно на этой неделе» на главной'), ('cards', 'карточки каталога'),
-                        ('cal_rows', 'строки календаря'), ('zones_uk', 'блоки прогноза/главной на украинских страницах')):
+                        ('cal_rows', 'строки календаря'), ('dates_read', 'ни одной прочитанной даты у тайтлов'), ('zones_uk', 'блоки прогноза/главной на украинских страницах')):
             if seen[k] == 0: B('R24', f'проверки смысла ослепли: не нашли {what} — разметка поменялась, обнови site/meaning.py')
     return seen
