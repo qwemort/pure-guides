@@ -330,20 +330,6 @@
     "checked": "2026-12-01",
     "facts": [
       {
-        "type": "merch_leak",
-        "date": "2026-08-24",
-        "place": "Japan",
-        "note": "Nike x One Piece sneaker collection and launch details revealed",
-        "sources": [
-          {
-            "host": "ibtimes.co.uk",
-            "url": "https://www.ibtimes.co.uk/nike-one-piece-footwear-collection-launch-1815827",
-            "quote": "The One Piece sneakers release date is set for 25 September 2026, when the collection launches globally through Nike's SNKRS platform."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "platform_later",
         "date": "2026-10-20",
         "place": "United States",
