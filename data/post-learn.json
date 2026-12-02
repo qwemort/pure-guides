@@ -6,7 +6,8 @@
    "text": "можна сміливо вставати і йти з сеансу the hunger games sunrise on the reaping ніяких сценок після титрів не завезли https://mutespoilers.com/movies/hunger-games-sunrise-on-the-reaping/",
    "kind": "credits",
    "key": "credits:hunger-games-sunrise-on-the-reaping",
-   "mention": true
+   "mention": true,
+   "views": 549
   },
   {
    "date": "2026-12-01",
@@ -17,7 +18,9 @@
    "mention": false
   }
  ],
- "weights": {},
+ "weights": {
+  "credits": 0.382
+ },
  "rejected": [],
- "median": 99
+ "median": 105
 }
