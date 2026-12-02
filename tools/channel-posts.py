@@ -116,6 +116,22 @@ def posts_for(titles, today):
             ('є сцена посеред титрів' if c.get('mid') and not c.get('post') else
              'є сцена після титрів, посидь до кінця' if c.get('post') and not c.get('mid') else 'є сцена посеред титрів і ще одна після них, посидь до кінця')
         P.append((2, f"{t['slug']}|credits", post(f"Чи є сцена після титрів у «{name(t)}»?", ans, 'Перевірено за кількома джерелами. Що саме в сцені, не розповідаємо. Спойлерів тут немає.', link(t))))
+    # N. новый тайтл на сайте (02.12, Антон: «о каждом новом крупный пост в тг»): опубликован за последние 7 дней
+    MW = {'games': 'гра', 'movies': 'фільм', 'tv': 'серіал', 'anime': 'аніме'}
+    for t in titles:
+        pub = pdate(t.get('published'))
+        if not pub or not 0 <= (today - pub).days <= 7:
+            continue
+        u = t['texts']['uk']
+        lead = ' '.join(x for x in re.split(r'(?<=[.!?])\s+', u.get('lead') or '') if not re.search(r'заглуш|налаштуван', x, re.I))   # фразы-анонсы страницы («що заглушити, де саме…») в канале не к месту
+        rd = pdate((t.get('release') or {}).get('date'))
+        when = f"Виходить {dstr(rd.isoformat())}." if rd and rd >= today else (f"Вийшов {dstr(rd.isoformat())}." if rd else '')
+        lv, ac = level(t, today)
+        safe = f" Спокійно в соцмережах буде з {dstr(ac)}." if lv else ''
+        ev = sorted((pdate(x['date']), x) for x in (t.get('intel') or {}).get('facts') or [] if x.get('type') in KINDS and pdate(x.get('date')) and pdate(x['date']) >= today)
+        evl = '\n'.join(f"{dstr(d.isoformat())}: {KINDS[x['type']].lower()}" for d, x in ev[:3])
+        p2 = (when + safe).strip() + (('\nКоли чекати спойлерів:\n' + evl) if evl else '')
+        P.append((1, f"new|{t['slug']}", post(f"На сайті новий {MW.get(t['media'], 'тайтл')}: «{name(t)}»", lead, p2 + '\n\n' + DO(t['slug']), link(t))))
     # E. «сьогодні нові серії» (02.12, Антон): серии, которые выходят сегодня по Киеву (data/episodes.json, только номер и время)
     try:
         EP = json.loads((R / 'data/episodes.json').read_text(encoding='utf-8')).get('titles', {})
@@ -175,7 +191,7 @@ def tg_html(text):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,episodes,danger,soon,tip (ручной запуск)')
+    ap.add_argument('--date'); ap.add_argument('--max', type=int, default=3); ap.add_argument('--send', action='store_true'); ap.add_argument('--only', default='', help='рубрики через запятую: event,credits,new,episodes,danger,soon,tip (ручной запуск)')
     a = ap.parse_args()
     today = dt.date.fromisoformat(a.date) if a.date else dt.datetime.now(ZoneInfo('Europe/Kyiv')).date()   # день по Киеву, а не по UTC сервера
     done = json.loads(POSTED_F.read_text(encoding='utf-8') or '{}') if POSTED_F.exists() else {}
@@ -183,7 +199,7 @@ def main():
     cand = [p for p in posts_for(load(), today) if p[1] not in done]
     if a.only:   # ручной запуск: только нужные рубрики (tip можно и когда сегодня уже был пост)
         want = set(a.only.split(','))
-        rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip', 'episodes') else ('credits' if k.endswith('|credits') else 'event')
+        rub = lambda k: k.split('|')[0] if k.split('|')[0] in ('danger', 'soon', 'tip', 'episodes', 'new') else ('credits' if k.endswith('|credits') else 'event')
         cand = [p for p in cand + ([tip(today)] if 'tip' in want else []) if rub(p[1]) in want and p[1] not in done]
     if not cand and not a.only and not posted_today and tip(today)[1] not in done:
         cand = [tip(today)]   # хотя бы один пост в день
