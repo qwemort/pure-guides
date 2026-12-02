@@ -105,7 +105,7 @@ def service_pages(titles, sitemap):
         side_btn = {'href': f'{P}/extension/', 'label': U['ext_btn']}
         for k, g in GUIDES['guides'].items():
             G = g[lang]
-            emit(f'guides/{k}', 'page.html', G['h1'], G['h1'], G['lead'], parent={'href': f'{P}/guides/', 'label': U['hub_h']},
+            emit(f'guides/{k}', 'page.html', G['h1'], G['h1'], G.get('desc', G['lead']),   # desc — только для поиска (02.12) parent={'href': f'{P}/guides/', 'label': U['hub_h']},
                  lead=G['lead'], steps=G['steps'], steps_h=U['steps'], notes=G['notes'], notes_h=U['notes'], blocks=[],
                  side_h=U['lists'], side_links=lists, side_note=U['ext'], side_btn=side_btn, buttons=[], small='')
         emit('guides', 'page.html', U['hub_h'], U['hub_h'], U['hub_p'], lead=U['hub_p'], steps=[], notes=[], blocks=[],

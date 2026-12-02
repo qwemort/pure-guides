@@ -217,6 +217,13 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
 </div>'''
     # JSON-LD @graph: крошки + произведение (sameAs Wikidata) + страница. FAQPage только если вопросы свои у тайтла.
     page_title, page_desc, faq_ld = u.get('title', h1), tok(u['desc']), (faq if 'faq' in t['texts'][lang] else [])
+    # 02.12.2026 (Search Console: тайтлы на 7-й позиции почти без кликов): в описании для поиска — наши даты, которых нет у других:
+    # когда начнутся спойлеры и с какого дня снова безопасно. Только пока прогноз действует и есть перевод строки.
+    th = (t.get('intel') or {}).get('threat') or {}
+    Ml = MS.get(lang, {})
+    if th.get('leaking_from') and th.get('all_clear') and 'desc_fc_soon' in Ml and today.isoformat() < th['all_clear']:
+        lf, ac = dt.date.fromisoformat(th['leaking_from']), dt.date.fromisoformat(th['all_clear'])
+        page_desc = (Ml['desc_fc_soon'] if today < lf else Ml['desc_fc_now']).format(name=name, clear=fmt(S, ac, True), **{'from': fmt(S, lf, True)})
     if cr_answer and cr_sure:   # ответ подтверждён двумя сайтами — он в заголовке, описании и вопросах для Google (так ищут: «есть ли сцена после титров»)
         page_title = (S.get('cr_title') or EN_S['cr_title']).format(name=name)
         page_desc = (S.get('cr_desc') or EN_S['cr_desc']).format(name=name, answer=cr_answer)
