@@ -38,8 +38,6 @@ def check(pages, titles, wave0, B, W, today=None):
         for x in (t.get('intel') or {}).get('facts', []):
             if x['type'] == 'release_country' and x.get('date') and not (x.get('place') or '').strip():
                 W('R20w', f"{t['slug']}: выход {x['date']} без страны/платформы ({(x.get('note') or '')[:50]}) — на сайте не показывается")
-        if not t['release'].get('date') and not (t.get('run') or {}).get('state') and t['media'] in ('tv', 'anime'):
-            W('R20w', f"{t['slug']}: нет даты и нет «идёт/закончился» — в каталоге будет «даты нет»")
 
     # R21 одна правда о дате (03.12.2026, контроль №2): у тайтла везде (каталоги, календарь, главная) та же главная дата, что на его странице.
     #     Самый ранний показ в мире можно показать только с подписью («раньше всех»), не вместо главной даты.

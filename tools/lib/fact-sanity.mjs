@@ -57,6 +57,8 @@ function countries() {   // страны/города из data/places.json (и�
   return COUNTRIES;
 }
 
+const platformIn = (note) => PLATFORMS.find((x) => new RegExp(`(^|[^\\w])${x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^\\w]|$)`, 'i').test(note || '')) || null;
+
 /**
  * Что делать с фактом. Возвращает { drop: причина|null, fix: {поле: значение}, hold: [причины] }.
  * drop — очевидная ложь, робот убирает сам; fix — робот правит сам (стирает выдуманную дату, чинит место);
@@ -75,11 +77,20 @@ export function tidy(t, f) {
     if (/переиздание/.test(r.why) && /\b(preview|footage|sneak peek|first look)\b/i.test(f.note || '') && f.type === 'early_screening') continue;   // превью нового фильма при перевыпуске старого — это показ
     out.drop = r.why; return out;
   }
+  // дата из Wikidata больше чем через 300 дней после выхода — это переиздание/порт, а не выход тайтла (Metaphor: 2024 → 2026-11-12)
+  const rel = t.release?.date;
+  if (f.type === 'release_country' && /^release in /i.test(f.note || '') && /^\d{4}-\d\d-\d\d$/.test(rel || '') && /^\d{4}-\d\d-\d\d$/.test(f.date || '')
+    && (Date.parse(f.date) - Date.parse(rel)) / 864e5 > 300) { out.drop = 'дата из Wikidata больше чем через 300 дней после выхода — это переиздание или порт'; return out; }
   const fp = fakePrecision(f);
   if (fp) out.fix.date = '';
   if (f.place && isUrl(f.place)) out.fix.place = '';
+  // выход/премьера без места, а платформа названа в заметке («premiered on Netflix») — ставим платформу
+  if (['release_country', 'world_premiere'].includes(f.type) && !String(f.place || '').trim()) {
+    const p = platformIn(f.note);
+    if (p) out.fix.place = p;
+  }
   if (f.type === 'platform_later' && f.place && countries().has(f.place)) {
-    const p = PLATFORMS.find((x) => new RegExp(`(^|[^\\w])${x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^\\w]|$)`, 'i').test(f.note || ''));
+    const p = platformIn(f.note);
     if (p) out.fix.place = p;
     else out.hold.push(`«другая платформа», но место — страна «${f.place}», а платформы в заметке нет`);
   }
@@ -98,7 +109,7 @@ export function tidyAll(t, facts) {
     if (r.drop) { log.push({ f, what: 'убран', why: r.drop }); continue; }
     const g = { ...f, ...r.fix };
     if ('date' in r.fix && f.date) log.push({ f, what: 'дата стёрта', why: fakePrecision(f) });
-    if ('place' in r.fix && r.fix.place !== f.place) log.push({ f, what: r.fix.place ? `место → ${r.fix.place}` : 'место убрано', why: r.fix.place ? 'у «другой платформы» место — платформа из заметки' : 'вместо места был адрес сайта' });
+    if ('place' in r.fix && r.fix.place !== f.place) log.push({ f, what: r.fix.place ? `место → ${r.fix.place}` : 'место убрано', why: r.fix.place ? (f.place ? 'у «другой платформы» место — платформа из заметки' : 'места не было, платформа названа в заметке') : 'вместо места был адрес сайта' });
     res.push(g);
   }
   return { facts: res, log };

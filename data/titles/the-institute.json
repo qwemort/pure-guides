@@ -404,5 +404,11 @@
         }
       ]
     }
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "tvmaze",
+    "checked": "2026-12-03"
   }
 }

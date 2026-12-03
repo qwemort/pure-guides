@@ -231,7 +231,8 @@ async function intelFor(t) {
   const relMs = Date.parse(t.release?.date || '');
   const fromWd = [];
   for (const w of wd) {
-    if (relMs && (relMs - Date.parse(w.date)) / 864e5 > 60) continue;   // старая дата до переноса (GTA 6: май 2026) — не считаем
+    if (relMs && (relMs - Date.parse(w.date)) / 864e5 > 60) continue;
+    if (relMs && (Date.parse(w.date) - relMs) / 864e5 > 300) continue;   // 03.12: дата сильно позже выхода — переиздание/порт (Metaphor 2024 → 2026), не выход   // старая дата до переноса (GTA 6: май 2026) — не считаем
     if (!relMs && days(w.date) < -30) continue;   // у тайтла без даты (идущие аниме) Wikidata отдаёт даты всех прошлых серий — это шум, не прогноз
     const g = { type: 'release_country', date: w.date, place: w.place, note: `release in ${w.place}`, sources: [{ host: 'wikidata.org', url: `https://www.wikidata.org/wiki/${t.wikidata?.id || t.wikidata}`, quote: '' }] };
     if (!blockedSem(t.slug, g)) fromWd.push(g);

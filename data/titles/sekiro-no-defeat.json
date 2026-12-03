@@ -338,5 +338,11 @@
       }
     ],
     "threat": null
+  },
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "anilist",
+    "checked": "2026-12-03"
   }
 }

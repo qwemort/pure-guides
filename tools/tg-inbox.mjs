@@ -3,6 +3,7 @@
 //   mg:<номер>   ✅ Замержить  — слить Pull Request (разведка, которую ворота придержали, или новые тайтлы недели);
 //   rj:<номер>   ❌ Отклонить  — закрыть Pull Request; робот запоминает и больше это не предлагает.
 //   pp/pr/px:<дата> — пост дня в Threads: выложить / другой вариант / не публиковать; pd:<id> — удалить вышедший пост.
+//   dx/dk:<id> — доктор данных: убрать сомнительный факт / оставить; ds:<id>:o|e|u|q — статус тайтла: идёт / закончился / не вышел / не знаю.
 //   mb:<ветка> / rb:<ветка> — то же без Pull Request (если GitHub не разрешает роботу открывать PR): слить ветку / удалить ветку.
 // Слушает только хозяина бота (TELEGRAM_CHAT_ID). Чужие нажатия игнорируются.
 //   node tools/tg-inbox.mjs [минут слушать, по умолчанию 1]
@@ -11,6 +12,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { updates, answer, edit, owner, ready } from './tg.mjs';
+import { threat } from './lib/threat.mjs';   // 03.12: доктор данных пересчитывает прогноз после «убрать»
+import { factKey } from './data-doctor.mjs';   // тот же ключ факта, что у доктора (один источник правды)
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const REPO = process.env.GITHUB_REPOSITORY || 'qwemort/pure-guides';
@@ -220,6 +223,66 @@ async function postDelete(id) {
   } catch (e) { return `не получилось: ${e.message} — удали в приложении Threads`; }
 }
 
+// ---------- доктор данных (03.12.2026): кнопки по сомнительным фактам и статусу тайтла
+function memRead(file) {
+  if (trySh('git', ['fetch', '-q', 'origin', 'intel-memory']) === null) return {};
+  try { return JSON.parse(sh('git', ['show', `FETCH_HEAD:${file}`])); } catch { return {}; }
+}
+const ID_OK = /^[0-9a-f]{10}$/;
+function docRemember(it, decision) {
+  return memUpdate('doctor-memory.json', (d) => { d.keep ||= {}; d.items ||= {}; d.keep[it.sig] = { decision, date: new Date().toISOString().slice(0, 10) }; delete d.items[it.id]; });
+}
+function docItem(id) {
+  if (!ID_OK.test(id)) return null;
+  return (memRead('doctor-memory.json').items || {})[id] || null;
+}
+async function docDrop(id) {
+  const it = docItem(id);
+  if (!it) return 'уже решено (или пункт устарел)';
+  if (it.kind !== 'fact') return 'не понял пункт';
+  freshMain();
+  const fp = path.join(ROOT, 'data', 'titles', `${it.slug}.json`);
+  if (!fs.existsSync(fp)) { docRemember(it, 'drop'); return 'уже решено: тайтла больше нет'; }
+  const t = JSON.parse(fs.readFileSync(fp, 'utf8'));
+  const keyOf = (f) => factKey(it.slug, f);
+  const gone = (t.intel?.facts || []).filter((f) => keyOf(f) === it.key);
+  if (!gone.length) { docRemember(it, 'drop'); return 'уже решено: этого факта на сайте нет'; }
+  const facts = t.intel.facts.filter((f) => keyOf(f) !== it.key);
+  t.intel = { ...t.intel, facts, threat: t.intel.threat ? threat(t, facts, t.intel.threat) : t.intel.threat };
+  fs.writeFileSync(fp, JSON.stringify(t, null, 2) + '\n');
+  const out = trySh('bash', ['tools/push-main.sh', `Доктор данных: убран факт у ${it.name} (кнопка Антона)`, 'data/titles']) || '';
+  if (!/записано/.test(out)) return 'не смог записать (конфликт) — нажми ещё раз через минуту';
+  blockFacts(gone.map((f) => fk(it.slug, f)), {}, 'доктор данных: убрал Антон');
+  docRemember(it, 'drop');
+  buildSite();
+  return `❌ Убрал (${nowRu()}). Сайт обновится через пару минут, робот этот факт больше не принесёт.`;
+}
+async function docKeep(id) {
+  const it = docItem(id);
+  if (!it) return 'уже решено (или пункт устарел)';
+  if (!docRemember(it, 'keep')) return 'не смог запомнить — нажми ещё раз';
+  return `✅ Оставил (${nowRu()}). Больше не спрошу.`;
+}
+const RUN_RU = { o: ['ongoing', 'идёт'], e: ['ended', 'закончился'], u: ['upcoming', 'ещё не вышел'] };
+async function docState(arg) {
+  const [id, x] = arg.split(':');
+  const it = docItem(id);
+  if (!it) return 'уже решено (или пункт устарел)';
+  if (x === 'q') { docRemember(it, 'unknown'); return `✅ Понял, не знаешь (${nowRu()}). Поищу сам и спрошу через месяц.`; }
+  if (!RUN_RU[x]) return 'не понял кнопку';
+  freshMain();
+  const fp = path.join(ROOT, 'data', 'titles', `${it.slug}.json`);
+  if (!fs.existsSync(fp)) { docRemember(it, 'run'); return 'уже решено: тайтла больше нет'; }
+  const t = JSON.parse(fs.readFileSync(fp, 'utf8'));
+  t.run = { state: RUN_RU[x][0], ended: null, source: 'manual', checked: new Date().toISOString().slice(0, 10) };
+  fs.writeFileSync(fp, JSON.stringify(t, null, 2) + '\n');
+  const out = trySh('bash', ['tools/push-main.sh', `Доктор данных: ${it.name} — ${RUN_RU[x][1]} (кнопка Антона)`, 'data/titles']) || '';
+  if (!/записано/.test(out)) return 'не смог записать (конфликт) — нажми ещё раз через минуту';
+  docRemember(it, 'run');
+  buildSite();
+  return `✅ Записал: «${RUN_RU[x][1]}» (${nowRu()}).`;
+}
+
 // ---------- цикл
 // ссылки под постами через 30 минут: главный — post-links.yml (таймер); здесь подстраховка при старте и каждые 5 минут
 let lastLinks = 0;
@@ -251,7 +314,7 @@ while (Date.now() < deadline) {
     if (!q) continue;
     if (String(q.from?.id) !== owner() && String(q.message?.chat?.id) !== owner()) { await answer(q.id, 'нет доступа'); continue; }
     const data = String(q.data || ''); const act = data.slice(0, 2); const arg = data.slice(3);
-    await answer(q.id, { rv: 'Откатываю…', mg: 'Сливаю…', rj: 'Закрываю…', mb: 'Сливаю…', rb: 'Удаляю…', pp: 'Выкладываю…', pr: 'Пишу другой…', px: 'Отменяю…', pd: 'Удаляю…' }[act] || 'не понял кнопку');
+    await answer(q.id, { dx: 'Убираю…', dk: 'Запоминаю…', ds: 'Записываю…', rv: 'Откатываю…', mg: 'Сливаю…', rj: 'Закрываю…', mb: 'Сливаю…', rb: 'Удаляю…', pp: 'Выкладываю…', pr: 'Пишу другой…', px: 'Отменяю…', pd: 'Удаляю…' }[act] || 'не понял кнопку');
     let res;
     try {
       if (act === 'rv' && /^[0-9a-f]{7,40}$/.test(arg)) res = await revert(arg);
@@ -263,6 +326,9 @@ while (Date.now() < deadline) {
       else if (act === 'px') res = await postSkip(arg);
       else if (act === 'pd') res = await postDelete(arg);
       else if (act === 'rb') res = await rejectBranch(arg);
+      else if (act === 'dx') res = await docDrop(arg);
+      else if (act === 'dk') res = await docKeep(arg);
+      else if (act === 'ds') res = await docState(arg);
       else res = 'не понял кнопку';
     } catch (e) { res = `сбой: ${String(e.message || e).slice(0, 200)}`; }
     finally { trySh('git', ['checkout', '-q', '--detach']); }
@@ -271,7 +337,8 @@ while (Date.now() < deadline) {
     const finalOk = /^(↩️|✅|❌|🗑)/.test(res) || /^уже/.test(res);
     const kb = q.message?.reply_markup?.inline_keyboard || [];
     // готово — убираем только кнопки этого тайтла/PR (в недельном сообщении остальные остаются); не вышло — оставляем всё
-    const keep = finalOk && ['pp', 'pr', 'px', 'pd'].includes(act) ? [] : finalOk ? kb.filter((row) => !row.some((b) => b.callback_data && b.callback_data.slice(3) === arg)).filter((row) => row.some((b) => b.callback_data)) : kb;
+    const idOf = (cd) => (['dx', 'dk', 'ds'].includes(String(cd).slice(0, 2)) ? String(cd).slice(3).split(':')[0] : String(cd).slice(3));   // доктор: строка пункта = все кнопки с этим id
+    const keep = finalOk && ['pp', 'pr', 'px', 'pd'].includes(act) ? [] : finalOk ? kb.filter((row) => !row.some((b) => b.callback_data && idOf(b.callback_data) === idOf(data))).filter((row) => row.some((b) => b.callback_data)) : kb;
     await edit(q.message?.message_id, `${q.message?.text || ''}\n\n${res}${data.startsWith('mb') || data.startsWith('rb') ? ` (${arg.replace(/^(nt|intel)\//, '')})` : ''}`, keep);
   }
 }
