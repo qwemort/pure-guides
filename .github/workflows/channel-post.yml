@@ -60,6 +60,11 @@ jobs:
         run: |
           echo '### Польский канал' >> "$GITHUB_STEP_SUMMARY"
           if [ "$DRY" = 1 ] || [ -z "$TELEGRAM_CHANNEL_ID" ]; then python3 tools/channel-posts.py | tee -a "$GITHUB_STEP_SUMMARY"; [ -z "$TELEGRAM_CHANNEL_ID" ] && echo 'нет TELEGRAM_CHANNEL_ID_PL: показал, не отправил'; exit 0; fi
+          # 03.12 (Антон: «посты 3 в польский»): первый запуск в пустой канал — 3 поста сразу (неделя спойлеров, что выходит, обычный пост), дальше как всегда по одному
+          if [ ! -f data/channel-posted-pl.json ] && [ -z "$ONLY" ]; then
+            python3 tools/channel-posts.py --send --max 1 --only danger || true
+            python3 tools/channel-posts.py --send --max 1 --only soon || true
+          fi
           python3 tools/channel-posts.py --send --max 1 ${ONLY:+--only "$ONLY"}
       - name: Что не пустил сторож (польский) — Антону
         if: always() && hashFiles('out/channel-guard-pl.txt') != ''
