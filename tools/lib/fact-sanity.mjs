@@ -92,12 +92,9 @@ export function tidy(t, f) {
   if (f.type === 'platform_later' && f.place && countries().has(f.place)) {
     const p = platformIn(f.note);
     if (p) out.fix.place = p;
-    else out.hold.push(`«другая платформа», но место — страна «${f.place}», а платформы в заметке нет`);
+    else { out.drop = 'непонятно, на какой платформе: без неё строка бесполезна'; return out; }   // 03.12, Антон: такие вопросы ему непонятны — решаем сами
   }
-  // фильм в сериале/аниме без «фильм/movie» в названии — не роняем сами, спрашиваем
-  if (['anime', 'tv'].includes(t.media) && RELEASE_LIKE.has(f.type) && /\b(film|movie)\b/i.test(f.note || '') && !/\b(film|movie|фильм|фільм)\b/i.test(titleText)) {
-    out.hold.push('заметка про фильм, а тайтл — сериал/аниме: тот ли это продукт?');
-  }
+  // 03.12: «фильм у сериала» больше не вопрос Антону — новые такие факты проверяет ИИ-судья в воротах («тот ли это продукт»)
   return out;
 }
 

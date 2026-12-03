@@ -68,7 +68,7 @@ async function stateFromAniList(t) {
   const q = 'query($s:String){Page(perPage:15){media(search:$s,type:ANIME,sort:SEARCH_MATCH){status title{romaji english}}}}';
   const j = await getJson('https://graphql.anilist.co', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ query: q, variables: { s: searchName(t) } }) });
   const hits = (j.data?.Page?.media || []).filter((m) => [m.title?.english, m.title?.romaji].some((x) => sameTitle(searchName(t), x)));
-  if (!hits.length) return null;
+  if (!hits.length) return { state: 'upcoming', franchise: false, none: true };   // аниме с таким названием ещё нет на AniList — значит не вышло (Boruto: Two Blue Vortex — пока только манга)
   const st = hits.map((m) => stateFromEpisodes(m));
   const state = st.includes('ongoing') ? 'ongoing' : st.includes('upcoming') ? 'upcoming' : st.every((x) => x === 'ended') ? 'ended' : null;
   return state ? { state, franchise: st.includes('ended') && state !== 'ended' } : null;
@@ -96,12 +96,8 @@ async function placeLabels(name) {
 export function factItems(titles, keep) {
   const items = [];
   for (const t of titles) {
-    const th = t.intel?.threat;
     for (const f of t.intel?.facts || []) {
       const reasons = [...tidy(t, f).hold];
-      if (th?.first_out && ['world_premiere', 'release_country'].includes(f.type) && DAY.test(f.date || '') && Math.abs(days(f.date, th.first_out)) > 300) {
-        reasons.push(`год факта спорит с прогнозом: прогноз считает первый выход ${ruDate(th.first_out)}`);
-      }
       if (!reasons.length) continue;
       const key = factKey(t.slug, f), sig = `fact|${key}`;
       if (keep[sig]) continue;
@@ -118,25 +114,31 @@ export function runItem(t, keep) {
 }
 const MEDIA_RU = { anime: 'аниме', tv: 'сериал', movies: 'фильм', games: 'игра' };
 export function render(items, ru = {}) {
-  const lines = ['🩺 Доктор данных: нужно твоё решение', ''];
+  // 03.12, Антон: «либо запутанно, либо не ясно». Каждый вопрос: что стоит на сайте → почему сомневаюсь → что будет по кнопке.
+  const n0 = items.length, plural = n0 % 10 >= 2 && n0 % 10 <= 4 && (n0 % 100 < 12 || n0 % 100 > 14) ? 'вопроса' : 'вопросов';
+  const lines = [`🩺 Доктор данных: ${n0 === 1 ? 'один вопрос' : `${n0} ${plural}`} к тебе`, ''];
   const kb = [];
   items.forEach((it, i) => {
     const n = i + 1;
     if (it.kind === 'fact') {
       const f = it.fact;
-      lines.push(`${n}. ${it.name}: ${RU_T[f.type] || f.type}, ${ruDate(f.date)}${f.place ? `, ${ru.place?.[f.place] || f.place}` : ''}`);
-      for (const r of it.reasons) lines.push(`   — ${f.place && ru.place?.[f.place] ? r.split(f.place).join(ru.place[f.place]) : r}`);
-      if (f.note) lines.push(`   В новости: «${ru.note?.[f.note] || f.note}»${ru.note?.[f.note] ? '' : ' (перевода нет)'}`);
-      kb.push([{ text: `${n}. ❌ убрать`, callback_data: `dx:${it.id}` }, { text: `${n}. ✅ оставить`, callback_data: `dk:${it.id}` }]);
+      const place = f.place ? (ru.place?.[f.place] || f.place) : '';
+      lines.push(`${n}) ${it.name}`);
+      lines.push(`На сайте: «${RU_T[f.type] || f.type}${place ? ` — ${place}` : ''}${f.date ? `, ${ruDate(f.date)}` : ''}».`);
+      lines.push(`Сомневаюсь: ${it.reasons.map((r) => (f.place && ru.place?.[f.place] ? r.split(f.place).join(ru.place[f.place]) : r)).join('; ')}.`);
+      if (f.note) lines.push(`Откуда: новость «${String(ru.note?.[f.note] || f.note).replace(/[.!]+$/, '')}»${ru.note?.[f.note] ? '' : ' (не смог перевести)'}.`);
+      lines.push('Убрать эту строку с сайта?');
+      kb.push([{ text: `${n}) Убрать`, callback_data: `dx:${it.id}` }, { text: `${n}) Оставить`, callback_data: `dk:${it.id}` }]);
     } else {
-      lines.push(`${n}. ${it.name} (${MEDIA_RU[it.media] || it.media}): не нашёл ни в одном источнике, идёт он или закончился`);
-      kb.push([{ text: `${n}. ▶️ идёт`, callback_data: `ds:${it.id}:o` }, { text: '⏹ закончился', callback_data: `ds:${it.id}:e` },
-        { text: '🔜 не вышел', callback_data: `ds:${it.id}:u` }, { text: '🤷', callback_data: `ds:${it.id}:q` }]);
+      lines.push(`${n}) ${it.name} (${MEDIA_RU[it.media] || it.media})`);
+      lines.push('Не нашёл ни в одном источнике, выходит он сейчас или нет. Если не знаешь — жми 🤷, поищу сам ещё раз через месяц.');
+      kb.push([{ text: `${n}) Идёт`, callback_data: `ds:${it.id}:o` }, { text: 'Закончился', callback_data: `ds:${it.id}:e` },
+        { text: 'Ещё не вышел', callback_data: `ds:${it.id}:u` }, { text: '🤷', callback_data: `ds:${it.id}:q` }]);
     }
     lines.push('');
   });
-  lines.push('❌ убрать — факт уйдёт с сайта, робот его больше не принесёт. ✅ оставить — больше не спрошу.');
-  return { text: lines.join('\n'), buttons: kb };
+  lines.push('«Убрать» — строка уйдёт с сайта, робот её больше не принесёт. «Оставить» — больше не спрошу.');
+  return { text: lines.join('\n').trim(), buttons: kb };
 }
 
 // ---------- запуск
@@ -158,7 +160,7 @@ async function main() {
       if (!st && DAY.test(t.release?.date || '') && t.release.date > TODAY) { st = 'upcoming'; src = 'дата выхода на сайте'; }   // дата выхода в будущем — значит ещё не вышел
       if (!st && !OFFLINE) {
         try {
-          if (t.media === 'anime') { const r = await stateFromAniList(t); st = r?.state || null; fr = Boolean(r?.franchise); src = st ? 'anilist' : null; }
+          if (t.media === 'anime') { const r = await stateFromAniList(t); st = r?.state || null; fr = Boolean(r?.franchise); src = st ? (r.none ? 'на AniList такого аниме ещё нет' : 'anilist') : null; }
           else { st = await stateFromTvmaze(t); src = st ? 'tvmaze' : null; }
         }
         catch (e) { log.push(`· ${t.names?.en}: ${t.media === 'anime' ? 'AniList' : 'TVmaze'} не ответил (${e.message}) — попробую в следующий раз`); }
@@ -178,6 +180,15 @@ async function main() {
     // 2. правдивость фактов
     if (t.intel?.facts?.length) {
       const r = tidyAll(t, t.intel.facts);
+      // год факта спорит с прогнозом больше чем на 300 дней — дате не верим, стираем (03.12: Антону такие вопросы непонятны, решаем сами)
+      const fo = t.intel.threat?.first_out;
+      if (fo) r.facts = r.facts.map((f) => {
+        if (['world_premiere', 'release_country'].includes(f.type) && DAY.test(f.date || '') && Math.abs(days(f.date, fo)) > 300) {
+          r.log.push({ f, what: 'дата стёрта', why: `год спорит с прогнозом (первый выход ${ruDate(fo)})` });
+          return { ...f, date: '' };
+        }
+        return f;
+      });
       if (r.log.length) {
         t.intel = { ...t.intel, facts: r.facts, threat: t.intel.threat ? threat(t, r.facts, t.intel.threat) : t.intel.threat };
         touched.add(x.f);
@@ -226,7 +237,7 @@ async function main() {
   let msg = items.length ? render(items, ru) : null;
   if (fixed.length) {
     const head = [`🩺 Доктор данных: починил сам ${fixed.length}`, ...fixed.slice(0, 10).map((l) => l.replace(/^✓ /, '• ')), ...(fixed.length > 10 ? [`• и ещё ${fixed.length - 10}`] : []), ''];
-    msg = msg ? { text: head.join('\n') + '\n' + msg.text.replace('🩺 Доктор данных: нужно твоё решение', 'А тут нужно твоё решение:'), buttons: msg.buttons } : { text: head.join('\n').trim(), buttons: [] };
+    msg = msg ? { text: head.join('\n') + '\n' + msg.text.replace(/^🩺 Доктор данных: /, 'И ещё '), buttons: msg.buttons } : { text: head.join('\n').trim(), buttons: [] };
   }
   const md = [`# Доктор данных ${TODAY}${WRITE ? '' : ' (проба)'}`, '', '## Починил сам', ...(log.length ? log : ['ничего']), '', '## Спрашиваю Антона', msg ? msg.text : 'ничего'].join('\n');
   fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
