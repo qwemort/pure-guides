@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:46:45.123Z",
+ "generated": "2026-12-03T03:46:13.671Z",
  "titles": {
   "apothecary-diaries-movie": {
    "src": "anilist",
@@ -15,7 +15,7 @@
     ]
    ],
    "total": 1,
-   "fetched": "2026-12-02T05:44:09.148Z"
+   "fetched": "2026-12-03T03:42:47.541Z"
   },
   "bad-monkey": {
    "src": "tvmaze",
@@ -68,7 +68,7 @@
    ],
    "total": 10,
    "status": "Running",
-   "fetched": "2026-12-02T05:44:11.741Z"
+   "fetched": "2026-12-03T03:42:49.810Z"
   },
   "black-clover": {
    "src": "anilist",
@@ -116,7 +116,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-02T05:44:14.408Z"
+   "fetched": "2026-12-03T03:42:52.229Z"
   },
   "black-doves": {
    "src": "tvmaze",
@@ -153,7 +153,7 @@
    ],
    "total": 6,
    "status": "To Be Determined",
-   "fetched": "2026-12-02T05:44:15.720Z"
+   "fetched": "2026-12-03T03:42:53.423Z"
   },
   "blade-runner-2099": {
    "src": "tvmaze",
@@ -198,7 +198,7 @@
    ],
    "total": 8,
    "status": "To Be Determined",
-   "fetched": "2026-12-02T05:44:17.030Z"
+   "fetched": "2026-12-03T03:42:54.618Z"
   },
   "blue-box": {
    "src": "anilist",
@@ -250,7 +250,7 @@
     ]
    ],
    "total": 12,
-   "fetched": "2026-12-02T05:44:19.572Z"
+   "fetched": "2026-12-03T03:42:57.055Z"
   },
   "detective-conan": {
    "src": "anilist",
@@ -310,7 +310,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-02T05:44:26.431Z"
+   "fetched": "2026-12-03T03:43:03.618Z"
   },
   "dune-prophecy": {
    "src": "tvmaze",
@@ -347,7 +347,7 @@
    ],
    "total": 6,
    "status": "Running",
-   "fetched": "2026-12-02T05:44:28.039Z"
+   "fetched": "2026-12-03T03:43:05.013Z"
   },
   "exiled-heavy-knight": {
    "src": "anilist",
@@ -399,7 +399,7 @@
     ]
    ],
    "total": 26,
-   "fetched": "2026-12-02T05:44:30.571Z"
+   "fetched": "2026-12-03T03:43:07.443Z"
   },
   "firefly-wedding": {
    "src": "anilist",
@@ -451,7 +451,7 @@
     ]
    ],
    "total": 12,
-   "fetched": "2026-12-02T05:44:33.129Z"
+   "fetched": "2026-12-03T03:43:09.872Z"
   },
   "frieren": {
    "src": "anilist",
@@ -462,7 +462,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": null,
-   "fetched": "2026-12-02T05:44:35.655Z"
+   "fetched": "2026-12-03T03:43:12.296Z"
   },
   "gundam-seed-freedom-zero": {
    "src": "anilist",
@@ -478,7 +478,7 @@
     ]
    ],
    "total": 1,
-   "fetched": "2026-12-02T05:45:28.259Z"
+   "fetched": "2026-12-03T03:44:04.598Z"
   },
   "house-of-the-dragon": {
    "src": "tvmaze",
@@ -523,7 +523,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-02T05:45:30.541Z"
+   "fetched": "2026-12-03T03:44:06.588Z"
   },
   "jujutsu-kaisen": {
    "src": "anilist",
@@ -534,7 +534,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": null,
-   "fetched": "2026-12-02T05:45:33.943Z"
+   "fetched": "2026-12-03T03:44:09.857Z"
   },
   "kaiju-no-8": {
    "src": "anilist",
@@ -545,7 +545,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": 1,
-   "fetched": "2026-12-02T05:45:36.486Z"
+   "fetched": "2026-12-03T03:44:12.325Z"
   },
   "mashle": {
    "src": "anilist",
@@ -554,9 +554,34 @@
    "name": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
    "how": "закреплён #177704",
    "status": "NOT_YET_RELEASED",
-   "eps": [],
+   "eps": [
+    [
+     1,
+     1799506800
+    ],
+    [
+     2,
+     1800111600
+    ],
+    [
+     3,
+     1800716400
+    ],
+    [
+     4,
+     1801321200
+    ],
+    [
+     5,
+     1801926000
+    ],
+    [
+     6,
+     1802530800
+    ]
+   ],
    "total": null,
-   "fetched": "2026-12-02T05:45:39.028Z"
+   "fetched": "2026-12-03T03:44:14.750Z"
   },
   "neuromancer": {
    "src": "tvmaze",
@@ -573,7 +598,7 @@
    ],
    "total": 1,
    "status": "In Development",
-   "fetched": "2026-12-02T05:45:40.633Z"
+   "fetched": "2026-12-03T03:44:16.136Z"
   },
   "one-piece": {
    "src": "anilist",
@@ -633,7 +658,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-02T05:45:43.185Z"
+   "fetched": "2026-12-03T03:44:18.580Z"
   },
   "one-punch-man": {
    "src": "anilist",
@@ -642,9 +667,34 @@
    "name": "One Punch Man Season 3 Part 2",
    "how": "закреплён #204747",
    "status": "NOT_YET_RELEASED",
-   "eps": [],
+   "eps": [
+    [
+     1,
+     1799503200
+    ],
+    [
+     2,
+     1800108000
+    ],
+    [
+     3,
+     1800712800
+    ],
+    [
+     4,
+     1801317600
+    ],
+    [
+     5,
+     1801922400
+    ],
+    [
+     6,
+     1802527200
+    ]
+   ],
    "total": null,
-   "fetched": "2026-12-02T05:45:45.729Z"
+   "fetched": "2026-12-03T03:44:21.011Z"
   },
   "only-murders-in-the-building": {
    "src": "tvmaze",
@@ -697,7 +747,7 @@
    ],
    "total": 10,
    "status": "Running",
-   "fetched": "2026-12-02T05:45:47.350Z"
+   "fetched": "2026-12-03T03:44:22.400Z"
   },
   "overgeared": {
    "src": "anilist",
@@ -741,7 +791,7 @@
     ]
    ],
    "total": 12,
-   "fetched": "2026-12-02T05:45:49.904Z"
+   "fetched": "2026-12-03T03:44:24.835Z"
   },
   "percy-jackson": {
    "src": "tvmaze",
@@ -786,7 +836,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-02T05:45:51.214Z"
+   "fetched": "2026-12-03T03:44:26.029Z"
   },
   "reincarnated-as-a-sword": {
    "src": "anilist",
@@ -796,10 +846,6 @@
    "how": "закреплён #159042",
    "status": "RELEASING",
    "eps": [
-    [
-     4,
-     1792596600
-    ],
     [
      5,
      1793201400
@@ -834,7 +880,7 @@
     ]
    ],
    "total": 12,
-   "fetched": "2026-12-02T05:45:54.417Z"
+   "fetched": "2026-12-03T03:44:29.087Z"
   },
   "rings-of-power": {
    "src": "tvmaze",
@@ -879,7 +925,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-02T05:45:55.727Z"
+   "fetched": "2026-12-03T03:44:30.281Z"
   },
   "sakamoto-days": {
    "src": "anilist",
@@ -926,7 +972,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": 8,
-   "fetched": "2026-12-02T05:46:00.811Z"
+   "fetched": "2026-12-03T03:45:55.270Z"
   },
   "severance": {
    "src": "tvmaze",
@@ -979,7 +1025,7 @@
    ],
    "total": 10,
    "status": "Running",
-   "fetched": "2026-12-02T05:46:02.419Z"
+   "fetched": "2026-12-03T03:45:56.657Z"
   },
   "shangri-la-frontier": {
    "src": "anilist",
@@ -1015,7 +1061,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-02T05:46:29.179Z"
+   "fetched": "2026-12-03T03:45:59.077Z"
   },
   "solo-leveling": {
    "src": "anilist",
@@ -1026,7 +1072,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": 1,
-   "fetched": "2026-12-02T05:46:31.750Z"
+   "fetched": "2026-12-03T03:46:01.506Z"
   },
   "the-boys": {
    "src": "tvmaze",
@@ -1071,7 +1117,7 @@
    ],
    "total": 8,
    "status": "Ended",
-   "fetched": "2026-12-02T05:46:33.370Z"
+   "fetched": "2026-12-03T03:46:02.890Z"
   },
   "the-chosen": {
    "src": "tvmaze",
@@ -1108,7 +1154,7 @@
    ],
    "total": 6,
    "status": "Running",
-   "fetched": "2026-12-02T05:46:35.337Z"
+   "fetched": "2026-12-03T03:46:04.680Z"
   },
   "the-gilded-age": {
    "src": "tvmaze",
@@ -1153,7 +1199,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-02T05:46:36.647Z"
+   "fetched": "2026-12-03T03:46:05.872Z"
   },
   "the-hunting-wives": {
    "src": "tvmaze",
@@ -1198,7 +1244,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-02T05:46:37.958Z"
+   "fetched": "2026-12-03T03:46:07.064Z"
   },
   "the-institute": {
    "src": "tvmaze",
@@ -1243,7 +1289,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-02T05:46:39.923Z"
+   "fetched": "2026-12-03T03:46:08.852Z"
   },
   "the-last-of-us": {
    "src": "tvmaze",
@@ -1284,7 +1330,7 @@
    ],
    "total": 7,
    "status": "Running",
-   "fetched": "2026-12-02T05:46:41.233Z"
+   "fetched": "2026-12-03T03:46:10.043Z"
   },
   "tokyo-revengers": {
    "src": "anilist",
@@ -1336,7 +1382,7 @@
     ]
    ],
    "total": 13,
-   "fetched": "2026-12-02T05:46:43.811Z"
+   "fetched": "2026-12-03T03:46:12.477Z"
   },
   "yellowjackets": {
    "src": "tvmaze",
@@ -1389,7 +1435,7 @@
    ],
    "total": 10,
    "status": "Running",
-   "fetched": "2026-12-02T05:46:45.122Z"
+   "fetched": "2026-12-03T03:46:13.670Z"
   }
  }
 }
