@@ -552,7 +552,9 @@ def main():
         + '\n/*.css\n  Cache-Control: public, max-age=604800, stale-while-revalidate=86400\n'
         + '\n/*.js\n  Cache-Control: public, max-age=604800, stale-while-revalidate=86400\n'
         + '\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n'
-        + '\n/favicon.ico\n  Cache-Control: public, max-age=604800\n', encoding='utf-8')
+        + '\n/favicon.ico\n  Cache-Control: public, max-age=604800\n'
+        # 03.12 (Search Console): файлы списков (ublock.txt, discord.txt, reddit-automod.yaml) Google сканировал как страницы; скачать их это не мешает
+        + '\n/lists/*\n  X-Robots-Tag: noindex\n', encoding='utf-8')
     # 01.12: в заголовке слова через дефис («Человек-бензопила», «Spider-Man:») не рвём по дефису
     for f in DIST.rglob('*.html'):
         h = f.read_text(encoding='utf-8')
