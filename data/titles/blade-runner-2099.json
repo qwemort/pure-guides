@@ -709,8 +709,22 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-03",
     "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-11-12",
+        "place": "Los Angeles, California",
+        "note": "Los Angeles premiere held at the Academy Museum of Motion Pictures.",
+        "sources": [
+          {
+            "host": "deadline.com",
+            "url": "https://deadline.com/gallery/blade-runner-2099-red-carpet-michelle-yeoh-hunter-schafer-more/",
+            "quote": "Hunter Schafer and Michelle Yeoh attend the 'Blade Runner 2099' Los Angeles premiere."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-11-24",
@@ -781,10 +795,52 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-25",
+        "place": "United Arab Emirates",
+        "note": "Released on Prime Video in the UAE on November 25, 2026.",
+        "sources": [
+          {
+            "host": "tbreak.com",
+            "url": "https://tbreak.com/where-to-watch-blade-runner-2099-in-the-uae-prime-video-release-date-and-price/",
+            "quote": "Amazon set the worldwide premiere for 25 November 2026. All eight episodes arrived together. Check the series page on your UAE account for local availability."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-25",
+        "place": "India",
+        "note": "Available to stream in India on November 25, 2026.",
+        "sources": [
+          {
+            "host": "indiatvnews.com",
+            "url": "https://www.indiatvnews.com/entertainment/ott/ott-releases-of-the-week-november-23-29-from-hanuman-ansh-to-blade-runner-2099-and-others-2026-11-23-1060163",
+            "quote": "Science fiction fans can look forward to Blade Runner 2099, an eight-episode series arriving on Prime Video on November 25."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-26",
+        "place": "",
+        "note": "Listed with a November 26 premiere date in some sources.",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/blade-runner-2099-trailer-premiere-160056000.html",
+            "quote": "The limited series will premiere with all eight episodes dropping on Thursday, November 26, on Prime Video."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
-      "level": "leaking",
+      "level": "everyone_knows",
       "whispers_from": "2026-11-11",
       "leaking_from": "2026-11-22",
       "everyone_knows_from": "2026-12-03",
