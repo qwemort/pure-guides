@@ -316,5 +316,11 @@
     "checked": "2026-12-01",
     "facts": [],
     "threat": null
+  },
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "tvmaze",
+    "checked": "2026-12-03"
   }
 }

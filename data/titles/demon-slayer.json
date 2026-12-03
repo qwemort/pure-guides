@@ -372,20 +372,6 @@
       },
       {
         "type": "platform_later",
-        "date": "2026-07-28",
-        "place": "Japan",
-        "note": "Infinity Castle streaming release in Japan.",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/demon-slayer-release-dvd-record-japan/",
-            "quote": "On July 28, 2026, Demon Slayer: Infinity Castle finally received its streaming release , and one day later, on July 29, the physical DVD dropped."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
         "date": "2026-07-29",
         "place": "Crunchyroll",
         "note": "Crunchyroll streaming release for US audiences.",
@@ -433,5 +419,11 @@
       }
     ],
     "threat": null
+  },
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "anilist",
+    "checked": "2026-12-03"
   }
 }

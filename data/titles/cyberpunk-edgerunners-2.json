@@ -334,22 +334,14 @@
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "platform_later",
-        "date": "",
-        "place": "Australia and New Zealand",
-        "note": "Distributor handling content in Australia and New Zealand.",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/cyberpunk-edgerunners-2-release-date-083000000.html",
-            "quote": "The company Sugoi Co is going to be distributing the content in Australia and New Zealand."
-          }
-        ],
-        "status": "reported"
       }
     ],
     "threat": null
+  },
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "anilist",
+    "checked": "2026-12-03"
   }
 }
