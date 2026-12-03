@@ -48,7 +48,9 @@ jobs:
       - name: Выложить
         if: env.DRY != '1' && steps.check.outputs.ok == '1'
         run: |
-          bash tools/push-main.sh "Доктор данных (сам): $(grep -c '^✓' out/doctor.md || true) правок" data/titles data/places-auto.json
+          P="data/titles"; [ -f data/places-auto.json ] && P="$P data/places-auto.json"   # git add с несуществующим файлом не добавляет ничего (03.12)
+          out=$(bash tools/push-main.sh "Доктор данных (сам): $(grep -c '^✓' out/doctor.md || true) правок" $P); echo "$out"
+          if grep -q '^✓' out/doctor.md && ! echo "$out" | grep -q 'записано'; then node tools/notify.mjs "🩺 Доктор данных: починил, но не смог записать на сайт ($out). Напиши Claude «глянь доктора данных»." || true; exit 1; fi
           gh workflow run ms-build.yml --ref main || true
       - name: Память доктора
         if: env.DRY != '1' && steps.check.outputs.ok == '1'
