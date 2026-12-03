@@ -199,7 +199,9 @@ async function main() {
   }
   // пункты по фактам — после правок
   ask.unshift(...factItems(titles.map((x) => x.t), MEM.keep));
-  const items = ask.slice(0, 10);   // одно сообщение, не простыня (до 10 пунктов); остальное — на следующей неделе
+  // уже спрошено за последние 6 дней и ещё без ответа — кнопки висят в прошлом сообщении, второй раз не шлём
+  const pending = (it) => MEM.items[it.id]?.asked && days(TODAY, MEM.items[it.id].asked) < 6;
+  const items = ask.filter((it) => !pending(it)).slice(0, 10);   // одно сообщение, не простыня (до 10 пунктов); остальное — на следующей неделе
   for (const it of items) MEM.items[it.id] = { ...it, asked: TODAY };
 
   if (WRITE) {
