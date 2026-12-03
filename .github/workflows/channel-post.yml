@@ -14,6 +14,10 @@ on:
         description: 'только эти рубрики: event,credits,level,big,new,episodes,danger,soon,poll,tip (пусто = как обычно)'
         required: false
         default: ''
+      lang:
+        description: 'какой канал: пусто = оба, pl = только польский, uk = только украинский'
+        required: false
+        default: ''
 permissions:
   contents: write
 concurrency: { group: channel-post, cancel-in-progress: false }   # 01.12: два запуска сразу (расписание + догонялка) могли запостить одно и то же
@@ -43,6 +47,7 @@ jobs:
           python3 tools/channel-guard-test.py | tail -3
           CHANNEL_LANG=pl python3 tools/channel-guard-test.py | tail -3
       - name: Пост
+        if: github.event.inputs.lang != 'pl'
         run: |
           if [ "$DRY" = 1 ] || [ -z "$TELEGRAM_CHANNEL_ID" ]; then python3 tools/channel-posts.py | tee -a "$GITHUB_STEP_SUMMARY"; [ -z "$TELEGRAM_CHANNEL_ID" ] && echo 'нет TELEGRAM_CHANNEL_ID: показал, не отправил'; exit 0; fi
           python3 tools/channel-posts.py --send --max 1 ${ONLY:+--only "$ONLY"}
@@ -55,7 +60,7 @@ jobs:
       # 03.12.2026 (Антон: «польский канал — да»): тот же робот на польском (tools/channel_lang.py → pl), время то же (по Варшаве на час раньше Киева).
       # Без секрета TELEGRAM_CHANNEL_ID_PL только показывает посты в отчёте запуска. Если украинский пост упал, польский всё равно идёт.
       - name: Пост (польский канал)
-        if: always()
+        if: always() && github.event.inputs.lang != 'uk'
         env: { CHANNEL_LANG: pl, TELEGRAM_CHANNEL_ID: '${{ secrets.TELEGRAM_CHANNEL_ID_PL }}' }
         run: |
           echo '### Польский канал' >> "$GITHUB_STEP_SUMMARY"
