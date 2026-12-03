@@ -41,7 +41,7 @@
  {% for f in feed %}<li class="ms-fi{{ ' ok' if f.ok else '' }}"><a href="{{ f.href }}"><span class="ms-ft"><span>{{ f.name }}</span><b>{{ f.date }}</b></span><span class="ms-fn">{{ f.news }}</span></a></li>{% endfor %}
  {% for f in feed %}<li aria-hidden="true" class="ms-fi{{ ' ok' if f.ok else '' }}"><a href="{{ f.href }}" tabindex="-1"><span class="ms-ft"><span>{{ f.name }}</span><b>{{ f.date }}</b></span><span class="ms-fn">{{ f.news }}</span></a></li>{% endfor %}
  </ol></div>
- {% if tg %}<a class="ms-ftg" href="{{ tg }}" rel="noopener">Ці новини щодня в Telegram →</a>{% endif %}
+ {% if tg %}<a class="ms-ftg" href="{{ tg }}" rel="noopener">{{ tg_label }}</a>{% endif %}
 </aside>{% endif %}
 </div>
 

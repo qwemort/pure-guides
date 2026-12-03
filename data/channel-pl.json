@@ -1,5 +1,5 @@
 {
- "_note": "Польский Telegram-канал (Антон 03.12.2026: «польский — да»). name и handle показываются в шапке картинки; пусто = пока канала нет. Отправка включается секретом TELEGRAM_CHANNEL_ID_PL.",
- "name": "",
- "handle": ""
+ "_note": "Польский Telegram-канал «Gdzie spoiler?» t.me/gdziespoiler (создан Антоном 03.12.2026). name и handle — шапка картинки. Отправка включается секретом TELEGRAM_CHANNEL_ID_PL (= @gdziespoiler), бот должен быть админом с правом публиковать.",
+ "name": "Gdzie spoiler?",
+ "handle": "@gdziespoiler"
 }

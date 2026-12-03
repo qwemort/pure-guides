@@ -333,9 +333,12 @@ def hubs(titles, sitemap):
 
 # 02.12.2026, Антон: ссылка на Telegram-канал «Де спойлер?» на uk-страницах (своя ссылка-приглашение «site» — считаем, сколько пришло с сайта).
 try:
-    TG_SITE = json.loads((R / 'data/channel-links.json').read_text(encoding='utf-8')).get('site', '')
+    _TGL = json.loads((R / 'data/channel-links.json').read_text(encoding='utf-8'))
 except (OSError, ValueError):
-    TG_SITE = ''
+    _TGL = {}
+TG_SITE = _TGL.get('site', '')
+# 03.12.2026: польский канал «Gdzie spoiler?» на pl-страницах (из Польши больше всего кликов из поиска)
+TG_BY_LANG = {'uk': (TG_SITE, 'Ці новини щодня в Telegram →'), 'pl': (_TGL.get('site_pl', ''), 'Te wiadomości codziennie na Telegramie →')}
 
 
 def home_page(lang, s, Hs, live, cards, today, titles):
@@ -395,7 +398,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     ctx = {**common(lang, C['wave0'], home), 'main_class': 'ms-home'}
     danger = forecast.home_html(forecast.home_rows(titles, lambda t: f"{prefix(lang if lang in title_langs(t) else 'en')}/{t['media']}/{t['slug']}/", today, lang), today, lang)   # «Опасно на этой неделе», 28.11.2026
     html = env.get_template('home.html').render(**ctx, title=T['title'], description=T['desc'], canonical=BASE + home(lang), T=T,
-        danger_html=danger, feed=feed, tg=(TG_SITE if lang == 'uk' else ''),
+        danger_html=danger, feed=feed, tg=TG_BY_LANG.get(lang, ('', ''))[0], tg_label=TG_BY_LANG.get(lang, ('', ''))[1],
         index=json.dumps(index, ensure_ascii=False).replace('</', '<\\/'), chips=chips, radar=radar, cal=cal, media=media, pulse=pulse, guides=guides,
         filters=[{'k': 'all', 'label': T['all']}, {'k': 'g', 'label': T['g']}, {'k': 'mt', 'label': T['mt']}, {'k': 'an', 'label': T['an']}],
         req_href=f'{P}/request/', ext_href=f'{P}/extension/', guides_href=f'{P}/guides/', cal_href=f'{P}/calendar/', **depth_kw('home', lang))
