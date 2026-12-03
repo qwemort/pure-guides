@@ -17,7 +17,7 @@ on:
         required: false
         default: '0'
   pull_request:   # самопроверка, когда меняют робота: проба без PR и сообщений
-    paths: ['tools/new-titles.mjs', 'tools/new-titles-publish.mjs', 'tools/lib/spoiler-guard.mjs', '.github/workflows/new-titles.yml']
+    paths: ['tools/new-titles.mjs', 'tools/new-titles-publish.mjs', 'tools/lib/spoiler-guard.mjs', 'tools/lib/title-strict.mjs', '.github/workflows/new-titles.yml']
 permissions:
   contents: write
   pull-requests: write

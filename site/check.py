@@ -179,6 +179,8 @@ def main():
     if st.returncode: B('R24', 'самопроверка проверок смысла не прошла: ' + (st.stdout.strip().splitlines() or ['?'])[-1] + ' (python3 tools/meaning-test.py)')
     st2 = subprocess.run(['node', str(R / 'tools/fact-sanity-test.mjs')], capture_output=True, text=True)   # 03.12: правила правдивости фактов
     if st2.returncode: B('R24', 'самопроверка правдивости фактов не прошла: ' + (st2.stdout.strip().splitlines() or ['?'])[-1] + ' (node tools/fact-sanity-test.mjs)')
+    st3 = subprocess.run(['node', str(R / 'tools/title-strict-test.mjs')], capture_output=True, text=True)   # 03.12: строгая проверка новых тайтлов
+    if st3.returncode: B('R24', 'самопроверка строгой проверки тайтлов не прошла: ' + (st3.stdout.strip().splitlines() or ['?'])[-1] + ' (node tools/title-strict-test.mjs)')
     import meaning; meaning.check(pages, titles, C['wave0'], B, W)   # R20–R24: смысл, даты, порядок времени, язык (site/meaning.py)
 
     # R09 + R15: сравнение с прошлой сборкой
