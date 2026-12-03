@@ -40,7 +40,7 @@ export function duplicates(c, t, catalog, anilistIds = new Set()) {
     const xw = norm(x.names?.en).split(' ').filter((y) => y.length >= 4);
     const common = xw.filter((y) => w.has(y));
     if (common.length && common.length >= Math.min(2, Math.min(w.size, xw.length))) {
-      warns.push(`похожее название уже есть: «${x.names?.en}» (${MEDIA_RU[x.media] || x.media}) — это разные тайтлы?`);
+      warns.push(`на сайте уже есть похожий «${x.names?.en}» (${MEDIA_RU[x.media] || x.media}): глянь по 👀, что это не он же`);
     }
   }
   return { errors, warns: warns.slice(0, 2) };

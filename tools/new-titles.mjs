@@ -306,6 +306,7 @@ async function writePage(c, F, t) {
     for (let i = 1; i <= 3 && !ok; i++) {
       try {
         const T = JSON.parse(await gemini(TRANSLATE(lang).replace('NAME', t.names[lang]), JSON.stringify({ desc: en.desc, lead: en.lead, why_h: en.why_h, why: en.why }), { temperature: 0.2 }));
+        for (const k of Object.keys(T)) if (typeof T[k] === 'string') T[k] = T[k].replace(/\s+—\s+/g, ', ').replace(/—/g, '-');   // 03.12: длинное тире в переводе — запятая, а не потеря тайтла (King пропал из-за одного тире)
         errs = validateTr(en, T);
         if (!errs.length) ok = T; else say(`  перевод ${lang}, попытка ${i}: ${errs.join('; ')}`);
       } catch (e) { errs = [String(e.message).slice(0, 120)]; }
