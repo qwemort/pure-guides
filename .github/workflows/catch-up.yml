@@ -33,3 +33,11 @@ jobs:
           node tools/catch-up.mjs | tee -a "$GITHUB_STEP_SUMMARY"
           # о пропущенных постах — не чаще раза в день (в 10–12 UTC), чтобы не спамить
           H=$(date -u +%H); M=$(date -u +%M); if [ -s out/catch-up.txt ] && [ "$H" = "10" ] && [ "$M" -lt 30 ]; then node tools/notify.mjs "$(cat out/catch-up.txt)" || true; fi
+      # 03.12 (Антон: «кнопки не работают»): кнопки в Telegram слушает tg-inbox, но только 30 минут после черновика,
+      # а его расписание раз в 10 минут GitHub почти не выполняет. Будильник pure-cron запускает догонялку каждые 30 минут,
+      # поэтому отсюда держим tg-inbox включённым почти всегда (публичный репозиторий: минуты бесплатны).
+      - name: Держать кнопки Telegram включёнными
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          busy=$(gh api "repos/${{ github.repository }}/actions/workflows/tg-inbox.yml/runs?per_page=10" --jq '[.workflow_runs[]|select(.status=="in_progress" or .status=="queued" or .status=="waiting")]|length')
+          if [ "$busy" = "0" ]; then gh api -X POST "repos/${{ github.repository }}/actions/workflows/tg-inbox.yml/dispatches" -f ref=main -f 'inputs[listen]=28' && echo "кнопки: слушаю 28 минут"; else echo "кнопки уже слушаются"; fi
