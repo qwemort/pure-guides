@@ -15,7 +15,8 @@
    "text": "від якого фільму чи гри спойлер досі болить найбільше",
    "kind": "question",
    "key": "question:2026-12-01",
-   "mention": false
+   "mention": false,
+   "views": 565
   },
   {
    "date": "2026-12-02",
@@ -27,7 +28,8 @@
   }
  ],
  "weights": {
-  "credits": 0.382
+  "credits": 0.382,
+  "question": 0.391
  },
  "rejected": [],
  "median": 105
