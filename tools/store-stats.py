@@ -86,9 +86,10 @@ def main():
     for r in old:
         last[(r['name'], r['store'])] = r
     msgs = []
+    rival = {(t['name'], t['store']) for t in reg['targets'] if t.get('competitor')}   # 03.12: конкуренты — только в таблицу (страница /extension/compare/), без сообщений
     for r in rows:
         p = last.get((r['name'], r['store']))
-        if not p or r['note']:
+        if not p or r['note'] or (r['name'], r['store']) in rival:
             continue
         where = f"{r['name']} ({r['store']})"
         if str(r['ratings']) not in ('', str(p.get('ratings', ''))) and p.get('ratings', '') != '':

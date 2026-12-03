@@ -1,0 +1,493 @@
+{
+ "_note": "Страница /extension/compare/ (план Е.2, 03.12.2026). Коды ячеек в data/compare.json. Без длинных тире.",
+ "en": {
+  "title": "Spoiler blocker extensions compared: sites, lists, network, price",
+  "h1": "Spoiler blockers compared",
+  "lead": "Nine browser extensions that hide spoilers, side by side: where they work, what they hide, what they send, what they cost and whether the code is public. Facts only, each with a source.",
+  "desc": "Pure Spoiler Blocker, Spoiler Protection 2.0, Spoiler Slayer and six more spoiler blockers compared by sites, ready lists, network, price and code. Facts checked {checked}.",
+  "disclose": "We make Pure Spoiler Blocker, one of the nine. That is why the table holds only facts from each tool's own store page or site, and lists where other tools do more.",
+  "checked_k": "Facts checked",
+  "stats_k": "Users and update dates",
+  "stats_v": "from the stores, refreshed every day",
+  "ours": "we make it",
+  "cols": {
+   "tool": "Extension",
+   "where": "Where it works",
+   "what": "What it hides",
+   "net": "Network and account",
+   "price": "Price",
+   "code": "Code"
+  },
+  "users": "{n} users",
+  "upd": "updated {date}",
+  "after": "updated after our check",
+  "cells": {
+   "where": {
+    "pure": "YouTube, Reddit, X right away; any site after one click. Firefox for Android too",
+    "any": "Any site",
+    "slayer": "Facebook, Reddit, Twitter, Tumblr, YouTube built in; other sites added by hand",
+    "not_named": "No list of sites; examples given: Twitter, news feeds",
+    "x_reddit_yt": "X, Reddit, YouTube",
+    "yt": "YouTube only",
+    "spoilfree": "Google, Reddit, Wikipedia, blogs, forums",
+    "yt_reddit_google": "YouTube, Reddit, Google Search"
+   },
+   "what": {
+    "pure": "{lists} ready lists for games, series, films and anime, plus your own words",
+    "own": "Your own words",
+    "own_sub": "Your own words, plus public lists you can subscribe to",
+    "own_img": "Your own words; also blurs images",
+    "ai_recent": "AI looks for spoilers of recent titles (paid Plus), plus your own phrases",
+    "ai_watch": "AI checks text about the shows on your watchlist",
+    "gta": "GTA 6 only, plus your own words"
+   },
+   "net": {
+    "pure": "No network requests: {req} in our weekly check. No account",
+    "analytics": "Anonymous usage stats through Google Analytics, says its page",
+    "lists_only": "Only to download the lists you subscribe to, from GitHub or GitLab",
+    "unknown": "Not stated",
+    "license": "Only to check a Premium key. No account",
+    "local_claim": "Says it works only on your device",
+    "ai_paid": "Free: only checks whether you paid. Plus: headlines and the site name go to its server",
+    "ai_server": "Text that names your shows goes to its server for scoring"
+   },
+   "price": {
+    "free_all": "Free, everything included",
+    "free_donate": "Free, donations welcome",
+    "free": "Free",
+    "unknown": "Not stated",
+    "blur": "Free: 1 list, 10 words. Premium $4.99 once",
+    "free_basic": "Basic blocking is free",
+    "free_plus": "Free, paid Plus (price not stated)"
+   },
+   "code": {
+    "shield": "Readable on GitHub (PolyForm Shield, not open source)",
+    "closed": "Closed (all rights reserved)",
+    "mit": "Open source (MIT)",
+    "unknown": "No link on its store page"
+   }
+  },
+  "more_h": "Where other tools do more",
+  "more_users": "More Chrome users than Pure: {names}.",
+  "more": [
+   "Spoiler Slayer is open source under MIT. Pure's code is public to read, but its license is not open source.",
+   "Spoiler Block and SpoilFree use AI, so they can catch a spoiler that never names the title. Pure matches words and their spellings.",
+   "Hide Spoilers also blurs images. Pure reads text only.",
+   "Spoiler Protection 2.0 and Spoiler Block work on every site from the start. Pure starts on YouTube, Reddit and X and asks before it gets the other sites."
+  ],
+  "how_h": "How we chose and checked",
+  "how": [
+   "We searched Chrome Web Store and Firefox Add-ons for spoiler blockers and kept the ones that are still in a store and were updated in 2024 or later.",
+   "Every fact comes from the tool's own store page or its developer's site, on the date above. If the page does not say it, the table says so instead of guessing.",
+   "These are the developers' own words. We did not install and test the other tools.",
+   "User numbers and update dates are copied from the stores every day by a public robot."
+  ],
+  "robot": "Daily store numbers",
+  "src_h": "Sources",
+  "src": {
+   "chrome": "Chrome Web Store",
+   "firefox": "Firefox Add-ons",
+   "how": "How it works",
+   "code": "Source code",
+   "site": "Developer site"
+  },
+  "fix_h": "Found a wrong fact?",
+  "fix_p": "Or a tool we missed? Write to {email} and we will check it and correct the table.",
+  "toc_h": "On this page",
+  "table_h": "The table",
+  "side_p": "Free, everything included. No account.",
+  "side_btn": "Get the extension"
+ },
+ "uk": {
+  "title": "Блокувальники спойлерів: порівняння сайтів, списків, мережі й ціни",
+  "h1": "Порівняння блокувальників спойлерів",
+  "lead": "Дев'ять розширень для браузера, які ховають спойлери, поруч: де працюють, що ховають, що надсилають, скільки коштують і чи відкритий код. Лише факти, у кожного джерело.",
+  "desc": "Pure Spoiler Blocker, Spoiler Protection 2.0, Spoiler Slayer і ще шість блокувальників спойлерів: сайти, готові списки, мережа, ціна й код. Факти перевірено {checked}.",
+  "disclose": "Ми робимо Pure Spoiler Blocker, одне з дев'яти. Тому в таблиці лише факти зі сторінок самих розширень у магазинах і сайтів їхніх авторів, а нижче написано, де інші вміють більше.",
+  "checked_k": "Факти перевірено",
+  "stats_k": "Користувачі й дати оновлення",
+  "stats_v": "з магазинів, оновлюються щодня",
+  "ours": "робимо ми",
+  "cols": {
+   "tool": "Розширення",
+   "where": "Де працює",
+   "what": "Що ховає",
+   "net": "Мережа й акаунт",
+   "price": "Ціна",
+   "code": "Код"
+  },
+  "users": "{n} корист.",
+  "upd": "оновлено {date}",
+  "after": "оновлено після нашої перевірки",
+  "cells": {
+   "where": {
+    "pure": "YouTube, Reddit, X одразу; будь-який сайт після одного натискання. Є й Firefox на Android",
+    "any": "Будь-який сайт",
+    "slayer": "Facebook, Reddit, Twitter, Tumblr, YouTube вбудовані; інші сайти додаються вручну",
+    "not_named": "Список сайтів не вказано; у прикладах Twitter і стрічки новин",
+    "x_reddit_yt": "X, Reddit, YouTube",
+    "yt": "Лише YouTube",
+    "spoilfree": "Google, Reddit, Вікіпедія, блоги, форуми",
+    "yt_reddit_google": "YouTube, Reddit, пошук Google"
+   },
+   "what": {
+    "pure": "{lists} готових списків для ігор, серіалів, фільмів і аніме, плюс свої слова",
+    "own": "Свої слова",
+    "own_sub": "Свої слова й публічні списки за підпискою",
+    "own_img": "Свої слова; розмиває й картинки",
+    "ai_recent": "ШІ шукає спойлери нещодавніх релізів (платний Plus), плюс свої фрази",
+    "ai_watch": "ШІ перевіряє текст про серіали з твого списку",
+    "gta": "Лише GTA 6, плюс свої слова"
+   },
+   "net": {
+    "pure": "Без запитів у мережу: {req} у нашій щотижневій перевірці. Без акаунта",
+    "analytics": "Знеособлена статистика через Google Analytics, так написано на його сторінці",
+    "lists_only": "Лише щоб завантажити списки за підпискою з GitHub або GitLab",
+    "unknown": "Не вказано",
+    "license": "Лише щоб перевірити ключ Premium. Без акаунта",
+    "local_claim": "Пише, що працює лише на пристрої",
+    "ai_paid": "Безплатно: лише перевірка, чи оплачено Plus. Plus: заголовки й назва сайту йдуть на його сервер",
+    "ai_server": "Текст із назвами твоїх серіалів іде на його сервер для оцінки"
+   },
+   "price": {
+    "free_all": "Безплатно, усе включено",
+    "free_donate": "Безплатно, можна підтримати",
+    "free": "Безплатно",
+    "unknown": "Не вказано",
+    "blur": "Безплатно: 1 список, 10 слів. Premium $4.99 разово",
+    "free_basic": "Основне блокування безплатне",
+    "free_plus": "Безплатно, є платний Plus (ціну не вказано)"
+   },
+   "code": {
+    "shield": "Відкритий для читання на GitHub (PolyForm Shield, не open source)",
+    "closed": "Закритий (усі права захищено)",
+    "mit": "Відкритий код (MIT)",
+    "unknown": "Посилання немає на сторінці в магазині"
+   }
+  },
+  "more_h": "Де інші вміють більше",
+  "more_users": "Більше користувачів у Chrome, ніж у Pure: {names}.",
+  "more": [
+   "У Spoiler Slayer відкритий код за ліцензією MIT. Код Pure можна читати, але його ліцензія не open source.",
+   "Spoiler Block і SpoilFree використовують ШІ й можуть впіймати спойлер, де назву не згадано. Pure шукає слова та їхні написання.",
+   "Hide Spoilers розмиває й картинки. Pure читає лише текст.",
+   "Spoiler Protection 2.0 і Spoiler Block одразу працюють на всіх сайтах. Pure починає з YouTube, Reddit і X та питає дозволу на решту."
+  ],
+  "how_h": "Як обирали й перевіряли",
+  "how": [
+   "Шукали блокувальники спойлерів у Chrome Web Store і Firefox Add-ons та залишили ті, що ще є в магазині й оновлювалися у 2024 році або пізніше.",
+   "Кожен факт узято зі сторінки розширення в магазині або з сайту його автора на дату вище. Якщо там цього немає, у таблиці так і написано, без здогадок.",
+   "Це слова самих авторів. Інші розширення ми не встановлювали й не тестували.",
+   "Кількість користувачів і дати оновлення щодня копіює з магазинів відкритий робот."
+  ],
+  "robot": "Цифри магазинів по днях",
+  "src_h": "Джерела",
+  "src": {
+   "chrome": "Chrome Web Store",
+   "firefox": "Firefox Add-ons",
+   "how": "Як влаштовано",
+   "code": "Вихідний код",
+   "site": "Сайт автора"
+  },
+  "fix_h": "Знайшли хибний факт?",
+  "fix_p": "Або ми пропустили розширення? Напишіть на {email}, перевіримо й виправимо таблицю.",
+  "toc_h": "На цій сторінці",
+  "table_h": "Таблиця",
+  "side_p": "Безплатно, усе включено. Без акаунта.",
+  "side_btn": "Установити розширення"
+ },
+ "ru": {
+  "title": "Блокировщики спойлеров: сравнение сайтов, списков, сети и цены",
+  "h1": "Сравнение блокировщиков спойлеров",
+  "lead": "Девять расширений для браузера, которые прячут спойлеры, рядом: где работают, что прячут, что отправляют, сколько стоят и открыт ли код. Только факты, у каждого источник.",
+  "desc": "Pure Spoiler Blocker, Spoiler Protection 2.0, Spoiler Slayer и ещё шесть блокировщиков спойлеров: сайты, готовые списки, сеть, цена и код. Факты проверены {checked}.",
+  "disclose": "Мы делаем Pure Spoiler Blocker, одно из девяти. Поэтому в таблице только факты со страниц самих расширений в магазинах и сайтов их авторов, а ниже написано, где другие умеют больше.",
+  "checked_k": "Факты проверены",
+  "stats_k": "Пользователи и даты обновления",
+  "stats_v": "из магазинов, обновляются каждый день",
+  "ours": "делаем мы",
+  "cols": {
+   "tool": "Расширение",
+   "where": "Где работает",
+   "what": "Что прячет",
+   "net": "Сеть и аккаунт",
+   "price": "Цена",
+   "code": "Код"
+  },
+  "users": "{n} польз.",
+  "upd": "обновлено {date}",
+  "after": "обновлено после нашей проверки",
+  "cells": {
+   "where": {
+    "pure": "YouTube, Reddit, X сразу; любой сайт после одного нажатия. Есть и Firefox на Android",
+    "any": "Любой сайт",
+    "slayer": "Facebook, Reddit, Twitter, Tumblr, YouTube встроены; другие сайты добавляются вручную",
+    "not_named": "Список сайтов не указан; в примерах Twitter и ленты новостей",
+    "x_reddit_yt": "X, Reddit, YouTube",
+    "yt": "Только YouTube",
+    "spoilfree": "Google, Reddit, Википедия, блоги, форумы",
+    "yt_reddit_google": "YouTube, Reddit, поиск Google"
+   },
+   "what": {
+    "pure": "{lists} готовых списков для игр, сериалов, фильмов и аниме, плюс свои слова",
+    "own": "Свои слова",
+    "own_sub": "Свои слова и публичные списки по подписке",
+    "own_img": "Свои слова; размывает и картинки",
+    "ai_recent": "ИИ ищет спойлеры недавних релизов (платный Plus), плюс свои фразы",
+    "ai_watch": "ИИ проверяет текст о сериалах из твоего списка",
+    "gta": "Только GTA 6, плюс свои слова"
+   },
+   "net": {
+    "pure": "Без запросов в сеть: {req} в нашей еженедельной проверке. Без аккаунта",
+    "analytics": "Обезличенная статистика через Google Analytics, так написано на его странице",
+    "lists_only": "Только чтобы скачать списки по подписке с GitHub или GitLab",
+    "unknown": "Не указано",
+    "license": "Только чтобы проверить ключ Premium. Без аккаунта",
+    "local_claim": "Пишет, что работает только на устройстве",
+    "ai_paid": "Бесплатно: только проверка, оплачен ли Plus. Plus: заголовки и имя сайта уходят на его сервер",
+    "ai_server": "Текст с названиями твоих сериалов уходит на его сервер для оценки"
+   },
+   "price": {
+    "free_all": "Бесплатно, всё включено",
+    "free_donate": "Бесплатно, можно поддержать",
+    "free": "Бесплатно",
+    "unknown": "Не указано",
+    "blur": "Бесплатно: 1 список, 10 слов. Premium $4.99 разово",
+    "free_basic": "Основная блокировка бесплатна",
+    "free_plus": "Бесплатно, есть платный Plus (цена не указана)"
+   },
+   "code": {
+    "shield": "Открыт для чтения на GitHub (PolyForm Shield, не open source)",
+    "closed": "Закрыт (все права защищены)",
+    "mit": "Открытый код (MIT)",
+    "unknown": "Ссылки нет на странице в магазине"
+   }
+  },
+  "more_h": "Где другие умеют больше",
+  "more_users": "Больше пользователей в Chrome, чем у Pure: {names}.",
+  "more": [
+   "У Spoiler Slayer открытый код по лицензии MIT. Код Pure можно читать, но его лицензия не open source.",
+   "Spoiler Block и SpoilFree используют ИИ и могут поймать спойлер, где название не упомянуто. Pure ищет слова и их написания.",
+   "Hide Spoilers размывает и картинки. Pure читает только текст.",
+   "Spoiler Protection 2.0 и Spoiler Block сразу работают на всех сайтах. Pure начинает с YouTube, Reddit и X и спрашивает разрешение на остальные."
+  ],
+  "how_h": "Как выбирали и проверяли",
+  "how": [
+   "Искали блокировщики спойлеров в Chrome Web Store и Firefox Add-ons и оставили те, что ещё есть в магазине и обновлялись в 2024 году или позже.",
+   "Каждый факт взят со страницы расширения в магазине или с сайта его автора в дату выше. Если там этого нет, в таблице так и написано, без догадок.",
+   "Это слова самих авторов. Другие расширения мы не устанавливали и не тестировали.",
+   "Число пользователей и даты обновления каждый день копирует из магазинов открытый робот."
+  ],
+  "robot": "Цифры магазинов по дням",
+  "src_h": "Источники",
+  "src": {
+   "chrome": "Chrome Web Store",
+   "firefox": "Firefox Add-ons",
+   "how": "Как устроено",
+   "code": "Исходный код",
+   "site": "Сайт автора"
+  },
+  "fix_h": "Нашли неверный факт?",
+  "fix_p": "Или мы пропустили расширение? Напишите на {email}, проверим и исправим таблицу.",
+  "toc_h": "На этой странице",
+  "table_h": "Таблица",
+  "side_p": "Бесплатно, всё включено. Без аккаунта.",
+  "side_btn": "Установить расширение"
+ },
+ "pl": {
+  "title": "Blokery spoilerów: porównanie stron, list, sieci i ceny",
+  "h1": "Porównanie blokerów spoilerów",
+  "lead": "Dziewięć rozszerzeń przeglądarki, które ukrywają spoilery, obok siebie: gdzie działają, co ukrywają, co wysyłają, ile kosztują i czy kod jest publiczny. Same fakty, każdy ze źródłem.",
+  "desc": "Pure Spoiler Blocker, Spoiler Protection 2.0, Spoiler Slayer i sześć innych blokerów spoilerów: strony, gotowe listy, sieć, cena i kod. Fakty sprawdzone {checked}.",
+  "disclose": "Tworzymy Pure Spoiler Blocker, jedno z dziewięciu. Dlatego w tabeli są tylko fakty ze stron samych rozszerzeń w sklepach i stron ich autorów, a niżej piszemy, gdzie inne potrafią więcej.",
+  "checked_k": "Fakty sprawdzone",
+  "stats_k": "Użytkownicy i daty aktualizacji",
+  "stats_v": "ze sklepów, odświeżane codziennie",
+  "ours": "tworzymy je",
+  "cols": {
+   "tool": "Rozszerzenie",
+   "where": "Gdzie działa",
+   "what": "Co ukrywa",
+   "net": "Sieć i konto",
+   "price": "Cena",
+   "code": "Kod"
+  },
+  "users": "{n} użytk.",
+  "upd": "aktualizacja {date}",
+  "after": "zaktualizowane po naszym sprawdzeniu",
+  "cells": {
+   "where": {
+    "pure": "YouTube, Reddit, X od razu; każda strona po jednym kliknięciu. Także Firefox na Androidzie",
+    "any": "Każda strona",
+    "slayer": "Facebook, Reddit, Twitter, Tumblr, YouTube wbudowane; inne strony dodaje się ręcznie",
+    "not_named": "Brak listy stron; w przykładach Twitter i kanały z wiadomościami",
+    "x_reddit_yt": "X, Reddit, YouTube",
+    "yt": "Tylko YouTube",
+    "spoilfree": "Google, Reddit, Wikipedia, blogi, fora",
+    "yt_reddit_google": "YouTube, Reddit, wyszukiwarka Google"
+   },
+   "what": {
+    "pure": "{lists} gotowych list dla gier, seriali, filmów i anime, plus własne słowa",
+    "own": "Własne słowa",
+    "own_sub": "Własne słowa i publiczne listy w subskrypcji",
+    "own_img": "Własne słowa; rozmywa też obrazki",
+    "ai_recent": "AI szuka spoilerów nowych premier (płatny Plus), plus własne frazy",
+    "ai_watch": "AI sprawdza tekst o serialach z twojej listy",
+    "gta": "Tylko GTA 6, plus własne słowa"
+   },
+   "net": {
+    "pure": "Bez zapytań do sieci: {req} w naszym cotygodniowym teście. Bez konta",
+    "analytics": "Anonimowe statystyki przez Google Analytics, tak pisze jego strona",
+    "lists_only": "Tylko do pobrania subskrybowanych list z GitHub lub GitLab",
+    "unknown": "Nie podano",
+    "license": "Tylko do sprawdzenia klucza Premium. Bez konta",
+    "local_claim": "Pisze, że działa tylko na urządzeniu",
+    "ai_paid": "Za darmo: tylko sprawdza, czy opłacono Plus. Plus: nagłówki i nazwa strony trafiają na jego serwer",
+    "ai_server": "Tekst z nazwami twoich seriali trafia na jego serwer do oceny"
+   },
+   "price": {
+    "free_all": "Za darmo, wszystko w cenie",
+    "free_donate": "Za darmo, można wesprzeć",
+    "free": "Za darmo",
+    "unknown": "Nie podano",
+    "blur": "Za darmo: 1 lista, 10 słów. Premium $4.99 jednorazowo",
+    "free_basic": "Podstawowe blokowanie za darmo",
+    "free_plus": "Za darmo, płatny Plus (cena nie podana)"
+   },
+   "code": {
+    "shield": "Do czytania na GitHub (PolyForm Shield, nie open source)",
+    "closed": "Zamknięty (wszelkie prawa zastrzeżone)",
+    "mit": "Otwarty kod (MIT)",
+    "unknown": "Brak linku na stronie w sklepie"
+   }
+  },
+  "more_h": "Gdzie inne potrafią więcej",
+  "more_users": "Więcej użytkowników w Chrome niż Pure: {names}.",
+  "more": [
+   "Spoiler Slayer ma otwarty kod na licencji MIT. Kod Pure można czytać, ale jego licencja nie jest open source.",
+   "Spoiler Block i SpoilFree używają AI, więc mogą złapać spoiler bez nazwy tytułu. Pure szuka słów i ich zapisów.",
+   "Hide Spoilers rozmywa też obrazki. Pure czyta tylko tekst.",
+   "Spoiler Protection 2.0 i Spoiler Block od razu działają na wszystkich stronach. Pure zaczyna od YouTube, Reddit i X i pyta o zgodę na resztę."
+  ],
+  "how_h": "Jak wybieraliśmy i sprawdzaliśmy",
+  "how": [
+   "Szukaliśmy blokerów spoilerów w Chrome Web Store i Firefox Add-ons i zostawiliśmy te, które wciąż są w sklepie i były aktualizowane w 2024 roku lub później.",
+   "Każdy fakt pochodzi ze strony rozszerzenia w sklepie lub ze strony jego autora, z dnia podanego wyżej. Jeśli tam tego nie ma, tabela tak pisze, bez zgadywania.",
+   "To słowa samych autorów. Innych rozszerzeń nie instalowaliśmy ani nie testowaliśmy.",
+   "Liczbę użytkowników i daty aktualizacji codziennie kopiuje ze sklepów publiczny robot."
+  ],
+  "robot": "Dzienne liczby ze sklepów",
+  "src_h": "Źródła",
+  "src": {
+   "chrome": "Chrome Web Store",
+   "firefox": "Firefox Add-ons",
+   "how": "Jak to działa",
+   "code": "Kod źródłowy",
+   "site": "Strona autora"
+  },
+  "fix_h": "Znalazłeś błędny fakt?",
+  "fix_p": "Albo pominęliśmy rozszerzenie? Napisz na {email}, sprawdzimy i poprawimy tabelę.",
+  "toc_h": "Na tej stronie",
+  "table_h": "Tabela",
+  "side_p": "Za darmo, wszystko w cenie. Bez konta.",
+  "side_btn": "Pobierz rozszerzenie"
+ },
+ "pt-BR": {
+  "title": "Bloqueadores de spoilers comparados: sites, listas, rede e preço",
+  "h1": "Bloqueadores de spoilers comparados",
+  "lead": "Nove extensões de navegador que escondem spoilers, lado a lado: onde funcionam, o que escondem, o que enviam, quanto custam e se o código é público. Só fatos, cada um com fonte.",
+  "desc": "Pure Spoiler Blocker, Spoiler Protection 2.0, Spoiler Slayer e mais seis bloqueadores de spoilers: sites, listas prontas, rede, preço e código. Fatos verificados em {checked}.",
+  "disclose": "Nós fazemos o Pure Spoiler Blocker, um dos nove. Por isso a tabela só tem fatos da página de cada extensão na loja ou do site do autor, e logo abaixo dizemos onde as outras fazem mais.",
+  "checked_k": "Fatos verificados",
+  "stats_k": "Usuários e datas de atualização",
+  "stats_v": "das lojas, atualizados todo dia",
+  "ours": "feito por nós",
+  "cols": {
+   "tool": "Extensão",
+   "where": "Onde funciona",
+   "what": "O que esconde",
+   "net": "Rede e conta",
+   "price": "Preço",
+   "code": "Código"
+  },
+  "users": "{n} usuários",
+  "upd": "atualizada em {date}",
+  "after": "atualizada depois da nossa verificação",
+  "cells": {
+   "where": {
+    "pure": "YouTube, Reddit, X na hora; qualquer site com um clique. Também no Firefox para Android",
+    "any": "Qualquer site",
+    "slayer": "Facebook, Reddit, Twitter, Tumblr, YouTube de fábrica; outros sites à mão",
+    "not_named": "Sem lista de sites; exemplos: Twitter, feeds de notícias",
+    "x_reddit_yt": "X, Reddit, YouTube",
+    "yt": "Só YouTube",
+    "spoilfree": "Google, Reddit, Wikipédia, blogs, fóruns",
+    "yt_reddit_google": "YouTube, Reddit, busca do Google"
+   },
+   "what": {
+    "pure": "{lists} listas prontas para jogos, séries, filmes e anime, mais as suas palavras",
+    "own": "Suas palavras",
+    "own_sub": "Suas palavras e listas públicas por assinatura",
+    "own_img": "Suas palavras; também desfoca imagens",
+    "ai_recent": "IA procura spoilers de lançamentos recentes (Plus pago), mais suas frases",
+    "ai_watch": "IA verifica textos sobre as séries da sua lista",
+    "gta": "Só GTA 6, mais as suas palavras"
+   },
+   "net": {
+    "pure": "Nenhuma requisição de rede: {req} no nosso teste semanal. Sem conta",
+    "analytics": "Estatísticas anônimas pelo Google Analytics, diz a página dela",
+    "lists_only": "Só para baixar as listas assinadas, do GitHub ou GitLab",
+    "unknown": "Não informado",
+    "license": "Só para validar a chave Premium. Sem conta",
+    "local_claim": "Diz que funciona só no seu aparelho",
+    "ai_paid": "Grátis: só confere se você pagou. Plus: manchetes e o nome do site vão para o servidor dela",
+    "ai_server": "Textos com o nome das suas séries vão para o servidor dela para avaliação"
+   },
+   "price": {
+    "free_all": "Grátis, tudo incluído",
+    "free_donate": "Grátis, aceita doações",
+    "free": "Grátis",
+    "unknown": "Não informado",
+    "blur": "Grátis: 1 lista, 10 palavras. Premium $4.99 uma vez",
+    "free_basic": "Bloqueio básico grátis",
+    "free_plus": "Grátis, com Plus pago (preço não informado)"
+   },
+   "code": {
+    "shield": "Aberto para leitura no GitHub (PolyForm Shield, não é open source)",
+    "closed": "Fechado (todos os direitos reservados)",
+    "mit": "Código aberto (MIT)",
+    "unknown": "Sem link na página da loja"
+   }
+  },
+  "more_h": "Onde outras fazem mais",
+  "more_users": "Mais usuários no Chrome que o Pure: {names}.",
+  "more": [
+   "O Spoiler Slayer é open source sob MIT. O código do Pure é público para ler, mas a licença não é open source.",
+   "Spoiler Block e SpoilFree usam IA, então podem pegar um spoiler que nem cita o título. O Pure procura palavras e suas grafias.",
+   "O Hide Spoilers também desfoca imagens. O Pure lê só texto.",
+   "Spoiler Protection 2.0 e Spoiler Block funcionam em todos os sites desde o início. O Pure começa no YouTube, Reddit e X e pede permissão para o resto."
+  ],
+  "how_h": "Como escolhemos e verificamos",
+  "how": [
+   "Procuramos bloqueadores de spoilers na Chrome Web Store e no Firefox Add-ons e ficamos com os que ainda estão na loja e foram atualizados em 2024 ou depois.",
+   "Cada fato vem da página da extensão na loja ou do site do autor, na data acima. Se a página não diz, a tabela avisa em vez de chutar.",
+   "São as palavras dos próprios autores. Não instalamos nem testamos as outras extensões.",
+   "Números de usuários e datas de atualização são copiados das lojas todo dia por um robô público."
+  ],
+  "robot": "Números diários das lojas",
+  "src_h": "Fontes",
+  "src": {
+   "chrome": "Chrome Web Store",
+   "firefox": "Firefox Add-ons",
+   "how": "Como funciona",
+   "code": "Código-fonte",
+   "site": "Site do autor"
+  },
+  "fix_h": "Achou um fato errado?",
+  "fix_p": "Ou faltou uma extensão? Escreva para {email}, vamos conferir e corrigir a tabela.",
+  "toc_h": "Nesta página",
+  "table_h": "A tabela",
+  "side_p": "Grátis, tudo incluído. Sem conta.",
+  "side_btn": "Instalar a extensão"
+ }
+}
