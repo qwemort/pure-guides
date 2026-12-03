@@ -674,8 +674,27 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-03",
     "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-12-09",
+        "place": "Steam",
+        "note": "Steam lists release date as December 9",
+        "sources": [
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/professor-layton-new-world-of-steam-pre-orders-open-176157/",
+            "quote": "Steam lists the release date as December 9, 2026."
+          },
+          {
+            "host": "sortiraparis.com",
+            "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/289288-professor-layton-and-the-new-world-of-steam-is-also-available-on-ps5-and-pc",
+            "quote": "The game is set to release on December 9, 2026."
+          }
+        ],
+        "status": "confirmed"
+      },
       {
         "type": "release_country",
         "date": "2026-12-10",
@@ -717,7 +736,7 @@
       "leaking_from": "2026-12-07",
       "everyone_knows_from": "2026-12-18",
       "all_clear": "2026-12-31",
-      "first_out": "2026-12-10"
+      "first_out": "2026-12-09"
     }
   },
   "run": {

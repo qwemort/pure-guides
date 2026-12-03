@@ -685,26 +685,35 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-03",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-10-28",
-        "place": "London",
-        "note": "Early fan screening held in London.",
+        "place": "United Kingdom",
+        "note": "UK fan screening took place on October 28, 2026.",
         "sources": [
           {
             "host": "deseret.com",
             "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "pose for photographers upon arrival at 'The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
-          },
+            "quote": "Joseph Zada, left, and Whitney Peak pose for photographers upon arrival at 'The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-10-28",
+        "place": "London",
+        "note": "release in London",
+        "sources": [
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q126390739",
             "quote": ""
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
       },
       {
         "type": "early_screening",
@@ -730,9 +739,14 @@
             "host": "theqgentleman.com",
             "url": "https://www.theqgentleman.com/post/2026-11-kelvin-harrison-jr-billy-porter-and-percy-daggs-iv-join-the-hunger-games-cast-at-the-sunrise-on-the-reaping-world-premiere/",
             "quote": "Kelvin Harrison Jr. , Billy Porter and Percy Daggs IV joined the cast of The Hunger Games: Sunrise on the Reaping at the film’s world premiere on Monday night at Alice Tully Hall."
+          },
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/inside-hunger-games-sunrise-reaping-131100572.html",
+            "quote": "The Hunger Games: Sunrise On The Reaping Premiere In New York at Alice Tully Hall on November 16, 2026 in New York City."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "review_embargo",
@@ -856,10 +870,10 @@
     "threat": {
       "level": "everyone_knows",
       "whispers_from": "2026-11-06",
-      "leaking_from": "2026-11-12",
+      "leaking_from": "2026-10-28",
       "everyone_knows_from": "2026-11-28",
       "all_clear": "2026-12-11",
-      "first_out": "2026-11-12"
+      "first_out": "2026-10-28"
     },
     "credits": {
       "mid": 0,

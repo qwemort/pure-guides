@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-03",
     "facts": [
       {
         "type": "merch_leak",
@@ -692,6 +692,25 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-02",
+        "place": "",
+        "note": "Post-credits scene from Spider-Man: Brand New Day leaked online",
+        "sources": [
+          {
+            "host": "maxblizz.com",
+            "url": "https://maxblizz.com/doctor-strange-wong-avengers-doomsday-return/",
+            "quote": "The Avengers: Doomsday scene in the re-release of Spider-Man: Brand New Day has been leaked online."
+          },
+          {
+            "host": "comicbookmovie.com",
+            "url": "https://comicbookmovie.com/avengers/avengers-doomsday/update-spider-man-brand-new-day-re-releases-avengers-doomsday-post-credits-scene-leaks-spoiler-returns-a231286",
+            "quote": "Spider-Man: (Brand) Brand New Day 's new post-credits scene has leaked online"
+          }
+        ],
+        "status": "confirmed"
       },
       {
         "type": "world_premiere",
@@ -810,6 +829,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-17",
+        "place": "Florida and Los Angeles",
+        "note": "D23 Gold Member fan screenings on December 17, 2026",
+        "sources": [
+          {
+            "host": "travel.yahoo.com",
+            "url": "https://travel.yahoo.com/news/articles/disney-locks-early-avengers-doomsday-230300857.html",
+            "quote": "D23: The Official Disney Fan Club announced Gold Member fan screenings of Marvel Studios' Avengers: Doomsday for Thursday, December 17, 2026, at 11 a.m. local time."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
