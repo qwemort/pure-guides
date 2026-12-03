@@ -1,5 +1,10 @@
 {
- "keep": {},
+ "keep": {
+  "run|boruto-two-blue-vortex": {
+   "decision": "unknown",
+   "date": "2026-12-03"
+  }
+ },
  "items": {
   "817257a23e": {
    "id": "817257a23e",
@@ -107,15 +112,6 @@
    "reasons": [
     "заметка про фильм, а тайтл — сериал/аниме: тот ли это продукт?"
    ],
-   "asked": "2026-12-03"
-  },
-  "09dc0c0cda": {
-   "id": "09dc0c0cda",
-   "sig": "run|boruto-two-blue-vortex",
-   "kind": "run",
-   "slug": "boruto-two-blue-vortex",
-   "name": "Boruto: Two Blue Vortex",
-   "media": "anime",
    "asked": "2026-12-03"
   }
  }
