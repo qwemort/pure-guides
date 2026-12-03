@@ -1,13 +1,16 @@
 #!/usr/bin/env node
 // Самопроверка доктора данных (03.12.2026): статусы, пункты для Антона, память ответов, текст ТОЛЬКО по-русски, кнопки влезают в Telegram.
 // Выход 1 = доктор сломан. Запускается в data-doctor.yml перед работой.
-import { stateFromEpisodes, guardEnded, factItems, runItem, render, factKey, itemId, ruDate } from './data-doctor.mjs';
+import { sameTitle, stateFromEpisodes, guardEnded, factItems, runItem, render, factKey, itemId, ruDate } from './data-doctor.mjs';
 let fail = 0;
 const ok = (c, what, x) => { if (!c) { fail++; console.log(`✗ ${what}${x !== undefined ? ' → ' + JSON.stringify(x) : ''}`); } };
 // статусы из AniList / TVmaze
 for (const [s, want] of [['RELEASING', 'ongoing'], ['NOT_YET_RELEASED', 'upcoming'], ['FINISHED', 'ended'], ['HIATUS', 'ongoing'], ['Running', 'ongoing'],
   ['Ended', 'ended'], ['In Development', 'upcoming'], ['To Be Determined', 'ongoing'], ['что-то новое', null]]) ok(stateFromEpisodes({ status: s }) === want, `статус ${s} → ${want}`, stateFromEpisodes({ status: s }));
 ok(stateFromEpisodes(null) === null, 'нет данных — нет статуса');
+ok(sameTitle('JoJo: Steel Ball Run', "JoJo's Bizarre Adventure: Steel Ball Run"), 'JoJo находится на AniList по словам');
+ok(!sameTitle('Chainsaw Man', 'Fire Force'), 'чужое аниме не совпадает');
+ok(sameTitle('Harry Potter', 'Harry Potter'), 'точное совпадение');
 // «закончился» только без свежих/будущих фактов (франшиза)
 const today = new Date().toISOString().slice(0, 10);
 const soon = new Date(Date.now() + 20 * 864e5).toISOString().slice(0, 10);
