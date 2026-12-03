@@ -38,6 +38,7 @@ for (const it of items) {
   const body = [`**${it.name}** — ${it.tg}`, '',
     PREVIEW ? `Посмотреть страницу до слияния: ${page} (закрыта от Google)` : 'Предпросмотра нет (нет ключа Cloudflare) — текст ниже.', '',
     `Проверки: имена только из справки, никакого сюжета, ${it.judge}.`, '',
+    ...((it.passed || []).length ? [`Строгая проверка: ${it.passed.join(' · ')}`, ''] : []), ...((it.warns || []).length ? [`Внимание: ${it.warns.join('; ')}`, ''] : []),
     '### Текст (английский)', `**${en.why_h}**`, '', en.desc, '', en.lead, '', en.why.replace(/<\/?p>/g, '\n').replace(/<\/?em>/g, '_').trim(), '',
     '### Справка, из которой писал ИИ (Wikidata / AniList)', facts, '',
     `Слова для мьюта (EN): ${t.words.en.basic.join(', ')}`, '',
@@ -47,7 +48,8 @@ for (const it of items) {
   const url = trySh('gh', ['pr', 'create', '-R', REPO, '--base', 'main', '--head', br, '--title', `Новый тайтл: ${it.name}`, '--body', body]);
   const n = url ? url.split('/').pop() : '';
   const short = it.name.length > 22 ? it.name.slice(0, 21) + '…' : it.name;
-  lines.push(`${lines.length + 1}. ${it.tg}\n   «${en.why_h}»`);
+  // 03.12: Антону — по-русски (заголовок из русского текста страницы) и что именно проверено
+  lines.push(`${lines.length + 1}. ${it.tg}\n   «${(t.texts.ru || en).why_h}»${(it.passed || []).length ? `\n   проверено: ${it.passed.join(' · ')}` : ''}${(it.warns || []).length ? `\n   ⚠️ ${it.warns.join('; ')}` : ''}`);
   const row = n ? [{ text: `✅ ${short}`, callback_data: `mg:${n}` }, { text: '❌', callback_data: `rj:${n}` }] : [{ text: `✅ ${short}`, callback_data: `mb:${br}` }, { text: '❌', callback_data: `rb:${br}` }];
   row.push(PREVIEW ? { text: '👀', url: page } : { text: '🔎', url: url || `https://github.com/${REPO}/compare/main...${br}` });
   rows.push(row);

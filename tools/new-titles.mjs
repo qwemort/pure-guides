@@ -20,6 +20,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { checkText, aiJudge, gemini, loadJson, norm, unknownNames, PLOT_CLAIMS } from './lib/spoiler-guard.mjs';
 
+import { kindOf, strictCheck } from './lib/title-strict.mjs';   // 03.12: строгая проверка нового тайтла (план Е.4)
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const TDIR = path.join(ROOT, 'data', 'titles');
 const OUT = path.join(ROOT, 'out');
@@ -65,6 +66,7 @@ for (const t of catalog) {
   for (const w of Object.values(t.words || {})) for (const x of (w.basic || [])) known.add(base(x));
 }
 known.delete('');
+const ANILIST_IDS = new Set(Object.values((loadJson(path.join(ROOT, 'data', 'episodes.json'), {}).titles) || {}).filter((x) => x.src === 'anilist' && x.id).map((x) => Number(x.id)));   // AniList-тайтлы, уже привязанные к сайту
 const MEMF = path.join(ROOT, 'data', 'new-titles-memory.json');
 const MEM = loadJson(MEMF, {}); MEM.rejected ||= {}; MEM.proposed ||= {}; MEM.accepted ||= {};
 const keyOf = (c) => c.qid || (c.anilist ? `anilist:${c.anilist}` : `name:${base(c.name)}`);
@@ -188,8 +190,10 @@ async function dateCheck(c) {
 async function factSheet(c) {
   const F = { name: c.name, media: c.media, film: Boolean(c.film), release_date: c.date || '', platforms: [], made_by: [], directed_by: [], based_on: [], series: [], follows: [], network: [], source: '', episodes: '', years: [] };
   const names = {};
+  const meta = { classes: [], countries: [] };
   if (c.qid) {
     const e = (await entities([c.qid]))[c.qid];
+    meta.classes = claimIds(e, 'P31'); meta.countries = claimIds(e, 'P495');   // вид и страна — для строгой проверки (не для ИИ)
     for (const l of LANGS13) { const v = e?.labels?.[WD_LANG[l]]?.value || (l === 'pt-BR' ? e?.labels?.pt?.value : '') || (l === 'zh-CN' ? (e?.labels?.['zh-hans']?.value || e?.labels?.zh?.value) : ''); if (v) names[l] = v; }
     const refs = { platforms: claimIds(e, 'P400'), made_by: [...claimIds(e, 'P178'), ...claimIds(e, 'P272')], directed_by: [...claimIds(e, 'P57'), ...claimIds(e, 'P1431')].slice(0, 3),
       based_on: claimIds(e, 'P144').slice(0, 2), series: claimIds(e, 'P179').slice(0, 1), follows: claimIds(e, 'P155').slice(0, 1), network: [...claimIds(e, 'P449'), ...claimIds(e, 'P750')].slice(0, 3) };
@@ -215,7 +219,7 @@ async function factSheet(c) {
   F.years.push(...[F.release_date, F.started].filter(Boolean).map((d) => d.slice(0, 4)));
   F.years = [...new Set(F.years)];
   for (const l of LANGS13) names[l] ||= names.en || c.name;
-  return { F, names };
+  return { F, names, meta };
 }
 
 // ---------- текст страницы
@@ -302,6 +306,7 @@ async function writePage(c, F, t) {
     for (let i = 1; i <= 3 && !ok; i++) {
       try {
         const T = JSON.parse(await gemini(TRANSLATE(lang).replace('NAME', t.names[lang]), JSON.stringify({ desc: en.desc, lead: en.lead, why_h: en.why_h, why: en.why }), { temperature: 0.2 }));
+        for (const k of Object.keys(T)) if (typeof T[k] === 'string') T[k] = T[k].replace(/\s+—\s+/g, ', ').replace(/—/g, '-');   // 03.12: длинное тире в переводе — запятая, а не потеря тайтла (King пропал из-за одного тире)
         errs = validateTr(en, T);
         if (!errs.length) ok = T; else say(`  перевод ${lang}, попытка ${i}: ${errs.join('; ')}`);
       } catch (e) { errs = [String(e.message).slice(0, 120)]; }
@@ -358,8 +363,13 @@ for (const c of ranked) {
   const dc = await dateCheck(c);
   say(`  дата: ${dc.why}`);
   if (!dc.ok) { skipped.push(`${c.name}: ${dc.why}`); continue; }
-  let F, names;
-  try { ({ F, names } = await factSheet(c)); } catch (e) { skipped.push(`${c.name}: справка не собралась (${e.message})`); say(`  справка: ${e.message}`); continue; }
+  let F, names, meta;
+  try { ({ F, names, meta } = await factSheet(c)); } catch (e) { skipped.push(`${c.name}: справка не собралась (${e.message})`); say(`  справка: ${e.message}`); continue; }
+  // A. вид — до текста: от него зависят шаблон и примеры для ИИ
+  { const k = kindOf(c, meta.classes, meta.countries);
+    if (k.error) { skipped.push(`${c.name}: вид — ${k.error}`); say(`  ✗ вид: ${k.error}`); continue; }
+    if (k.media !== c.media) { say(`  вид: ${k.fixed}`); c.media = k.media; c.film = k.film; F.media = k.media; F.film = k.film; }
+    if ((perMedia[c.media] || 0) >= 2) { say('  уже 2 тайтла этого вида на неделе — пропуск'); continue; } }
   let slug = slugify(names.en || c.name);
   if (!slug || catalog.some((t) => t.slug === slug) || made.some((m) => m.slug === slug)) slug = `${slug}-${(c.date || TODAY).slice(0, 4)}`;
   const t = {
@@ -383,7 +393,12 @@ for (const c of ranked) {
     const combos = [1, 2, 5].map((i) => (VOC[l] || VOC.en || [])[i]).filter(Boolean).map((v) => `${short} ${v}`);
     t.words[l] = { basic: [...new Set([full, ...page.basic, ...combos])].filter(Boolean).slice(0, 8), balanced: [] };
   }
-  made.push({ slug, name: t.names.en, media: c.media, date: c.date, key: keyOf(c), why: c, judge: page.judge, facts: F });
+  // B–E. строгая проверка целиком: статус, дубль, языки, слова (03.12, план Е.4)
+  const sc = strictCheck({ c, t, catalog, anilistIds: ANILIST_IDS, classes: meta.classes, countries: meta.countries, today: TODAY, langs: SITE_LANGS });
+  if (sc.errors.length) { skipped.push(`${c.name}: ${sc.errors.join('; ')}`); say(`  ✗ строгая проверка: ${sc.errors.join('; ')}`); continue; }
+  if (sc.run) t.run = sc.run;
+  say(`  ✓ строгая проверка: ${sc.passed.join(' · ')}${sc.warns.length ? ` (внимание: ${sc.warns.join('; ')})` : ''}`);
+  made.push({ slug, name: t.names.en, media: c.media, date: c.date, key: keyOf(c), why: c, judge: page.judge, facts: F, passed: [`дата: ${dc.why}`, ...sc.passed], warns: sc.warns });
   perMedia[c.media] = (perMedia[c.media] || 0) + 1;
   if (!DRY) fs.writeFileSync(path.join(TDIR, `${slug}.json`), JSON.stringify(t, null, 2) + '\n');
   say(`  ✓ ${slug}: ${page.judge}`);
@@ -399,7 +414,7 @@ fs.writeFileSync(path.join(OUT, 'new-titles-tg.txt'), made.map((m) => `• ${m.n
   + (skipped.length ? `\n\nПропущено (не прошло проверку): ${skipped.map((s) => s.split(':')[0]).join(', ')}` : ''));
 fs.writeFileSync(path.join(OUT, 'new-titles.json'), JSON.stringify(made.map((m) => ({ slug: m.slug, name: m.name, media: m.media, key: m.key,
   tg: `${m.name} — ${MEDIA_RU[m.media]}, ${ru(m.date)}${m.why.pv ? `, ${Math.round(m.why.pv / 1000)} тыс. просмотров Википедии за месяц` : ''}${m.why.popularity ? `, ${Math.round(m.why.popularity / 1000)} тыс. на AniList` : ''}${m.why.asked ? ', о спойлерах уже спрашивают' : ''}`,
-  judge: m.judge, facts: m.facts })), null, 1) + '\n');
+  judge: m.judge, facts: m.facts, passed: m.passed, warns: m.warns })), null, 1) + '\n');
 fs.writeFileSync(path.join(OUT, 'new-titles-skipped.txt'), skipped.join('\n'));
 fs.writeFileSync(path.join(OUT, 'new-titles-marker.txt'), `<!--gate ${JSON.stringify({ kind: 'newtitles', keys: made.map((m) => m.key), slugs: made.map((m) => m.slug) })}-->`);
 if (!DRY) {
