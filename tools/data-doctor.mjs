@@ -190,7 +190,7 @@ async function main() {
   }
   // пункты по фактам — после правок
   ask.unshift(...factItems(titles.map((x) => x.t), MEM.keep));
-  const items = ask.slice(0, 8);   // одно сообщение, не простыня; остальное — на следующей неделе
+  const items = ask.slice(0, 10);   // одно сообщение, не простыня (до 10 пунктов); остальное — на следующей неделе
   for (const it of items) MEM.items[it.id] = { ...it, asked: TODAY };
 
   if (WRITE) {
