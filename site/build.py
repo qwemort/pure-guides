@@ -78,6 +78,7 @@ def footer(hl):
          + ([{'href': '/streamers/', 'label': 'For streamers and mods'}] if hl == 'en' else [])},
         {'h': F['proj'], 'links': [{'href': f'{P}/about/', 'label': F['about']}, {'href': f'{P}/methodology/', 'label': F['method']},
                                    {'href': f'{P}/extension/how-it-works/', 'label': HOW[hl]['h1']},
+                                   {'href': f'{P}/extension/compare/', 'label': CMP[hl]['h1']},
                                    {'href': f'{P}/privacy/', 'label': F['privacy']}, {'href': f'{P}/collab/', 'label': F['collab']}, {'href': f'{P}/request/', 'label': F['request']}]},
     ]
 
@@ -118,6 +119,7 @@ def service_pages(titles, sitemap):
         emit('extension', 'page.html', E['h1'], E['title'], E['lead'], lead=E['lead'], steps=[], notes=[], blocks=[[str(x).replace('{ext_n}', str(len(titlepage.EXT)) if titlepage.EXT is not None else '60') for x in b] for b in E['blocks']],
              buttons=[{'cls': 'ms-btn', 'href': CHR, 'label': E['chrome']}, {'cls': 'ms-ghost', 'href': FFX, 'label': E['firefox']},
                       {'cls': 'ms-ghost', 'href': f'{P}/extension/how-it-works/', 'label': HOW[lang]['h1']},
+                      {'cls': 'ms-ghost', 'href': f'{P}/extension/compare/', 'label': CMP[lang]['h1']},
                       {'cls': 'ms-ghost', 'href': FACTS['links']['source'], 'label': E['source']}],
              small=E['phone'], side_h=U['all_guides'], side_links=glinks, side_note='', side_btn=None,
              **depth_kw('extension', lang),
@@ -125,6 +127,7 @@ def service_pages(titles, sitemap):
                                 'applicationCategory': 'BrowserApplication', 'operatingSystem': 'Chrome, Firefox',
                                 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'url': BASE + f'{P}/extension/'}, ensure_ascii=False))
         howitworks(lang, emit, E)
+        compare(lang, emit, E)
         for slug in ('about', 'methodology', 'privacy', 'collab'):
             X = PAGES[slug][lang]
             emit(slug, 'page.html', X['h1'], X['title'], X['lead'], lead=X['lead'], steps=[], notes=[],
@@ -166,6 +169,80 @@ def howitworks(lang, emit, E):
          parent={'href': f'{P}/extension/', 'label': E['h1']}, T=T, proof=proof, lead=T['lead'],
          lists_ext=f(T['lists_ext']), tests_p=f(T['tests_p']) if wt else '', code_p=f(T['code_p']),
          method_href=f'{P}/methodology/', ext_href=f'{P}/extension/',
+         jsonld=json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'))
+
+
+CMP = json.loads((SITE / 'content/compare.json').read_text(encoding='utf-8'))
+NUM_SEP = {'en': ',', 'pt-BR': '.'}   # uk/ru/pl: узкий неразрывный пробел
+
+
+def store_last():
+    """Последняя строка робота store-stats на каждый (магазин, id): пользователи и дата обновления."""
+    import csv, datetime as dt
+    last = {}
+    with open(R / 'data/store-stats.csv', encoding='utf-8', newline='') as f:
+        for r in csv.DictReader(f):
+            if not r['note'].startswith('error') and r['users'] != '':   # 'manual: ...' = сверено руками, пока робот не снял сам
+                last[(r['store'], r['id'])] = r
+    def upd(r):
+        u = r.get('updated') or ''
+        for fmt in ('%B %d, %Y', '%Y-%m-%dT%H:%M:%SZ'):
+            try:
+                return dt.datetime.strptime(u, fmt).date()
+            except ValueError:
+                pass
+        return None
+    return {k: {'users': int(float(v['users'])), 'updated': upd(v)} for k, v in last.items()}
+
+
+def compare(lang, emit, E):
+    """/extension/compare/ (план Е.2, 03.12): честное сравнение блокеров. Факты: data/compare.json (сверено руками, дата checked);
+    пользователи и даты обновления: робот store-stats каждый день. Нет факта у автора: «не указано», не догадка."""
+    import datetime as dt
+    T, P = CMP[lang], prefix(lang)
+    D = json.loads((R / 'data/compare.json').read_text(encoding='utf-8'))
+    pp = json.loads((R / 'data/privacy-proof.json').read_text(encoding='utf-8'))
+    el = json.loads((R / 'data/extension-lists.json').read_text(encoding='utf-8'))
+    checked = dt.date.fromisoformat(D['checked'])
+    fd = lambda d: titlepage.fmt(S(lang), d, long=True, year=True)
+    sep = NUM_SEP.get(lang, '\u202f')
+    num = lambda n: f'{n:,}'.replace(',', sep)
+    stats = store_last()
+    var = {'lists': len(el['slugs']), 'req': pp['extension_requests']}
+    SN = {'chrome': 'Chrome', 'firefox': 'Firefox'}
+    rows, chrome_users = [], {}
+    for t in D['tools']:
+        lines = []
+        for st in t['stores']:
+            v = stats.get((st['store'], st['id']))
+            if not v:
+                continue
+            if st['store'] == 'chrome':
+                chrome_users[t['name']] = v['users']
+            lines.append({'store': SN[st['store']], 'users': T['users'].format(n=num(v['users'])),
+                          'upd': T['upd'].format(date=fd(v['updated'])) if v['updated'] else '',
+                          'after': bool(not t.get('ours') and v['updated'] and v['updated'] > checked)})
+        cells = {k: T['cells'][k][code].format(**var) for k, code in t['cells'].items()}
+        src = [{'label': T['src'][st['store']], 'href': st['url']} for st in t['stores']]
+        src += [{'label': T['src'][x['k']], 'href': (P + x['url']) if x['url'].startswith('/') else x['url']} for x in t['sources']]
+        rows.append({'name': t['name'], 'href': (f'{P}/extension/' if t.get('ours') else t['stores'][0]['url']),
+                     'ours': bool(t.get('ours')), 'lines': lines, 'cells': cells, 'src': src})
+    pure_c = chrome_users.get('Pure Spoiler Blocker', 0)
+    more_names = [n for n, u in sorted(chrome_users.items(), key=lambda x: -x[1]) if u > pure_c and n != 'Pure Spoiler Blocker']
+    more = ([T['more_users'].format(names=', '.join(more_names))] if more_names else []) + T['more']
+    url = BASE + f'{P}/extension/compare/'
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', '@id': url, 'url': url, 'name': T['title'], 'inLanguage': lang, 'dateModified': D['checked'],
+         'mainEntity': {'@id': url + '#list'}},
+        {'@type': 'ItemList', '@id': url + '#list', 'name': T['h1'], 'numberOfItems': len(rows),
+         'itemListElement': [{'@type': 'ListItem', 'position': i + 1,
+                              'item': {'@type': 'SoftwareApplication', 'name': r['name'], 'applicationCategory': 'BrowserApplication',
+                                       'url': (BASE + r['href']) if r['href'].startswith('/') else r['href']}}
+                             for i, r in enumerate(rows)]}]}
+    emit('extension/compare', 'compare.html', T['h1'], T['title'], T['desc'].format(checked=fd(checked)),
+         parent={'href': f'{P}/extension/', 'label': E['h1']}, T=T, rows=rows, more=more, lead=T['lead'],
+         checked=fd(checked), fix_p=T['fix_p'].format(email=FACTS['email']), ext_href=f'{P}/extension/',
+         robot_href='https://github.com/qwemort/pure-guides/blob/main/data/store-stats.csv',
          jsonld=json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'))
 
 

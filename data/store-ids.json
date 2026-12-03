@@ -84,6 +84,48 @@
    "store": "chrome",
    "id": "bbaepddipmhfmcfcippikcklcmaiiboa",
    "competitor": true
+  },
+  {
+   "name": "Spoiler Protection",
+   "store": "chrome",
+   "id": "eelacikjiplnmdingehjfdjcfegclmkg",
+   "competitor": true
+  },
+  {
+   "name": "Spoiler Protection",
+   "store": "firefox",
+   "id": "spoiler-protection-2-0",
+   "competitor": true
+  },
+  {
+   "name": "Spoiler Slayer",
+   "store": "chrome",
+   "id": "mploapfinhlhbgddjadjnhgiockogjlc",
+   "competitor": true
+  },
+  {
+   "name": "Spoiler Slayer",
+   "store": "firefox",
+   "id": "spoiler-slayer",
+   "competitor": true
+  },
+  {
+   "name": "Hide Spoilers",
+   "store": "chrome",
+   "id": "dglgbepdhdpfihbiklibdcecpadcdcln",
+   "competitor": true
+  },
+  {
+   "name": "Spoiler Block",
+   "store": "chrome",
+   "id": "dhoclllpmblppmidhpmbmclajblnfbdb",
+   "competitor": true
+  },
+  {
+   "name": "SpoilFree",
+   "store": "chrome",
+   "id": "engnnicbnpddglmkndeaopiokibakdhg",
+   "competitor": true
   }
  ]
 }

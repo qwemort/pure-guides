@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block main %}
+<nav class="ms-crumbs" aria-label="breadcrumb"><a href="{{ home_href }}">{{ home_label }}</a> <span aria-hidden="true">/</span> <a href="{{ parent.href }}">{{ parent.label }}</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ h1 }}</span></nav>
+<div class="ms-page-main hw cmp-head">
+ <h1>{{ h1 }}</h1>
+ <p class="t-lead">{{ lead }}</p>
+ <dl class="hw-log cmp-meta">
+  <div><dt>{{ T.checked_k }}</dt><dd>{{ checked }}</dd></div>
+  <div><dt>{{ T.stats_k }}</dt><dd>{{ T.stats_v }}</dd></div>
+ </dl>
+ <p class="muted">{{ T.disclose }}</p>
+</div>
+
+<section id="table" class="cmp" aria-label="{{ T.table_h }}">
+ <table class="cmp-t">
+  <thead><tr>
+   <th scope="col">{{ T.cols.tool }}</th><th scope="col">{{ T.cols.where }}</th><th scope="col">{{ T.cols.what }}</th>
+   <th scope="col">{{ T.cols.net }}</th><th scope="col">{{ T.cols.price }}</th><th scope="col">{{ T.cols.code }}</th>
+  </tr></thead>
+  <tbody>
+  {% for r in rows %}<tr{% if r.ours %} class="ours"{% endif %}>
+   <th scope="row"><a href="{{ r.href }}">{{ r.name }}</a>{% if r.ours %} <span class="cmp-ours">{{ T.ours }}</span>{% endif %}
+    {% for l in r.lines %}<span class="cmp-st">{{ l.store }} · {{ l.users }}{% if l.upd %}<i>{{ l.upd }}</i>{% endif %}{% if l.after %}<em>{{ T.after }}</em>{% endif %}</span>{% endfor %}
+   </th>
+   <td data-k="{{ T.cols.where }}">{{ r.cells.where }}</td>
+   <td data-k="{{ T.cols.what }}">{{ r.cells.what }}</td>
+   <td data-k="{{ T.cols.net }}">{{ r.cells.net }}</td>
+   <td data-k="{{ T.cols.price }}">{{ r.cells.price }}</td>
+   <td data-k="{{ T.cols.code }}">{{ r.cells.code }}</td>
+  </tr>
+  {% endfor %}</tbody>
+ </table>
+</section>
+
+<div class="ms-page">
+<article class="ms-page-main hw">
+ <section id="more"><h2>{{ T.more_h }}</h2>
+  <ul class="ms-notes">{% for s in more %}<li>{{ s }}</li>{% endfor %}</ul>
+ </section>
+
+ <section id="how"><h2>{{ T.how_h }}</h2>
+  <ol class="ms-steps">{% for s in T.how %}<li>{{ s }}</li>{% endfor %}</ol>
+  <p><a href="{{ robot_href }}">{{ T.robot }}</a></p>
+ </section>
+
+ <section id="sources"><h2>{{ T.src_h }}</h2>
+  <dl class="hw-log cmp-src">
+  {% for r in rows %}<div><dt>{{ r.name }}</dt><dd>{% for s in r.src %}<a href="{{ s.href }}">{{ s.label }}</a>{% endfor %}</dd></div>
+  {% endfor %}</dl>
+ </section>
+
+ <section id="fix"><h2>{{ T.fix_h }}</h2><p>{{ fix_p }}</p></section>
+</article>
+<aside class="ms-page-side">
+ <nav class="t-rel ms-rel" aria-label="{{ T.toc_h }}"><p class="t-kicker">{{ T.toc_h }}</p>
+  <a href="#table">{{ T.table_h }}</a><a href="#more">{{ T.more_h }}</a><a href="#how">{{ T.how_h }}</a><a href="#sources">{{ T.src_h }}</a><a href="#fix">{{ T.fix_h }}</a>
+ </nav>
+ <div class="ms-side-note"><p>{{ T.side_p }}</p><a class="ms-btn" href="{{ ext_href }}">{{ T.side_btn }}</a></div>
+</aside>
+</div>
+{% endblock %}

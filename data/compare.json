@@ -1,0 +1,212 @@
+{
+ "_note": "План Е.2 (03.12.2026): честное сравнение блокеров спойлеров. Факты сверены руками по страницам магазинов и сайтам авторов (checked). Цифры пользователей и даты обновления подставляет сборка из data/store-stats.csv (робот store-stats, каждый день). Ячейки — коды, слова на 5 языках — site/content/compare.json. Нет факта на странице магазина — код 'unknown', не догадка. Новый конкурент: добавить сюда + в data/store-ids.json (competitor: true).",
+ "checked": "2026-12-03",
+ "tools": [
+  {
+   "id": "pure",
+   "name": "Pure Spoiler Blocker",
+   "ours": true,
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "aloilpojkoblacapdlknacjiljgjibng",
+     "url": "https://chromewebstore.google.com/detail/aloilpojkoblacapdlknacjiljgjibng"
+    },
+    {
+     "store": "firefox",
+     "id": "pure-mute",
+     "url": "https://addons.mozilla.org/firefox/addon/pure-mute/"
+    }
+   ],
+   "cells": {
+    "where": "pure",
+    "what": "pure",
+    "net": "pure",
+    "price": "free_all",
+    "code": "shield"
+   },
+   "sources": [
+    {
+     "k": "how",
+     "url": "/extension/how-it-works/"
+    },
+    {
+     "k": "code",
+     "url": "https://github.com/qwemort/pure-spoiler-shield"
+    }
+   ]
+  },
+  {
+   "id": "protection",
+   "name": "Spoiler Protection 2.0",
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "eelacikjiplnmdingehjfdjcfegclmkg",
+     "url": "https://chromewebstore.google.com/detail/eelacikjiplnmdingehjfdjcfegclmkg"
+    },
+    {
+     "store": "firefox",
+     "id": "spoiler-protection-2-0",
+     "url": "https://addons.mozilla.org/firefox/addon/spoiler-protection-2-0/"
+    }
+   ],
+   "cells": {
+    "where": "any",
+    "what": "own",
+    "net": "analytics",
+    "price": "free_donate",
+    "code": "closed"
+   },
+   "sources": [
+    {
+     "k": "site",
+     "url": "https://spoilerprotection.wecdev.com/"
+    }
+   ]
+  },
+  {
+   "id": "slayer",
+   "name": "Spoiler Slayer",
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "mploapfinhlhbgddjadjnhgiockogjlc",
+     "url": "https://chromewebstore.google.com/detail/mploapfinhlhbgddjadjnhgiockogjlc"
+    },
+    {
+     "store": "firefox",
+     "id": "spoiler-slayer",
+     "url": "https://addons.mozilla.org/firefox/addon/spoiler-slayer/"
+    }
+   ],
+   "cells": {
+    "where": "slayer",
+    "what": "own_sub",
+    "net": "lists_only",
+    "price": "free",
+    "code": "mit"
+   },
+   "sources": [
+    {
+     "k": "code",
+     "url": "https://github.com/brettp/spoiler-slayer"
+    }
+   ]
+  },
+  {
+   "id": "hide",
+   "name": "Hide Spoilers: Block & Blur Spoilers",
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "dglgbepdhdpfihbiklibdcecpadcdcln",
+     "url": "https://chromewebstore.google.com/detail/dglgbepdhdpfihbiklibdcecpadcdcln"
+    }
+   ],
+   "cells": {
+    "where": "not_named",
+    "what": "own_img",
+    "net": "unknown",
+    "price": "unknown",
+    "code": "unknown"
+   },
+   "sources": []
+  },
+  {
+   "id": "blur",
+   "name": "Spoiler Blur",
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "bbaepddipmhfmcfcippikcklcmaiiboa",
+     "url": "https://chromewebstore.google.com/detail/bbaepddipmhfmcfcippikcklcmaiiboa"
+    }
+   ],
+   "cells": {
+    "where": "x_reddit_yt",
+    "what": "own",
+    "net": "license",
+    "price": "blur",
+    "code": "unknown"
+   },
+   "sources": []
+  },
+  {
+   "id": "cub",
+   "name": "SpoilerCub",
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "nljhkjgljaihdfgohaippbpigjoicied",
+     "url": "https://chromewebstore.google.com/detail/nljhkjgljaihdfgohaippbpigjoicied"
+    }
+   ],
+   "cells": {
+    "where": "yt",
+    "what": "own",
+    "net": "local_claim",
+    "price": "free_basic",
+    "code": "unknown"
+   },
+   "sources": []
+  },
+  {
+   "id": "block",
+   "name": "Spoiler Block",
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "dhoclllpmblppmidhpmbmclajblnfbdb",
+     "url": "https://chromewebstore.google.com/detail/dhoclllpmblppmidhpmbmclajblnfbdb"
+    }
+   ],
+   "cells": {
+    "where": "any",
+    "what": "ai_recent",
+    "net": "ai_paid",
+    "price": "free_plus",
+    "code": "unknown"
+   },
+   "sources": []
+  },
+  {
+   "id": "spoilfree",
+   "name": "SpoilFree",
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "engnnicbnpddglmkndeaopiokibakdhg",
+     "url": "https://chromewebstore.google.com/detail/engnnicbnpddglmkndeaopiokibakdhg"
+    }
+   ],
+   "cells": {
+    "where": "spoilfree",
+    "what": "ai_watch",
+    "net": "ai_server",
+    "price": "unknown",
+    "code": "unknown"
+   },
+   "sources": []
+  },
+  {
+   "id": "gta",
+   "name": "GTA 6 Spoiler Blocker",
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "jeiicdjopelafmfokikmaimcfhdgamem",
+     "url": "https://chromewebstore.google.com/detail/jeiicdjopelafmfokikmaimcfhdgamem"
+    }
+   ],
+   "cells": {
+    "where": "yt_reddit_google",
+    "what": "gta",
+    "net": "local_claim",
+    "price": "unknown",
+    "code": "unknown"
+   },
+   "sources": []
+  }
+ ]
+}
