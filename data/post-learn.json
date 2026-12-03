@@ -25,6 +25,14 @@
    "kind": "relatable",
    "key": "relatable:2026-12-02",
    "mention": false
+  },
+  {
+   "date": "2026-12-03",
+   "threads_id": "18061281386814269",
+   "text": "вже восьмий день тримаю оборону від кадру з фіналу хоча сам ще нічого не відкривав на моїй сторінці є слова для налаштувань у threads які ховають такі пости щоб ви не спіймали сюрприз https://mutespoilers.com/tv/blade-runner-2099/",
+   "kind": "danger_now",
+   "key": "danger:blade-runner-2099",
+   "mention": true
   }
  ],
  "weights": {
