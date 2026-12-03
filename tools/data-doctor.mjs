@@ -51,6 +51,7 @@ export function guardEnded(t, state) {
   const recent = f.some((x) => DAY.test(x.date || '') && x.date >= new Date(Date.now() - 90 * 864e5).toISOString().slice(0, 10));
   return recent || (t.release?.date && t.release.date >= TODAY) ? 'ongoing' : 'ended';
 }
+const searchName = (t) => String(t.names?.en || t.slug).replace(/\s*\([^)]*\)\s*/g, ' ').trim();   // «Harry Potter (HBO series)» → «Harry Potter»
 async function getJson(url, opt = {}) {
   const r = await fetch(url, { ...opt, signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'mutespoilers-doctor/1.0 (+https://mutespoilers.com)', ...(opt.headers || {}) } });
   if (!r.ok) throw new Error(`${r.status}`);
@@ -59,16 +60,16 @@ async function getJson(url, opt = {}) {
 // AniList: среди совпадений по названию берём «самое живое»: идёт > выйдет > закончился (франшиза — по свежей части)
 async function stateFromAniList(t) {
   const q = 'query($s:String){Page(perPage:10){media(search:$s,type:ANIME,sort:SEARCH_MATCH){status title{romaji english}}}}';
-  const j = await getJson('https://graphql.anilist.co', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ query: q, variables: { s: t.names?.en || t.slug } }) });
-  const base = normName(t.names?.en || t.slug).split(' ').slice(0, 2).join(' ');
+  const j = await getJson('https://graphql.anilist.co', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ query: q, variables: { s: searchName(t) } }) });
+  const base = normName(searchName(t)).split(' ').slice(0, 2).join(' ');
   const hits = (j.data?.Page?.media || []).filter((m) => [m.title?.english, m.title?.romaji].some((x) => normName(x).startsWith(base)));
   if (!hits.length) return null;
   const st = hits.map((m) => stateFromEpisodes(m));
   return st.includes('ongoing') ? 'ongoing' : st.includes('upcoming') ? 'upcoming' : st.every((x) => x === 'ended') ? 'ended' : null;
 }
 async function stateFromTvmaze(t) {
-  const j = await getJson(`https://api.tvmaze.com/search/shows?q=${encodeURIComponent(t.names?.en || t.slug)}`);
-  const want = normName(t.names?.en || t.slug).replace(/\b(the|series|tv|hbo|netflix)\b/g, '').trim();
+  const j = await getJson(`https://api.tvmaze.com/search/shows?q=${encodeURIComponent(searchName(t))}`);
+  const want = normName(searchName(t)).replace(/\b(the|series|tv|hbo|netflix)\b/g, '').trim();
   const hit = (j || []).map((x) => x.show).find((s) => { const n = normName(s?.name).replace(/\b(the)\b/g, '').trim(); return n && (want.startsWith(n) || n.startsWith(want)); });
   return hit ? stateFromEpisodes({ status: hit.status }) : null;
 }
@@ -148,6 +149,7 @@ async function main() {
     // 1. статус
     if (['anime', 'tv'].includes(t.media) && !t.run?.state) {
       let st = stateFromEpisodes(EP[t.slug]), src = st ? (EP[t.slug].src || 'episodes') : null;
+      if (!st && DAY.test(t.release?.date || '') && t.release.date > TODAY) { st = 'upcoming'; src = 'дата выхода на сайте'; }   // дата выхода в будущем — значит ещё не вышел
       if (!st && !OFFLINE) {
         try { st = t.media === 'anime' ? await stateFromAniList(t) : await stateFromTvmaze(t); src = st ? (t.media === 'anime' ? 'anilist' : 'tvmaze') : null; }
         catch (e) { log.push(`· ${t.names?.en}: ${t.media === 'anime' ? 'AniList' : 'TVmaze'} не ответил (${e.message}) — попробую в следующий раз`); }
@@ -156,7 +158,7 @@ async function main() {
         const g = guardEnded(t, st);
         t.run = { state: g, ended: null, source: src, checked: TODAY };
         touched.add(x.f);
-        log.push(`✓ ${t.names?.en}: статус «${{ ongoing: 'идёт', ended: 'закончился', upcoming: 'ещё не вышел' }[g]}» (${src}${g !== st ? ', «закончился» не ставлю: есть свежие факты' : ''})`);
+        log.push(`✓ ${t.names?.en}: статус «${{ ongoing: 'идёт', ended: 'закончился', upcoming: src === 'дата выхода на сайте' ? 'ещё не вышел' : 'новая часть ещё не вышла' }[g]}» (${src}${g !== st ? ', «закончился» не ставлю: есть свежие факты' : ''})`);
       } else if (!OFFLINE) { const it = runItem(t, MEM.keep); if (it) ask.push(it); }
     }
     // 4. «списки проверены человеком» — Антон одобрил тайтл кнопкой

@@ -820,5 +820,11 @@
         }
       ]
     }
+  },
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "дата выхода на сайте",
+    "checked": "2026-12-03"
   }
 }
