@@ -1,21 +1,20 @@
 {
- "date": "2026-12-02",
- "version": "1.5.0",
- "source_commit": "1fdc82f510fa2d4ed1858c338688f0f515ff3d42",
+ "date": "2026-12-03",
+ "version": "1.5.1",
+ "source_commit": "1e753477b2b6e1423ea0bda12cb5ee53e575189c",
  "probe_detected": true,
  "pages": [
   "YouTube",
   "YouTube home",
   "Reddit",
-  "X",
   "extension popup",
   "extension welcome page"
  ],
  "extension_requests": 0,
  "requests": [],
  "word_tests": {
-  "passed": 225,
+  "passed": 238,
   "failed": 0
  },
- "run_url": "https://github.com/qwemort/pure-guides/actions/runs/46989795597"
+ "run_url": "https://github.com/qwemort/pure-guides/actions/runs/47107864322"
 }
