@@ -33,7 +33,8 @@ if (process.argv.includes('--publish')) {
   // 02.12.2026, Антон: «сначала учить, потом ссылкой гнать в тг» — в день со ссылкой ведём в Telegram-канал, а не на сайт
   if (process.env.LINK_TO_CHANNEL === '1') {
     let tg = ''; try { tg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'channel-links.json'), 'utf8')).threads || ''; } catch {}
-    if (tg) { links.length = 0; links.push(`у тг каналі бот пише, коли починаються спойлери і як їх прибрати: ${tg}`); console.log('ссылка ведёт в канал'); }
+    const ct = process.env.CHANNEL_TEXT || '';   // 03.12: свой текст комментария у постов Антона из очереди ({link} = ссылка)
+    if (tg) { links.length = 0; links.push(ct.includes('{link}') ? ct.replace('{link}', tg) : `у тг каналі бот пише, коли починаються спойлери і як їх прибрати: ${tg}`); console.log('ссылка ведёт в канал'); }
   }
   const every = Number(process.env.CHANNEL_EVERY || 0);
   if (every > 0 && process.env.NO_LINKS !== '1' && process.env.LINK_TO_CHANNEL !== '1') {

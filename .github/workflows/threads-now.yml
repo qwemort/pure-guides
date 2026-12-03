@@ -1,0 +1,29 @@
+# Выложить пост Антона из очереди data/threads-manual.json прямо сейчас (03.12.2026, Антон: «выложи щас первый пост»).
+# Ссылка на тг-канал — комментарием через 30 минут (post-links.yml). Обычный пост дня это не трогает.
+name: threads-now
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: 'id поста из data/threads-manual.json (пусто = первый невышедший)', default: '' }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: daily-post, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - name: Выложить
+        run: |
+          node tools/threads-now.mjs "${{ github.event.inputs.id }}"
+          bash tools/push-main.sh "Threads: пост из очереди вышел" queue data/post-learn.json
+          gh workflow run post-links.yml || echo 'ссылку подстрахует запуск раз в час'
