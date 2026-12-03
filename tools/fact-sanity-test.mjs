@@ -27,7 +27,7 @@ const CASES = [
   ['адрес сайта вместо места', film, F('early_screening', '2026-12-15', 'naruto-official.com', 'IMAX previews on December 15'), 'place:'],
   ['порт из Wikidata через 2 года после выхода', { ...T('games', 'Metaphor: ReFantazio'), release: { date: '2024-10-11' } }, F('release_country', '2026-11-12', 'worldwide', 'release in worldwide'), 'drop'],
   ['выход без места, платформа в заметке', T('tv', 'Black Doves'), F('release_country', '2026-11-05', '', 'Black Doves season 2 premiered on Netflix'), 'place:Netflix'],
-  ['«другая платформа» со страной без платформы', anime, F('platform_later', '2026-07-28', 'Japan', 'Infinity Castle streaming release in Japan.'), 'hold'],
+  ['«другая платформа» со страной без платформы — убрать', anime, F('platform_later', '2026-07-28', 'Japan', 'Infinity Castle streaming release in Japan.'), 'drop'],
   // честное — не трогать
   ['настоящая премьера с числом', film, F('world_premiere', '2026-12-14', 'Los Angeles', 'World premiere is reportedly scheduled for December 14'), 'ok'],
   ['выход 1-го числа с числом в заметке', film, F('review_embargo', '2026-10-01', '', 'Review embargo lifted on October 1'), 'ok'],
