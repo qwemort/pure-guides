@@ -8,15 +8,23 @@
   python3 tools/channel-card.py --demo out/cards      пробные картинки по настоящим тайтлам
 Из кода: card_png(spec, out_path), spec — словарь из spec_from_title().
 """
-import datetime as dt, html, sys
+import datetime as dt, html, json, os, sys
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 F = R / 'tools' / 'card-fonts'
-MON = ['січ', 'лют', 'бер', 'квіт', 'трав', 'черв', 'лип', 'серп', 'вер', 'жовт', 'лист', 'груд']
-MONL = ['січня', 'лютого', 'березня', 'квітня', 'травня', 'червня', 'липня', 'серпня', 'вересня', 'жовтня', 'листопада', 'грудня']
-ABOUT = {'movies': 'фільм', 'games': 'гру', 'tv': 'серіал', 'anime': 'аніме'}
-OUT = {'movies': 'Прем’єра', 'games': 'Вихід', 'tv': 'Прем’єра', 'anime': 'Прем’єра'}
+sys.path.insert(0, str(R / 'tools'))
+from channel_lang import L as _LANGS, days_word as _dw  # noqa: E402  (03.12: картинки и для польского канала)
+LANG = os.environ.get('CHANNEL_LANG', 'uk')
+C = dict(_LANGS[LANG]['card'])
+_cfg = R / f'data/channel-{LANG}.json'   # имя и @ канала (для pl появятся, когда Антон создаст канал)
+if _cfg.exists():
+    C.update({k: v for k, v in json.loads(_cfg.read_text(encoding='utf-8')).items() if k in ('name', 'handle') and v})
+MON = C['mon_s']
+MONL = _LANGS[LANG]['mon']
+ABOUT = C['about']
+OUT = C['out']
+QO, QC = _LANGS[LANG]['q']
 esc = html.escape
 
 
@@ -24,10 +32,10 @@ def _face(fam, w, files):
     return ''.join(f'@font-face{{font-family:"{fam}";font-weight:{w};src:url("file://{F / f}") format("woff2");unicode-range:{u}}}' for f, u in files)
 
 
-LAT, CYR = 'U+0000-00FF,U+2000-206F', 'U+0400-045F,U+0490-0491,U+2116'
-CSS = (_face('Onest', 800, [('onest-latin-800-normal.woff2', LAT), ('onest-cyrillic-800-normal.woff2', CYR)])
-       + _face('Onest', 400, [('onest-latin-400-normal.woff2', LAT), ('onest-cyrillic-400-normal.woff2', CYR)])
-       + _face('Mono', 500, [('jetbrains-mono-latin-500-normal.woff2', 'U+0000-00FF'), ('jetbrains-mono-cyrillic-500-normal.woff2', 'U+0400-045F,U+0490-0491')])
+LAT, CYR, EXT = 'U+0000-00FF,U+2000-206F', 'U+0400-045F,U+0490-0491,U+2116', 'U+0100-024F,U+1E00-1EFF'   # EXT: ą ę ł ś ż ź ć ń (03.12, польский)
+CSS = (_face('Onest', 800, [('onest-latin-800-normal.woff2', LAT), ('onest-latin-ext-800-normal.woff2', EXT), ('onest-cyrillic-800-normal.woff2', CYR)])
+       + _face('Onest', 400, [('onest-latin-400-normal.woff2', LAT), ('onest-latin-ext-400-normal.woff2', EXT), ('onest-cyrillic-400-normal.woff2', CYR)])
+       + _face('Mono', 500, [('jetbrains-mono-latin-500-normal.woff2', 'U+0000-00FF'), ('jetbrains-mono-latin-ext-500-normal.woff2', EXT), ('jetbrains-mono-cyrillic-500-normal.woff2', 'U+0400-045F,U+0490-0491')])
        + ''':root{--bg:#F4F5F3;--surface:#FFFFFF;--ink:#2A2D32;--muted:#5E635E;--line:#E2E4E0;--signal:#F6D860;--cover:#3A3E45}
 *{box-sizing:border-box;margin:0}
 body{width:1080px;height:1350px;background:var(--bg);color:var(--ink);font-family:Onest,sans-serif;position:relative;overflow:hidden}
@@ -35,8 +43,8 @@ body{width:1080px;height:1350px;background:var(--bg);color:var(--ink);font-famil
 .foot{position:absolute;left:80px;bottom:64px;font:500 26px/1 Mono,monospace;color:var(--muted)}
 .note{position:absolute;left:80px;right:80px;top:1150px;font:400 32px/1.3 Onest;color:var(--muted)}
 ''')
-HEAD = '<div class="top"><span>Де спойлер?</span><span>@pureblocksp</span></div>'
-FOOT = '<p class="note">{note}</p><p class="foot">mutespoilers.com/uk</p>'
+HEAD = f'<div class="top"><span>{esc(C["name"])}</span><span>{esc(C["handle"])}</span></div>'
+FOOT = '<p class="note">{note}</p><p class="foot">' + C['site'] + '</p>'
 
 
 def d_s(d):
@@ -48,7 +56,7 @@ def d_l(d):
 
 
 def days_word(n):
-    return 'день' if n % 10 == 1 and n % 100 != 11 else 'дні' if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else 'днів'
+    return _dw(LANG, n)
 
 
 # ---------- иконки погоды (свои SVG, без эмодзи)
@@ -62,16 +70,15 @@ ICON = {
     'everyone_knows': _CL.format(c='#3A3E45') + '<path d="M82 84l-18 22h16l-10 18" fill="none" stroke="#2A2D32" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 94l-8 18M110 94l-8 18" stroke="#3A3E45" stroke-width="8" stroke-linecap="round"/>',
     'clear': _SUN.format(x=75, y=60, r=28) + _RAYS,
 }
-LBL = {'quiet': 'Тихо', 'whispers': 'Шепочуться', 'leaking': 'Витікає', 'everyone_knows': 'Знають усі', 'clear': 'Безпечно'}
-NOW = {'quiet': 'Зараз ясно: <b>спойлерів майже немає.</b>', 'whispers': 'Зараз хмарно: <b>про {a} уже шепочуться.</b>',
-       'leaking': 'Зараз злива: <b>спойлери вже в коментарях і рілсах.</b>', 'everyone_knows': 'Зараз гроза: <b>спойлери вже скрізь.</b>'}
-NEXT = {'leaking': 'Злива в коментарях з {d}', 'everyone_knows': 'Гроза, коли знають усі, з {d}', 'clear': 'Сонце, тобто спокійно, з {d}'}
+LBL = C['lbl']
+NOW = C['now']
+NEXT = C['next']
 
 
 def weather(s):
     today, lv = s['today'], s['level']
     pts = [(k, s[k]) for k in ('leaking', 'everyone_knows', 'clear') if s.get(k) and s[k] > today]
-    cols = [('зараз', lv, True)] + [(d_s(d), k, False) for k, d in pts][:3]
+    cols = [(C['today'], lv, True)] + [(d_s(d), k, False) for k, d in pts][:3]
     nxt = ' ' + NEXT[pts[0][0]].format(d=d_l(pts[0][1])) if pts else ''
     css = '''.k{position:absolute;left:80px;top:170px;font:500 30px/1 Mono;color:var(--muted)}
 h1{position:absolute;left:80px;right:80px;top:220px;font:800 var(--hs)/1 Onest;letter-spacing:-.02em;text-wrap:balance}
@@ -82,8 +89,8 @@ h1{position:absolute;left:80px;right:80px;top:220px;font:800 var(--hs)/1 Onest;l
 .d svg{width:100%;max-width:170px;height:136px;margin:34px auto 30px;display:block}.d b{display:block;font:800 30px/1.15 Onest}'''
     hs, bt = (104, 470) if len(s['name']) <= 20 else (84, 450) if len(s['name']) <= 34 else (68, 440)
     days = ''.join(f'<div class="d{" on" if on else ""}"><p>{esc(p)}</p><svg viewBox="0 0 150 120">{ICON[k]}</svg><b>{LBL[k]}</b></div>' for p, k, on in cols)
-    return css, f'''{HEAD}<p class="k">Спойлерний прогноз</p><h1 style="--hs:{hs}px">{esc(s["name"])}</h1>
-<p class="big" style="--bt:{bt}px">{NOW[lv].format(a=ABOUT.get(s["media"], "нього"))}{esc(nxt)}</p>
+    return css, f'''{HEAD}<p class="k">{C["forecast"]}</p><h1 style="--hs:{hs}px">{esc(s["name"])}</h1>
+<p class="big" style="--bt:{bt}px">{NOW[lv].format(a=ABOUT.get(s["media"], C["about_x"]))}{esc(nxt)}</p>
 <div class="days" style="--n:{len(cols)}">{days}</div>'''
 
 
@@ -91,17 +98,17 @@ def count(s):
     n = max(1, (s['release'] - s['today']).days)
     css = '''.n{position:absolute;left:56px;top:110px;font:800 560px/.9 Onest;letter-spacing:-.05em}
 .n i{position:absolute;left:24px;width:calc(100% + 16px);min-width:600px;top:52%;height:110px;background:var(--cover);border-radius:20px;transform:rotate(-4deg)}
-.n i::after{content:"кінцівка";position:absolute;right:48px;top:50%;transform:translateY(-50%);font:500 44px/1 Mono,monospace;letter-spacing:0;color:var(--signal)}
+.n i::after{content:"''' + C['ending'] + '''";position:absolute;right:48px;top:50%;transform:translateY(-50%);font:500 44px/1 Mono,monospace;letter-spacing:0;color:var(--signal)}
 .t{position:absolute;left:80px;right:80px;top:700px;font:800 var(--ts)/1.05 Onest;letter-spacing:-.02em}.t span{color:var(--muted);font-weight:400}
 .rows{position:absolute;left:80px;right:80px;top:910px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .rows div{background:var(--surface);border-radius:20px;padding:28px 32px}.rows div.on{background:var(--signal)}
 .rows small{display:block;font:400 30px/1.2 Onest;color:var(--muted)}.rows b{display:block;margin-top:8px;font:800 52px/1 Onest}'''
     lk, ac = s.get('leaking'), s.get('clear')
-    first = ('<div class="on"><small>спойлери з</small><b>' + d_l(lk) + '</b></div>') if lk and lk > s['today'] else '<div class="on"><small>спойлери</small><b>уже ходять</b></div>'
+    first = (f'<div class="on"><small>{C["sp_from"]}</small><b>' + d_l(lk) + '</b></div>') if lk and lk > s['today'] else f'<div class="on"><small>{C["sp"]}</small><b>{C["sp_now"]}</b></div>'
     ts = 72 if len(s['name']) <= 26 else 58
     return css, f'''{HEAD}<div class="n">{n}<i></i></div>
-<p class="t" style="--ts:{ts}px"><span>{days_word(n)} до</span> «{esc(s["name"])}»</p>
-<div class="rows">{first}{('<div><small>спокійно з</small><b>' + d_l(ac) + '</b></div>') if ac else ''}</div>'''
+<p class="t" style="--ts:{ts}px"><span>{C["days_to"].format(w=days_word(n))}</span> {QO}{esc(s["name"])}{QC}</p>
+<div class="rows">{first}{(f'<div><small>{C["calm_from"]}</small><b>' + d_l(ac) + '</b></div>') if ac else ''}</div>'''
 
 
 def feed(s):
@@ -115,20 +122,20 @@ def feed(s):
 .veil span{background:var(--cover);color:#fff;font:500 30px/1 Mono;padding:22px 30px;border-radius:999px}
 .under{position:absolute;left:80px;right:80px;top:990px;font:400 40px/1.3 Onest;color:var(--muted)}.under b{color:var(--ink);font-weight:800}'''
     lk, ac = s.get('leaking'), s.get('clear')
-    when = f'з {d_l(lk)}' if lk and lk > s['today'] else 'зараз'
+    when = C['feed_when_from'].format(d=d_l(lk)) if lk and lk > s['today'] else C['today']
     ls = 78 if len(s['name']) <= 24 else 64
     # размытый текст — нейтральная фраза без сюжета (даже размытая не должна быть спойлером)
-    return css, f'''{HEAD}<p class="lead" style="--ls:{ls}px">«{esc(s["name"])}». Так виглядає стрічка <em>{when}</em></p>
+    return css, f'''{HEAD}<p class="lead" style="--ls:{ls}px">{QO}{esc(s["name"])}{QC}. {C["feed_lead"]} <em>{when}</em></p>
 <div class="post"><div class="who"><i></i><div><b></b><s></s></div></div>
-<p class="txt"><span class="blur">Не можу повірити, що наприкінці вони просто взяли і зробили це, а потім ще й той момент після</span><span class="veil"><span>сховано: спойлер</span></span></p></div>
-<p class="under">Коментарі, рілси, назви відео.{(" Спокійно стане <b>з " + d_l(ac).replace(" ", " ") + "</b>") if ac else ""}</p>'''
+<p class="txt"><span class="blur">{C["blur"]}</span><span class="veil"><span>{C["veil"]}</span></span></p></div>
+<p class="under">{C["under"]}{C["under_calm"].format(d=d_l(ac).replace(" ", " ")) if ac else ""}</p>'''
 
 
 def html_card(s):
     css, body = {'weather': weather, 'count': count, 'feed': feed}[s['style']](s)
     rd = s.get('release')
-    note = s.get('note') or ((f"{OUT.get(s['media'], 'Вихід')} {d_l(rd)}. " if rd and rd >= s['today'] else '') + 'Як сховати спойлери з тіктоку й інсти, у пості')
-    return f'<!doctype html><html lang="uk"><meta charset="utf-8"><style>{CSS}{css}</style><body>{body}{FOOT.format(note=esc(note))}</body></html>'
+    note = s.get('note') or ((f"{OUT.get(s['media'], C['out_x'])} {d_l(rd)}. " if rd and rd >= s['today'] else '') + C['note_tail'])
+    return f'<!doctype html><html lang="{C["lang"]}"><meta charset="utf-8"><style>{CSS}{css}</style><body>{body}{FOOT.format(note=esc(note))}</body></html>'
 
 
 def card_png(spec, out_path):
@@ -162,4 +169,4 @@ if __name__ == '__main__' and '--demo' in sys.argv:
                              ('neuromancer', 'weather', '2026-12-03'), ('harry-potter-hbo-series', 'count', '2026-12-24')):
         t = json.loads((R / 'data/titles' / f'{slug}.json').read_text(encoding='utf-8')); d = dt.date.fromisoformat(day)
         forecast.level_now(t, d)
-        print(card_png(spec_from_title(t, style, d, t['names'].get('uk') or t['names']['en']), out / f'{slug}-{style}.png'))
+        print(card_png(spec_from_title(t, style, d, t['names'].get(LANG) or t['names']['en']), out / f'{slug}-{LANG}-{style}.png'))
