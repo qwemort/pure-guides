@@ -33,6 +33,14 @@
    "kind": "danger_now",
    "key": "danger:blade-runner-2099",
    "mention": true
+  },
+  {
+   "date": "2026-12-03",
+   "threads_id": "18113219204567626",
+   "text": "18 грудня в один день месники і дюна 3 хто що перше дивиться?",
+   "kind": "manual",
+   "key": "manual:hook-doomsday-dune",
+   "mention": true
   }
  ],
  "weights": {
