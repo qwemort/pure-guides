@@ -1,0 +1,64 @@
+# Доктор данных (03.12.2026, Антон: «чтобы не возвращались через неделю»). Раз в неделю: чинит сам то, что можно
+# (статус «идёт/закончился» из серий, AniList, TVmaze; правдивость фактов; переводы новых мест из Wikidata;
+# «списки проверены» у одобренных тайтлов), проверяет сайт, выкладывает, а что нельзя — одно сообщение Антону
+# по-русски с кнопками (обрабатывает tg-inbox.yml). Ответы запоминаются в ветке intel-memory (doctor-memory.json).
+# Правки не прошли проверку сайта — ничего не выкладывает и пишет Антону.
+name: data-doctor
+on:
+  schedule:
+    - cron: '23 15 * * 0'   # воскресенье, 16:23 по Варшаве (после робота новых тайтлов)
+  workflow_dispatch:
+    inputs:
+      dry: { description: 'проба: ничего не выкладывать и не слать (1 = да)', default: '0' }
+  pull_request:   # самопроверка при правках доктора: проба с сетью, без выкладки и сообщений
+    paths: ['tools/data-doctor.mjs', 'tools/data-doctor-test.mjs', 'tools/lib/fact-sanity.mjs', '.github/workflows/data-doctor.yml']
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: data-doctor, cancel-in-progress: false }
+jobs:
+  doctor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ github.token }}
+      DRY: ${{ (github.event_name == 'pull_request' || github.event.inputs.dry == '1') && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - run: pip install -q jinja2
+      - name: Самопроверка доктора
+        run: node tools/data-doctor-test.mjs
+      - name: Память (ответы Антона, одобренные тайтлы)
+        run: |
+          git fetch -q origin intel-memory || exit 0
+          for f in doctor-memory.json new-titles-memory.json; do git show "origin/intel-memory:$f" > "data/$f" 2>/dev/null || rm -f "data/$f"; done
+      - name: Доктор
+        run: |
+          node tools/data-doctor.mjs --write | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Проверка сайта с правками
+        id: check
+        run: |
+          if python3 site/build.py > out/doctor-build.txt 2>&1 && python3 site/check.py > out/doctor-check.txt 2>&1; then echo "ok=1" >> "$GITHUB_OUTPUT"
+          else echo "ok=0" >> "$GITHUB_OUTPUT"; tail -20 out/doctor-check.txt out/doctor-build.txt | tee -a "$GITHUB_STEP_SUMMARY"; fi
+      - name: Выложить
+        if: env.DRY != '1' && steps.check.outputs.ok == '1'
+        run: |
+          bash tools/push-main.sh "Доктор данных (сам): $(grep -c '^✓' out/doctor.md || true) правок" data/titles data/places-auto.json
+          gh workflow run ms-build.yml --ref main || true
+      - name: Память доктора
+        if: env.DRY != '1' && steps.check.outputs.ok == '1'
+        run: "MEM_STRICT=1 bash tools/mem-save.sh data/doctor-memory.json 'Доктор данных: что спросил'"
+      - name: Сообщение Антону
+        if: env.DRY != '1'
+        run: |
+          if [ "${{ steps.check.outputs.ok }}" = 1 ]; then
+            node -e "const fs=require('fs');const m=JSON.parse(fs.readFileSync('out/doctor-msg.json','utf8'));if(!m){console.log('писать нечего');process.exit(0)}import('./tools/tg.mjs').then(t=>t.send(m.text,m.buttons))"
+            [ "$(cat out/doctor-msg.json)" != "null" ] && { gh workflow run tg-inbox.yml -f listen=30 || echo 'кнопки проверятся по расписанию'; } || true
+          else
+            node tools/notify.mjs "🩺 Доктор данных: правки не прошли проверку сайта, ничего не выложил. Напиши Claude «глянь доктора данных»." || true
+          fi

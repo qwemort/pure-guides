@@ -721,5 +721,11 @@
       "all_clear": "2027-01-01",
       "first_out": "2026-12-11"
     }
+  },
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "anilist",
+    "checked": "2026-12-03"
   }
 }

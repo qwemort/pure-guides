@@ -25,10 +25,13 @@ const CASES = [
   ['«в феврале» как 1 февраля', anime, F('world_premiere', '2027-02-01', '', 'Scheduled for theatrical release in February 2027'), 'date'],
   ['«другая платформа» со страной, платформа в заметке', op, F('platform_later', '2026-10-20', 'United States', 'English dub for the Elbaph arc premieres on Crunchyroll'), 'place:Crunchyroll'],
   ['адрес сайта вместо места', film, F('early_screening', '2026-12-15', 'naruto-official.com', 'IMAX previews on December 15'), 'place:'],
+  ['порт из Wikidata через 2 года после выхода', { ...T('games', 'Metaphor: ReFantazio'), release: { date: '2024-10-11' } }, F('release_country', '2026-11-12', 'worldwide', 'release in worldwide'), 'drop'],
+  ['выход без места, платформа в заметке', T('tv', 'Black Doves'), F('release_country', '2026-11-05', '', 'Black Doves season 2 premiered on Netflix'), 'place:Netflix'],
   ['«другая платформа» со страной без платформы', anime, F('platform_later', '2026-07-28', 'Japan', 'Infinity Castle streaming release in Japan.'), 'hold'],
   // честное — не трогать
   ['настоящая премьера с числом', film, F('world_premiere', '2026-12-14', 'Los Angeles', 'World premiere is reportedly scheduled for December 14'), 'ok'],
   ['выход 1-го числа с числом в заметке', film, F('review_embargo', '2026-10-01', '', 'Review embargo lifted on October 1'), 'ok'],
+  ['дата из Wikidata через месяц после выхода (обычная страна)', { ...T('movies', 'Dune: Part Three'), release: { date: '2026-12-18' } }, F('release_country', '2027-01-15', 'Japan', 'release in Japan'), 'ok'],
   ['дата из Wikidata 1-го числа', film, F('release_country', '2026-11-01', 'Hungary', 'release in Hungary'), 'ok'],
   ['превью нового фильма при перевыпуске', film, F('early_screening', '2026-12-04', 'India', 'Re-release featuring exclusive preview of Dune: Part Three'), 'ok'],
   ['утечка саундтрека (это спойлер-источник)', game, F('leak', '2026-11-15', '', 'Soundtrack track list leaked online'), 'ok'],

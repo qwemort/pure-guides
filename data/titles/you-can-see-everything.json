@@ -82,7 +82,7 @@
     }
   },
   "spoiler_blocklist": [],
-  "spoiler_safe_verified": false,
+  "spoiler_safe_verified": true,
   "texts": {
     "en": {
       "name": "You Can See Everything",
@@ -362,5 +362,6 @@
     "state": "upcoming",
     "ended": null,
     "source": "wikidata"
-  }
+  },
+  "spoiler_safe_verified_by": "Антон, кнопка ✅ (2026-11-28)"
 }

@@ -4,6 +4,11 @@ import json, re
 from pathlib import Path
 _D = json.loads((Path(__file__).resolve().parent.parent / 'data/places.json').read_text(encoding='utf-8'))
 PLACES, BRANDS, GLOBAL = _D['places'], set(_D['brands']), set(_D['global'])
+try:   # 03.12: переводы, которые доктор данных нашёл в Wikidata (tools/data-doctor.mjs); ручные из places.json главнее
+    _A = json.loads((Path(__file__).resolve().parent.parent / 'data/places-auto.json').read_text(encoding='utf-8'))
+    PLACES = {**{k: {l: v[l] for l in ('uk', 'ru', 'pl', 'pt-BR') if v.get(l)} for k, v in (_A.get('places') or {}).items()}, **PLACES}
+except FileNotFoundError:
+    pass
 _URL = re.compile(r'(^https?://)|(\.[a-z]{2,6}(/|$))', re.I)
 
 

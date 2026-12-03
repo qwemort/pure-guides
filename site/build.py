@@ -73,7 +73,8 @@ def footer(hl):
         {'h': F['cat'], 'links': [{'href': f'{P}/{m}/', 'label': Hs[m + '_h']} for m in C['media']]
          + [{'href': f'{P}/upcoming/', 'label': F['upcoming']}, {'href': f'{P}/out-now/', 'label': F['outnow']}, {'href': f'{P}/calendar/', 'label': Hs['cal_nav']}]},
         {'h': F['tools'], 'links': [{'href': f'{P}/guides/{k}/', 'label': GUIDES['guides'][k]['name']} for k in GUIDES['guides']]
-         + [{'href': f'{P}/guides/', 'label': F['guides']}, {'href': f'{P}/extension/', 'label': F['ext']}]
+         + [{'href': f'{P}/guides/', 'label': F['guides']}, {'href': f'{P}/extension/', 'label': F['ext']},
+            {'href': '/s/', 'label': {'uk': 'Спойлер-посилання', 'ru': 'Спойлер-ссылка', 'pl': 'Link ze spoilerem', 'pt-BR': 'Link com spoiler'}.get(hl, 'Spoiler link')}]   # 03.12: /s/ была без входящих ссылок
          + ([{'href': '/streamers/', 'label': 'For streamers and mods'}] if hl == 'en' else [])},
         {'h': F['proj'], 'links': [{'href': f'{P}/about/', 'label': F['about']}, {'href': f'{P}/methodology/', 'label': F['method']},
                                    {'href': f'{P}/extension/how-it-works/', 'label': HOW[hl]['h1']},

@@ -121,8 +121,13 @@ def main():
             lg = {'pt-br': 'pt-BR'}.get(lang.lower(), lang) if lang != 'pt-BR' else lang
             # R01 главное в сыром HTML
             bluf = re.search(r'class="t-lead ms-bluf">(.*?)</p>', raw, re.S)
-            nw = len(re.sub(r'<[^>]+>', ' ', bluf.group(1)).split()) if bluf else 0
-            if nw < 35: (B if lang == 'en' else W)('R01', f'{u}: сводка {nw} слов (<35)')
+            btxt = re.sub(r'<[^>]+>', ' ', bluf.group(1)) if bluf else ''
+            # 03.12: порог по языку. Славянские языки и португальский короче английского на ~20–25% (нет артиклей), японский/китайский
+            # пишутся без пробелов — там считаем знаки (2 знака ≈ 1 слово). Раньше 71 ложное предупреждение на нормальных переводах.
+            cjk = len(re.findall(r'[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]', btxt))
+            nw = cjk // 2 if cjk > len(btxt) / 3 else len(btxt.split())
+            need = 35 if lang == 'en' else 30 if lg == 'pt-BR' else 26
+            if nw < need: (B if lang == 'en' else W)('R01', f'{u}: сводка {nw} слов (<{need})')
             if 'class="ms-dates"' not in raw: B('R01', f'{u}: нет таблицы дат')
             if raw.count('class="chip') < 12: B('R01', f'{u}: слов в HTML меньше 12')
             # R04 порог данных: без своего текста страница обязана быть noindex; слов не меньше 12
@@ -141,14 +146,15 @@ def main():
             chips = ' | '.join(re.findall(r'class="chip[^"]*" type="button">([^<]+)<', raw)).lower()
             for bad in t.get('spoiler_blocklist', []):
                 if bad.lower() in chips: B('R07', f'{u}: запрещённое слово «{bad}» в списке')
-            if not t.get('spoiler_safe_verified'): W('R07', f'{key}: списки ещё не отмечены человеком как проверенные')
+            if not t.get('spoiler_safe_verified') and lang == 'en': W('R07', f'{key}: списки ещё не отмечены человеком как проверенные')   # 03.12: одно предупреждение на тайтл, не на каждый язык
             # R08 паритет даты
             for blob in d.ld:
                 for node in json.loads(blob).get('@graph', []):
                     if node.get('@type') in ('VideoGame', 'Movie', 'TVSeries') and node.get('datePublished') and node['datePublished'] != t['release'].get('date'):
                         B('R08', f'{u}: datePublished {node["datePublished"]} ≠ {t["release"].get("date")}')
     for u, n in inbound.items():
-        if n == 0 and u != '/': W('R12', f'{u}: ни одной входящей ссылки')
+        if n == 0 and u != '/' and not re.search(r'<meta name="robots" content="[^"]*noindex', pages[u][1]):   # 03.12: закрытые от поиска (/bye/, /badge/) — сироты по замыслу
+            W('R12', f'{u}: ни одной входящей ссылки')
 
     # R14 robots и sitemap
     robots = (DIST / 'robots.txt').read_text(encoding='utf-8')

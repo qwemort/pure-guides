@@ -47,7 +47,7 @@ def check_run(titles, B, W, today=None):
         run = t.get('run') or {}
         if not run:
             if t['media'] in ('anime', 'tv') and not t['release'].get('date'):
-                W('R19w', f"{t['slug']}: нет поля run (идёт или закончился? робот заполнит из Wikidata)")
+                W('R19w', f"{t['slug']}: нет «идёт / закончился»: доктор данных заполнит в воскресенье (серии, AniList, TVmaze) или спросит Антона кнопкой")
             continue
         st = run.get('state')
         if st not in ('ended', 'ongoing', 'upcoming'):

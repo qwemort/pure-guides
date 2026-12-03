@@ -343,20 +343,6 @@
           }
         ],
         "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-12",
-        "place": "worldwide",
-        "note": "release in worldwide",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q119362054",
-            "quote": ""
-          }
-        ],
-        "status": "reported"
       }
     ],
     "threat": {
