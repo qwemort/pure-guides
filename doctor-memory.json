@@ -1,0 +1,122 @@
+{
+ "keep": {},
+ "items": {
+  "817257a23e": {
+   "id": "817257a23e",
+   "sig": "fact|cyberpunk-edgerunners-2|platform_later||australia and new zealand",
+   "kind": "fact",
+   "slug": "cyberpunk-edgerunners-2",
+   "name": "Cyberpunk: Edgerunners 2",
+   "key": "cyberpunk-edgerunners-2|platform_later||australia and new zealand",
+   "fact": {
+    "type": "platform_later",
+    "date": "",
+    "place": "Australia and New Zealand",
+    "note": "Distributor handling content in Australia and New Zealand."
+   },
+   "reasons": [
+    "«другая платформа», но место — страна «Australia and New Zealand», а платформы в заметке нет"
+   ],
+   "asked": "2026-12-03"
+  },
+  "599ec8b867": {
+   "id": "599ec8b867",
+   "sig": "fact|demon-slayer|platform_later|2026-07-28|japan",
+   "kind": "fact",
+   "slug": "demon-slayer",
+   "name": "Demon Slayer",
+   "key": "demon-slayer|platform_later|2026-07-28|japan",
+   "fact": {
+    "type": "platform_later",
+    "date": "2026-07-28",
+    "place": "Japan",
+    "note": "Infinity Castle streaming release in Japan."
+   },
+   "reasons": [
+    "«другая платформа», но место — страна «Japan», а платформы в заметке нет"
+   ],
+   "asked": "2026-12-03"
+  },
+  "000b032800": {
+   "id": "000b032800",
+   "sig": "fact|kaiju-no-8|release_country||japan",
+   "kind": "fact",
+   "slug": "kaiju-no-8",
+   "name": "Kaiju No. 8",
+   "key": "kaiju-no-8|release_country||japan",
+   "fact": {
+    "type": "release_country",
+    "date": "",
+    "place": "Japan",
+    "note": "Anime film final mission scheduled for Japan release in 2027"
+   },
+   "reasons": [
+    "заметка про фильм, а тайтл — сериал/аниме: тот ли это продукт?"
+   ],
+   "asked": "2026-12-03"
+  },
+  "f8a98ba925": {
+   "id": "f8a98ba925",
+   "sig": "fact|one-piece|release_country||japan",
+   "kind": "fact",
+   "slug": "one-piece",
+   "name": "One Piece",
+   "key": "one-piece|release_country||japan",
+   "fact": {
+    "type": "release_country",
+    "date": "",
+    "place": "Japan",
+    "note": "One Piece Film: God Valley opens in Japan next summer"
+   },
+   "reasons": [
+    "заметка про фильм, а тайтл — сериал/аниме: тот ли это продукт?"
+   ],
+   "asked": "2026-12-03"
+  },
+  "cca69c84ce": {
+   "id": "cca69c84ce",
+   "sig": "fact|solo-leveling|world_premiere||",
+   "kind": "fact",
+   "slug": "solo-leveling",
+   "name": "Solo Leveling",
+   "key": "solo-leveling|world_premiere||",
+   "fact": {
+    "type": "world_premiere",
+    "date": "",
+    "place": "",
+    "note": "Movie scheduled for 2027 release"
+   },
+   "reasons": [
+    "заметка про фильм, а тайтл — сериал/аниме: тот ли это продукт?"
+   ],
+   "asked": "2026-12-03"
+  },
+  "e72f7cd7ea": {
+   "id": "e72f7cd7ea",
+   "sig": "fact|solo-leveling|release_country||worldwide",
+   "kind": "fact",
+   "slug": "solo-leveling",
+   "name": "Solo Leveling",
+   "key": "solo-leveling|release_country||worldwide",
+   "fact": {
+    "type": "release_country",
+    "date": "",
+    "place": "worldwide",
+    "note": "Solo Leveling: Beyond the System movie slated for 2027"
+   },
+   "reasons": [
+    "заметка про фильм, а тайтл — сериал/аниме: тот ли это продукт?"
+   ],
+   "asked": "2026-12-03"
+  },
+  "09dc0c0cda": {
+   "id": "09dc0c0cda",
+   "sig": "run|boruto-two-blue-vortex",
+   "kind": "run",
+   "slug": "boruto-two-blue-vortex",
+   "name": "Boruto: Two Blue Vortex",
+   "media": "anime",
+   "asked": "2026-12-03"
+  }
+ }
+}
