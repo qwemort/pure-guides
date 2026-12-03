@@ -193,7 +193,30 @@ ${avoid.length ? `\nНе повторюй ці формулювання (вже 
   return (out.variants || []).map(clean).filter(Boolean).slice(0, 6);
 }
 
+// 03.12.2026, Антон: «по одному посту в тредс» — его готовые посты (data/threads-manual.json) идут первыми, по одному в день.
+// «🔄 Другой» (--regen) — сегодня пост робота, ручной переносится; ❌ (reject) — больше не предлагается; вне from/until — пропуск.
+function manualToday() {
+  if (REGEN) return null;
+  const M = loadJson(path.join(ROOT, 'data', 'threads-manual.json'), { posts: [] });
+  const used = new Set(L.posts.map((p) => p.key));
+  const rej = (t) => L.rejected.some((r) => r.slice(0, 60) === t.replace(/\s+/g, ' ').slice(0, 60));
+  for (const m of M.posts || []) {
+    const key = `manual:${m.id}`;
+    if (!m.id || !m.text || used.has(key) || rej(m.text) || (m.until && TODAY > m.until) || (m.from && TODAY < m.from)) continue;
+    return { threads: m.text, kind: 'manual', key, mention: true, channel: true, channel_text: m.comment || M.comment || '', score: 10,
+      release: null, auto: true, daily: true, created: new Date().toISOString() };
+  }
+  return null;
+}
+
 async function draft() {
+  const man = manualToday();
+  if (man) {
+    fs.writeFileSync(path.join(Q, `daily-${TODAY}.json`), JSON.stringify(man, null, 1) + '\n');
+    say(`готово: пост Антона из очереди (${man.key})\n---\n${man.threads}\n---`);
+    fs.writeFileSync(path.join(OUT, 'daily-post.md'), log.join('\n') + '\n');
+    return man;
+  }
   const ex = await examples();
   say(`голос: ${ex.top.length} лучших, ${ex.bottom.length} худших постов`);
   const avoid = [...L.posts.slice(-10).map((p) => p.text), ...L.rejected.slice(-10)].filter(Boolean).map((x) => x.replace(/\s+/g, ' ').slice(0, 140));

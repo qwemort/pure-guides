@@ -19,7 +19,9 @@ try {
 const altF = path.join(ROOT, 'queue', 'link-alt.json');
 let alt = 0; try { alt = JSON.parse(fs.readFileSync(altF, 'utf8')).n || 0; } catch {}
 fs.writeFileSync(altF, JSON.stringify({ n: alt + 1 }) + '\n');
-execFileSync('node', ['tools/post-threads.mjs', '--post', qf, '--publish'], { cwd: ROOT, stdio: 'inherit', env: { ...process.env, NO_LINKS: alt % 2 ? '1' : '0', LINK_TO_CHANNEL: alt % 2 ? '0' : '1' } });   // 02.12: день «учим» без ссылки → день со ссылкой в тг-канал
+const pq = JSON.parse(fs.readFileSync(qf, 'utf8'));   // 03.12: пост Антона из очереди — всегда со ссылкой на канал и его текстом комментария
+const toCh = pq.channel || !(alt % 2);
+execFileSync('node', ['tools/post-threads.mjs', '--post', qf, '--publish'], { cwd: ROOT, stdio: 'inherit', env: { ...process.env, NO_LINKS: toCh ? '0' : '1', LINK_TO_CHANNEL: toCh ? '1' : '0', CHANNEL_TEXT: pq.channel_text || '' } });   // 02.12: день «учим» без ссылки → день со ссылкой в тг-канал
 } catch (e) { console.log(`публикация упала: ${e.message}`); }
 const res = fs.existsSync(path.join(ROOT, 'out', 'threads-result.txt')) ? fs.readFileSync(path.join(ROOT, 'out', 'threads-result.txt'), 'utf8') : '';
 const id = (res.match(/id (\d+)/) || [])[1];
