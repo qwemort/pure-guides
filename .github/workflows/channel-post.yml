@@ -1,4 +1,4 @@
-# Украинский Telegram-канал @pureblocksp: бот сам постит по одному посту за запуск, 3 запуска в день (утро, день, вечер по Варшаве) = не больше 3 постов.
+# Telegram-каналы: украинский @pureblocksp и польский (с 03.12, секрет TELEGRAM_CHANNEL_ID_PL): бот сам постит по одному посту за запуск, 3 запуска в день (утро, день, вечер по Варшаве) = не больше 3 постов.
 # Тексты собирает tools/channel-posts.py из данных, прошедших ворота; чего нет, о том не пишет. Без секрета TELEGRAM_CHANNEL_ID ничего не отправляет.
 # Нужно от Антона (один раз): создать канал, добавить бота админом с правом «публиковать сообщения», в Secrets добавить TELEGRAM_CHANNEL_ID (@имя_канала или число -100…).
 name: channel-post
@@ -34,11 +34,14 @@ jobs:
         run: |
           git fetch -q origin intel-memory || exit 0
           git show origin/intel-memory:channel-posted.json > data/channel-posted.json 2>/dev/null || rm -f data/channel-posted.json
+          git show origin/intel-memory:channel-posted-pl.json > data/channel-posted-pl.json 2>/dev/null || rm -f data/channel-posted-pl.json
       - name: Браузер для картинок (только если картинки включены)
         if: env.CHANNEL_CARDS != '0' && env.DRY != '1'
         run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
       - name: Самопроверка сторожа (плохие посты ловятся, настоящие проходят)
-        run: python3 tools/channel-guard-test.py | tail -3
+        run: |
+          python3 tools/channel-guard-test.py | tail -3
+          CHANNEL_LANG=pl python3 tools/channel-guard-test.py | tail -3
       - name: Пост
         run: |
           if [ "$DRY" = 1 ] || [ -z "$TELEGRAM_CHANNEL_ID" ]; then python3 tools/channel-posts.py | tee -a "$GITHUB_STEP_SUMMARY"; [ -z "$TELEGRAM_CHANNEL_ID" ] && echo 'нет TELEGRAM_CHANNEL_ID: показал, не отправил'; exit 0; fi
@@ -49,3 +52,19 @@ jobs:
       - name: Запомнить отправленное
         if: always() && env.DRY != '1' && env.TELEGRAM_CHANNEL_ID != ''
         run: "MEM_STRICT=1 bash tools/mem-save.sh data/channel-posted.json 'Канал: что уже постили'"
+      # 03.12.2026 (Антон: «польский канал — да»): тот же робот на польском (tools/channel_lang.py → pl), время то же (по Варшаве на час раньше Киева).
+      # Без секрета TELEGRAM_CHANNEL_ID_PL только показывает посты в отчёте запуска. Если украинский пост упал, польский всё равно идёт.
+      - name: Пост (польский канал)
+        if: always()
+        env: { CHANNEL_LANG: pl, TELEGRAM_CHANNEL_ID: '${{ secrets.TELEGRAM_CHANNEL_ID_PL }}' }
+        run: |
+          echo '### Польский канал' >> "$GITHUB_STEP_SUMMARY"
+          if [ "$DRY" = 1 ] || [ -z "$TELEGRAM_CHANNEL_ID" ]; then python3 tools/channel-posts.py | tee -a "$GITHUB_STEP_SUMMARY"; [ -z "$TELEGRAM_CHANNEL_ID" ] && echo 'нет TELEGRAM_CHANNEL_ID_PL: показал, не отправил'; exit 0; fi
+          python3 tools/channel-posts.py --send --max 1 ${ONLY:+--only "$ONLY"}
+      - name: Что не пустил сторож (польский) — Антону
+        if: always() && hashFiles('out/channel-guard-pl.txt') != ''
+        run: node tools/notify.mjs "$(cat out/channel-guard-pl.txt)" || true
+      - name: Запомнить отправленное (польский)
+        if: always() && env.DRY != '1' && env.TELEGRAM_CHANNEL_ID_PL != ''
+        env: { TELEGRAM_CHANNEL_ID_PL: '${{ secrets.TELEGRAM_CHANNEL_ID_PL }}' }
+        run: "MEM_STRICT=1 bash tools/mem-save.sh data/channel-posted-pl.json 'Польский канал: что уже постили'"

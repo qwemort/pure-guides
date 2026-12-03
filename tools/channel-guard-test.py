@@ -16,6 +16,14 @@ BAD = [
     ('avengers-doomsday|early_screening|2026-12-16|', '29 лютого щось буде з «Месники»\n\nтекст', 'не из данных'),
     ('avengers-doomsday|early_screening|2026-12-16|', f'{rel} виходить «Месники». до 1 листопада краще не сидіти в соцмережах', 'прошедшей даты'),
 ]
+if cp.LANG == 'pl':   # 03.12: польский канал — те же пять ловушек по-польски
+    BAD = [
+        ('avengers-doomsday|world_premiere|2026-12-14|Tokyo', '14 grudnia światowa premiera „Avengers” (Tokyo)\n\ntekst\n\nhttps://x', 'место не по-польски'),
+        ('avengers-doomsday|early_screening|2026-12-16|', '16 grudnia wczesny pokaz „Avengers” ()\n\ntekst', 'пустое место'),
+        ('avengers-doomsday|early_screening|2026-12-16|', '16 grudnia out worldwide\n\ntekst', 'английское слово'),
+        ('avengers-doomsday|early_screening|2026-12-16|', '29 lutego coś będzie z „Avengers”\n\ntekst', 'не из данных'),
+        ('avengers-doomsday|early_screening|2026-12-16|', f'Premiera {rel}. do 1 listopada lepiej nie siedzieć w mediach społecznościowych', 'прошедшей даты'),
+    ]
 fail = 0
 for key, text, want in BAD:
     got = cp.guard(key, text, today)
