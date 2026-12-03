@@ -1,7 +1,7 @@
 {
  "_note": "Тайтлы, у которых есть готовый список ВНУТРИ расширения Pure Spoiler Blocker (версия ниже). Сайт по нему честно пишет «готовый список есть» или «добавь вручную, придёт со следующей версией». Обновлять при каждой версии расширения (pure-extensions: чек-лист «собираем версию»).",
- "version": "1.5.0",
- "updated": "2026-11-28",
+ "version": "1.5.1",
+ "updated": "2026-12-03",
  "slugs": [
   "apothecary-diaries-movie",
   "attack-on-titan",
@@ -34,9 +34,11 @@
   "jojo-steel-ball-run",
   "jujutsu-kaisen",
   "kaiju-no-8",
+  "la-bola-negra",
   "marvels-wolverine",
   "mashle",
   "metaphor-refantazio",
+  "neuromancer",
   "one-piece",
   "one-punch-man",
   "only-murders-in-the-building",
@@ -62,6 +64,7 @@
   "tokyo-revengers",
   "xenoblade-chronicles-3",
   "yellowjackets",
+  "you-can-see-everything",
   "zelda-ocarina-of-time-remake"
  ]
 }
