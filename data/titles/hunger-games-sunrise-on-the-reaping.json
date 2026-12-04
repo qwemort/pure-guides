@@ -685,26 +685,21 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-04",
     "facts": [
       {
-        "type": "early_screening",
+        "type": "release_country",
         "date": "2026-10-28",
         "place": "London",
-        "note": "Early fan screening held in London.",
+        "note": "release in London",
         "sources": [
-          {
-            "host": "deseret.com",
-            "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "pose for photographers upon arrival at 'The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
-          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q126390739",
             "quote": ""
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
       },
       {
         "type": "early_screening",
@@ -856,10 +851,10 @@
     "threat": {
       "level": "everyone_knows",
       "whispers_from": "2026-11-06",
-      "leaking_from": "2026-11-12",
+      "leaking_from": "2026-10-28",
       "everyone_knows_from": "2026-11-28",
       "all_clear": "2026-12-11",
-      "first_out": "2026-11-12"
+      "first_out": "2026-10-28"
     },
     "credits": {
       "mid": 0,
