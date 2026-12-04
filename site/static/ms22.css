@@ -259,3 +259,105 @@ main.h22-home .ms-depth{max-width:1320px;margin:0 auto;padding:0 32px 48px;box-s
  .g-n,.g-h1{overflow-wrap:break-word}
  main.h22-home .ms-depth{padding:0 16px 40px}
 }
+
+/* ================= PR 2 (04.12.2026): страницы тайтлов, хабы, подвал в языке 22 ================= */
+.cv-film{--kc:var(--k-film)}.cv-game{--kc:var(--k-game)}.cv-anime{--kc:var(--k-anime)}.cv-show,.cv-series{--kc:var(--k-series)}
+/* хлебные крошки и надзаголовок */
+.ms-crumbs{font:12px/1.4 var(--f-mono)}
+.ms-crumbs a{color:var(--muted);text-decoration:none}
+.ms-crumbs a:hover{color:var(--signal)}
+.ms-title .t-kicker{display:inline-flex;align-items:center;gap:8px;font:700 12px/1.4 var(--f-mono);color:var(--muted);letter-spacing:.02em;margin:0}
+.ms-title .t-kicker::before{content:"";width:10px;height:10px;background:var(--kc);border-radius:2px}
+/* заголовок: плакатный, название тайтла цветом типа */
+.ms-top h1{font:56px/1.02 var(--f-head);text-transform:uppercase;max-width:none;margin:12px 0 16px}
+.ms-top h1 .nowrap{color:var(--kc)}
+.ms-top .t-lead{font-size:18px;line-height:1.55;color:var(--text)}
+/* быстрые ответы: как большая цифра на главной */
+.ms-vd{border-radius:6px;background:var(--card);border-color:var(--line)}
+.ms-vd>div{border-color:var(--line2)!important}
+.ms-vk{font:12px/1.3 var(--f-mono);color:var(--muted);margin:0 0 6px}
+.ms-vv{font:40px/1 var(--f-head);text-transform:uppercase;color:var(--text)}
+.ms-vd-lv .ms-vv{font-size:40px;color:var(--signal)}
+.ms-vbars i{height:6px;border-radius:1px;background:var(--line)}
+.ms-vbars i.on,.ms-vbars i:has(~ i.on){background:var(--signal)}
+/* вкладки страницы: как пункты шапки, жёлтое подчёркивание */
+.ms-ptabs{gap:24px;border-bottom:1px solid var(--line)}
+.ms-ptabs [role=tab]{min-height:44px;padding:0 0 4px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--muted);font:600 15px/1 var(--f-text)}
+.ms-ptabs [role=tab][aria-selected=true]{background:none;color:var(--text);border-bottom-color:var(--signal)}
+.ms-ptabs [role=tab]:hover{color:var(--text)}
+/* вкладки соцсетей внутри: плашки как типы в меню */
+.ms-where .ms-tabs [role=tab]{border-radius:3px;background:transparent;border-color:var(--line);font:600 14px/1 var(--f-text)}
+.ms-where .ms-tabs [role=tab][aria-selected=true]{background:var(--signal);color:var(--on-signal);border-color:var(--signal)}
+.ms-where [role=tabpanel],.ms-credits,.ms-more,.ms-dates-card,.fc,.t-ext,.ms-tgc{border-radius:6px!important;background:var(--card);border:1px solid var(--line)}
+/* прогноз: «всё чисто» крупной датой цветом типа */
+.fc-clear{background:var(--raise)!important;color:var(--text)!important;border-left:3px solid var(--kc,var(--signal))}
+.fc-clear .fc-label{opacity:1;color:var(--muted)}
+.fc-date{font:64px/.95 var(--f-head);color:var(--kc,var(--signal));letter-spacing:.01em}
+.fc-facts{border-top-color:var(--line)}
+.fc-facts dt{opacity:1;color:var(--muted)}
+.fc-label{font:12px/1.3 var(--f-mono)}
+.fc-from li b{font-weight:700}
+.fc-level{font:44px/1 var(--f-head);text-transform:uppercase}
+.ms-credits h2{font:22px/1.15 var(--f-head);text-transform:uppercase}
+.ms-words h2,.ms-where h2,.ms-read h2{font:30px/1.1 var(--f-head);text-transform:uppercase}
+.ms-read h3{font-family:var(--f-text)}
+/* слова: моноширинные плашки, кнопки копирования жёлтые */
+.chip{font:13px/1.3 var(--f-mono)!important;border-radius:2px!important;border:1px solid var(--line)!important;background:transparent!important;color:var(--text)!important}
+.chip:hover{border-color:var(--signal)!important}
+.chip.q[aria-pressed=true]{background:var(--code)!important;color:var(--muted)!important}
+.copyall,.fc-copy{background:var(--signal)!important;color:var(--on-signal)!important;border:0!important;border-radius:3px!important;font:700 14px/1 var(--f-text)!important;transition:transform 120ms var(--ease)!important}
+.copyall:hover,.fc-copy:hover{transform:scale(1.03)}
+.copyall.ghost{background:transparent!important;color:var(--signal)!important;border:2px solid var(--signal)!important}
+.t-group h3{font:20px/1.1 var(--f-head);text-transform:uppercase}
+.ms-st.ok::before{background:var(--signal)}
+.t-bar{background:var(--line2)}
+/* правая колонка: обложка в языке 22 */
+.ms-rail .cv,.ms-card.cv{background:var(--raise)!important;color:var(--text);border:1px solid var(--kc);border-radius:4px}
+.cv-tag{font:700 11px/1.3 var(--f-mono);color:var(--muted)}
+.cv-tag i{background:var(--kc)}
+.cv-tag i.ok{background:var(--kc)}
+.cv-h{font-family:var(--f-head)!important;font-weight:400!important;text-transform:uppercase;line-height:1.02!important;color:var(--text)}
+.cv-line{font:600 14px/1.2 var(--f-text)}
+.cv-bar,.ms-card .cv-bar{background:#3A3F47!important;color:var(--text)}
+.ms-card:hover .cv-bar{background:var(--line)!important}
+.t-ext h3{font:24px/1.1 var(--f-head);text-transform:uppercase}
+.t-ext .cta,a.cta{position:relative;background:var(--signal);color:var(--on-signal);border-radius:4px}
+.t-demo{background:var(--bg)!important;border-radius:4px!important}
+.ms-rel>p,.ms-rel .fh,.ms-rel h3{font:12px/1.4 var(--f-mono);color:var(--muted)}
+.ms-rel a{text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line2)}
+.ms-rel a:hover{color:var(--signal)}
+/* хабы: заголовок плакатом, карточки как в меню Titles */
+.ms-hub-head h1,.ms-pg h1{font:56px/1.02 var(--f-head);text-transform:uppercase}
+.ms-hub-h2{font:30px/1.1 var(--f-head);text-transform:uppercase}
+.ms-hub-links a{color:var(--signal);text-decoration:none}
+.ms-covers{gap:8px}
+.ms-card.cv{min-height:170px;padding:14px;transition:transform 120ms var(--ease)}
+.ms-card.cv:hover{transform:translateY(-2px)}
+.ms-card .cv-h{font-size:26px}
+.ms-cal-list li{border-bottom-color:var(--line2)}
+.ms-cal-k{font-family:var(--f-mono)}
+/* подвал */
+.foot{background:var(--deep);border-top:1px solid var(--line)}
+.foot .fh{font:12px/1.4 var(--f-mono);color:var(--muted);text-transform:none;letter-spacing:0}
+.foot a{color:var(--text);text-decoration:none}
+.foot a:hover{color:var(--signal)}
+.ms-langs a{color:var(--muted)}
+.ms-langs [aria-current]{color:var(--text)}
+.foot a:focus-visible,.ms-crumbs a:focus-visible,.ms-rel a:focus-visible,.ms-hub-links a:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+@media (max-width:820px){
+ .ms-top h1,.ms-hub-head h1,.ms-pg h1{font-size:36px;line-height:1.05}
+ .ms-vv,.ms-vd-lv .ms-vv{font-size:30px}
+ .fc-date{font-size:48px}
+ .ms-ptabs{gap:16px}
+ .ms-card .cv-h{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){.copyall,.fc-copy,.ms-card.cv{transition:none!important}.copyall:hover,.fc-copy:hover,.ms-card.cv:hover{transform:none}}
+.ms-covers{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.ms-covers li{min-width:0;display:flex}
+.hub-card{width:100%;min-height:210px}
+.hub-card .h22-name{font-size:24px}
+.hub-card .lv{font-size:12px;align-self:flex-start}
+.h22-num.ok::before{content:"";display:inline-block;width:7px;height:7px;background:var(--signal);border-radius:1px;margin-right:6px}
+:lang(uk) .ms-top h1,:lang(ru) .ms-top h1{line-height:1.08}
+.t-bar span{background:var(--kc,var(--text))}
+.hub-card:not(:has(.lv)){min-height:110px}

@@ -27,7 +27,7 @@ HEAD = '<header class="top h22"><a class="h22-logo" href="/">mutespoilers</a><na
 OLDHEAD = '<header class="top"><nav><a href="/x">Spoiler index</a><a>GTA 6 guide</a></nav></header>'
 row = lambda href, name, media, nxt, clear: (f'<tr class="lv-whispers"><td><a href="{href}"><b>{name}</b></a><span class="muted">{media}</span></td>'
                                              f'<td><span class="lvl">x</span></td><td>{nxt}</td><td><b>{clear}</b></td><td><a class="hm-go">Mute it</a></td></tr>')
-card = lambda href, tag, bar='': f'<li><a class="cv cv-film ms-card" href="{href}"><span class="cv-tag"><i class="ok"></i>{tag}</span><span class="cv-h">X</span><span class="cv-line"><span class="cv-bar"{bar}</span></span></a></li>'
+card = lambda href, tag, bar='': f'<li><a class="h22-card hub-card k-film" href="{href}">\n <span class="h22-row"><span class="tag k-film">FILM</span><span class="h22-num ok">{tag}</span></span><span class="h22-name">X</span><span class="cv-line"><span class="cv-bar"{bar}</span></span></a></li>'   # 04.12: карточка дизайна 22
 cal = lambda href, d: f'<li><span class="ms-cal-d"><span class="ms-st ok">{d}</span></span><a href="{href}">X</a><span class="ms-cal-k">Movies</span></li>'
 pg = lambda body, head=HEAD: (None, f'<html><body>{head}<main>{body}</main></body></html>', None)
 
