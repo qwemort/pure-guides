@@ -983,7 +983,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "facts": [
       {
         "type": "leak",
@@ -1094,6 +1094,20 @@
             "host": "depor.com",
             "url": "https://depor.com/en/us-local/what-time-does-gta-6-release-ps5-and-xbox-launch-times-and-preload-guide-us-uk-canada-australia-new-zealand-nnda-nnrt-noticia/",
             "quote": "New Zealand will be the first major market to unlock Rockstar’s long-awaited open-world game"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-04",
+        "place": "",
+        "note": "Piracy site circulated files and a launcher for an unofficial PC port.",
+        "sources": [
+          {
+            "host": "me.pcmag.com",
+            "url": "https://me.pcmag.com/en/pc-games/38758/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains-steam",
+            "quote": "A site known for digital piracy is circulating files and a torrent containing early attempts to port GTA 6 to PC."
           }
         ],
         "status": "reported"
