@@ -1,0 +1,75 @@
+{# Шапка дизайна 22: меню Titles / Mute lists / Calendar при наведении (данные: site/home22.py menu()). #}
+{% set u = mn.u %}
+<header class="top h22" data-h22>
+ <div class="h22-bar">
+  <a class="h22-logo" href="{{ home_href }}"><span class="h22-mute">MUTE</span><span class="h22-sp">spoilers</span></a>
+  <nav class="h22-nav" aria-label="{{ nav_label }}">
+   <button type="button" class="h22-tab" aria-expanded="false" aria-controls="m-titles" data-m="titles">{{ u.nav_titles }}<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+   <button type="button" class="h22-tab" aria-expanded="false" aria-controls="m-lists" data-m="lists">{{ u.nav_lists }}<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+   <button type="button" class="h22-tab" aria-expanded="false" aria-controls="m-cal" data-m="cal">{{ u.nav_cal }}<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+   <a class="h22-link" href="{{ cmp_href }}">{{ u.nav_compare }}</a>
+  </nav>
+  <a class="h22-get neon" href="{{ chrome_href }}" data-ff-href="{{ firefox_href }}" data-ff-label="{{ u.get_firefox }}">{{ u.get_chrome }}</a>
+  <details class="h22-burger">
+   <summary aria-label="{{ u.menu }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary>
+   <div class="h22-sheet">
+    <a href="{{ home_href }}#all">{{ u.nav_titles }}</a>
+    {% for t in mn.types %}<a class="h22-sub" href="{{ home_href }}{{ t.mk }}/"><i class="k-{{ t.k }}"></i>{{ t.label }}</a>{% endfor %}
+    <a href="{{ home_href }}#all">{{ u.nav_lists }}</a>
+    <a href="{{ cal_href }}">{{ u.nav_cal }}</a>
+    <a href="{{ cmp_href }}">{{ u.nav_compare }}</a>
+   </div>
+  </details>
+ </div>
+
+ <div class="h22-panel" id="m-titles" data-p="titles">
+  <div class="h22-in">
+   <p class="h22-cap">{{ u.m_top }}</p>
+   <div class="h22-grid g5">
+   {% for r in mn.top %}<a class="h22-card k-{{ r.k }}" href="{{ r.href }}">
+    <span class="h22-row"><span class="tag k-{{ r.k }}">{{ r.tag }}</span><span class="h22-num">#{{ r.i }}</span></span>
+    <span class="h22-name">{{ r.name }}</span>
+    <span class="lv lvb-{{ r.lv }}">{{ r.lvn }}</span><span class="meter m{{ r.lvi }}"><i></i><i></i><i></i><i></i></span>
+    <span class="h22-fill"></span>
+    {% if r.nd %}<span class="h22-cap">{{ u.next_danger }}</span><span class="h22-date">{{ r.nd }}</span><span class="h22-sm">{{ r.nl }}</span>{% endif %}
+    <span class="h22-cap h22-clear">{{ u.all_clear }} <b>{{ r.clr }}</b></span>
+   </a>{% endfor %}
+   </div>
+   <div class="h22-foot">
+    {% for t in mn.types %}<a class="h22-type k-{{ t.k }}" href="{{ home_href }}{{ t.mk }}/"><i></i>{{ t.label }}</a>{% endfor %}
+    <span class="h22-sp1"></span><a class="h22-more" href="{{ home_href }}#all">{{ u.all_titles.format(n=mn.n_titles) }} →</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="h22-panel" id="m-lists" data-p="lists">
+  <div class="h22-in">
+   <p class="h22-cap">{{ u.m_lists }}</p>
+   <div class="h22-grid g4">
+   {% for x in mn.lists %}<div class="h22-card k-{{ x.k }}">
+    <span class="h22-row"><span class="tag k-{{ x.k }}">{{ x.tag }}</span><span class="h22-num">{{ x.when }}</span></span>
+    <a class="h22-name" href="{{ x.href }}">{{ x.name }}</a>
+    <span class="h22-words">{% for w in x.show %}<span class="w">{{ w }}</span>{% endfor %}<span class="h22-sm">{{ mn.more }}</span></span>
+    <span class="h22-fill"></span>
+    <button type="button" class="h22-copy" data-copy="{{ x.all_words }}" data-done="{{ u.copied }}">{{ u.copy_btn }}</button>
+   </div>{% endfor %}
+   </div>
+   <div class="h22-foot"><span class="h22-cap">{{ u.lists_note }}</span><span class="h22-sp1"></span><a class="h22-more" href="{{ home_href }}#all">{{ u.all_lists }} →</a></div>
+  </div>
+ </div>
+
+ <div class="h22-panel" id="m-cal" data-p="cal">
+  <div class="h22-in">
+   <p class="h22-cap">{{ u.m_cal.format(n=mn.days|length) }}</p>
+   <div class="h22-grid g8">
+   {% for d in mn.days %}<{{ 'a' if d.href else 'div' }} class="h22-day{{ ' on k-' ~ d.k if d.ev else '' }}"{% if d.href %} href="{{ d.href }}"{% endif %}>
+    <span class="h22-cap">{{ d.wd }}</span><span class="h22-dn">{{ d.d }}</span>
+    {% for e in d.ev %}<span class="h22-ev"><span class="tag k-{{ e.k }}">{{ e.tag }}</span><b>{{ e.name }}</b><span class="h22-sm">{{ e.label }}</span></span>{% endfor %}
+    {% if d.more %}<span class="h22-sm">+{{ d.more }}</span>{% endif %}
+   </{{ 'a' if d.href else 'div' }}>{% endfor %}
+   </div>
+   <div class="h22-foot"><span class="h22-cap">{{ mn.busy }}</span><span class="h22-sp1"></span><a class="h22-more" href="{{ cal_href }}">{{ u.full_cal }} →</a></div>
+  </div>
+ </div>
+</header>
+<div class="h22-dim" aria-hidden="true"></div>

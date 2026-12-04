@@ -332,7 +332,7 @@ def home_rows(titles, href_of, today=None, lang='en'):
                     lab = l['evn'][x['type']]
                 nxt = (_d(x['date']), lab)
                 break
-        rows.append(dict(name=t['names'].get(lang) or t['names']['en'], href=href_of(t), media=l['media'].get(t['media'], t['media']), rel=rel, lv=th['level'],
+        rows.append(dict(name=t['names'].get(lang) or t['names']['en'], href=href_of(t), slug=t['slug'], mk=t['media'], media=l['media'].get(t['media'], t['media']), rel=rel, lv=th['level'],
                          wh=_d(th['whispers_from']), lk=max(_d(th['leaking_from']), rel - timedelta(days=30)), ek=_d(th['everyone_knows_from']),
                          clear=_d(th['all_clear']), nxt=nxt, pc=t['media'] == 'games' and any(x['type'] == 'platform_later' and is_pc(x.get('place')) for x in it.get('facts', []))))   # 03.12: «PC players» только у игр с выходом на ПК
     order = {'leaking': 0, 'whispers': 1, 'quiet': 2, 'everyone_knows': 3}

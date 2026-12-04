@@ -1,0 +1,586 @@
+{
+ "_note": "Дизайн 22 (04.12.2026): тексты шапки с меню и новой главной. Цифры и даты сюда не писать: их подставляет site/home22.py из данных.",
+ "en": {
+  "nav_titles": "Titles",
+  "nav_lists": "Mute lists",
+  "nav_cal": "Calendar",
+  "nav_compare": "Compare",
+  "menu": "Menu",
+  "get_chrome": "Add to Chrome, free",
+  "get_firefox": "Add to Firefox, free",
+  "days_b": "in {month}",
+  "months_in": [
+   "january",
+   "february",
+   "march",
+   "april",
+   "may",
+   "june",
+   "july",
+   "august",
+   "september",
+   "october",
+   "november",
+   "december"
+  ],
+  "months_full": [
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "hero_a": "We know when spoilers hit.",
+  "hero_b": "You mute them first.",
+  "types": {
+   "movies": "Films",
+   "tv": "Series",
+   "anime": "Anime",
+   "games": "Games"
+  },
+  "tag": {
+   "movies": "FILM",
+   "tv": "SERIES",
+   "anime": "ANIME",
+   "games": "GAME"
+  },
+  "sched_h": "{month} spoiler schedule",
+  "search_lbl": "search {n} titles",
+  "coming_h": "Coming up",
+  "nothing": "Nothing new yet. We check every day.",
+  "ext_h": "What the extension does",
+  "feed_lbl": "your feed, with the extension on",
+  "hidden": "hidden",
+  "demo": [
+   "Just saw {a} early, the last scene",
+   "{b} ending",
+   "reaction, full spoilers"
+  ],
+  "demo_who": [
+   "forum · 1h",
+   "@filmfan",
+   "video · 2h"
+  ],
+  "facts": [
+   [
+    "{lists}",
+    "ready word lists, plus any title you add yourself"
+   ],
+   [
+    "3",
+    "sites work out of the box: YouTube, Reddit, X"
+   ],
+   [
+    "+3",
+    "more by one click: Google, TikTok, Instagram"
+   ],
+   [
+    "{req}",
+    "network requests. Your lists never leave the browser"
+   ],
+   [
+    "$0",
+    "everything is free, and the code is public"
+   ]
+  ],
+  "chrome": "Add to Chrome",
+  "firefox": "Add to Firefox",
+  "ext_note": "Reads text, not pictures. Chrome and Firefox, also Firefox for Android.",
+  "all_h": "All titles",
+  "all_n": "{n} lists",
+  "m_top": "top of the week · most dangerous right now",
+  "next_danger": "next danger",
+  "all_clear": "all clear",
+  "all_titles": "All {n} titles",
+  "m_lists": "ready lists for this week's releases",
+  "copy_btn": "Copy list",
+  "copied": "Copied",
+  "lists_note": "paste into X, YouTube or TikTok mute settings · or the extension mutes them for you",
+  "all_lists": "All mute lists",
+  "m_cal": "next {n} days",
+  "busy": "busiest day: {d} · {what}",
+  "full_cal": "Full calendar",
+  "phone_h": "On a phone?",
+  "phone_p": "Firefox for Android runs the extension too. On a laptop, send yourself the link.",
+  "copy_link": "Copy link",
+  "past": "past",
+  "days": [
+   "spoiler day",
+   "spoiler days"
+  ]
+ },
+ "uk": {
+  "nav_titles": "Тайтли",
+  "nav_lists": "Списки слів",
+  "nav_cal": "Календар",
+  "nav_compare": "Порівняння",
+  "menu": "Меню",
+  "get_chrome": "Додати в Chrome безкоштовно",
+  "get_firefox": "Додати у Firefox безкоштовно",
+  "days_b": "{month}",
+  "months_in": [
+   "у січні",
+   "у лютому",
+   "у березні",
+   "у квітні",
+   "у травні",
+   "у червні",
+   "у липні",
+   "у серпні",
+   "у вересні",
+   "у жовтні",
+   "у листопаді",
+   "у грудні"
+  ],
+  "months_full": [
+   "Січень",
+   "Лютий",
+   "Березень",
+   "Квітень",
+   "Травень",
+   "Червень",
+   "Липень",
+   "Серпень",
+   "Вересень",
+   "Жовтень",
+   "Листопад",
+   "Грудень"
+  ],
+  "hero_a": "Ми знаємо, коли прилетять спойлери.",
+  "hero_b": "Ти глушиш їх першим.",
+  "types": {
+   "movies": "Фільми",
+   "tv": "Серіали",
+   "anime": "Аніме",
+   "games": "Ігри"
+  },
+  "tag": {
+   "movies": "ФІЛЬМ",
+   "tv": "СЕРІАЛ",
+   "anime": "АНІМЕ",
+   "games": "ГРА"
+  },
+  "sched_h": "{month}: розклад спойлерів",
+  "search_lbl": "пошук тайтлів · {n}",
+  "coming_h": "Далі",
+  "nothing": "Поки нічого нового. Перевіряємо щодня.",
+  "ext_h": "Що робить розширення",
+  "feed_lbl": "твоя стрічка з розширенням",
+  "hidden": "сховано",
+  "demo": [
+   "Подивився {a} раніше, остання сцена",
+   "{b}: фінал",
+   "реакція, повні спойлери"
+  ],
+  "demo_who": [
+   "форум · 1 год",
+   "@kinofan",
+   "відео · 2 год"
+  ],
+  "facts": [
+   [
+    "{lists}",
+    "готових списків слів, плюс будь-який тайтл, який додаси сам"
+   ],
+   [
+    "3",
+    "сайти працюють одразу: YouTube, Reddit, X"
+   ],
+   [
+    "+3",
+    "ще одним кліком: Google, TikTok, Instagram"
+   ],
+   [
+    "{req}",
+    "мережевих запитів. Твої списки не виходять із браузера"
+   ],
+   [
+    "$0",
+    "усе безкоштовно, а код можна переглянути"
+   ]
+  ],
+  "chrome": "Додати в Chrome",
+  "firefox": "Додати у Firefox",
+  "ext_note": "Читає текст, не картинки. Chrome і Firefox, також Firefox на Android.",
+  "all_h": "Усі тайтли",
+  "all_n": "списків: {n}",
+  "m_top": "топ тижня · найнебезпечніше зараз",
+  "next_danger": "наступна небезпека",
+  "all_clear": "безпечно з",
+  "all_titles": "Усі тайтли ({n})",
+  "m_lists": "готові списки до релізів тижня",
+  "copy_btn": "Скопіювати список",
+  "copied": "Скопійовано",
+  "lists_note": "встав у приховані слова X, YouTube чи TikTok · або розширення сховає їх саме",
+  "all_lists": "Усі списки",
+  "m_cal": "найближчі {n} днів",
+  "busy": "найгарячіший день: {d} · {what}",
+  "full_cal": "Увесь календар",
+  "phone_h": "З телефона?",
+  "phone_p": "Розширення працює і у Firefox на Android. Для ноутбука надішли собі посилання.",
+  "copy_link": "Скопіювати посилання",
+  "past": "минуло",
+  "days": [
+   "спойлерний день",
+   "спойлерні дні",
+   "спойлерних днів"
+  ]
+ },
+ "ru": {
+  "nav_titles": "Тайтлы",
+  "nav_lists": "Списки слов",
+  "nav_cal": "Календарь",
+  "nav_compare": "Сравнение",
+  "menu": "Меню",
+  "get_chrome": "Добавить в Chrome, бесплатно",
+  "get_firefox": "Добавить в Firefox, бесплатно",
+  "days_b": "{month}",
+  "months_in": [
+   "в январе",
+   "в феврале",
+   "в марте",
+   "в апреле",
+   "в мае",
+   "в июне",
+   "в июле",
+   "в августе",
+   "в сентябре",
+   "в октябре",
+   "в ноябре",
+   "в декабре"
+  ],
+  "months_full": [
+   "Январь",
+   "Февраль",
+   "Март",
+   "Апрель",
+   "Май",
+   "Июнь",
+   "Июль",
+   "Август",
+   "Сентябрь",
+   "Октябрь",
+   "Ноябрь",
+   "Декабрь"
+  ],
+  "hero_a": "Мы знаем, когда прилетят спойлеры.",
+  "hero_b": "Ты глушишь их первым.",
+  "types": {
+   "movies": "Фильмы",
+   "tv": "Сериалы",
+   "anime": "Аниме",
+   "games": "Игры"
+  },
+  "tag": {
+   "movies": "ФИЛЬМ",
+   "tv": "СЕРИАЛ",
+   "anime": "АНИМЕ",
+   "games": "ИГРА"
+  },
+  "sched_h": "{month}: расписание спойлеров",
+  "search_lbl": "поиск тайтлов · {n}",
+  "coming_h": "Дальше",
+  "nothing": "Пока ничего нового. Проверяем каждый день.",
+  "ext_h": "Что делает расширение",
+  "feed_lbl": "твоя лента с расширением",
+  "hidden": "скрыто",
+  "demo": [
+   "Посмотрел {a} раньше, последняя сцена",
+   "{b}: финал",
+   "реакция, полные спойлеры"
+  ],
+  "demo_who": [
+   "форум · 1 ч",
+   "@kinofan",
+   "видео · 2 ч"
+  ],
+  "facts": [
+   [
+    "{lists}",
+    "готовых списков слов, плюс любой тайтл, который добавишь сам"
+   ],
+   [
+    "3",
+    "сайта работают сразу: YouTube, Reddit, X"
+   ],
+   [
+    "+3",
+    "ещё одним кликом: Google, TikTok, Instagram"
+   ],
+   [
+    "{req}",
+    "сетевых запросов. Твои списки не покидают браузер"
+   ],
+   [
+    "$0",
+    "всё бесплатно, а код можно посмотреть"
+   ]
+  ],
+  "chrome": "Добавить в Chrome",
+  "firefox": "Добавить в Firefox",
+  "ext_note": "Читает текст, не картинки. Chrome и Firefox, также Firefox на Android.",
+  "all_h": "Все тайтлы",
+  "all_n": "списков: {n}",
+  "m_top": "топ недели · самое опасное сейчас",
+  "next_danger": "следующая опасность",
+  "all_clear": "безопасно с",
+  "all_titles": "Все тайтлы ({n})",
+  "m_lists": "готовые списки к релизам недели",
+  "copy_btn": "Скопировать список",
+  "copied": "Скопировано",
+  "lists_note": "вставь в скрытые слова X, YouTube или TikTok · или расширение скроет их само",
+  "all_lists": "Все списки",
+  "m_cal": "ближайшие {n} дней",
+  "busy": "самый горячий день: {d} · {what}",
+  "full_cal": "Весь календарь",
+  "phone_h": "С телефона?",
+  "phone_p": "Расширение работает и в Firefox на Android. Для ноутбука отправь себе ссылку.",
+  "copy_link": "Скопировать ссылку",
+  "past": "прошло",
+  "days": [
+   "спойлерный день",
+   "спойлерных дня",
+   "спойлерных дней"
+  ]
+ },
+ "pl": {
+  "nav_titles": "Tytuły",
+  "nav_lists": "Listy słów",
+  "nav_cal": "Kalendarz",
+  "nav_compare": "Porównanie",
+  "menu": "Menu",
+  "get_chrome": "Dodaj do Chrome, za darmo",
+  "get_firefox": "Dodaj do Firefoksa, za darmo",
+  "days_b": "{month}",
+  "months_in": [
+   "w styczniu",
+   "w lutym",
+   "w marcu",
+   "w kwietniu",
+   "w maju",
+   "w czerwcu",
+   "w lipcu",
+   "w sierpniu",
+   "we wrześniu",
+   "w październiku",
+   "w listopadzie",
+   "w grudniu"
+  ],
+  "months_full": [
+   "Styczeń",
+   "Luty",
+   "Marzec",
+   "Kwiecień",
+   "Maj",
+   "Czerwiec",
+   "Lipiec",
+   "Sierpień",
+   "Wrzesień",
+   "Październik",
+   "Listopad",
+   "Grudzień"
+  ],
+  "hero_a": "Wiemy, kiedy uderzą spoilery.",
+  "hero_b": "Ty wyciszasz je pierwszy.",
+  "types": {
+   "movies": "Filmy",
+   "tv": "Seriale",
+   "anime": "Anime",
+   "games": "Gry"
+  },
+  "tag": {
+   "movies": "FILM",
+   "tv": "SERIAL",
+   "anime": "ANIME",
+   "games": "GRA"
+  },
+  "sched_h": "{month}: grafik spoilerów",
+  "search_lbl": "szukaj tytułów · {n}",
+  "coming_h": "Wkrótce",
+  "nothing": "Na razie nic nowego. Sprawdzamy codziennie.",
+  "ext_h": "Co robi rozszerzenie",
+  "feed_lbl": "twój feed z rozszerzeniem",
+  "hidden": "ukryte",
+  "demo": [
+   "Widziałem {a} wcześniej, ostatnia scena",
+   "{b}: zakończenie",
+   "reakcja, pełne spoilery"
+  ],
+  "demo_who": [
+   "forum · 1 godz.",
+   "@kinoman",
+   "wideo · 2 godz."
+  ],
+  "facts": [
+   [
+    "{lists}",
+    "gotowych list słów, plus każdy tytuł, który dodasz sam"
+   ],
+   [
+    "3",
+    "strony działają od razu: YouTube, Reddit, X"
+   ],
+   [
+    "+3",
+    "kolejne jednym kliknięciem: Google, TikTok, Instagram"
+   ],
+   [
+    "{req}",
+    "zapytań sieciowych. Twoje listy nie opuszczają przeglądarki"
+   ],
+   [
+    "$0",
+    "wszystko za darmo, a kod jest publiczny"
+   ]
+  ],
+  "chrome": "Dodaj do Chrome",
+  "firefox": "Dodaj do Firefoksa",
+  "ext_note": "Czyta tekst, nie obrazki. Chrome i Firefox, także Firefox na Androidzie.",
+  "all_h": "Wszystkie tytuły",
+  "all_n": "list: {n}",
+  "m_top": "top tygodnia · najgroźniejsze teraz",
+  "next_danger": "następne zagrożenie",
+  "all_clear": "bezpiecznie od",
+  "all_titles": "Wszystkie tytuły ({n})",
+  "m_lists": "gotowe listy na premiery tygodnia",
+  "copy_btn": "Kopiuj listę",
+  "copied": "Skopiowano",
+  "lists_note": "wklej do wyciszonych słów w X, YouTube lub TikToku · albo rozszerzenie ukryje je samo",
+  "all_lists": "Wszystkie listy",
+  "m_cal": "najbliższe {n} dni",
+  "busy": "najgorętszy dzień: {d} · {what}",
+  "full_cal": "Cały kalendarz",
+  "phone_h": "Na telefonie?",
+  "phone_p": "Rozszerzenie działa też w Firefoksie na Androidzie. Na laptopa wyślij sobie link.",
+  "copy_link": "Kopiuj link",
+  "past": "minęło",
+  "days": [
+   "dzień spoilerów",
+   "dni spoilerów",
+   "dni spoilerów"
+  ]
+ },
+ "pt-BR": {
+  "nav_titles": "Títulos",
+  "nav_lists": "Listas de palavras",
+  "nav_cal": "Calendário",
+  "nav_compare": "Comparar",
+  "menu": "Menu",
+  "get_chrome": "Adicionar ao Chrome, grátis",
+  "get_firefox": "Adicionar ao Firefox, grátis",
+  "days_b": "{month}",
+  "months_in": [
+   "em janeiro",
+   "em fevereiro",
+   "em março",
+   "em abril",
+   "em maio",
+   "em junho",
+   "em julho",
+   "em agosto",
+   "em setembro",
+   "em outubro",
+   "em novembro",
+   "em dezembro"
+  ],
+  "months_full": [
+   "Janeiro",
+   "Fevereiro",
+   "Março",
+   "Abril",
+   "Maio",
+   "Junho",
+   "Julho",
+   "Agosto",
+   "Setembro",
+   "Outubro",
+   "Novembro",
+   "Dezembro"
+  ],
+  "hero_a": "A gente sabe quando os spoilers chegam.",
+  "hero_b": "Você silencia primeiro.",
+  "types": {
+   "movies": "Filmes",
+   "tv": "Séries",
+   "anime": "Animes",
+   "games": "Jogos"
+  },
+  "tag": {
+   "movies": "FILME",
+   "tv": "SÉRIE",
+   "anime": "ANIME",
+   "games": "JOGO"
+  },
+  "sched_h": "{month}: agenda de spoilers",
+  "search_lbl": "buscar entre {n} títulos",
+  "coming_h": "Vem aí",
+  "nothing": "Nada novo por enquanto. A gente confere todo dia.",
+  "ext_h": "O que a extensão faz",
+  "feed_lbl": "seu feed, com a extensão ligada",
+  "hidden": "oculto",
+  "demo": [
+   "Vi {a} antes, a última cena",
+   "{b}: final",
+   "reação, spoilers completos"
+  ],
+  "demo_who": [
+   "fórum · 1 h",
+   "@cinefilo",
+   "vídeo · 2 h"
+  ],
+  "facts": [
+   [
+    "{lists}",
+    "listas de palavras prontas, mais qualquer título que você adicionar"
+   ],
+   [
+    "3",
+    "sites funcionam de cara: YouTube, Reddit, X"
+   ],
+   [
+    "+3",
+    "mais com um clique: Google, TikTok, Instagram"
+   ],
+   [
+    "{req}",
+    "requisições de rede. Suas listas não saem do navegador"
+   ],
+   [
+    "$0",
+    "tudo grátis, e o código é público"
+   ]
+  ],
+  "chrome": "Adicionar ao Chrome",
+  "firefox": "Adicionar ao Firefox",
+  "ext_note": "Lê texto, não imagens. Chrome e Firefox, também Firefox para Android.",
+  "all_h": "Todos os títulos",
+  "all_n": "{n} listas",
+  "m_top": "top da semana · mais perigosos agora",
+  "next_danger": "próximo perigo",
+  "all_clear": "tudo limpo",
+  "all_titles": "Todos os {n} títulos",
+  "m_lists": "listas prontas para os lançamentos da semana",
+  "copy_btn": "Copiar lista",
+  "copied": "Copiado",
+  "lists_note": "cole nas palavras silenciadas do X, YouTube ou TikTok · ou a extensão silencia por você",
+  "all_lists": "Todas as listas",
+  "m_cal": "próximos {n} dias",
+  "busy": "dia mais quente: {d} · {what}",
+  "full_cal": "Calendário completo",
+  "phone_h": "No celular?",
+  "phone_p": "A extensão também roda no Firefox para Android. No notebook, mande o link para você.",
+  "copy_link": "Copiar link",
+  "past": "passou",
+  "days": [
+   "dia de spoiler",
+   "dias de spoiler"
+  ]
+ }
+}
