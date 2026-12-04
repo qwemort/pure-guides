@@ -7,7 +7,7 @@
    "kind": "credits",
    "key": "credits:hunger-games-sunrise-on-the-reaping",
    "mention": true,
-   "views": 549
+   "views": 550
   },
   {
    "date": "2026-12-01",
@@ -16,7 +16,7 @@
    "kind": "question",
    "key": "question:2026-12-01",
    "mention": false,
-   "views": 565
+   "views": 566
   },
   {
    "date": "2026-12-02",
@@ -24,7 +24,8 @@
    "text": "відкриваєш стрічку просто подивити котиків а там фінал нового серіалу від людини яка догледіла раніше",
    "kind": "relatable",
    "key": "relatable:2026-12-02",
-   "mention": false
+   "mention": false,
+   "views": 128
   },
   {
    "date": "2026-12-03",
@@ -44,8 +45,9 @@
   }
  ],
  "weights": {
-  "credits": 0.382,
-  "question": 0.391
+  "credits": 0.383,
+  "question": 0.392,
+  "relatable": 0.031
  },
  "rejected": [],
  "median": 105
