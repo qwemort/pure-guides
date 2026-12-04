@@ -10,7 +10,14 @@
 {% if g.h %}<h2 class="ms-hub-h2">{{ g.h }}</h2>{% endif %}
 {% if g.cards %}
 <ul class="ms-covers">
-{% for t in g.cards %}<li><a class="cv cv-{{ t.kind }} ms-card" href="{{ t.href }}"><span class="cv-tag"><i class="{{ 'ok' if t.confirmed else '' }}"></i>{{ t.tag }}</span><span class="cv-h">{{ t.name }}</span><span class="cv-line"><span class="cv-bar" aria-hidden="true" data-t="{{ click }}"></span></span></a></li>
+{% for t in g.cards %}<li><a class="h22-card hub-card k-{{ t.k }}" href="{{ t.href }}">
+ <span class="h22-row"><span class="tag k-{{ t.k }}">{{ t.type }}</span><span class="h22-num{{ ' ok' if t.confirmed else '' }}">{{ t.tag }}</span></span>
+ <span class="h22-name">{{ t.name }}</span>
+ {% if t.th %}<span class="lv lvb-{{ t.th.lv }}">{{ t.th.lvn }}</span><span class="meter m{{ t.th.lvi }}"><i></i><i></i><i></i><i></i></span>{% endif %}
+ <span class="h22-fill"></span>
+ {% if t.th and t.th.nd %}<span class="h22-cap">{{ t.th.next_l }}</span><span class="h22-date">{{ t.th.nd }}</span><span class="h22-sm">{{ t.th.nl }}</span>{% endif %}
+ {% if t.th %}<span class="h22-cap h22-clear">{{ t.th.clear_l }} <b>{{ t.th.clr }}</b></span>{% elif t.first %}<span class="h22-sm">{{ t.first }}</span>{% endif %}
+</a></li>
 {% endfor %}</ul>
 {% else %}<p class="muted">{{ none }}</p>{% endif %}
 {% endfor %}

@@ -215,3 +215,13 @@ def home(lang, live, ext_lists, ext_req):
             'th': [l['th_title'], l['th_threat'], l['th_next'], l['th_clear']], 'h_danger': l['h_danger'], 'h_upd': l['h_upd'].format(d=f(TODAY)),
             'mute_it': l['mute_it'], 'coming': coming, 'demo': demo, 'facts': facts, 'groups': groups, 'n_lists': sum(len(g['titles']) for g in groups),
             'types': [{'k': KIND[mk], 'label': u['types'][mk], 'tag': u['tag'][mk]} for mk in ORDER]}
+
+
+def threat_map(lang):
+    """slug -> угроза для карточек хабов: уровень, шкала, следующая опасность, «всё чисто» (только у тайтлов с прогнозом)."""
+    u, l, f = U(lang), forecast.L(lang), lambda d: forecast.fmtd(d, lang)
+    LVN = dict(zip([k for k, _ in forecast.LEVELS], l['levels']))
+    KI = [k for k, _ in forecast.LEVELS]
+    return {r['slug']: {'lv': r['lv'], 'lvn': LVN[r['lv']], 'lvi': KI.index(r['lv']) + 1, 'clr': f(r['clear']),
+                        'nd': f(r['nxt'][0]) if r['nxt'] else '', 'nl': r['nxt'][1] if r['nxt'] else '',
+                        'next_l': u['next_danger'], 'clear_l': u['all_clear']} for r in rows(lang)}

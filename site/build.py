@@ -293,6 +293,7 @@ def hubs(titles, sitemap):
     for lang in C['wave0']:
         s, Hs = S(lang), HUBS[lang]
         live = [t for t in titles if lang in title_langs(t)]
+        thr = home22.threat_map(lang)   # 04.12 дизайн 22: угроза и «всё чисто» на карточках хабов
         def card(t):
             d = t['release'].get('date')
             first = t['release'].get('first_anywhere')
@@ -302,7 +303,8 @@ def hubs(titles, sitemap):
             tag = titlepage.fmt(s, dd, False, True).upper() if dd else Hs['ongoing'] if st == 'ongoing' else Hs['ended'] if st == 'ended' else Hs['tba']
             return {'href': f"{prefix(lang)}/{t['media']}/{t['slug']}/", 'name': t['names'].get(lang) or t['names']['en'],
                     'kind': t['legacy'].get('kind', 'film'), 'tag': tag, 'confirmed': t['release'].get('status') == 'confirmed', 'd': dd,
-                    'first': titlepage.fmt(s, fd) if fd else ''}
+                    'first': titlepage.fmt(s, fd) if fd else '', 'k': home22.KIND[t['media']], 'type': home22.U(lang)['tag'][t['media']],
+                    'th': thr.get(t['slug'])}
         cards = [card(t) for t in live]
         up = sorted((c for c in cards if c['d'] and c['d'] >= today), key=lambda c: c['d'])
         out = sorted((c for c in cards if c['d'] and today - dt.timedelta(days=30) <= c['d'] < today), key=lambda c: c['d'], reverse=True)
@@ -445,7 +447,7 @@ def main():
             main_html = tabs.restructure(main_html, t, lang, {**titlepage.MS['en'], **titlepage.MS.get(lang, {})}, lambda d, s=s, **k: titlepage.fmt(s, d, **k))   # вкладки (Антон 01.12.2026)
             crumbs = {'home': prefix(hl) + '/', 'home_label': C['home'].get(hl, 'Home'),
                       'media': f"{prefix(hl)}/{t['media']}/", 'media_label': C['media'][t['media']].get(hl, C['media'][t['media']]['en'])}
-            ctx = common(lang, langs, path_of); ctx['main_class'] = 't-wrap ms-title'
+            ctx = common(lang, langs, path_of); ctx['main_class'] = 't-wrap ms-title k-' + home22.KIND[t['media']]   # 04.12: цвет типа (дизайн 22)
             ctx['noindex'] = thin(t)   # R04: только шаблонный текст -> страница живёт для людей, но не в индексе
             ctx['jsonld'] = titlepage.jsonld(t, lang, info, BASE + path_of(lang),
                                              [(crumbs['home_label'], crumbs['home']), (crumbs['media_label'], crumbs['media']), (name, path_of(lang))], BASE)

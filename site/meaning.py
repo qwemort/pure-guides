@@ -75,9 +75,9 @@ def check(pages, titles, wave0, B, W, today=None):
             return None
         return int(dd[0]), mm, int(yy[0]) if yy else None
 
-    pats = [(r'<a class="cv [^"]*ms-card" href="([^"]+)"><span class="cv-tag"><i[^>]*></i>([^<]+)</span>', 'каталог'),
+    pats = [(r'<a class="h22-card hub-card[^"]*" href="([^"]+)">\s*<span class="h22-row"><span class="tag[^"]*">[^<]*</span><span class="h22-num[^"]*">([^<]+)</span>', 'каталог'),   # 04.12: карточки дизайна 22
             (r'<span class="ms-st[^"]*">([^<]+)</span></span><a href="([^"]+)">', 'календарь'),
-            (r'<tr class="lv-[^"]+"><td><a href="([^"]+)"><b>[^<]*</b></a><span class="muted">([^<]+)</span>', 'главная')]
+            (r'<tr class="lv-[^"]+">\s*<td><a (?:class="g-t" )?href="([^"]+)">(?:<b>)?[^<]*(?:</b>)?</a><span class="(?:muted|g-sub)">([^<]+)</span>', 'главная')]
     for u, (f, raw, d) in pages.items():
         lg = lang_of(u)
         for rx, where in pats:
@@ -122,7 +122,7 @@ def check(pages, titles, wave0, B, W, today=None):
     for u, (f, raw, d) in pages.items():
         kind = 'up' if re.search(r'/upcoming/$', u) else 'out' if re.search(r'/out-now/$', u) else None
         if not kind: continue
-        for href in re.findall(r'<a class="cv [^"]*ms-card" href="([^"]+)"', raw):
+        for href in re.findall(r'<a class="h22-card hub-card[^"]*" href="([^"]+)"', raw):
             t = href_t.get(href); rel = t and t['release'].get('date')
             if not rel: continue
             if kind == 'up' and rel < today.isoformat(): B('R22', f"{u}: «{t['names']['en']}» уже вышел ({rel}), а стоит в «Скоро выйдет»")
