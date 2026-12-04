@@ -331,7 +331,7 @@ def hubs(titles, sitemap):
             if c['d'] and c['d'] >= today - dt.timedelta(days=7):
                 months.setdefault((c['d'].year, c['d'].month), []).append({**c, 'date': titlepage.fmt(s, c['d']), 'media': HUBS[lang][t['media'] + '_h']})
         ml = [{'label': f"{s['months'][m - 1]} {y}", 'rows': sorted(r, key=lambda x: x['d'])} for (y, m), r in sorted(months.items())]
-        page('calendar', Hs['cal_h'], Hs['cal_p'], [], tpl='calendar.html', months=ml, unconf=Hs['unconf'], earliest=Hs['earliest'], **depth_kw('calendar', lang))
+        page('calendar', Hs['cal_h'], Hs['cal_p'], [], tpl='calendar.html', months=ml, F=home22.cal_page(lang), unconf=Hs['unconf'], earliest=Hs['earliest'], **depth_kw('calendar', lang))
         home_page(lang, s, Hs, live, cards, today, titles)
         sitemap.setdefault(lang, []).append((BASE + prefix(lang) + '/', None))
 
