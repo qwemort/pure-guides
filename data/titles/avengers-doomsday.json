@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-04",
     "facts": [
       {
         "type": "merch_leak",
@@ -689,6 +689,20 @@
             "host": "piratesandprincesses.net",
             "url": "https://piratesandprincesses.net/avengers-doomsday-world-tour-names-9-cities-but-no-dates-yet/",
             "quote": "From Endgame to Doomsday: A Marvel Studios Visual Dictionary: Avengers, Allies, and Foes , an official DK tie-in book... goes on sale Nov. 10"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-02",
+        "place": "",
+        "note": "Post-credits scene from Spider-Man re-release leaked online",
+        "sources": [
+          {
+            "host": "maxblizz.com",
+            "url": "https://maxblizz.com/doctor-strange-wong-avengers-doomsday-return/",
+            "quote": "The Avengers: Doomsday scene in the re-release of Spider-Man: Brand New Day has been leaked online."
           }
         ],
         "status": "reported"
@@ -774,9 +788,14 @@
             "host": "timesnownews.com",
             "url": "https://www.timesnownews.com/entertainment-news/hollywood/real-or-fake-avengers-doomsday-doctor-doom-warns-thor-steve-rogers-no-miracle-coming-in-leaked-clip-fact-check-article-156560686",
             "quote": "Scheduled to release in Indian theatres on December 17, 2026"
+          },
+          {
+            "host": "glamsham.com",
+            "url": "https://glamsham.com/boc/nboc-international/avengers-doomsday-advance-booking-opens-india-ticket-prices-420/",
+            "quote": "Avengers: Doomsday will release in Indian cinemas on Thursday, December 17, 2026, a day before its scheduled US release."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
@@ -871,7 +890,7 @@
     ],
     "threat": {
       "level": "whispers",
-      "whispers_from": "2026-11-30",
+      "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",

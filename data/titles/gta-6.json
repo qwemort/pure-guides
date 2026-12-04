@@ -983,7 +983,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "facts": [
       {
         "type": "leak",
@@ -1094,6 +1094,48 @@
             "host": "depor.com",
             "url": "https://depor.com/en/us-local/what-time-does-gta-6-release-ps5-and-xbox-launch-times-and-preload-guide-us-uk-canada-australia-new-zealand-nnda-nnrt-noticia/",
             "quote": "New Zealand will be the first major market to unlock Rockstar’s long-awaited open-world game"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "Nigeria",
+        "note": "Released on PlayStation 5 and Xbox Series X|S at midnight local time",
+        "sources": [
+          {
+            "host": "techloy.com",
+            "url": "https://www.techloy.com/gta-6-release-date-time/",
+            "quote": "GTA 6 came out on Thursday, November 19, 2026, and it's available now on PlayStation 5, PS5 Pro, Xbox Series X and Xbox Series S."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-02",
+        "place": "",
+        "note": "Story DLC details rumored via online leaks",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/gta-6-leak-teases-cal-focused-story-dlc/",
+            "quote": "Online rumors and alleged leaks have begun circulating about a story DLC centered on Jason Duval’s paranoid best friend, Cal Hampton."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-03",
+        "place": "",
+        "note": "Assets for an unreleased third protagonist leaked",
+        "sources": [
+          {
+            "host": "notebookcheck.net",
+            "url": "https://www.notebookcheck.net/GTA-6-leak-reveals-assets-for-3rd-protagonist-who-nearly-joined-Lucia-and-Jason.1467031.0.html",
+            "quote": "Now, a gamer has discovered possible assets for the character in a datamine leak."
           }
         ],
         "status": "reported"
