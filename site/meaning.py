@@ -20,7 +20,8 @@ def check(pages, titles, wave0, B, W, today=None):
         if re.search(r'\b(in|:)\s+(Global|Worldwide|World)\b', txt) and re.search(r'premiere|прем|premiera|estreia', txt, re.I):
             m = re.search(r'.{0,40}\b(in|:)\s+(Global|Worldwide|World)\b.{0,10}', txt)
             if m and re.search(r'premiere|прем|premiera|estreia', m.group(0), re.I): B('R20', f'{u}: «премьера в Global» — для всего мира своя фраза: «{m.group(0).strip()}»')
-        if re.search(r'Spoiler index|GTA 6 guide|Mute lists</a>', raw) and re.search(r'<header', raw): B('R20', f'{u}: старая шапка/подвал сайта')
+        if re.search(r'Spoiler index|GTA 6 guide|<header class="top">', raw) and re.search(r'<header', raw):   # 04.12: новая шапка 22 = class="top h22", в ней законно есть «Mute lists»
+            B('R20', f'{u}: старая шапка/подвал сайта')
         for row in re.findall(r'<tr class="lv-[^"]+">.*?</tr>', raw, re.S):
             seen['home_rows'] += 1
             cells = re.findall(r'<td>(.*?)</td>', row, re.S)

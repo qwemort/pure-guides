@@ -182,6 +182,7 @@ def main():
     st3 = subprocess.run(['node', str(R / 'tools/title-strict-test.mjs')], capture_output=True, text=True)   # 03.12: строгая проверка новых тайтлов
     if st3.returncode: B('R24', 'самопроверка строгой проверки тайтлов не прошла: ' + (st3.stdout.strip().splitlines() or ['?'])[-1] + ' (node tools/title-strict-test.mjs)')
     import meaning; meaning.check(pages, titles, C['wave0'], B, W)   # R20–R24: смысл, даты, порядок времени, язык (site/meaning.py)
+    import check22; check22.check(titles, C['wave0'], B, W)   # R25: дизайн 22 — цифры из данных, контраст, ноль внешних запросов, анимации, 5 языков (04.12.2026)
 
     # R09 + R15: сравнение с прошлой сборкой
     redirects = {l.split()[0] for l in (DIST / '_redirects').read_text(encoding='utf-8').splitlines() if l and not l.startswith('#')}

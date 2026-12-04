@@ -14,8 +14,8 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 DIST = R / 'dist'
-LANGS = ['', '/ru', '/pl', '/pt-br']
-WIDTHS = [1280, 1000, 820, 375]
+LANGS = ['', '/ru', '/pl', '/pt-br', '/uk']
+WIDTHS = [1280, 1000, 820, 390, 375]   # 390: телефон дизайна 22 (04.12.2026)
 WORDS = 'h1, .ms-vk, .ms-vv, .wk-st, .wk1-days b, .fc-level, .fc-date, [role=tab]'
 
 JS = r'''(sel) => {

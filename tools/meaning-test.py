@@ -23,7 +23,7 @@ TITLES = [
     T('clearbefore', 'tv', '2026-12-20', None, {**TH, 'all_clear': '2026-12-10', 'everyone_knows_from': '2026-12-05'}),
     T('newplace', 'movies', '2026-12-25', None, TH, [{'type': 'release_country', 'date': '2026-12-25', 'place': 'Atlantis'}]),
 ]
-HEAD = '<header class="top"><a class="logo" href="/">mutespoilers</a></header>'
+HEAD = '<header class="top h22"><a class="h22-logo" href="/">mutespoilers</a><nav><a href="/#all">Mute lists</a></nav></header>'   # 04.12: шапка дизайна 22
 OLDHEAD = '<header class="top"><nav><a href="/x">Spoiler index</a><a>GTA 6 guide</a></nav></header>'
 row = lambda href, name, media, nxt, clear: (f'<tr class="lv-whispers"><td><a href="{href}"><b>{name}</b></a><span class="muted">{media}</span></td>'
                                              f'<td><span class="lvl">x</span></td><td>{nxt}</td><td><b>{clear}</b></td><td><a class="hm-go">Mute it</a></td></tr>')

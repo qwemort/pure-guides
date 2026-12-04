@@ -4,7 +4,7 @@ name: ms-build
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'tools/layout-check.py', 'tools/meaning-test.py', 'tools/fact-sanity-test.mjs', 'tools/lib/fact-sanity.mjs', 'tools/title-strict-test.mjs', 'tools/lib/title-strict.mjs', 'data/places.json', 'i18n/ms-title.json', 'i18n/ms-forecast.json', 'functions/**', 'data/titles/**', 'data/vocab.json', 'data/leaks.json', 'data/episodes.json', 'data/privacy-proof.json', 'data/extension-lists.json', 'i18n/ms-hubs.json', 'i18n/title.*.json', '.github/workflows/ms-build.yml']
+    paths: ['site/**', 'fonts/**', 'tools/layout-check.py', 'tools/meaning-test.py', 'tools/fact-sanity-test.mjs', 'tools/lib/fact-sanity.mjs', 'tools/title-strict-test.mjs', 'tools/lib/title-strict.mjs', 'data/places.json', 'i18n/ms-title.json', 'i18n/ms-forecast.json', 'functions/**', 'data/titles/**', 'data/vocab.json', 'data/leaks.json', 'data/episodes.json', 'data/privacy-proof.json', 'data/extension-lists.json', 'i18n/ms-hubs.json', 'i18n/title.*.json', '.github/workflows/ms-build.yml']
   workflow_dispatch: {}
   schedule:   # каждый день: уровни угрозы, «сегодня» в окнах недели и отбой пересчитываются по дате, даже без новых данных (28.11)
     - cron: '7 0 * * *'

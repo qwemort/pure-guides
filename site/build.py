@@ -18,6 +18,7 @@ import forecast
 import places as PL   # 03.12: места на языке страницы
 import tabs
 import streamers
+import home22   # дизайн 22 (04.12.2026): шапка с меню и главная
 
 R = Path(__file__).resolve().parent.parent
 SITE = R / 'site'
@@ -258,6 +259,8 @@ def common(lang, page_langs, path_of):
         x_default=BASE + path_of('en'),
         foot=footer(hl), lang_hub=hl,
         noindex=False,
+        mn=home22.menu(hl), cmp_href=f'{prefix(hl)}/extension/compare/', cal_href=f'{prefix(hl)}/calendar/',
+        chrome_href=FACTS['links']['chrome'] + '?utm_source=mutespoilers&utm_medium=header', firefox_href=FACTS['links']['firefox'] + '?utm_source=mutespoilers&utm_medium=header',
         copied=S(lang).get('copied', 'Copied'), og_image=BASE + '/img/og.png', nav_label='Sections', main_class='', jsonld='',
     )
 
@@ -342,66 +345,22 @@ TG_BY_LANG = {'uk': (TG_SITE, 'Ці новини щодня в Telegram →'), '
 
 
 def home_page(lang, s, Hs, live, cards, today, titles):
-    """Шаг 5: главная. Фиксированный бюджет: 6 карточек радара, ≤8 строк календаря, 4 плитки, ~45 ссылок."""
-    import datetime as dt
+    """Главная, дизайн 22 (04.12.2026): данные считает site/home22.py, здесь только поиск и сборка."""
     T, P = Hs['home'], prefix(lang)
-    vocab_n = len(VOCAB.get(lang, VOCAB['en']))
-    def words_n(t):
-        w = t['words'][lang]; f = w.get('basic', [])
-        return min(len(f), 3) * vocab_n + len(f) + len(w.get('balanced', []))
-    def win(c):
-        d = c['d']
-        if d is None: return ''
-        if d <= today: return T['frm'].format(d=titlepage.fmt(s, d - dt.timedelta(days=4)))
-        return T['frm'].format(d=titlepage.fmt(s, d - dt.timedelta(days=4)))
-    # сливы (tools/leak-watch.mjs → data/leaks.json): тайтл со свежим сливом (≤7 дней) идёт первым с меткой T['leak']
-    lf = R / 'data/leaks.json'
-    leaks = json.loads(lf.read_text(encoding='utf-8')) if lf.exists() else {}
-    hot = {k for k, v in leaks.items() if 0 <= (today - dt.date.fromisoformat(v['date'])).days <= 7}
-    leaked = [(c, t) for c, t in zip(cards, live) if t['slug'] in hot][:3]
-    pairs = [(c, t) for c, t in zip(cards, live) if t['slug'] not in hot and c['d'] and -21 <= (c['d'] - today).days <= 45]
-    pairs.sort(key=lambda p: abs((p[0]['d'] - today).days))
-    radar = []
-    for c, t in leaked + pairs[:6 - len(leaked)]:
-        n = (c['d'] - today).days if c['d'] else 0
-        trig = T['leak'] if t['slug'] in hot else (T['out'] if n < 0 else (T['today'] if n == 0 else T['in_d'].format(n=n)))
-        radar.append({**c, 'media': Hs[t['media'] + '_h'], 'trigger': trig, 'window': win(c), 'words': T['words'].format(n=words_n(t)),
-                      'hot': t['slug'] in hot})
-    radar.sort(key=lambda r: (not r['hot'], r['d'] or today))
-    fmap = {'games': 'g', 'movies': 'mt', 'tv': 'mt', 'anime': 'an'}
-    cal = sorted(({**c, 'date': titlepage.fmt(s, c['d']), 'media': Hs[t['media'] + '_h'], 'f': fmap[t['media']]}
-                  for c, t in zip(cards, live) if c['d'] and 0 <= (c['d'] - today).days <= 30), key=lambda r: r['d'])[:8]
-    # ГДЕСПОЙЛЕР.net: лента фактов «что и когда утекло / показали раньше срока» из intel (только тип, дата, тайтл: без текста заметок)
-    kinds = T['feed_t']; feed = []
-    for c, t in zip(cards, live):
-        if (t.get('run') or {}).get('state') == 'ended': continue   # завершённым тайтлам ленту не показываем
-        for x in ((t.get('intel') or {}).get('facts') or []):
-            if x.get('type') not in kinds or not x.get('date'): continue
-            try: fd = dt.date.fromisoformat(x['date'])
-            except ValueError: continue   # «2026-12-00»: день неизвестен (R18 это разрешает), в ленту не ставим
-            if -45 <= (fd - today).days <= 14:
-                pl = x.get('place') or ''
-                news = kinds[x['type']] + (': ' + PL.loc(pl, lang) if PL.loc(pl, lang) and x['type'] in ('early_screening', 'world_premiere') else '')
-                feed.append({'d': fd, 'date': titlepage.fmt(s, fd, False, True), 'name': c['name'], 'href': c['href'], 'news': news, 'ok': x.get('status') == 'confirmed'})
-    feed = sorted({(f['d'], f['href'], f['news']): f for f in feed}.values(), key=lambda f: (f['d'], f['name']), reverse=True)[:40]
     index = []
     for c, t in zip(cards, live):
         al = set(t['names'].values()) | {t['slug'].replace('-', ' ')}
         for w in t['words'].values(): al |= set(w.get('basic', []))
         index.append({'n': c['name'], 'a': sorted(al), 'u': c['href'], 'm': Hs[t['media'] + '_h'], 'd': titlepage.fmt(s, c['d'], False, True) if c['d'] else ''})
-    chips = [{'href': r['href'], 'name': r['name']} for r in sorted(radar, key=lambda r: len(r['name'])) if len(r['name']) <= 22][:5]
-    media = [{'k': m, 'href': f'{P}/{m}/', 'label': Hs[m + '_h'], 'count': sum(1 for t in live if t['media'] == m)} for m in C['media']]
-    conf = sum(1 for t in live if t['release'].get('status') == 'confirmed')
-    pulse = T['pulse'].format(n=len(live), c=conf, d=titlepage.fmt(s, today, False, True))
-    guides = [{'href': f'{P}/guides/{k}/', 'label': v} for k, v in (('x', 'X'), ('tiktok', 'TikTok'), ('instagram', 'Instagram'), ('threads', 'Threads'), ('bluesky', 'Bluesky'), ('youtube', 'YouTube'))]
     home = lambda l: f'{prefix(l)}/'
-    ctx = {**common(lang, C['wave0'], home), 'main_class': 'ms-home'}
-    danger = forecast.home_html(forecast.home_rows(titles, lambda t: f"{prefix(lang if lang in title_langs(t) else 'en')}/{t['media']}/{t['slug']}/", today, lang), today, lang)   # «Опасно на этой неделе», 28.11.2026
-    html = env.get_template('home.html').render(**ctx, title=T['title'], description=T['desc'], canonical=BASE + home(lang), T=T,
-        danger_html=danger, feed=feed, tg=TG_BY_LANG.get(lang, ('', ''))[0], tg_label=TG_BY_LANG.get(lang, ('', ''))[1],
-        index=json.dumps(index, ensure_ascii=False).replace('</', '<\\/'), chips=chips, radar=radar, cal=cal, media=media, pulse=pulse, guides=guides,
-        filters=[{'k': 'all', 'label': T['all']}, {'k': 'g', 'label': T['g']}, {'k': 'mt', 'label': T['mt']}, {'k': 'an', 'label': T['an']}],
-        req_href=f'{P}/request/', ext_href=f'{P}/extension/', guides_href=f'{P}/guides/', cal_href=f'{P}/calendar/', **depth_kw('home', lang))
+    ctx = {**common(lang, C['wave0'], home), 'main_class': 'ms-home h22-home'}
+    pp = json.loads((R / 'data/privacy-proof.json').read_text(encoding='utf-8'))
+    el = json.loads((R / 'data/extension-lists.json').read_text(encoding='utf-8'))
+    H = home22.home(lang, live, len(el['slugs']), pp['extension_requests'])   # дизайн 22: всё из данных
+    html = env.get_template('home.html').render(**ctx, title=T['title'], description=T['desc'], canonical=BASE + home(lang), T=T, H=H,
+        tg=TG_BY_LANG.get(lang, ('', ''))[0], tg_label=TG_BY_LANG.get(lang, ('', ''))[1],
+        index=json.dumps(index, ensure_ascii=False).replace('</', '<\\/'), n_titles=len(live),
+        req_href=f'{P}/request/', ext_href=f'{P}/extension/', **depth_kw('home', lang))
     write(home(lang), html)
 
 
@@ -445,7 +404,7 @@ def main():
     for f in (SITE / 'icons').iterdir():
         shutil.copy(f, DIST / f.name)
     import re as _rc
-    css = '\n'.join((DIST / f).read_text(encoding='utf-8') for f in ('style.css', 'title.css', 'ms.css'))   # тот же порядок, что был в <head>
+    css = '\n'.join((DIST / f).read_text(encoding='utf-8') for f in ('style.css', 'title.css', 'ms.css', 'ms22.css'))   # тот же порядок (ms22.css — дизайн 22, последним), что был в <head>
     css = _rc.sub(r'/\*[\s\S]*?\*/', '', css)
     css = '\n'.join(l.strip() for l in css.splitlines() if l.strip())
     (DIST / 'site.css').write_text(css + '\n', encoding='utf-8')
@@ -463,6 +422,10 @@ def main():
     sitemap.setdefault('en', []).append((BASE + '/s/', None))   # ссылка-спойлер: полезная страница, /bye/ закрыта от поиска
     for t in titles:
         forecast.level_now(t)   # уровень угрозы на сегодня (сборка каждый день)
+    import datetime as _dt
+    home22.TITLES, home22.TODAY = titles, _dt.date.today()
+    home22.LIVE = lambda t, l: l in title_langs(t)
+    home22.HREF = lambda t, l: f"{prefix(l if l in title_langs(t) else 'en')}/{t['media']}/{t['slug']}/"
     vocab_en = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']['en']
     st_items = streamers.data(titles, vocab_en, BASE)
     st_slugs = {x['slug'] for x in st_items}
@@ -505,7 +468,8 @@ def main():
     # 03.12 (Гемини): /s/ и /bye/ были со старой шапкой и подвалом (Spoiler index, GTA 6 guide). Берём их с готовой /about/.
     import re as _rh
     ab = (DIST / 'about' / 'index.html').read_text(encoding='utf-8')
-    hd, ft = (_rh.search(r'<%s class="%s">.*?</%s>' % (t, c, t), ab, _rh.S).group(0) for t, c in (('header', 'top'), ('footer', 'foot')))
+    hd = _rh.search(r'<header class="top h22".*?</header>\s*<div class="h22-dim"[^>]*></div>', ab, _rh.S).group(0)   # дизайн 22: шапка с меню
+    ft = _rh.search(r'<footer class="foot">.*?</footer>', ab, _rh.S).group(0)
     css = _rh.search(r'<link rel="stylesheet" href="/site\.css[^"]*">', ab).group(0)
     for d in ('s', 'bye'):
         f = DIST / d / 'index.html'
@@ -513,6 +477,8 @@ def main():
         h = _rh.sub(r'<header class="top">.*?</header>', lambda m: hd, h, count=1, flags=_rh.S)
         h = _rh.sub(r'<footer class="foot">.*?</footer>', lambda m: ft, h, count=1, flags=_rh.S)
         h = h.replace('<link rel="stylesheet" href="../style.css">', css)
+        if '/ms22.js' not in h:
+            h = h.replace('</body>', '<script src="/ms22.js" defer></script>\n</body>', 1)
         f.write_text(h, encoding='utf-8')
     (DIST / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<sitemap><loc>{BASE}/sitemap-{ucode(l)}.xml</loc></sitemap>\n' for l in sitemap) + '</sitemapindex>\n', encoding='utf-8')
@@ -526,7 +492,7 @@ def main():
                                    'https://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n', encoding='utf-8')
     # 28.11: у Антона браузер держал старый ms.css — страницы выглядели «голыми». Каждой выкладке свой ?v= по содержимому файлов.
     import hashlib
-    assets = ['site.css', 'style.css', 'title.css', 'ms.css', 'title.js', 'ms.js', 'ms-home.js', 'ms-streamers.js']
+    assets = ['site.css', 'style.css', 'title.css', 'ms.css', 'title.js', 'ms.js', 'ms22.js', 'ms-home.js', 'ms-streamers.js']
     ver = {a: hashlib.sha1((DIST / a).read_bytes()).hexdigest()[:8] for a in assets if (DIST / a).exists()}
     for f in DIST.rglob('*.html'):
         h = f.read_text(encoding='utf-8'); h2 = h
