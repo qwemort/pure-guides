@@ -675,7 +675,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-04",
     "facts": [
       {
         "type": "merch_leak",
@@ -729,6 +729,20 @@
             "host": "bollywoodhungama.com",
             "url": "https://www.bollywoodhungama.com/news/international/dune-part-one-and-dune-part-two-to-re-release-in-india-on-december-4-with-exclusive-preview-of-dune-part-three/",
             "quote": "Dune: Part One and Dune: Part Two are set to return to cinemas across India on December 4 for a one-week re-release. The screenings will also feature an exclusive look at Dune: Part Three"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "review_embargo",
+        "date": "2026-12-09",
+        "place": "",
+        "note": "Full critics reviews expected after embargo lifts",
+        "sources": [
+          {
+            "host": "english.mathrubhumi.com",
+            "url": "https://english.mathrubhumi.com/movies-music/news/dune-3-first-reactions-robert-pattinson-steals-the-show-timothee-chalamet-and-zendaya-earn-praise-lnlgkgnh",
+            "quote": "Full critics' reviews are expected after the review embargo lifts on December 9."
           }
         ],
         "status": "reported"
@@ -838,6 +852,34 @@
       },
       {
         "type": "release_country",
+        "date": "2026-12-17",
+        "place": "UAE",
+        "note": "UAE theatrical release",
+        "sources": [
+          {
+            "host": "absolutegeeks.com",
+            "url": "https://www.absolutegeeks.com/tv-2/dune-part-three-lands-in-uae-cinemas-before-america-sees-it/",
+            "quote": "That’s two days before the UAE release on 17 December, and three days before the film opens in the United States."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-17",
+        "place": "Singapore",
+        "note": "Opens in Singapore one day before US and UK",
+        "sources": [
+          {
+            "host": "ibtimes.sg",
+            "url": "https://www.ibtimes.sg/dune-3-release-date-when-can-you-watch-it-singapore-us-uk-96988",
+            "quote": "Denis Villeneuve's Dune: Part Three is scheduled to open in Singapore on Dec. 17, 2026, and in the U.S. and UK on Dec. 18."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
         "date": "2026-12-18",
         "place": "India",
         "note": "Theatrical release in English and Hindi",
@@ -910,7 +952,7 @@
     ],
     "threat": {
       "level": "leaking",
-      "whispers_from": "2026-11-30",
+      "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-02",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
