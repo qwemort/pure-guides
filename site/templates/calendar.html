@@ -6,6 +6,7 @@
  <p class="t-lead">{{ intro }}</p>
  <p class="ms-hub-links">{% for l in side_links %}<a href="{{ l.href }}">{{ l.label }}</a>{% endfor %}</p>
 </div>
+<div class="cal22">{% set cals = F.cals %}{% set wd = F.wd %}{% set types = F.types %}{% include '_film.html' %}</div>
 {% for m in months %}
 <section class="ms-cal"><h2 class="ms-hub-h2">{{ m.label }}</h2>
 <ol class="ms-cal-list">

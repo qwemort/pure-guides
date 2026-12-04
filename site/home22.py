@@ -225,3 +225,15 @@ def threat_map(lang):
     return {r['slug']: {'lv': r['lv'], 'lvn': LVN[r['lv']], 'lvi': KI.index(r['lv']) + 1, 'clr': f(r['clear']),
                         'nd': f(r['nxt'][0]) if r['nxt'] else '', 'nl': r['nxt'][1] if r['nxt'] else '',
                         'next_l': u['next_danger'], 'clear_l': u['all_clear']} for r in rows(lang)}
+
+
+def cal_page(lang, months=3):
+    """/calendar/: кинолента на текущий и следующие месяцы (те же события и правило, что на главной)."""
+    ev = spoiler_events(lang)
+    y, m = TODAY.year, TODAY.month
+    cals = []
+    for _ in range(months):
+        cals.append(month_view(lang, y, m, ev))
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    u = U(lang)
+    return {'cals': cals, 'wd': forecast.L(lang)['wd'], 'types': [{'k': KIND[mk], 'label': u['types'][mk], 'tag': u['tag'][mk]} for mk in ORDER]}

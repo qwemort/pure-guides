@@ -1,0 +1,19 @@
+{# Календарь-кинолента дизайна 22: главная и /calendar/. Данные: home22.month_view (cals, wd, types). #}
+ {% for c in cals %}
+  <section class="g-cal" aria-labelledby="{{ c.id }}">
+   <div class="g-cal-h"><h2 id="{{ c.id }}">{{ c.h }}</h2>
+    <p class="g-legend">{% for t in types %}<span class="tag k-{{ t.k }}">{{ t.tag }}</span>{% endfor %}</p></div>
+   <div class="g-film">
+    <div class="g-perf" aria-hidden="true"></div>
+    <ol class="g-grid">
+     {% for w in wd %}<li class="g-wd" aria-hidden="true">{{ w }}</li>{% endfor %}
+     {% for x in c.cells %}{% if x %}<li class="g-c{{ ' hot k-' ~ x.k if x.ev else '' }}{{ ' past' if x.past else '' }}{{ ' now' if x.today else '' }}" style="--i:{{ loop.index }}">
+      <span class="g-d">{{ x.d }}</span>
+      {% for e in x.ev[:2] %}<a class="g-e" href="{{ e.href }}" title="{{ e.name }} · {{ e.label }}"><span class="tag k-{{ e.k }}">{{ e.tag }}</span><span class="g-en">{{ e.name }}</span></a>{% endfor %}
+      {% if x.ev|length > 2 %}<span class="g-more">+{{ x.ev|length - 2 }}</span>{% endif %}
+     </li>{% else %}<li class="g-c g-x" aria-hidden="true"></li>{% endif %}{% endfor %}
+    </ol>
+    <div class="g-perf" aria-hidden="true"></div>
+   </div>
+  </section>
+ {% endfor %}
