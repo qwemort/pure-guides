@@ -721,7 +721,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-05",
     "facts": [
       {
         "type": "merch_leak",
@@ -747,9 +747,14 @@
             "host": "thedirect.com",
             "url": "https://thedirect.com/article/harry-potter-hbo-lego-dominic-mclaughlin-minifigure",
             "quote": "A recent LEGO leak unveiled the first high-res look at the brand-new, redesigned minifigure of Dominic McLaughlin's Harry Potter, who will debut in HBO's Harry Potter and the Philosopher's Stone in December."
+          },
+          {
+            "host": "notebookcheck.net",
+            "url": "https://www.notebookcheck.net/Details-about-the-upcoming-LEGO-Harry-Potter-sets-have-leaked.1456730.0.html",
+            "quote": "New information about the upcoming LEGO Harry Potter sets, reportedly based on the HBO TV series, has recently leaked."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "merch_leak",
