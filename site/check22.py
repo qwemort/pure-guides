@@ -4,6 +4,7 @@
   R25d ноль внешних запросов: никаких шрифтов, стилей, скриптов с чужих адресов (исключение: капча на /request/)
   R25e анимации и переходы только transform/opacity, есть блок prefers-reduced-motion с выключением
   R25f все 5 языков главной собраны и в них новая шапка и календарь
+  R25g почта и ссылки mailto: внутри <!--email_off--> (иначе Cloudflare делает из них битую ссылку /cdn-cgi/l/email-protection, 05.12.2026)
 (R25b «скрины 1280/390 без наездов» — tools/layout-check.py, ширины 1280 и 390.)
 """
 import calendar as _cal
@@ -128,6 +129,11 @@ def check(titles, wave0, B, W, today=None):
     for f in DIST.rglob('*.css'):
         for m in re.finditer(r'@import|url\(\s*["\']?(?:https?:)?//', f.read_text(encoding='utf-8')):
             B('R25', f'{f.name}: внешний файл в стилях ({m.group(0)})')
+    # R25g: Cloudflare не должен переписывать почту и mailto: в битую ссылку
+    for f in DIST.rglob('*.html'):
+        raw = f.read_text(encoding='utf-8')
+        if ('mailto:' in raw or re.search(r'[\w.+-]+@[\w-]+\.[a-z]{2,}', raw)) and not re.search(r'<body[^>]*><!--email_off-->.*<!--/email_off--></body>', raw, re.S):
+            B('R25', f'{f.relative_to(DIST)}: почта или mailto: без <!--email_off--> (Cloudflare сделает битую ссылку)')
     # R25e: анимации только transform/opacity
     for name, body in re.findall(r'@keyframes\s+([\w-]+)\s*\{((?:[^{}]*\{[^}]*\})*)\s*\}', css):
         for prop in re.findall(r'([\w-]+)\s*:', re.sub(r'[\d.]+%|from|to', '', body)):
