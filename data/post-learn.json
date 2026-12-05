@@ -7,7 +7,7 @@
    "kind": "credits",
    "key": "credits:hunger-games-sunrise-on-the-reaping",
    "mention": true,
-   "views": 550
+   "views": 551
   },
   {
    "date": "2026-12-01",
@@ -16,7 +16,7 @@
    "kind": "question",
    "key": "question:2026-12-01",
    "mention": false,
-   "views": 566
+   "views": 567
   },
   {
    "date": "2026-12-02",
@@ -25,7 +25,7 @@
    "kind": "relatable",
    "key": "relatable:2026-12-02",
    "mention": false,
-   "views": 128
+   "views": 130
   },
   {
    "date": "2026-12-03",
@@ -33,7 +33,8 @@
    "text": "вже восьмий день тримаю оборону від кадру з фіналу хоча сам ще нічого не відкривав на моїй сторінці є слова для налаштувань у threads які ховають такі пости щоб ви не спіймали сюрприз https://mutespoilers.com/tv/blade-runner-2099/",
    "kind": "danger_now",
    "key": "danger:blade-runner-2099",
-   "mention": true
+   "mention": true,
+   "views": 17
   },
   {
    "date": "2026-12-03",
@@ -41,7 +42,8 @@
    "text": "18 грудня в один день месники і дюна 3 хто що перше дивиться?",
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
-   "mention": true
+   "mention": true,
+   "views": 459
   },
   {
    "date": "2026-12-04",
@@ -55,7 +57,9 @@
  "weights": {
   "credits": 0.383,
   "question": 0.392,
-  "relatable": 0.031
+  "relatable": 0.033,
+  "danger_now": -0.142,
+  "manual": 0.327
  },
  "rejected": [],
  "median": 105

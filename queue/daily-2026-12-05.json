@@ -1,0 +1,13 @@
+{
+ "threads": "що бісить більше: спойлер у назві відео чи в коментах під трейлером?",
+ "kind": "manual",
+ "key": "manual:hook-title-vs-comments",
+ "mention": true,
+ "channel": true,
+ "channel_text": "бот у тг пише, з якого дня по фільму вже повно спойлерів і до якої дати краще не лізти в тікток: {link}",
+ "score": 10,
+ "release": null,
+ "auto": true,
+ "daily": true,
+ "created": "2026-12-05T09:00:02.256Z"
+}
