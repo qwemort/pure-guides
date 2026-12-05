@@ -52,6 +52,14 @@
    "kind": "manual",
    "key": "manual:hook-hp-series",
    "mention": true
+  },
+  {
+   "date": "2026-12-05",
+   "threads_id": "18098170193270969",
+   "text": "що бісить більше: спойлер у назві відео чи в коментах під трейлером?",
+   "kind": "manual",
+   "key": "manual:hook-title-vs-comments",
+   "mention": true
   }
  ],
  "weights": {
