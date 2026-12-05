@@ -983,7 +983,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-04",
+    "checked": "2026-12-05",
     "facts": [
       {
         "type": "leak",
@@ -1094,6 +1094,20 @@
             "host": "depor.com",
             "url": "https://depor.com/en/us-local/what-time-does-gta-6-release-ps5-and-xbox-launch-times-and-preload-guide-us-uk-canada-australia-new-zealand-nnda-nnrt-noticia/",
             "quote": "New Zealand will be the first major market to unlock Rockstar’s long-awaited open-world game"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2026-12-02",
+        "place": "",
+        "note": "Early build leaks reveal progression and lifestyle system",
+        "sources": [
+          {
+            "host": "pcquest.com",
+            "url": "https://www.pcquest.com/gaming/gta-6-online-early-build-leaks-reveal-an-improved-progression-and-lifestyle-system-12858757",
+            "quote": "A recent GTA 6 Online early build leak has revealed that the Online version of GTA 6 will feature an improved progression and lifestyle system in comparison to what we had in GTA 5."
           }
         ],
         "status": "reported"
