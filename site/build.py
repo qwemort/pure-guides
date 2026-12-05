@@ -496,10 +496,15 @@ def main():
     import hashlib
     assets = ['site.css', 'style.css', 'title.css', 'ms.css', 'title.js', 'ms.js', 'ms22.js', 'ms-home.js', 'ms-streamers.js']
     ver = {a: hashlib.sha1((DIST / a).read_bytes()).hexdigest()[:8] for a in assets if (DIST / a).exists()}
+    # 05.12.2026: Cloudflare прячет почту и ссылки mailto: (кнопка «отправить ссылку себе» на страницах тайтлов, адрес в «О нас»)
+    # в ссылку /cdn-cgi/l/email-protection, а она отдаёт 404 (Ahrefs: 341 страница «со ссылкой на битую страницу»), и расшифровщик
+    # Cloudflare всё равно блокирует наша защита скриптов. Метки <!--email_off--> на всё тело страницы выключают это.
     for f in DIST.rglob('*.html'):
         h = f.read_text(encoding='utf-8'); h2 = h
         for a, v in ver.items():
             h2 = h2.replace(f'"/{a}"', f'"/{a}?v={v}"')
+        if '<!--email_off-->' not in h2:
+            h2 = re.sub(r'(<body[^>]*>)', r'\1<!--email_off-->', h2, count=1).replace('</body>', '<!--/email_off--></body>', 1)
         if h2 != h:
             f.write_text(h2, encoding='utf-8')
     # Защитные заголовки (проверка безопасности 01.12.2026). CSP без 'unsafe-inline' для скриптов: каждый встроенный скрипт
