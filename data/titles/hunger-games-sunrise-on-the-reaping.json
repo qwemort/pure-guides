@@ -685,12 +685,12 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-04",
+    "checked": "2026-12-05",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-10-28",
-        "place": "London, United Kingdom",
+        "place": "London",
         "note": "Early fan screening held in London",
         "sources": [
           {
@@ -738,6 +738,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-11-16",
+        "place": "New York",
+        "note": "World premiere held at Alice Tully Hall",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/inside-hunger-games-sunrise-reaping-131100572.html",
+            "quote": "world premiere of The Hunger Games: Sunrise on the Reaping, held at Alice Tully Hall at Lincoln Center."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "review_embargo",

@@ -802,6 +802,20 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "",
+        "place": "",
+        "note": "LEGO sets based on HBO series leaked for early 2027",
+        "sources": [
+          {
+            "host": "notebookcheck.net",
+            "url": "https://www.notebookcheck.net/Details-about-the-upcoming-LEGO-Harry-Potter-sets-have-leaked.1456730.0.html",
+            "quote": "New information about the upcoming LEGO Harry Potter sets, reportedly based on the HBO TV series, has recently leaked. They are said to represent several locations from the franchise and are scheduled for early 2027."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
