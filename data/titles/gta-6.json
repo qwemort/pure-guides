@@ -983,7 +983,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-04",
+    "checked": "2026-12-05",
     "facts": [
       {
         "type": "leak",
@@ -1099,10 +1099,52 @@
         "status": "reported"
       },
       {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "India",
+        "note": "Releases in India on November 19",
+        "sources": [
+          {
+            "host": "business-standard.com",
+            "url": "https://www.business-standard.com/technology/tech-news/gta-6-india-release-date-time-preload-price-download-size-126111800324_1.html",
+            "quote": "GTA 6 launches in India on November 19."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-02",
+        "place": "",
+        "note": "Early build leaked details on progression",
+        "sources": [
+          {
+            "host": "pcquest.com",
+            "url": "https://www.pcquest.com/gaming/gta-6-online-early-build-leaks-reveal-an-improved-progression-and-lifestyle-system-12858757",
+            "quote": "A recent GTA 6 Online early build leak has revealed that the Online version of GTA 6 will feature an improved progression and lifestyle system in comparison to what we had in GTA 5."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "leak",
         "date": "2026-12-04",
         "place": "",
         "note": "Piracy site circulated files and a launcher for an unofficial PC port.",
+        "sources": [
+          {
+            "host": "me.pcmag.com",
+            "url": "https://me.pcmag.com/en/pc-games/38758/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains-steam",
+            "quote": "A site known for digital piracy is circulating files and a torrent containing early attempts to port GTA 6 to PC."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-04",
+        "place": "",
+        "note": "Early Xbox build files circulated via torrent",
         "sources": [
           {
             "host": "me.pcmag.com",
@@ -1144,6 +1186,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "platform_later",
+        "date": "",
+        "place": "",
+        "note": "Take-Two copyright notice confirms commercial PC release planned",
+        "sources": [
+          {
+            "host": "me.pcmag.com",
+            "url": "https://me.pcmag.com/en/pc-games/38768/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
+            "quote": "In its bid to shut down unauthorized efforts to run Grand Theft Auto 6 on Windows and macOS, Take-Two Interactive has ironically confirmed that a PC release is in the works."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
