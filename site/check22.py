@@ -4,6 +4,7 @@
   R25d ноль внешних запросов: никаких шрифтов, стилей, скриптов с чужих адресов (исключение: капча на /request/)
   R25e анимации и переходы только transform/opacity, есть блок prefers-reduced-motion с выключением
   R25f все 5 языков главной собраны и в них новая шапка и календарь
+  R25h разметка для ИИ: на каждой странице организация, у статей Article, у каталогов ItemList (site/ld22.py, 05.12.2026)
   R25g почта и ссылки mailto: внутри <!--email_off--> (иначе Cloudflare делает из них битую ссылку /cdn-cgi/l/email-protection, 05.12.2026)
 (R25b «скрины 1280/390 без наездов» — tools/layout-check.py, ширины 1280 и 390.)
 """
@@ -134,6 +135,25 @@ def check(titles, wave0, B, W, today=None):
         raw = f.read_text(encoding='utf-8')
         if ('mailto:' in raw or re.search(r'[\w.+-]+@[\w-]+\.[a-z]{2,}', raw)) and not re.search(r'<body[^>]*><!--email_off-->.*<!--/email_off--></body>', raw, re.S):
             B('R25', f'{f.relative_to(DIST)}: почта или mailto: без <!--email_off--> (Cloudflare сделает битую ссылку)')
+    # R25h: разметка для ИИ (site/ld22.py)
+    import json as _j
+    for f in DIST.rglob('index.html'):
+        raw = f.read_text(encoding='utf-8')
+        if 'content="noindex' in raw:
+            continue
+        m = re.search(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)
+        rel = '/' + str(f.parent.relative_to(DIST)).replace('\\', '/') + '/'
+        try:
+            types = [n.get('@type') for n in _j.loads(m.group(1)).get('@graph', [])] if m else []
+        except ValueError:
+            B('R25', f'{rel}: разметка для поиска не читается'); continue
+        r2 = re.sub(r'^/[a-z]{2}(-br)?/', '/', rel)
+        if 'Organization' not in types:
+            B('R25', f'{rel}: нет организации в разметке')
+        if re.fullmatch(r'/(movies|games|tv|anime|guides)/[^/]+/', r2) and 'Article' not in types:
+            B('R25', f'{rel}: статья без Article')
+        if r2 in ('/movies/', '/games/', '/tv/', '/anime/', '/calendar/', '/guides/') and 'ItemList' not in types:
+            B('R25', f'{rel}: каталог без ItemList')
     # R25e: анимации только transform/opacity
     for name, body in re.findall(r'@keyframes\s+([\w-]+)\s*\{((?:[^{}]*\{[^}]*\})*)\s*\}', css):
         for prop in re.findall(r'([\w-]+)\s*:', re.sub(r'[\d.]+%|from|to', '', body)):

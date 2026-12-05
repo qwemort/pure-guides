@@ -507,6 +507,10 @@ def main():
             h2 = re.sub(r'(<body[^>]*>)', r'\1<!--email_off-->', h2, count=1).replace('</body>', '<!--/email_off--></body>', 1)
         if h2 != h:
             f.write_text(h2, encoding='utf-8')
+    # 05.12.2026: честные даты обновления, организация, Article для статей, ItemList для каталогов (аудит Ahrefs, site/ld22.py)
+    import ld22
+    st, online = ld22.finalize(DIST, BASE, FACTS)
+    print('ld22:', st, 'даты сверены с живым сайтом' if online else 'нет связи с сайтом: даты из данных')
     # Защитные заголовки (проверка безопасности 01.12.2026). CSP без 'unsafe-inline' для скриптов: каждый встроенный скрипт
     # получает хеш (сайт статичный, текст скриптов известен на сборке). Подгрузить чужой код страница не может.
     import base64, re as _re
