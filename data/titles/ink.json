@@ -1,0 +1,263 @@
+{
+  "id": "ink",
+  "slug": "ink",
+  "media": "movies",
+  "url": "/movies/ink/",
+  "names": {
+    "en": "Ink",
+    "ru": "Чернила",
+    "uk": "Чорнила (фільм)",
+    "pl": "Ink",
+    "de": "Ink",
+    "fr": "Tabloïd",
+    "es": "Ink",
+    "it": "Ink",
+    "pt-BR": "Ink (2026)",
+    "tr": "Ink",
+    "ja": "Ink",
+    "ko": "잉크",
+    "zh-CN": "墨"
+  },
+  "release": {
+    "date": "2027-01-08",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q136391219",
+    "platforms": null,
+    "wikidata_date": "2027-01-08"
+  },
+  "season": null,
+  "wikidata": "Q136391219",
+  "checked": "2026-12-06",
+  "published": "2026-12-06",
+  "modified": "2026-12-06",
+  "words": {
+    "en": {
+      "basic": [
+        "ink",
+        "ink 2027",
+        "ink spoilers",
+        "ink ending",
+        "ink leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "ink 2026",
+        "ink",
+        "ink 2027",
+        "ink 2026 spoilers",
+        "ink 2026 final",
+        "ink 2026 vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "ink",
+        "ink 2027",
+        "ink spoilery",
+        "ink zakończenie",
+        "ink przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "чернила",
+        "ink",
+        "ink 2027",
+        "чернила спойлеры",
+        "чернила концовка",
+        "чернила слив"
+      ],
+      "balanced": []
+    },
+    "uk": {
+      "basic": [
+        "чорнила фільм",
+        "ink",
+        "ink 2027",
+        "чорнила фільм спойлери",
+        "чорнила фільм кінцівка",
+        "чорнила фільм злив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "Ink",
+      "desc": "Ink is out {D0}. It adapts Ink, so the story is already online. Words to mute on X, Threads and TikTok, and what no filter catches.",
+      "lead": "It adapts Ink, a work by James Graham, so the story is already out there. What to mute, where, and what no setting can catch.",
+      "why_h": "The prior work is the biggest spoiler",
+      "why": "<p>For most films spoilers start at the premiere. For this one they already exist: plot summaries are one search away, and readers bring them up under trailers, in what to expect videos and in casting news. If you have not read it, treat anything that mentions the work as a spoiler.</p><p>Film details then arrive a few days before {D0} from premieres and press screenings, and comparison breakdowns appear on opening night. Do not mute the bare word \"Ink\": it hides unrelated posts and common text.</p>"
+    },
+    "pt-BR": {
+      "name": "Ink (2026)",
+      "desc": "Ink já está disponível {D0}. O filme adapta Ink, então a história já está online. Palavras para silenciar no X, Threads e TikTok, e o que nenhum filtro consegue pegar.",
+      "lead": "O filme adapta Ink, uma obra de James Graham, então a história já está por aí. O que silenciar, onde e o que nenhuma configuração consegue pegar.",
+      "why_h": "A obra anterior é o maior spoiler",
+      "why": "<p>Para a maioria dos filmes, os spoilers começam na estreia. Para este, eles já existem: resumos do enredo estão a uma busca de distância, e os leitores os mencionam em comentários de trailers, em vídeos de o que esperar e em notícias sobre o elenco. Se você não leu, trate qualquer menção à obra como um spoiler.</p><p>Os detalhes do filme chegam alguns dias antes de {D0} vindos de estreias e exibições para a imprensa, e análises comparativas aparecem na noite de lançamento. Não silencie a palavra pura \"Ink\": ela esconde publicações não relacionadas e textos comuns.</p>"
+    },
+    "pl": {
+      "name": "Ink",
+      "desc": "Ink już jest {D0}. Film jest adaptacją Ink, więc cała historia jest już w sieci. Słowa do wyciszenia na X, Threads i TikTok oraz to, czego żaden filtr nie wychwyci.",
+      "lead": "To adaptacja Ink, dzieła Jamesa Grahma, więc historia jest już znana. Co wyciszyć, gdzie i czego żadne ustawienie nie zdoła zatrzymać.",
+      "why_h": "Pierwowzór to największy spoiler",
+      "why": "<p>W przypadku większości filmów spoilers zaczynają się od premiery. Tutaj one już istnieją: streszczenia fabuły są na wyciągnięcie jednego wyszukiwania, a czytelnici wspominają o nich pod zwiastunami, w materiałach typu czego się spodziewać oraz w wiadomościach o obsadzie. Jeśli tego nie czytaliście, traktujcie wszystko, co wspomina o tym dziele, jako spoiler.</p><p>Szczegóły filmu pojawiają się na kilka dni przed {D0} z premier i pokazów prasowych, a zestawienia porównawcze trafiają do sieci w wieczór otwarcia. Nie wyciszajcie samego słowa „Ink”: ukryje to niezwiązane posty oraz powszechny tekst.</p>"
+    },
+    "ru": {
+      "name": "Чернила",
+      "desc": "Чернила уже вышли {D0}. Фильм снят по мотивам пьесы, поэтому сюжет уже в сети. Слова для блокировки в X, Threads и TikTok, а также то, что не поймают никакие фильтры.",
+      "lead": "Фильм снят по мотивам произведения Джеймса Грэма «Чернила», так что сюжет уже известен. Что и где заглушить, а также то, что не поймает ни одна настройка.",
+      "why_h": "Первоисточник содержит главные спойлеры",
+      "why": "<p>У большинства фильмов спойлеры появляются с премьеры. У этого они уже есть: синопсисы сюжета находятся в один клик, а зрители упоминают их под трейлерами, в видео с ожиданиями и в новостях о кастинге. Если ты не читал оригинал, относи как к спойлеру всё, где упоминается это произведение.</p><p>Детали фильма появятся за пару дней до {D0} с премьер и пресс-показов, а разборы сравнений возникнут в ночь премьеры. Не глуши простое слово «Чернила»: это скроет не относящиеся к делу посты и обычный текст.</p>"
+    },
+    "uk": {
+      "name": "Чорнила (фільм)",
+      "desc": "Чорнила (фільм) виходять {D0}. Це екранізація Чорнил, тож сюжет уже в мережі. Слова, які варто заглушити на X, Threads та TikTok, і те, чого не зловить жоден фільтр.",
+      "lead": "Це екранізація твору Джеймса Ґрема під назвою «Чорнила», тож історія вже відома. Що заглушити, де і чого не вбереже жодне налаштування.",
+      "why_h": "Першоджерело, головний спойлер",
+      "why": "<p>Для більшості фільмів спойлери починаються з прем'єри. Для цього вони вже існують: перекази сюжету знаходяться за один пошуковий запит, а читачі згадують їх під трейлерами, у відео про те, чого очікувати, та в новинах про кастинг. Якщо ти не читів (-ла) його, сприймай усе, що згадує твір, як спойлер.</p><p>Деталі фільму з'являються за кілька днів до {D0} з прем'єр та преспоказів, а порівняльні розбори з'являються в день прем'єри. Не заглушуй просто слово «Чорнила»: це приховає сторонні дописи та звичайний текст.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "film"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-06",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-06",
+    "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2026-09-02",
+        "place": "Venice Film Festival",
+        "note": "World premiere at the 83rd Venice International Film Festival",
+        "sources": [
+          {
+            "host": "sg.news.yahoo.com",
+            "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
+            "quote": "Danny Boyle’s ‘Ink’ received a five-minute standing ovation this evening at the Venice Film Festival."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-10",
+        "place": "New York City",
+        "note": "Early screening with Q&A in New York City",
+        "sources": [
+          {
+            "host": "collider.com",
+            "url": "https://collider.com/ink-screening-danny-boyle-netflix-q-and-a/",
+            "quote": "This special screening event will take place on Thursday, December 10th at the AMC Empire 25 ."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-11",
+        "place": "United States",
+        "note": "Theatrical release in the United States",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/12/ink-movie-danny-boyle-rupert-murdoch.html",
+            "quote": "Netflix will release the film in select US cinemas on December 11, 2026, before bringing it to its US and Latin American streaming platforms on January 8, 2027."
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136391219",
+            "quote": ""
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-01-08",
+        "place": "Netflix",
+        "note": "Releasing on Netflix in the United States",
+        "sources": [
+          {
+            "host": "sg.news.yahoo.com",
+            "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
+            "quote": "Netflix will release the film in U.S. cinemas on December 11 before it lands on the streamer on Jan 8."
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136391219",
+            "quote": ""
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-08",
+        "place": "United Kingdom",
+        "note": "Theatrical release in the United Kingdom",
+        "sources": [
+          {
+            "host": "sg.news.yahoo.com",
+            "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
+            "quote": "StudioCanal will release the film in the UK on Jan 8."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-08",
+        "place": "Latin America",
+        "note": "release in Latin America",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136391219",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-02-25",
+        "place": "Germany",
+        "note": "release in Germany",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136391219",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2026-12-25",
+      "leaking_from": "2026-12-11",
+      "everyone_knows_from": "2027-01-16",
+      "all_clear": "2027-01-29",
+      "first_out": "2026-12-11"
+    }
+  }
+}
