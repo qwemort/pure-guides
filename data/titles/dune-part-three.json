@@ -675,7 +675,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-06",
     "facts": [
       {
         "type": "merch_leak",
@@ -687,9 +687,14 @@
             "host": "comingsoon.net",
             "url": "https://www.comingsoon.net/movies/news/2232755-dune-part-three-imax-exclusive-collection",
             "quote": "IMAX has unveiled its Dune: Part Three x IMAX merchandise collection, featuring apparel inspired by the upcoming film."
+          },
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/movies/710048-dune-part-three-imax-exclusive-collection",
+            "quote": "IMAX has unveiled its Dune: Part Three x IMAX merchandise collection, featuring apparel inspired by the upcoming film."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "world_premiere",
@@ -720,6 +725,20 @@
         "status": "reported"
       },
       {
+        "type": "world_premiere",
+        "date": "2026-12-02",
+        "place": "Los Angeles, California",
+        "note": "World premiere postponed one day to December 2 due to flood warnings.",
+        "sources": [
+          {
+            "host": "cfjctoday.com",
+            "url": "https://cfjctoday.com/2026/12/01/dune-part-three-world-premiere-postponed-due-to-l-a-flood-warnings/",
+            "quote": "Warner Bros. has delayed the world premiere of Dune: Part Three by one day due to severe flood warnings in Los Angeles. The event, originally scheduled for Tuesday at TCL Chinese Theatre in Hollywood, will now take place Wednesday, December"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-12-04",
         "place": "India",
@@ -729,6 +748,20 @@
             "host": "bollywoodhungama.com",
             "url": "https://www.bollywoodhungama.com/news/international/dune-part-one-and-dune-part-two-to-re-release-in-india-on-december-4-with-exclusive-preview-of-dune-part-three/",
             "quote": "Dune: Part One and Dune: Part Two are set to return to cinemas across India on December 4 for a one-week re-release. The screenings will also feature an exclusive look at Dune: Part Three"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "review_embargo",
+        "date": "2026-12-09",
+        "place": "",
+        "note": "Review embargo lifts on December 9.",
+        "sources": [
+          {
+            "host": "english.mathrubhumi.com",
+            "url": "https://english.mathrubhumi.com/movies-music/news/dune-3-first-reactions-robert-pattinson-steals-the-show-timothee-chalamet-and-zendaya-earn-praise-lnlgkgnh",
+            "quote": "Full critics’ reviews are expected after the review embargo lifts on December 9."
           }
         ],
         "status": "reported"
@@ -757,9 +790,14 @@
             "host": "digitalspy.com",
             "url": "https://www.digitalspy.com/movies/a74332137/dune-3-runtime-how-long/",
             "quote": "Preview screenings begin at BFI IMAX in IMAX 70mm from 15 December."
+          },
+          {
+            "host": "uk.movies.yahoo.com",
+            "url": "https://uk.movies.yahoo.com/dune-part-three-world-premiere-104300363.html",
+            "quote": "Dune: Part Three is released in the UK on 15 December."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
@@ -785,6 +823,20 @@
             "host": "digitalspy.com",
             "url": "https://www.digitalspy.com/movies/a74332137/dune-3-runtime-how-long/",
             "quote": "Preview screenings begin at BFI IMAX in IMAX 70mm from 15 December."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-15",
+        "place": "Kenya",
+        "note": "Early screenings in Kenya begin on December 15.",
+        "sources": [
+          {
+            "host": "kbc.co.ke",
+            "url": "https://www.kbc.co.ke/dune-part-three-warns-of-messianism-in-sci-fi-trilogys-epic-end/",
+            "quote": "Early screenings of 'Dune: Part Three' in Kenya begin on December 15 before country wide release on December 18."
           }
         ],
         "status": "reported"
@@ -832,6 +884,20 @@
             "host": "absolutegeeks.com",
             "url": "https://www.absolutegeeks.com/tv-2/dune-part-three-lands-in-uae-cinemas-before-america-sees-it/",
             "quote": "That’s two days before the UAE release on 17 December, and three days before the film opens in the United States."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-17",
+        "place": "Singapore",
+        "note": "Theatrical release in Singapore.",
+        "sources": [
+          {
+            "host": "ibtimes.sg",
+            "url": "https://www.ibtimes.sg/dune-3-release-date-when-can-you-watch-it-singapore-us-uk-96988",
+            "quote": "Denis Villeneuve's Dune: Part Three is scheduled to open in Singapore on Dec. 17, 2026"
           }
         ],
         "status": "reported"
@@ -889,6 +955,25 @@
             "host": "digitalspy.com",
             "url": "https://www.digitalspy.com/movies/a74552132/dune-3-denis-villeneuve-deeply-disappointed-avengers-doomsday-box-office-clash/",
             "quote": "Dune: Part Three is released on 18 December in the UK."
+          },
+          {
+            "host": "ibtimes.sg",
+            "url": "https://www.ibtimes.sg/dune-3-release-date-when-can-you-watch-it-singapore-us-uk-96988",
+            "quote": "and in the U.S. and UK on Dec. 18."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-18",
+        "place": "Kenya",
+        "note": "Country-wide release in Kenya.",
+        "sources": [
+          {
+            "host": "kbc.co.ke",
+            "url": "https://www.kbc.co.ke/dune-part-three-warns-of-messianism-in-sci-fi-trilogys-epic-end/",
+            "quote": "Early screenings of 'Dune: Part Three' in Kenya begin on December 15 before country wide release on December 18."
           }
         ],
         "status": "reported"
@@ -910,7 +995,7 @@
     ],
     "threat": {
       "level": "leaking",
-      "whispers_from": "2026-11-30",
+      "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-02",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",

@@ -730,6 +730,20 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "",
+        "place": "India",
+        "note": "Set to release in India with dates yet to be announced",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/the-apothecary-diaries/274003/the-apothecary-diaries-movie-set-to-release-in-indian-theatres",
+            "quote": "The Apothecary Diaries, The Late Lady’s Treasure film is set to release in India, Crunchyroll has announced."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
@@ -739,6 +753,19 @@
       "everyone_knows_from": "2026-12-19",
       "all_clear": "2027-01-01",
       "first_out": "2026-12-11"
+    },
+    "weekly": {
+      "official_day": "wednesday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "in.ign.com",
+          "url": "https://in.ign.com/the-apothecary-diaries/274003/the-apothecary-diaries-movie-set-to-release-in-indian-theatres"
+        }
+      ]
     }
   },
   "run": {
