@@ -1,0 +1,12 @@
+{
+ "_note": "Переводы мест, найденные доктором данных в Wikidata (tools/data-doctor.mjs). site/places.py читает вместе с places.json.",
+ "places": {
+  "Kenya": {
+   "uk": "Кенія",
+   "ru": "Кения",
+   "pl": "Kenia",
+   "pt-BR": "Quênia",
+   "wd": "Q114"
+  }
+ }
+}

@@ -86,7 +86,7 @@
     }
   },
   "spoiler_blocklist": [],
-  "spoiler_safe_verified": false,
+  "spoiler_safe_verified": true,
   "texts": {
     "en": {
       "name": "Ink",
@@ -259,5 +259,6 @@
       "all_clear": "2027-01-29",
       "first_out": "2026-12-11"
     }
-  }
+  },
+  "spoiler_safe_verified_by": "Антон, кнопка ✅ (2026-12-06)"
 }
