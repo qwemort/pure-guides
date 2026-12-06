@@ -63,7 +63,7 @@ main.ms-title{max-width:1320px;padding:24px 32px 64px}
   main.ms-title{padding:16px 16px 48px}
   .ms-grid,.ms-col,.ms-rail{display:contents}
   .ms-grid{display:flex;flex-direction:column;gap:32px}
-  .ms-top{order:1}.ms-where{order:2}.ms-dates-card{order:3}.ms-words{order:4}.ms-read{order:5}.ms-ext{order:6}.ms-tgc{order:7}.ms-rel{order:8}
+  .ms-top{order:1}.ms-where{order:2}.ms-dates-card{order:3}.ms-tgc{order:4}.ms-words{order:5}.ms-read{order:6}.ms-ext{order:7}.ms-rel{order:8}
   .ms-cv{display:none}
   .ms-col>*,.ms-rail>*{min-width:0;max-width:100%}
   .ms-top h1{font-size:34px}
@@ -499,7 +499,7 @@ main.ms-strm{max-width:none;padding:0}
 /* 02.12.2026: ссылка на Telegram-канал «Де спойлер?» (только uk) */
 .ms-ftg{display:block;padding:12px 20px 16px;font-size:13px;font-weight:600;color:#F6D860;text-decoration:none}
 .ms-ftg:hover,.ms-ftg:focus-visible{text-decoration:underline}
-.ms-tgc{display:block;padding:14px 16px;border:1px solid var(--line,#d9dbd6);border-left:4px solid #F6D860;border-radius:0;color:inherit;text-decoration:none;font-size:14px;line-height:1.45}
+.ms-tgc{display:block;padding:14px 16px;border:1px solid #F6D860;background:rgba(246,216,96,.08);border-left:6px solid #F6D860;border-radius:0;color:inherit;text-decoration:none;font-size:14px;line-height:1.45}
 .ms-tgc b{display:block;margin-bottom:4px;font-size:15px}
 .ms-tgc:hover,.ms-tgc:focus-visible{background:rgba(246,216,96,.12)}
 /* 02.12.2026: углубление тонких страниц — блоки и вопросы внизу календаря, главной и /extension/ */

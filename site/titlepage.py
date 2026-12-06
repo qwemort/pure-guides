@@ -7,9 +7,10 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 try:   # 02.12.2026: ссылка-приглашение «site» в Telegram-канал (только uk-страницы)
-    TG_SITE = json.loads((R / 'data/channel-links.json').read_text(encoding='utf-8')).get('site', '')
+    _CL = json.loads((R / 'data/channel-links.json').read_text(encoding='utf-8'))
+    TG_SITE, TG_PL = _CL.get('site', ''), _CL.get('site_pl', '')
 except (OSError, ValueError):
-    TG_SITE = ''
+    TG_SITE = TG_PL = ''
 # Тайтлы с готовым списком ВНУТРИ расширения (28.11, Антон: «чтобы синхронизировалось везде»). Новые тайтлы сайта
 # попадают в расширение только со следующей версией — до тех пор страница честно говорит «добавь вручную».
 try:
@@ -25,6 +26,13 @@ FF = 'https://addons.mozilla.org/firefox/addon/pure-mute/?utm_source=mutespoiler
 
 
 def esc(s): return _e(str(s), quote=True)
+
+
+# 06.12.2026, Антон: ссылку на Telegram-канал выделить и на телефоне поднять выше (порядок в ms.css). uk и pl (из Польши больше всего кликов из поиска).
+TG_CARD = {
+    'uk': lambda: (f'<a class="ms-tgc" href="{esc(TG_SITE)}" rel="noopener"><b>Де спойлер? у Telegram</b>Пишемо, коли виходять рецензії, ранні покази й зливи, і до якої дати не сидіти в соцмережах →</a>' if TG_SITE else ''),
+    'pl': lambda: (f'<a class="ms-tgc" href="{esc(TG_PL)}" rel="noopener"><b>Gdzie spoiler? na Telegramie</b>Piszemy, kiedy wychodzą recenzje, wczesne pokazy i przecieki, i do kiedy lepiej nie wchodzić w social media →</a>' if TG_PL else ''),
+}
 
 
 def fmt(S, d, long=False, year=False):
@@ -211,7 +219,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
   <p>{(S["ext_p"] if in_ext(t["slug"]) or "ext_p_new" not in S else S["ext_p_new"]).format(name=esc(name))}</p>
   <a class="cta" href="{CH}{t["slug"]}">{esc(S["cta"])}</a>
   <small>{S["ext_small"].replace("<a>", f'<a href="{FF}{t["slug"]}">')}</small></div>
- {f'<a class="ms-tgc" href="{esc(TG_SITE)}" rel="noopener"><b>Де спойлер? у Telegram</b>Пишемо, коли виходять рецензії, ранні покази й зливи, і до якої дати не сидіти в соцмережах →</a>' if lang == 'uk' and TG_SITE else ''}
+ {TG_CARD.get(lang, lambda: '')()}
  <nav class="t-rel ms-rel" aria-label="{esc(M["more"])}"><p class="t-kicker">{esc(M["more"])}</p>{rel_html}</nav>
 </aside>
 </div>'''
