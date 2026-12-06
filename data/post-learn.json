@@ -43,7 +43,7 @@
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
    "mention": true,
-   "views": 459
+   "views": 465
   },
   {
    "date": "2026-12-04",
@@ -51,7 +51,8 @@
    "text": "серіал гаррі поттер виходить 25 грудня а спойлери по прогнозу підуть уже з 22-го, ще до виходу 🙃 дивишся в перший день чи потім?",
    "kind": "manual",
    "key": "manual:hook-hp-series",
-   "mention": true
+   "mention": true,
+   "views": 107
   },
   {
    "date": "2026-12-05",
@@ -63,12 +64,12 @@
   }
  ],
  "weights": {
-  "credits": 0.383,
-  "question": 0.392,
-  "relatable": 0.033,
-  "danger_now": -0.142,
-  "manual": 0.327
+  "credits": 0.377,
+  "question": 0.386,
+  "relatable": 0.03,
+  "danger_now": -0.143,
+  "manual": 0.264
  },
  "rejected": [],
- "median": 105
+ "median": 107
 }
