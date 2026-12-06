@@ -696,7 +696,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-06",
     "facts": [
       {
         "type": "release_country",
@@ -708,6 +708,25 @@
             "host": "note.com",
             "url": "https://note.com/usan_note/n/nf53995d4e026?hl=en",
             "quote": "'The Apothecary Diaries Movie: The Secret Treasure of the Late Consort' will be released on December 11, 2026"
+          },
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/the-apothecary-diaries-movie-reveals-stunning-new-trailer-ahead-of-december-11-release/",
+            "quote": "The Apothecary Diaries: The Late Lady's Treasure movie has released its final trailer ahead of its December 11, 2026, theatrical debut in Japan."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "",
+        "place": "India",
+        "note": "The movie is set to release in Indian theatres.",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/the-apothecary-diaries/274003/the-apothecary-diaries-movie-set-to-release-in-indian-theatres",
+            "quote": "The Apothecary Diaries, The Late Lady’s Treasure film is set to release in India, Crunchyroll has announced."
           }
         ],
         "status": "reported"

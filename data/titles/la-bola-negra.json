@@ -130,13 +130,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-05-21",
         "place": "Cannes Film Festival",
-        "note": "Premiered at the Cannes Film Festival",
+        "note": "World premiered at the Cannes Film Festival",
         "sources": [
           {
             "host": "yahoo.com",
@@ -147,10 +147,24 @@
         "status": "reported"
       },
       {
+        "type": "early_screening",
+        "date": "2026-10-15",
+        "place": "New York City",
+        "note": "Opened New York City LGBTQ+ film festival NewFest",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/festivals/la-bola-negra-open-lgbtq-film-festival-newfest-1236855957/",
+            "quote": "‘La Bola Negra’ to Open New York City LGBTQ+ Film Festival NewFest 'La Bola Negra' to Open New York City LGBTQ+ Film Festival NewFest &times; Plus Icon Film Plus Icon TV Plus Icon What To Watch Plus Icon Music Plus Icon Docs Plus Icon Digit"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Released theatrically in the United States",
+        "note": "Theatrical release in the United States",
         "sources": [
           {
             "host": "variety.com",
