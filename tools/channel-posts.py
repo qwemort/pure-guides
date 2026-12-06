@@ -411,7 +411,7 @@ SCHED = {0: (['soon'], ['week'], ['tip']),            # пн: что выход�
          3: (['episodes'], ['danger'], ['event']),
          4: (['event'], ['poll'], ['new']),
          5: (['episodes'], ['tip'], ['event']),
-         6: ([], ['soonnext'], [])}                   # нд: один пост
+         6: (['rise'], ['soonnext'], ['poll'])}       # нд: 3 поста (06.12, Антон: «выходные полные»)
 URGENT = {0: ['big0', 'event'], 1: ['big'], 2: ['event', 'level']}   # срочное занимает слот раньше расписания
 FALLBACK = ['level', 'new', 'rise', 'tip']
 RUBS = ('danger', 'soon', 'soonnext', 'tip', 'episodes', 'new', 'level', 'poll', 'week', 'rise')
@@ -534,10 +534,10 @@ def pick_for_slot(cand, done, today, slot):
         return not (r == 'big0' and slot != 0 and any(rub(k) == 'big0' for k in tday))
     wd = today.weekday()
     later = {g for sl in range(slot + 1, 3) for g in SCHED[wd][sl]} if slot != 1 else set()   # запасное не забирает то, что стоит позже (кроме главного слота: он важнее)
-    urgent = URGENT[slot] if wd != 6 or slot == 1 else ['big0']       # в воскресенье утром и вечером только день большого релиза
+    urgent = URGENT[slot]
     missed = [g for sl in range(slot) for g in SCHED[wd][sl] if g not in used_r]   # рубрику утра вытеснила срочная новость — переносим
     main = SCHED[wd][slot] + missed if slot == 1 else missed + SCHED[wd][slot]   # главный слот держит своё, перенос после
-    order = urgent + main + ([g for g in FALLBACK if g not in later] if wd != 6 else [])
+    order = urgent + main + [g for g in FALLBACK if g not in later] + [g for g in FALLBACK if g in later]   # 06.12: пустой слот хуже, чем рубрика, взятая раньше срока
     for n, g in enumerate(order):
         urg_event = g == 'event' and n < len(urgent)   # срочная новость — только если событие сегодня; остальные ждут своего слота
         got = sorted((p for p in cand if rub(p[1]) == g and ok(p) and (not urg_event or p[1].split('|')[2] == today.isoformat())), key=lambda p: p[0])
@@ -545,6 +545,14 @@ def pick_for_slot(cand, done, today, slot):
             return got[0]
     if not tday and slot >= 1:   # хотя бы один пост в день
         t = [p for p in cand if rub(p[1]) == 'tip' and ok(p)]
+        return t[0] if t else None
+    # 06.12, Антон «выходные полные»: слот не пустует — второй совет за день (другой, не повтор)
+    if tday:   # другой тайтл в запасной рубрике, даже если рубрика сегодня уже была
+        t = sorted((p for p in cand if rub(p[1]) in ('level', 'rise', 'new') and p[1] not in done and not (slugs_of(p[1]) & used_s)), key=lambda p: p[0])
+        if t:
+            return t[0]
+    if tday and [rub(k) for k in tday].count('tip') < 2:   # максимум 2 совета в день
+        t = [p for p in cand if rub(p[1]) == 'tip' and p[1] not in done]
         return t[0] if t else None
     return None
 
@@ -576,10 +584,11 @@ def main():
         for i in range(a.plan):
             d = today + dt.timedelta(days=i)
             glog = []
-            cand = guarded(posts_for(TITLES, d) + [tip(d, sim)], d, glog)
+            base = guarded(posts_for(TITLES, d), d, glog)
             for g in glog: print(f'  сторож {d}: {g}')
             row = []
             for sl in range(3):
+                cand = base + guarded([tip(d, sim)], d, [])   # совет выбирается с учётом уже вышедших сегодня (как в настоящем запуске)
                 p = pick_for_slot(cand, sim, d, sl)
                 if p:
                     sim[p[1]] = d.isoformat()

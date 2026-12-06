@@ -91,7 +91,7 @@ function hooks() {
         task: `люди питають, чи сидіти до кінця титрів. дай відповідь без жодних подробиць, що в сцені (відповідь: ${ans}). ти сам фільм НЕ дивився: відповідь із новин, не пиши «додивився», «перевірив за вас». з легким жартом, що можна не гуглити і не нарватися на переказ`, facts: `${nameOf(t)}: сцени після титрів — ${ans}` });
     }
     const w = t.intel?.weekly;
-    if (w && w.official_day === WD[new Date().getUTCDay()] && !(w.break_until && days(w.break_until) > 0))
+    if (w && w.official_day === WD[new Date().getUTCDay()] && !(w.break_until && days(w.break_until) > 0) && (d === null || d <= 0))   // 06.12: до выхода сериала «нова серія сьогодні» — неправда
       H.push({ kind: 'weekly_today', key: `weekly:${t.slug}:${TODAY}`, t, link: link(t),
         task: 'сьогодні нова серія. жарт про те, що читачі манги/ті, хто дивиться раніше, вже все знають і сидять у коментах. коротко', facts: `${nameOf(t)}: нова серія сьогодні (${w.platform || ''})` });
   }
