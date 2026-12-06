@@ -721,7 +721,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "facts": [
       {
         "type": "merch_leak",
@@ -755,6 +755,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "leak",
+        "date": "2026-11-17",
+        "place": "",
+        "note": "First look at LEGO minifigure leaked online",
+        "sources": [
+          {
+            "host": "thedirect.com",
+            "url": "https://thedirect.com/article/harry-potter-hbo-lego-dominic-mclaughlin-minifigure",
+            "quote": "A recent LEGO leak unveiled the first high-res look at the brand-new, redesigned minifigure of Dominic McLaughlin's Harry Potter"
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "merch_leak",
@@ -807,7 +821,7 @@
         "type": "merch_leak",
         "date": "",
         "place": "",
-        "note": "LEGO sets based on HBO series leaked for early 2027",
+        "note": "LEGO sets leaked for early 2027",
         "sources": [
           {
             "host": "notebookcheck.net",

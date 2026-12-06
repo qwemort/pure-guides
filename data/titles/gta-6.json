@@ -983,7 +983,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-04",
+    "checked": "2026-12-06",
     "facts": [
       {
         "type": "leak",
@@ -1094,6 +1094,48 @@
             "host": "depor.com",
             "url": "https://depor.com/en/us-local/what-time-does-gta-6-release-ps5-and-xbox-launch-times-and-preload-guide-us-uk-canada-australia-new-zealand-nnda-nnrt-noticia/",
             "quote": "New Zealand will be the first major market to unlock Rockstar’s long-awaited open-world game"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "Australia",
+        "note": "Released on PlayStation 5 and Xbox Series X|S",
+        "sources": [
+          {
+            "host": "depor.com",
+            "url": "https://depor.com/en/us-local/what-time-does-gta-6-release-ps5-and-xbox-launch-times-and-preload-guide-us-uk-canada-australia-new-zealand-nnda-nnrt-noticia/",
+            "quote": "Grand Theft Auto VI launches on Thursday, November 19, 2026, for PlayStation 5 and Xbox Series X|S"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "",
+        "place": "",
+        "note": "Early build leaks revealed progression and lifestyle systems",
+        "sources": [
+          {
+            "host": "pcquest.com",
+            "url": "https://www.pcquest.com/gaming/gta-6-online-early-build-leaks-reveal-an-improved-progression-and-lifestyle-system-12858757",
+            "quote": "A recent GTA 6 Online early build leak has revealed that the Online version of GTA 6 will feature an improved progression and lifestyle system"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-03",
+        "place": "",
+        "note": "Leak revealed assets for a potential third protagonist",
+        "sources": [
+          {
+            "host": "notebookcheck.net",
+            "url": "https://www.notebookcheck.net/GTA-6-leak-reveals-assets-for-3rd-protagonist-who-nearly-joined-Lucia-and-Jason.1467031.0.html",
+            "quote": "Now, a gamer has discovered possible assets for the character in a datamine leak."
           }
         ],
         "status": "reported"

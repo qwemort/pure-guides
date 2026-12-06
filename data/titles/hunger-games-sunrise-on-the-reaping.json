@@ -685,13 +685,13 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-06",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-10-28",
         "place": "London",
-        "note": "Early fan screening held in London",
+        "note": "UK fan screening held in London",
         "sources": [
           {
             "host": "deseret.com",
@@ -763,9 +763,14 @@
             "host": "25yearslatersite.com",
             "url": "https://25yearslatersite.com/film/news/the-hunger-games-sunrise-on-the-reaping-reviews-are-in-ahead-of-friday-s-release/",
             "quote": "The review embargo for The Hunger Games: Sunrise on the Reaping lifted on Tuesday, Nov. 17"
+          },
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/the-hunger-games-sunrise-on-the-reaping-mixed-rotten-tomatoes-ratings/",
+            "quote": "The embargo lifted on November 17, just days before the film arrives in theaters on November 20."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
