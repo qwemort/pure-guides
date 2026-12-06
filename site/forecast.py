@@ -239,6 +239,11 @@ def weekly_html(t, lang='en', today=None):
     if not w or w.get('official_day') not in WD:
         return ''
     today = today or date.today()
+    # Сериал ещё не вышел: «эта неделя» с «сегодня выход» — неправда (Гарри Поттер, 06.12). Блок появится с первого дня выхода.
+    i = t.get('intel') or {}
+    first = _d((i.get('threat') or {}).get('first_out') or '') or _d((t.get('release') or {}).get('date') or '')
+    if first and first > today:
+        return ''
     mon = today - timedelta(days=today.weekday())
     kind = l['kind_ch'] if 'manga' in (w.get('platform') or '').lower() else l['kind_ep']
     if w.get('break_until') and _d(w['break_until']) and _d(w['break_until']) > today:
