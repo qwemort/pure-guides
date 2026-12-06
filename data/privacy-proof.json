@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-06",
  "version": "1.5.1",
  "source_commit": "1e753477b2b6e1423ea0bda12cb5ee53e575189c",
  "probe_detected": true,
@@ -7,6 +7,7 @@
   "YouTube",
   "YouTube home",
   "Reddit",
+  "X",
   "extension popup",
   "extension welcome page"
  ],
@@ -16,5 +17,5 @@
   "passed": 238,
   "failed": 0
  },
- "run_url": "https://github.com/qwemort/pure-guides/actions/runs/47107864322"
+ "run_url": "https://github.com/qwemort/pure-guides/actions/runs/47646888686"
 }
