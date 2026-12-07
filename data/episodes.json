@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:34:16.978Z",
+ "generated": "2026-12-07T15:07:51.021Z",
  "titles": {
   "apothecary-diaries-movie": {
    "src": "anilist",
@@ -15,7 +15,7 @@
     ]
    ],
    "total": 1,
-   "fetched": "2026-12-07T05:31:18.095Z"
+   "fetched": "2026-12-07T15:05:13.975Z"
   },
   "bad-monkey": {
    "src": "tvmaze",
@@ -68,7 +68,7 @@
    ],
    "total": 10,
    "status": "Running",
-   "fetched": "2026-12-07T05:31:20.614Z"
+   "fetched": "2026-12-07T15:05:16.620Z"
   },
   "black-clover": {
    "src": "anilist",
@@ -112,7 +112,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-07T05:31:23.154Z"
+   "fetched": "2026-12-07T15:05:19.219Z"
   },
   "black-doves": {
    "src": "tvmaze",
@@ -149,7 +149,7 @@
    ],
    "total": 6,
    "status": "To Be Determined",
-   "fetched": "2026-12-07T05:31:24.424Z"
+   "fetched": "2026-12-07T15:05:20.523Z"
   },
   "blade-runner-2099": {
    "src": "tvmaze",
@@ -194,7 +194,7 @@
    ],
    "total": 8,
    "status": "To Be Determined",
-   "fetched": "2026-12-07T05:31:25.694Z"
+   "fetched": "2026-12-07T15:05:21.826Z"
   },
   "blue-box": {
    "src": "anilist",
@@ -242,7 +242,7 @@
     ]
    ],
    "total": 12,
-   "fetched": "2026-12-07T05:31:28.249Z"
+   "fetched": "2026-12-07T15:05:24.465Z"
   },
   "detective-conan": {
    "src": "anilist",
@@ -302,7 +302,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-07T05:31:35.124Z"
+   "fetched": "2026-12-07T15:05:31.455Z"
   },
   "dune-prophecy": {
    "src": "tvmaze",
@@ -339,7 +339,7 @@
    ],
    "total": 6,
    "status": "Running",
-   "fetched": "2026-12-07T05:31:36.666Z"
+   "fetched": "2026-12-07T15:05:33.062Z"
   },
   "exiled-heavy-knight": {
    "src": "anilist",
@@ -387,7 +387,7 @@
     ]
    ],
    "total": 26,
-   "fetched": "2026-12-07T05:31:39.211Z"
+   "fetched": "2026-12-07T15:05:35.660Z"
   },
   "firefly-wedding": {
    "src": "anilist",
@@ -435,7 +435,7 @@
     ]
    ],
    "total": 12,
-   "fetched": "2026-12-07T05:31:41.742Z"
+   "fetched": "2026-12-07T15:05:38.256Z"
   },
   "frieren": {
    "src": "anilist",
@@ -446,7 +446,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": null,
-   "fetched": "2026-12-07T05:31:44.273Z"
+   "fetched": "2026-12-07T15:05:40.881Z"
   },
   "gundam-seed-freedom-zero": {
    "src": "anilist",
@@ -462,7 +462,7 @@
     ]
    ],
    "total": 1,
-   "fetched": "2026-12-07T05:32:36.857Z"
+   "fetched": "2026-12-07T15:06:33.612Z"
   },
   "house-of-the-dragon": {
    "src": "tvmaze",
@@ -507,7 +507,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-07T05:32:39.061Z"
+   "fetched": "2026-12-07T15:06:35.870Z"
   },
   "jujutsu-kaisen": {
    "src": "anilist",
@@ -518,7 +518,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": null,
-   "fetched": "2026-12-07T05:32:42.453Z"
+   "fetched": "2026-12-07T15:06:39.352Z"
   },
   "kaiju-no-8": {
    "src": "anilist",
@@ -529,7 +529,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": 1,
-   "fetched": "2026-12-07T05:32:44.951Z"
+   "fetched": "2026-12-07T15:06:41.937Z"
   },
   "mashle": {
    "src": "anilist",
@@ -565,7 +565,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-07T05:32:47.470Z"
+   "fetched": "2026-12-07T15:06:44.591Z"
   },
   "neuromancer": {
    "src": "tvmaze",
@@ -582,7 +582,7 @@
    ],
    "total": 1,
    "status": "In Development",
-   "fetched": "2026-12-07T05:32:49.005Z"
+   "fetched": "2026-12-07T15:06:46.200Z"
   },
   "one-piece": {
    "src": "anilist",
@@ -642,7 +642,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-07T05:32:51.542Z"
+   "fetched": "2026-12-07T15:06:48.780Z"
   },
   "one-punch-man": {
    "src": "anilist",
@@ -678,7 +678,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-07T05:32:54.059Z"
+   "fetched": "2026-12-07T15:06:51.382Z"
   },
   "only-murders-in-the-building": {
    "src": "tvmaze",
@@ -731,7 +731,7 @@
    ],
    "total": 10,
    "status": "Running",
-   "fetched": "2026-12-07T05:32:55.618Z"
+   "fetched": "2026-12-07T15:06:52.988Z"
   },
   "overgeared": {
    "src": "anilist",
@@ -771,7 +771,7 @@
     ]
    ],
    "total": 12,
-   "fetched": "2026-12-07T05:32:58.136Z"
+   "fetched": "2026-12-07T15:06:55.588Z"
   },
   "percy-jackson": {
    "src": "tvmaze",
@@ -816,7 +816,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-07T05:32:59.416Z"
+   "fetched": "2026-12-07T15:06:56.889Z"
   },
   "reincarnated-as-a-sword": {
    "src": "anilist",
@@ -860,7 +860,7 @@
     ]
    ],
    "total": 12,
-   "fetched": "2026-12-07T05:33:02.598Z"
+   "fetched": "2026-12-07T15:07:00.110Z"
   },
   "rings-of-power": {
    "src": "tvmaze",
@@ -905,7 +905,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-07T05:33:03.879Z"
+   "fetched": "2026-12-07T15:07:01.413Z"
   },
   "sakamoto-days": {
    "src": "anilist",
@@ -941,7 +941,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-07T05:33:06.397Z"
+   "fetched": "2026-12-07T15:07:03.999Z"
   },
   "sekiro-no-defeat": {
    "src": "anilist",
@@ -952,7 +952,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": 8,
-   "fetched": "2026-12-07T05:33:08.910Z"
+   "fetched": "2026-12-07T15:07:06.620Z"
   },
   "severance": {
    "src": "tvmaze",
@@ -1005,7 +1005,7 @@
    ],
    "total": 10,
    "status": "Running",
-   "fetched": "2026-12-07T05:33:10.437Z"
+   "fetched": "2026-12-07T15:07:08.230Z"
   },
   "shangri-la-frontier": {
    "src": "anilist",
@@ -1041,7 +1041,7 @@
     ]
    ],
    "total": null,
-   "fetched": "2026-12-07T05:34:01.338Z"
+   "fetched": "2026-12-07T15:07:35.113Z"
   },
   "solo-leveling": {
    "src": "anilist",
@@ -1052,7 +1052,7 @@
    "status": "NOT_YET_RELEASED",
    "eps": [],
    "total": 1,
-   "fetched": "2026-12-07T05:34:03.888Z"
+   "fetched": "2026-12-07T15:07:37.714Z"
   },
   "the-boys": {
    "src": "tvmaze",
@@ -1097,7 +1097,7 @@
    ],
    "total": 8,
    "status": "Ended",
-   "fetched": "2026-12-07T05:34:05.448Z"
+   "fetched": "2026-12-07T15:07:39.314Z"
   },
   "the-chosen": {
    "src": "tvmaze",
@@ -1134,7 +1134,7 @@
    ],
    "total": 6,
    "status": "Running",
-   "fetched": "2026-12-07T05:34:07.379Z"
+   "fetched": "2026-12-07T15:07:41.265Z"
   },
   "the-gilded-age": {
    "src": "tvmaze",
@@ -1179,7 +1179,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-07T05:34:08.659Z"
+   "fetched": "2026-12-07T15:07:42.565Z"
   },
   "the-hunting-wives": {
    "src": "tvmaze",
@@ -1224,7 +1224,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-07T05:34:09.937Z"
+   "fetched": "2026-12-07T15:07:43.864Z"
   },
   "the-institute": {
    "src": "tvmaze",
@@ -1269,7 +1269,7 @@
    ],
    "total": 8,
    "status": "Running",
-   "fetched": "2026-12-07T05:34:11.855Z"
+   "fetched": "2026-12-07T15:07:45.815Z"
   },
   "the-last-of-us": {
    "src": "tvmaze",
@@ -1310,7 +1310,7 @@
    ],
    "total": 7,
    "status": "Running",
-   "fetched": "2026-12-07T05:34:13.134Z"
+   "fetched": "2026-12-07T15:07:47.115Z"
   },
   "tokyo-revengers": {
    "src": "anilist",
@@ -1358,7 +1358,7 @@
     ]
    ],
    "total": 13,
-   "fetched": "2026-12-07T05:34:15.699Z"
+   "fetched": "2026-12-07T15:07:49.719Z"
   },
   "yellowjackets": {
    "src": "tvmaze",
@@ -1411,7 +1411,7 @@
    ],
    "total": 10,
    "status": "Running",
-   "fetched": "2026-12-07T05:34:16.978Z"
+   "fetched": "2026-12-07T15:07:51.020Z"
   }
  }
 }
