@@ -322,7 +322,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-07",
     "facts": [
       {
         "type": "world_premiere",
@@ -334,9 +334,14 @@
             "host": "collider.com",
             "url": "https://collider.com/the-boys-spin-off-vought-rising-2027-release-window/",
             "quote": "Vought Rising premieres on Prime Video in 2027."
+          },
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/12/06/vought-rising-trailer-explained-the-boys-gen-v-connection.html",
+            "quote": "The series will premiere exclusively on Prime Video on March 3, 2027, and will be available in more than 240 countries and territories."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": null

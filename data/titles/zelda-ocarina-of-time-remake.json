@@ -287,53 +287,14 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "facts": [
-      {
-        "type": "review_embargo",
-        "date": "2026-11-04",
-        "place": "",
-        "note": "review embargo lifted",
-        "sources": [
-          {
-            "host": "happygamer.com",
-            "url": "https://happygamer.com/ocarina-of-time-remake-review-scores-171186/",
-            "quote": "Genki_JPN rounded up the scores on X on Wednesday, November 4, and the numbers are high."
-          },
-          {
-            "host": "forbes.com",
-            "url": "https://www.forbes.com/sites/paultassi/2026/11/04/the-legend-of-zelda-ocarina-of-time-remake-metacritic-review-score-is-historic/",
-            "quote": "The review embargo for the new remake has lifted, and it is no great surprise that it is putting up incredible scores"
-          }
-        ],
-        "status": "confirmed"
-      },
       {
         "type": "release_country",
         "date": "2026-11-05",
-        "place": "Nintendo Switch 2",
-        "note": "Releases exclusively on Switch 2 on November 5, 2026",
+        "place": "United States",
+        "note": "Remake released on Nintendo Switch 2 on November 5, 2026",
         "sources": [
-          {
-            "host": "beebom.com",
-            "url": "https://beebom.com/the-legend-of-zelda-ocarina-of-time-remake-release-time-date/",
-            "quote": "The Legend of Zelda: Ocarina of Time releases exclusively on Switch 2 on November 5, 2026, at 12 AM ET."
-          },
-          {
-            "host": "collider.com",
-            "url": "https://collider.com/the-legend-of-zelda-ocarina-of-time-remake-release-date-nintendo/",
-            "quote": "After much speculation, the new and improved Ocarina of Time is now set to arrive on November 5."
-          },
-          {
-            "host": "ign.com",
-            "url": "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-global-release-times",
-            "quote": "Ocarina of Time is expected to launch at midnight local time globally on November 5"
-          },
-          {
-            "host": "gosugamers.net",
-            "url": "https://www.gosugamers.net/entertainment/news/79121-the-legend-of-zelda-ocarina-of-time-remake-reveals-gameplay-release-date-and-pricing",
-            "quote": "Nintendo also revealed a release date and pricing for the remake, which is launching on 5 November, 2026."
-          },
           {
             "host": "thebiglead.com",
             "url": "https://www.thebiglead.com/zelda-ocarina-of-time-switch-2-release-date/",

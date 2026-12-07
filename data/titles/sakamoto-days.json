@@ -301,8 +301,22 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "facts": [
+      {
+        "type": "early_screening",
+        "date": "2027-01-09",
+        "place": "TOHO Cinemas Shinjuku",
+        "note": "Advance screening for the second installment",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/sakamoto-days-season-2-trailer-130000000.html",
+            "quote": "An advance screening for the second installment was also announced for January 9 at TOHO Cinemas Shinjuku"
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2027-01-18",
@@ -373,10 +387,10 @@
     "threat": {
       "level": "quiet",
       "whispers_from": "2027-01-04",
-      "leaking_from": "2027-01-15",
+      "leaking_from": "2027-01-09",
       "everyone_knows_from": "2027-01-26",
       "all_clear": "2027-02-08",
-      "first_out": "2027-01-18"
+      "first_out": "2027-01-09"
     },
     "weekly": {
       "official_day": "monday",

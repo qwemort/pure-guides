@@ -145,8 +145,22 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2026-09-04",
+        "place": "Telluride Film Festival",
+        "note": "World premiere at Telluride Film Festival",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/news/andrew-scott-elsinore-oscars-best-actor-telluride-1236847561/",
+            "quote": "which had its world premiere Friday night at the Telluride Film Festival, is somehow both"
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-11-20",

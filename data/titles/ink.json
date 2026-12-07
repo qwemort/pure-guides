@@ -140,18 +140,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-07",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-02",
         "place": "Venice Film Festival",
-        "note": "World premiere at the 83rd Venice International Film Festival",
+        "note": "World premiere at the Venice Film Festival",
         "sources": [
           {
             "host": "sg.news.yahoo.com",
             "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
-            "quote": "Danny Boyle’s ‘Ink’ received a five-minute standing ovation this evening at the Venice Film Festival."
+            "quote": "Danny Boyle’s ‘Ink’ Earns Five-Minute Ovation At Venice World Premiere"
           }
         ],
         "status": "reported"
@@ -235,6 +235,25 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-01-08",
+        "place": "Netflix",
+        "note": "Streaming release on Netflix in the US",
+        "sources": [
+          {
+            "host": "sg.news.yahoo.com",
+            "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
+            "quote": "Netflix will release the film in U.S. cinemas on December 11 before it lands on the streamer on Jan 8."
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136391219",
+            "quote": ""
+          }
+        ],
+        "status": "confirmed"
       },
       {
         "type": "release_country",

@@ -131,7 +131,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-07",
     "facts": [
       {
         "type": "world_premiere",
@@ -151,15 +151,20 @@
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Theatrical release in the United States",
+        "note": "Theatrical release date in the United States",
         "sources": [
           {
             "host": "sundayguardianlive.com",
             "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
             "quote": "You Can See Everything is releasing on October 16."
+          },
+          {
+            "host": "bollywoodhungama.com",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-you-cannot-see-everything-in-you-can-see-everything-cbfc-censors-12-seconds-nudity-visual-despite-a-certificate/",
+            "quote": "You Can See Everything was released theatrically in most markets on October 16 and has grossed $107 million against a $7 million production budget."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",

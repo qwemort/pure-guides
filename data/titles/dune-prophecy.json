@@ -319,8 +319,22 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-07",
     "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-12-18",
+        "place": "cinemas",
+        "note": "Dune: Part Three scheduled to arrive in cinemas",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/30/dune-prophecy-season-2-release-and-dune-part-three-connection.html",
+            "quote": "Dune: Part Three, Denis Villeneuve's next film, which is scheduled to arrive in cinemas on December 18, 2026."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "world_premiere",
         "date": "",

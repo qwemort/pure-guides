@@ -291,7 +291,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "facts": [
       {
         "type": "release_country",
@@ -317,9 +317,14 @@
             "host": "aol.com",
             "url": "https://www.aol.com/articles/bad-monkey-lands-season-2-140000000.html",
             "quote": "Season 2 of the Vince Vaughn-led mystery \"Bad Monkey\" will premiere Wednesday, December 2 on Apple TV"
+          },
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/07/bad-monkey-season-2-release-date-apple-tv.html",
+            "quote": "The hit crime-comedy series will return exclusively on Apple TV+ with a 10-episode run premiering weekly through February 2027"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": null,
@@ -340,7 +345,6 @@
   "run": {
     "state": "ongoing",
     "ended": null,
-    "source": "tvmaze",
-    "checked": "2026-12-03"
+    "source": "wikidata"
   }
 }

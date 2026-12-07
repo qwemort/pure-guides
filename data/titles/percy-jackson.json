@@ -309,7 +309,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "facts": [
       {
         "type": "world_premiere",
@@ -343,6 +343,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-20",
+        "place": "United States",
+        "note": "Season 3 premiered on Disney+ and Hulu in the U.S.",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/percy-jackson-and-the-olympians-season-3-release-date-cast-plot-trailer/",
+            "quote": "Disney has officially scheduled Season 3 for Friday, November 20, 2026, with a two-episode premiere on Disney+ and Hulu in the United States."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": null,

@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-07",
     "facts": [
       {
         "type": "release_country",
@@ -339,9 +339,14 @@
             "host": "comicbook.com",
             "url": "https://comicbook.com/anime/news/new-one-punch-man-season-3-trailer-confirms-release-date-for-2027-return-watch-now/",
             "quote": "One-Punch Man Season 3 Part 2 will be making its debut in Japan on January 9th"
+          },
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/one-punch-man-season-3-part-2-new-trailer-january-2027-release-date/",
+            "quote": "The second cour will begin airing in Japan on January 9, 2027, with new footage featuring Saitama, Garou, Tatsumaki, and the Monster Association."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "world_premiere",
@@ -358,13 +363,20 @@
         "status": "reported"
       }
     ],
-    "threat": null,
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2026-12-26",
+      "leaking_from": "2027-01-06",
+      "everyone_knows_from": "2027-01-17",
+      "all_clear": "2027-01-30",
+      "first_out": "2027-01-09"
+    },
     "weekly": {
       "official_day": "saturday",
       "platform": "TV Tokyo",
       "leak_day": "",
       "scan_day": "",
-      "break_until": "2027-01-09",
+      "break_until": "",
       "sources": [
         {
           "host": "fandomwire.com",

@@ -314,29 +314,55 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
+    "checked": "2026-12-07",
     "facts": [
       {
-        "type": "platform_later",
-        "date": "2026-00-00",
-        "place": "Crunchyroll",
-        "note": "Crunchyroll to stream the Chainsaw Man anime film in spring",
+        "type": "merch_leak",
+        "date": "2026-12-01",
+        "place": "",
+        "note": "Preorders for Aki Hayakawa figure opened",
         "sources": [
           {
-            "host": "animenewsnetwork.com",
-            "url": "https://www.animenewsnetwork.com/news/2026-02-10/crunchyroll-to-stream-chainsaw-man-reze-arc-anime-film-in-spring/.234000",
-            "quote": "Crunchyroll to Stream Chainsaw Man: Reze Arc Anime Film in Spring"
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/chainsaw-man-brings-back-aki-hayakawa-2027-figure/",
+            "quote": "Preorders opened on December 1, 2026, with a Japanese retail price of ¥9,900"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "",
+        "place": "Japan",
+        "note": "Aki Hayakawa figure re-release scheduled for July 2027",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/chainsaw-man-brings-back-aki-hayakawa-2027-figure/",
+            "quote": "Aki Hayakawa's S.H.Figuarts figure is scheduled for a July 2027 re-release."
           }
         ],
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "tuesday",
+      "platform": "Manga Plus (manga)",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "fandomwire.com",
+          "url": "https://fandomwire.com/chainsaw-man-brings-back-aki-hayakawa-2027-figure/"
+        }
+      ]
+    }
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
-    "source": "anilist",
-    "checked": "2026-12-03"
+    "source": "wikidata"
   }
 }

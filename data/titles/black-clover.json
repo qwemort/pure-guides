@@ -327,55 +327,27 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "facts": [
       {
         "type": "release_country",
         "date": "2026-09-21",
-        "place": "Canada",
-        "note": "Black Clover Season 2 Episode 1 premiered theatrically in Canada.",
+        "place": "Canada and United States",
+        "note": "The season premiere had a limited theatrical release in North America.",
         "sources": [
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
-            "quote": "Black Clover Season 2 Episode 1 premiered theatrically in a limited release in both Canada and the United States on September 21 as part of Crunchyroll's Anime Night."
+            "quote": "Black Clover Season 2 Episode 1 premiered theatrically in a limited release in both Canada and the United States on September 21"
           }
         ],
         "status": "reported"
       },
       {
-        "type": "release_country",
-        "date": "2026-09-21",
-        "place": "United States",
-        "note": "Black Clover Season 2 Episode 1 premiered theatrically in the United States.",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
-            "quote": "Black Clover Season 2 Episode 1 premiered theatrically in a limited release in both Canada and the United States on September 21 as part of Crunchyroll's Anime Night."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-03",
-        "place": "Japan",
-        "note": "Black Clover Season 2 began broadcasting on Japanese TV.",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/black-clover-asta-true-devil-union-form/",
-            "quote": "Black Clover Season 2 officially began , and with weekly episodes, fans can simply not get enough of the series."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
+        "type": "platform_later",
         "date": "2026-10-04",
-        "place": "Japan",
-        "note": "Anime Times, Lemino, U-NEXT, and Anime Hodai premiere date.",
+        "place": "U-NEXT",
+        "note": "Streaming on Anime Times, Lemino, U-NEXT, and Anime Hodai.",
         "sources": [
           {
             "host": "aol.com",
@@ -386,29 +358,15 @@
         "status": "reported"
       },
       {
-        "type": "release_country",
-        "date": "2026-10-07",
-        "place": "Japan",
-        "note": "BS TV Tokyo premiere date for Black Clover Season 2.",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
-            "quote": "BS TV Tokyo comes on air on October 7."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
+        "type": "platform_later",
         "date": "2026-10-08",
-        "place": "Japan",
-        "note": "Streaming platforms start streaming the anime in Japan.",
+        "place": "Prime Video",
+        "note": "Streaming on Amazon Prime Video, Disney+, Hulu, and ABEMA.",
         "sources": [
           {
             "host": "aol.com",
             "url": "https://www.aol.com/articles/black-clover-season-2-episode-163000000.html",
-            "quote": "Amazon Prime Video, Disney+, Hulu, and ABEMA start streaming the anime on October 8."
+            "quote": "Meanwhile, Amazon Prime Video, Disney+, Hulu, and ABEMA start streaming the anime on October 8."
           }
         ],
         "status": "reported"
@@ -446,7 +404,6 @@
   "run": {
     "state": "ongoing",
     "ended": null,
-    "source": "anilist",
-    "checked": "2026-12-03"
+    "source": "wikidata"
   }
 }

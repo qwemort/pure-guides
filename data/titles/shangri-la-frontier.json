@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-07",
     "facts": [
       {
         "type": "world_premiere",
@@ -358,7 +358,20 @@
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "sunday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "in.ign.com",
+          "url": "https://in.ign.com/shangri-la-frontier/272126/shangri-la-frontier-season-3-has-set-its-2027-release-date"
+        }
+      ]
+    }
   },
   "run": {
     "state": "ongoing",

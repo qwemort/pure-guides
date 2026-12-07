@@ -313,8 +313,79 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
-    "facts": [],
+    "checked": "2026-12-07",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-12-03",
+        "place": "Netflix",
+        "note": "Premieres globally on Netflix on December 3, 2026",
+        "sources": [
+          {
+            "host": "readersfusion.com",
+            "url": "https://www.readersfusion.com/entertainment/pride-and-prejudice-netflix-release-date-cast-episodes-how-to-watch/",
+            "quote": "Netflix's Pride and Prejudice , a new six-part adaptation starring Emma Corrin as Elizabeth Bennet and Jack Lowden as Mr Darcy, premieres on Thursday, December 3, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-03",
+        "place": "United States",
+        "note": "Releases in the United States on December 3, 2026",
+        "sources": [
+          {
+            "host": "ibtimes.sg",
+            "url": "https://www.ibtimes.sg/pride-prejudice-netflix-release-time-when-watch-all-6-episodes-96977",
+            "quote": "That corresponds to 12:01 a.m. Pacific Time and 3:01 a.m. Eastern Time in the United States."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-03",
+        "place": "United Kingdom",
+        "note": "Releases in the United Kingdom on December 3, 2026",
+        "sources": [
+          {
+            "host": "ibtimes.sg",
+            "url": "https://www.ibtimes.sg/pride-prejudice-netflix-release-time-when-watch-all-6-episodes-96977",
+            "quote": "The series becomes available in the UK at 8:01 a.m. GMT on Dec. 3."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-03",
+        "place": "United Arab Emirates",
+        "note": "Releases on Netflix in the UAE on December 3, 2026",
+        "sources": [
+          {
+            "host": "tbreak.com",
+            "url": "https://tbreak.com/where-to-watch-pride-and-prejudice-mini-series-in-the-uae-netflix/",
+            "quote": "Pride and Prejudice is listed on Netflix UAE from 3 December 2026, rated 13+ and included with a subscription."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-03",
+        "place": "India",
+        "note": "Releases in India on December 3, 2026",
+        "sources": [
+          {
+            "host": "herzindagi.com",
+            "url": "https://www.herzindagi.com/tv-ott/pride-and-prejudice-6-episode-series-when-and-where-to-watch-cast-plot-and-steps-to-download-article-1073262",
+            "quote": "In India, it will be available from 01:31 PM IST on December 3, like most Netflix global releases."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
     "threat": null
   },
   "run": {

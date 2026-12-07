@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-07",
     "facts": [
       {
         "type": "early_screening",
@@ -344,24 +344,24 @@
         "status": "reported"
       },
       {
-        "type": "release_country",
+        "type": "world_premiere",
         "date": "2026-10-11",
         "place": "Japan",
         "note": "Japanese broadcast premiere on Fuji TV",
         "sources": [
           {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/dragon-ball-super-beerus-release-105209000.html",
-            "quote": "Dragon Ball Super: Beerus premiered on October 11, 2026, with two episodes released so far."
+            "host": "outlookindia.com",
+            "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
+            "quote": "Its Japanese broadcast is scheduled to begin on October 11"
           }
         ],
         "status": "reported"
       },
       {
-        "type": "release_country",
+        "type": "platform_later",
         "date": "2026-10-17",
-        "place": "United States",
-        "note": "Netflix release in the United States",
+        "place": "Netflix",
+        "note": "Netflix US release date",
         "sources": [
           {
             "host": "superherohype.com",
@@ -391,6 +391,20 @@
         "status": "confirmed"
       },
       {
+        "type": "platform_later",
+        "date": "2026-11-12",
+        "place": "United States, Canada, Australia, New Zealand, Latin America",
+        "note": "English, Spanish, and Portuguese dubs begin streaming on Crunchyroll",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/dragon-ball-super-beerus-episode-7-release-date/",
+            "quote": "Toei Animation and Crunchyroll confirmed that the English, Spanish, and Portuguese dubs began streaming exclusively on the platform on November 12, 2026"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "",
         "place": "India",
@@ -400,6 +414,20 @@
             "host": "outlookindia.com",
             "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
             "quote": "Netflix India will stream the anime, with episode details still unconfirmed."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "",
+        "place": "",
+        "note": "Figurines and T-shirts offered with Burger King meals in Cyprus",
+        "sources": [
+          {
+            "host": "ua.news",
+            "url": "https://ua.news/en/world/burger-king-zapustiv-na-kipri-tematichne-meniu-dragon-ball-super",
+            "quote": "Customers can receive one of six Dragon Ball Super character figurines: Goku, Super Saiyan God Super Saiyan Goku, Vegeta, Super Saiyan God Super Saiyan Vegeta, Piccolo, or Beerus. Dragon Ball Super-designed T-shirts are also offered"
           }
         ],
         "status": "reported"

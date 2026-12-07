@@ -314,32 +314,32 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-07",
     "facts": [
       {
-        "type": "release_country",
+        "type": "platform_later",
         "date": "2026-09-05",
-        "place": "Japan",
-        "note": "First episode of Narumi's Week at Work premieres in Japan",
-        "sources": [
-          {
-            "host": "polygon.com",
-            "url": "https://www.polygon.com/kaiju-no-8-new-season-narumis-week-at-work/",
-            "quote": "The first episode of Kaiju No. 8: Narumi's Week at Work premieres on Sept. 5, with the remaining three episodes arriving weekly on Sept. 12, Sept. 19, and Sept. 26. In Japan, the episodes will premiere on Saturdays at 8 p.m. JST on TOHO ani"
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-09-05",
-        "place": "United States",
-        "note": "Crunchyroll streams the short anime on release day in United States",
+        "place": "Crunchyroll",
+        "note": "Crunchyroll streams the short anime same day, at 7 a.m. EDT",
         "sources": [
           {
             "host": "polygon.com",
             "url": "https://www.polygon.com/kaiju-no-8-new-season-narumis-week-at-work/",
             "quote": "For viewers in the United States, expect new episodes to drop at 7 a.m. EDT."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-09-05",
+        "place": "Japan",
+        "note": "First episode premieres on TOHO animation's YouTube channel",
+        "sources": [
+          {
+            "host": "polygon.com",
+            "url": "https://www.polygon.com/kaiju-no-8-new-season-narumis-week-at-work/",
+            "quote": "The first episode of Kaiju No. 8: Narumi's Week at Work premieres on Sept. 5"
           }
         ],
         "status": "reported"
@@ -354,6 +354,20 @@
             "host": "hypebeast.com",
             "url": "https://hypebeast.com/fr/2026/10/production-i-g-kaiju-no-8-the-final-mission-anime-film-opening-2027-release-info",
             "quote": "Le film sortira officiellement au Japon dans le courant de l'année 2027."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "",
+        "place": "Japan",
+        "note": "Final movie scheduled to hit theaters in Japan next year",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/kaiju-no-8-anime-to-end-with-final-movie-in-2027-watch-first-look-teaser/",
+            "quote": "A new update from TOHO Animation has now revealed this final project to be a new feature film, and it's scheduled to hit theaters in Japan next year."
           }
         ],
         "status": "reported"
