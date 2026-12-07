@@ -34,7 +34,7 @@
    "kind": "danger_now",
    "key": "danger:blade-runner-2099",
    "mention": true,
-   "views": 17
+   "views": 18
   },
   {
    "date": "2026-12-03",
@@ -43,7 +43,7 @@
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
    "mention": true,
-   "views": 465
+   "views": 468
   },
   {
    "date": "2026-12-04",
@@ -52,7 +52,7 @@
    "kind": "manual",
    "key": "manual:hook-hp-series",
    "mention": true,
-   "views": 107
+   "views": 108
   },
   {
    "date": "2026-12-05",
@@ -60,16 +60,17 @@
    "text": "що бісить більше: спойлер у назві відео чи в коментах під трейлером?",
    "kind": "manual",
    "key": "manual:hook-title-vs-comments",
-   "mention": true
+   "mention": true,
+   "views": 143
   }
  ],
  "weights": {
-  "credits": 0.377,
-  "question": 0.386,
-  "relatable": 0.03,
-  "danger_now": -0.143,
-  "manual": 0.264
+  "credits": 0.374,
+  "question": 0.383,
+  "relatable": 0.029,
+  "danger_now": -0.141,
+  "manual": 0.238
  },
  "rejected": [],
- "median": 107
+ "median": 108
 }
