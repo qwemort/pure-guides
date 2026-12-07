@@ -1,116 +1,130 @@
-# Новости для Claude — 2026-11-30
+# Новости для Claude — 2026-12-07
 
 Собрано из открытых RSS за последние 8 дней (tools/news-digest.py, раз в неделю). Не постится никуда.
 Как использовать: найти инфоповоды для Антона (утечки GTA, ПК-версия, финалы, переносы), предложить тексты в чате, обновить страницы pure-guides, если факт изменился.
 
-## GTA 6 / Rockstar (103)
-- **24.11 · GameSpot** — [Call Of Duty’s 19-Year Sales Streak Continues](https://www.gamespot.com/articles/call-of-dutys-19-year-sales-streak-continues/) _(GTA, Gears of War: E-Day, утечка/спойлер/дата)_
-  Circana has released its latest monthly sales report for the US video game industry, and in terms of game sales, Call of Duty: Modern Warfare 4 led the way. It was the No. 1 best-selling game of October 2026, and that's…
-- **24.11 · Rock Paper Shotgun** — ["Game feel is impossible to copy": CEO of Probably Stolen publisher tinyBuild says devs "shouldn't be afraid" of AI clones](https://www.rockpapershotgun.com/game-feel-is-impossible-to-copy-ceo-of-probably-stolen-publisher-tinybuild-says-devs-shouldnt-be-afraid-of-ai-clones) _(GTA, GTA VI, утечка/спойлер/дата)_
-  GenAI game clones are apparently becoming a real enough threat to the industry that Take-Two CEO Strauss Zelnick pre-warned "this is likely to invade our business to a greater or lesser extent," while threatening legal …
-- **30.11 · GameSpot** — [GTA 6’s New Patch May Have Killed An Xbox 60fps Trick](https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/) _(GTA, утечка/спойлер/дата)_
-  Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues. This week’s new GTA 6 01.003.000 update takes aim at them, but the bad news is that it also addr…
-- **30.11 · GameSpot** — [GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done](https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/) _(GTA, утечка/спойлер/дата)_
-  Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades. The official GTA 6 soundtrack isn't just the first video game a…
-- **30.11 · GameSpot** — [GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2](https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/) _(GTA, утечка/спойлер/дата)_
-  A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2. The game has seen a surge in players since last week, and on Steam, …
-- **26.11 · GameSpot** — [Rockstar Games Has A GTA 6 Hit On Its Hands, But Its Union Vote Is A Loss](https://www.gamespot.com/articles/rockstar-games-has-a-gta-6-hit-on-its-hands-but-its-union-vote-is-a-loss/) _(GTA, утечка/спойлер/дата)_
-  Roughly 75% of Rockstar Games staff in the UK have voted against a formal recognition agreement with the Independent Workers' Union of Great Britain (IWGB). The news came in the wake of GTA 6 's record-breaking launch ,…
-- **26.11 · GameSpot** — [Mario, Pikachu, And Other Gaming Icon Balloons Won’t Be Flying This Thanksgiving](https://www.gamespot.com/articles/mario-pikachu-and-other-gaming-icon-balloons-wont-be-flying-this-thanksgiving/) _(GTA, утечка/спойлер/дата)_
-  New York City is no stranger to bad weather, be it blazing-hot summers, snow-packed winters, or fierce windstorms. Unfortunately for countless families who have made it a holiday tradition to turn on the TV and watch gi…
-- **25.11 · GameSpot** — [GTA 6’s Mandy Actor Reacts To The Online “Weirdos”](https://www.gamespot.com/articles/gta-6s-mandy-actor-reacts-to-the-online-weirdos/) _(GTA, утечка/спойлер/дата)_
-  One of the most talked-about characters in GTA 6 outside of Jason and Lucia has been Mandy , a woman who tries to seduce Jason early in the game. She may also be a serial killer . The actor who plays Mandy, Lexie Shoaib…
-- **25.11 · GameSpot** — [Lords Of The Fallen 2 Delayed Yet Again](https://www.gamespot.com/articles/lords-of-the-fallen-2-delayed-yet-again/) _(GTA, утечка/спойлер/дата)_
-  CI Games has announced that Lords of the Fallen II is coming in April 2027, meaning it's been delayed again. An exact release date will be announced in December, the company said, and people are theorizing that could me…
-- **25.11 · GameSpot** — [PS5 And Xbox Series X|S Console Sales Surged Just Before GTA 6 Came Out](https://www.gamespot.com/articles/ps5-and-xbox-series-xs-console-sales-surged-just-before-gta-6-came-out/) _(GTA, утечка/спойлер/дата)_
-  Rockstar's Grand Theft Auto 6 is finally here, and to play the game natively, you need a PlayStation 5 or Xbox Series X|S. Unsurprisingly, new data shows that PlayStation and Xbox console sales surged in the week before…
-- **25.11 · GameSpot** — [Is GTA 6 Too Easy? Rockstar Weighs In](https://www.gamespot.com/articles/is-gta-6-too-easy-rockstar-weighs-in/) _(GTA, утечка/спойлер/дата)_
-  Grand Theft Auto 6 is finally here, and one of the things people are talking about is the game's difficulty level . Some are saying it's too easy. Rockstar boss Rob Nelson has now entered the conversation, telling Destr…
-- **25.11 · GameSpot** — [GTA 6 Modders Are Trying To Vibe-Code A PC Port, And It’s Not Going Well](https://www.gamespot.com/articles/gta-6-modders-are-trying-to-vibe-code-a-pc-port-and-its-not-going-well/) _(GTA, утечка/спойлер/дата)_
-  PC modders are racing to get GTA 6 playable on PC after the leak of the game's complete Xbox build , but so far it doesn't look too promising. GTA 6 publisher Take-Two Interactive and developer Rockstar Games haven't be…
-- **25.11 · GameSpot** — [The Witcher 4 Wants To Be The GTA 6 Of The Witcher Franchise](https://www.gamespot.com/articles/the-witcher-4-wants-to-be-the-gta-6-of-the-witcher-franchise/) _(GTA, утечка/спойлер/дата)_
-  There's been a massive gap between new entries in The Witcher series, and for The Witcher 4 , developer CD Projekt Red aims to make it the GTA 6 of the series, with a noticeable leap in quality. In its Q3 earnings call,…
-- **24.11 · GameSpot** — [Just Like GTA 6, The Witcher 4 Has A PlayStation Deal](https://www.gamespot.com/articles/just-like-gta-6-the-witcher-4-has-a-playstation-deal/) _(GTA, утечка/спойлер/дата)_
-  CD Projekt Red has announced that just today, November 24, the Polish studio signed new deals with Sony Interactive Entertainment for The Witcher 4 's upcoming marketing campaign, among other efforts. CFO Piotr Nielubow…
+## GTA 6 / Rockstar (68)
+- **03.12 · GameSpot** — [New PS5 Update Out Now, As Sony Adds Yet Another Layer Of Stability And “Security”](https://www.gamespot.com/articles/new-ps5-update-out-now-as-sony-adds-yet-another-layer-of-stability-and-security/) _(GTA, утечка/спойлер/дата)_
+  Yet another new PS5 firmware update has gone out, bringing not only a fresh round of stability to the console, but also "security fixes" to the hardware. Clocking in at a little over 1.2GB in size, PS5 system software u…
 - **29.11 · Eurogamer** — [Grand Theft Auto 6 is what happens when fidelity becomes game design](https://www.eurogamer.net/gta-6-fidelity-design-beauty) _(GTA, утечка/спойлер/дата)_
   I'll be honest: I am a bit of a fidelity hater. Or at least I've come to hate how much people have seemed to care about it. Too often, I thought, the word "beautiful" had been conflated with "high fidelity" in how we sp…
-- **28.11 · Eurogamer** — [An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason](https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue) _(GTA, утечка/спойлер/дата)_
-  Warning: spoilers for GTA 6 follow. Read more
-- **27.11 · Eurogamer** — [Don't expect a GTA set outside the USA anytime soon, as Rockstar has "not had a lot of conversations over doing it anywhere else"](https://www.eurogamer.net/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else) _(GTA, утечка/спойлер/дата)_
-  Would Rockstar really set a future Grand Theft Auto game outside of the United States? The concept's been mooted recently, particularly in reporting on a recent Rockstar interview with The Guardian , where co-studio hea…
-- **27.11 · Eurogamer** — [If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game](https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem) _(GTA, утечка/спойлер/дата)_
-  Spoilers for Chapter 1-3 of GTA 6 follow. Read more
-- **27.11 · Eurogamer** — [Rockstar boss "so grateful" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different](https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret) _(GTA, утечка/спойлер/дата)_
-  If you've played the first 20 minutes or so of Grand Theft Auto 6 , you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch. Read more
-- **25.11 · Eurogamer** — [Why did Rockstar Games make empathy a key mechanic in GTA 6? "Because it's fun" says head of development Rob Nelson](https://www.eurogamer.net/gta-6-empathy-criminal-profile-why-rockstar-added-it-rob-nelson) _(GTA, утечка/спойлер/дата)_
-  There's been plenty of chatter about Grand Theft Auto 6 's 'honour system', so to speak, implemented here via what the game calls your Criminal Profile. Read more
-- **24.11 · Eurogamer** — [GTA 6 players are discovering, who needs a gun when it's easier to rob a store with a crate of beer?](https://www.eurogamer.net/grand-theft-auto-6-beer-robberies) _(GTA, утечка/спойлер/дата)_
-  Guns might be the weapon of choice for most Grand Theft Auto 6 players, but it turns out some enterprising digital criminals are taking a more inventive approach to robberies. Who needs a gun by their side when you've g…
-- **24.11 · Eurogamer** — [Unofficial GTA 6 PC port effort suffers setback as Rockstar seemingly takes down Project Leonida, one of the internet's biggest recompilation projects](https://www.eurogamer.net/grand-theft-auto-6-project-leonida-discord-github-vanish) _(GTA, утечка/спойлер/дата)_
-  A lot has happened in the last 24 hours in the community working to get Grand Theft Auto 6 running on PC. And now, Rockstar has dealt a major blow to their efforts. Read more
-- **24.11 · Eurogamer** — [Modders already have GTA 6 running on PC, after CyberLeek released a full Xbox build of the game](https://www.eurogamer.net/gta-6-cyberleek-leaked-xbox-build-ported-pc) _(GTA, утечка/спойлер/дата)_
-  A PC version of Grand Theft Auto 6 - one from unofficial sources, at least - may be closer than we thought. After suddenly returning last week with a near-full build of the Xbox version , notorious leaker CyberLeek has …
-- **23.11 · Eurogamer** — [Metacritic's user review problem worsens, as GTA 6's launch prompts review-bombing for completely unrelated games like Soul Calibur and The Ocarina of Time](https://www.eurogamer.net/gta-6-metacritic-review-bomb) _(GTA, утечка/спойлер/дата)_
-  In the wake of Grand Theft Auto 6 's release and the wave of glowing reviews it received, a war is raging in Metacritic's user reviews, with some of the medium's best games of all time caught in the crossfire. Read more
-- **27.11 · Rock Paper Shotgun** — ["Does changing where games run cross a legal line?" Microsoft-owned Github ask in now-deleted post celebrating GTA 6's effect on PC port-focused PS5 emulator](https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted-post-celebrating-gta-6s-effect-on-pc-port-focused-ps5-emulator) _(GTA, утечка/спойлер/дата)_
-  'Yay, GTA 6 is out on consoles and lots of people are playing it' is a fairly harmless thing to say. Unless you're, I dunno, a development platform mentioning that in a post celebrating the recent success of a PS5 emula…
+- **02.12 · Rock Paper Shotgun** — [11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about "leaked console binaries"](https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-taken-off-the-streets-after-take-two-launch-copyright-raid-on-github-citing-fears-about-leaked-console-binaries) _(GTA, утечка/спойлер/дата)_
+  Take-Two, parent company of GTA 6 developers Rockstar, have forced offline a bunch of attempts to unofficially port the crimsim to PC, via a slew of DMCA takedowns lodged with code hosting site GitHub. 11 projects in to…
+- **06.12 · PC Gamer** — [GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's st…](https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/) _(GTA)_
+  It's a weird time for enjoying games on the personal computer.
+- **06.12 · PC Gamer** — [Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city](https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/) _(GTA)_
+  Neat.
+- **06.12 · PC Gamer** — [Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'](https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/) _(GTA)_
+  "You can actually call yourself on the phone. It’s very weird."
+- **05.12 · PC Gamer** — [How would Dan Houser have tackled GTA 6? American Caper offers one possible answer](https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/) _(GTA)_
+  The lead writer left Rockstar right before the pandemic, but his sensibility lives on in his comics.
+- **04.12 · PC Gamer** — [How to get the Gallivanter Baller ST-D in GTA 6](https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/) _(GTA)_
+  Randy's after a terrific car with a rather unfortunate name.
+- **04.12 · PC Gamer** — [How to get the Ascot Paragon in GTA 6](https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/) _(GTA)_
+  Randy's request sends you to the cultish grounds of Chateau Cellerica.
+- **03.12 · PC Gamer** — [While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC](https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/) _(GTA)_
+  Well, there it is.
+- **05.12 · GameSpot** — [Meet Leonida Man, The Worst Thing To Happen To GTA 6](https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/) _(GTA)_
+  Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the grossest, vilest, most low-down piece of human garbage the world h…
+- **04.12 · GameSpot** — [In GTA 6, The Most Dangerous Crime Is Texting And Driving](https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/) _(GTA)_
+  The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares. As anyone who's played the game knows, bringing up Jason or Lucia's phone screen snaps you to a first-person mo…
+- **04.12 · GameSpot** — [Here’s Everything We Know Will Be At The Game Awards This Year (So Far)](https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/) _(GTA)_
+  With the holidays comes The Game Awards, the annual awards show/trailer extravaganza hosted by Geoff Keighley. The 2026 edition of TGA is coming December 10, but the social media teaser have already begun to sprout--som…
+- **04.12 · GameSpot** — [GTA 6’s Music Will Take Center Stage At The Game Awards](https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/) _(GTA)_
+  The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live musical performance will be held at the show, though it's not yet clear who will be in the lineup. https://twitter.com…
+- **04.12 · GameSpot** — [Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell](https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/) _(GTA)_
+  If you're looking for a PlayStation 5 this holiday season, your best bet might be to preorder a refurbished console directly through Sony. With all new consoles completely sold out, the stock situation is apparently so …
+- **03.12 · GameSpot** — [GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize](https://www.gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize/) _(GTA)_
+  We've been in awe of the small details in GTA 6 for weeks now, but if you ride a motorcycle, you're in for a treat when you hop on a pocket rocket. GTA 6 has no shortage of cool bikes--and there's even a series of missi…
+- **02.12 · GameSpot** — [PETA Protests Real-Life GTA 6 Restaurant Using GTA’s In-Game Activist Group](https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group/) _(GTA)_
+  To promote GTA 6, Rockstar Games and Miami's Skinny Louie restaurant have launched an official pop-up burger joint using the same name and imagery as the series' long-time fictional chain, Burger Shot. But not all gathe…
+- **02.12 · GameSpot** — [Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games](https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/) _(GTA)_
+  Grand Theft Auto 6 has been out for almost two weeks, and it's selling like hotcakes. On launch day, it sold over 32 million copies , raking in about $4 billion, and now we're learning that after its first full week on …
+- **01.12 · GameSpot** — [GTA 6 Could Get Bigger Much Faster Than You’d Expect](https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/) _(GTA)_
+  Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could get even bigger over time. But the biggest surprise isn't just…
+- **06.12 · Eurogamer** — [Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever](https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america) _(GTA)_
+  For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way t…
+- **05.12 · Eurogamer** — [What we've been playing - "it was deliriously ridiculous in a way that reminded me sharply of TV series 24"](https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24) _(GTA)_
+  Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 -…
+- **04.12 · Eurogamer** — [GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City](https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame) _(GTA)_
+  GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting s…
+- **03.12 · Eurogamer** — [One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them](https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate) _(GTA)_
+  One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3. This is the game's first major heist, requiring a multi-step setup process before you could even attempt it, but one particular detail…
+- **03.12 · Eurogamer** — [Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6](https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart) _(GTA)_
+  GTA is legendary for enabling players to indulge in spectacular destruction. In Grand Theft Auto 6 , however, that famous sense of destruction has a counterpart - an equally mighty form of creation - and it's a match th…
+- **03.12 · Eurogamer** — [Rockstar employees reportedly "spooked" by fears their GTA 6 bonuses could be impacted by voting to recognise union](https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb) _(GTA)_
+  A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were "spooked" from supporting the union by suggestions their Grand Theft Auto 6 -related bonuses would be in je…
 
-## Тайтлы из списков Shield и спойлеры (23)
-- **25.11 · GameSpot** — [PlayStation Plus Free Games For December 2026 Revealed](https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-december-2026/) _(Dragon Ball, утечка/спойлер/дата)_
-  PlayStation has revealed this month's batch of free games for PlayStation Plus subscribers. All PS Plus members will be able to claim a trio of freebies starting December 1-- Tony Hawk's Pro Skater 3+4 , Dragon Ball Xen…
-- **28.11 · Anime News Network** — [Gundam Seed Freedom Zero Anime's Trailer Unveils Theme Songs](https://www.animenewsnetwork.com/news/2026-11-28/gundam-seed-freedom-zero-anime-trailer-unveils-theme-songs/.244270) _(Gundam Seed Freedom Zero, утечка/спойлер/дата)_
-  Takanori Nishikawa with t.komuro, See-Saw perform opening, ending songs
-- **30.11 · GamesRadar** — [Blade Runner 2099 is a "pit stop" before the franchise returns to the big screen, say producers](https://www.gamesradar.com/entertainment/sci-fi-shows/blade-runner-2099-is-a-pit-stop-before-the-iconic-sci-fi-franchise-returns-to-the-big-screen-say-producers/) _(Blade Runner 2099)_
-  Blade Runner 2099 debuted on Prime Video earlier this month
-- **30.11 · GamesRadar** — [Joe Russo says the first shot of Avengers: Doomsday is "the highest stakes you could possibly imagine"](https://www.gamesradar.com/entertainment/marvel-movies/joe-russo-says-the-first-shot-of-avengers-doomsday-is-the-highest-stakes-you-could-possibly-imagine/) _(Avengers: Doomsday)_
-  Avengers: Doomsday doesn't let up the intensity
-- **30.11 · GamesRadar** — [Cillian Murphy is at the centre of another wild theory about playing Doctor Doom in Avengers: Doomsday](https://www.gamesradar.com/entertainment/marvel-movies/cillian-murphy-is-at-the-centre-of-another-wild-theory-about-playing-doctor-doom-in-avengers-doomsday/) _(Avengers: Doomsday)_
-  For some reason, Marvel fans think Doctor Doom will actually be played by Cillian Murphy in Avengers: Doomsday
-- **30.11 · GamesRadar** — [Letitia Wright says the threat of Doom is so real because Shuri has to protect T'Challa II in Avengers: Doomsday](https://www.gamesradar.com/entertainment/marvel-movies/letitia-wright-says-the-threat-of-doom-is-so-real-because-shuri-has-to-protect-tchalla-ii-and-now-im-wondering-if-david-jonsson-will-appear-in-avengers-doomsday/) _(Avengers: Doomsday)_
-  Shuri has a future king to protect in Avengers: Doomsday
-- **30.11 · GamesRadar** — [Avengers: Doomsday star Channing Tatum says he thinks Marvel is "going way younger" for Gambit in X-Men](https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-star-channing-tatum-says-he-thinks-marvel-is-going-way-younger-for-gambit-in-x-men/) _(Avengers: Doomsday)_
-  Channing Tatum doesn't think he'll be back as Gambit for the new X-Men movie
+## Тайтлы из списков Shield и спойлеры (34)
+- **04.12 · GameSpot** — [Marvel’s Wolverine’s New Permadeath Mode Is A Particularly Cruel Joke](https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/) _(Marvel’s Wolverine, утечка/спойлер/дата)_
+  A new update is out for Marvel's Wolverine , and it brings sizable changes to Insomniac's take on the not-so-merry mutant. Overall, players can expect a new suit, Nightmare Trials, combat updates, quality-of-life improv…
+- **04.12 · Anime News Network** — [Mashle: Magic and Muscles Volumes 1-9 Manga Review](https://www.animenewsnetwork.com/review/mashle/magic-and-muscles/volumes-1-9/.244081) _(Mashle, утечка/спойлер/дата)_
+  Mash Burnedead has absolutely no magical ability, but he does have something else: muscles. Are muscles and a love for cream puffs enough to survive in an increasingly hostile world?
+- **04.12 · PC Gamer** — [Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC](https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/) _(Resident Evil Requiem)_
+  What's nine more months?
+- **30.11 · Eurogamer** — [Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more](https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters) _(Gears of War: E-Day)_
+  Gears of War: E-Day 's second season is further doubling down on nostalgia with a nice, meaty update. To celebrate the series' 20th anniversary, developer The Coalition is bringing back fan favourite characters from the…
+- **02.12 · Rock Paper Shotgun** — [Despite seemingly healthy margins, Crusader Kings pub Paradox are trying out quiet layoffs by offering Swedish staff a "voluntary severance program"](https://www.rockpapershotgun.com/despite-seemingly-healthy-margins-crusader-kings-pub-paradox-are-trying-out-quiet-layoffs-by-offering-swedish-staff-a-voluntary-severance-program) _(severance)_
+  Paradox Interactive, the publisher behind simmy giants like Crusader Kings , Cities: Skylines and the upcoming Afterworld, are avoiding having to say they're doing layoffs by offering their Swedish staffers a "voluntary…
+- **04.12 · Kotaku** — [Notorious Celebrity Gatecrasher Lunges At Chris Hemsworth During Avengers: Doomsday Interview](https://kotaku.com/chris-hemsworth-johnson-wen-avengers-doomsday-rush-barricade-wicked-2001004195) _(Avengers: Doomsday)_
+  The Thor actor was promoting the upcoming MCU crossover movie in Australia
+- **04.12 · GamesRadar** — [Marvel’s Wolverine now lets you turn off "white environmental markings" reopening the pant debate](https://www.gamesradar.com/games/action/marvels-wolverine-adds-an-option-to-turn-off-white-environmental-markings-as-the-great-paint-debate-continues/) _(Marvel’s Wolverine)_
+  There's a new roguelike mode too
+- **04.12 · GamesRadar** — [Avengers: Doomsday CCXP footage shows Steve Rogers arriving at Avengers Tower](https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ccxp-footage-shows-steve-rogers-arriving-at-avengers-tower/) _(Avengers: Doomsday)_
+  More Avengers: Doomsday footage has debuted at CCXP
+- **04.12 · GamesRadar** — [Thunderbolts is the movie that best sets up Avengers: Doomsday because it shows how fractured the MCU is](https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-is-the-movie-that-best-sets-up-avengers-doomsday-because-it-shows-how-fractured-the-mcu-is/) _(Avengers: Doomsday)_
+  On the road to Avengers: Doomsday, we revisit Thunderbolts*, or should we say, The New Avengers
+- **04.12 · GamesRadar** — [Marvel has hidden a Tony Stark Easter egg in the new Avengers: Doomsday song](https://www.gamesradar.com/entertainment/marvel-movies/marvel-has-hidden-a-tony-stark-easter-egg-in-the-new-avengers-doomsday-song/) _(Avengers: Doomsday)_
+  "Mr. Stark, I don't feel so good"
+- **06.12 · Anime News Network** — [Digimon Story: Time Stranger, Resident Evil Requiem, More Games Win 2026 PlayStation Partner Awards](https://www.animenewsnetwork.com/news/2026-12-06/digimon-story-time-stranger-resident-evil-requiem-more-games-win-2026-playstation-partner-awards/.244509) _(Resident Evil Requiem)_
+  Crimson Desert , Nioh 3 , Onimusha: Way of the Sword , more also win awards
+- **06.12 · Anime News Network** — [One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season](https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517) _(One Piece)_
+  1st season debuted on January 5
+- **06.12 · Anime News Network** — [The Apothecary Diaries Film Streams Final Trailer](https://www.animenewsnetwork.com/news/2026-12-05/the-apothecary-diaries-film-streams-final-trailer/.244504) _(The Apothecary Diaries)_
+  Film opens in theaters in Japan on Friday
+- **05.12 · Anime News Network** — [The Apothecary Diaries Season 3 ‒ Episode 58](https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-58/.244501) _(The Apothecary Diaries)_
+  Maomao is present in the western capital as the princess of the La clan. To say that this annoys her may be understating the matter.
+- **04.12 · Anime News Network** — [Eyes of One Piece's Nerona Imu Light Up Tokyo Tower](https://www.animenewsnetwork.com/interest/2026-12-03/eyes-of-one-piece-nerona-imu-light-up-tokyo-tower/.244444) _(One Piece)_
+  One Piece's King of The World is looking upon Tokyo
+- **03.12 · Anime News Network** — [Firefly Wedding's Oreco Tachibana's New Manga Launches in December](https://www.animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422) _(Firefly Wedding)_
+  Ikusaotome to Ryūtei debuts on Manga ONE on December 14
+- **03.12 · Anime News Network** — [30th Detective Conan Film's Teaser Hints Return to Fateful Tropical Land](https://www.animenewsnetwork.com/news/2026-12-03/30th-detective-conan-film-teaser-hints-return-to-fateful-tropical-land/.244445) _(Detective Conan)_
+  Detective Conan: The Two Great Detectives teases both Conan Edogawa, Shinichi Kudō
+- **03.12 · Anime News Network** — [Reincarnated as a Sword Season 2 ‒ Episode 10](https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-10/.244429) _(Reincarnated as a Sword)_
+  I'm not not going to enjoy demon-eyed twins showing off their scary powers.
+- **03.12 · Anime News Network** — [Live-Action Wandance Film Opens at #6, Takopi's Original Sin Compilation Film at #8 in Japan](https://www.animenewsnetwork.com/news/2026-12-03/live-action-wandance-film-opens-at-no.6-takopi-original-sin-compilation-film-at-no.8-in-japan/.244335) _(Godzilla Minus Zero)_
+  Godzilla Minus Zero stays at #1 in 4th weekend
+- **03.12 · Anime News Network** — [Frieren: Beyond Journey's End Manga Creators 'Plan' to Resume Serialization in 2027](https://www.animenewsnetwork.com/daily-briefs/2026-12-02/frieren-beyond-journey-end-manga-creators-plan-to-resume-serialization-in-2027/.244420) _(Frieren)_
+  The January issue of Shogakukan's Shonen Sunday magazine reported on Wednesday that Kanehito Yamada and Tsukasa Abe "are planning to resume serialization"...
+- **02.12 · Anime News Network** — [The One Piece Anime Remake's Trailer Confirms Return of More Voices, February 4 Global Debut](https://www.animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410) _(One Piece)_
+  Zoro, Nami, Usopp, Sanji, Shanks retain Japanese cast
+- **02.12 · Anime News Network** — [Blue Box Manga Gets Live-Action Film in Winter 2027](https://www.animenewsnetwork.com/news/2026-12-02/blue-box-manga-gets-live-action-film-in-winter-2027/.244389) _(Blue Box)_
+  Live-action Cherry Magic! film's Hiroki Kazama directs film
+- **02.12 · Anime News Network** — [30th Detective Conan Film Reveals Title, April 16 Opening](https://www.animenewsnetwork.com/news/2026-12-01/30th-detective-conan-film-reveals-title-april-16-opening/.244373) _(Detective Conan)_
+  Detective Conan: The Two Great Detectives teases both Conan Edogawa, Shinichi Kudō
+- **01.12 · Anime News Network** — [Overgeared ‒ Episode 10](https://www.animenewsnetwork.com/review/overgeared/episode-10/.244348) _(Overgeared)_
+  Bullying sucks, but a high school reunion where literally everyone acts like they never left isn't exactly a shining example of how to portray it.
+- **01.12 · Anime News Network** — [One-Punch Man Season 3's Part 2 Reveals 2nd Video, More Cast, January 9 Debut](https://www.animenewsnetwork.com/news/2026-12-01/one-punch-man-season-3-part-2-reveals-2nd-video-more-cast-january-9-debut/.244362) _(One-Punch Man)_
+  Yōko Hikasa, Mitsuo Iwata join cast
+- **01.12 · Anime News Network** — [Crunchyroll's Anime Nights Screens The Guy She Was Interested In Wasn't a Guy at All, More on December 14](https://www.animenewsnetwork.com/news/2026-11-30/crunchyroll-anime-nights-screens-the-guy-she-was-interested-in-wasnt-a-guy-at-all-more-on-december-/.244341) _(MASHLE)_
+  MASHLE: MAGIC AND MUSCLES , Sekiro: No Defeat , The World's Finest Assassin , more to also screen at event
+- **01.12 · Anime News Network** — [Live-Action Mashle: Magic and Muscles Film's Teaser Unveils More Cast](https://www.animenewsnetwork.com/news/2026-11-30/live-action-mashle-magic-and-muscles-film-teaser-unveils-more-cast/.244342) _(Mashle)_
+  Mamoru Miyano, 16 others join cast of March 19 film
+- **30.11 · Anime News Network** — [Blue Box Season 2 ‒ Episode 8](https://www.animenewsnetwork.com/review/blue-box-season-2/episode-8/.244309) _(Blue Box)_
+  At its best, this show has always been able to evoke the rosy, magic-hour glow of unbridled and youthful romance. This episode is nothing if not Blue Box at its absolute best.
+- **30.11 · Anime News Network** — [Firefly Wedding ‒ Episode 8](https://www.animenewsnetwork.com/review/firefly-wedding/episode-8/.244304) _(Firefly Wedding)_
+  Shinpei has no intention of letting the two get off the island.
 - **30.11 · Anime News Network** — [Black Clover Season 2 ‒ Episode 179](https://www.animenewsnetwork.com/review/black-clover-season-2/episode-179/.244285) _(Black Clover)_
   The fights are good; the plot flows naturally. And it gets pretty ridiculous in parts too. And I want it that way.
-- **30.11 · Anime News Network** — [Magic Knight Rayearth ‒ Episode 8](https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-8/.244282) _(Black Clover)_
-  Congrats to Rafaga and CLAMP for predicting Black Clover and Mashle .
-- **30.11 · Anime News Network** — [Reincarnated as a Sword Season 2 ‒ Episode 9](https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-9/.244267) _(Reincarnated as a Sword)_
-  Fran's clashing of swords with Valuza sells the closeness of encounters like this, with attention to detail in their parries, plus showing how others in the battle complicate matters.
-- **30.11 · Anime News Network** — [Live-Action Golden Kamuy Series' Karafuto Pursuit Arc Teaser Unveils B'z Song](https://www.animenewsnetwork.com/news/2026-11-29/live-action-golden-kamuy-series-karafuto-pursuit-arc-teaser-unveils-bz-song/.244312) _(Golden Kamuy)_
-  Rock duo pens song for 1st tie-in with live-action project on WOWOW TV service
-- **28.11 · Anime News Network** — [The Apothecary Diaries Season 3 ‒ Episode 57](https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-57/.244278) _(The Apothecary Diaries)_
-  The episode title this week doesn't lie – problems are most definitely accumulating.
-- **28.11 · Anime News Network** — [Temppal: Overgeared PC, Mobile Game Debuts in Korea, Taiwan, Hong Kong, Macau](https://www.animenewsnetwork.com/news/2026-11-28/temppal-overgeared-pc-mobile-game-debuts-in-korea-taiwan-hong-kong-macau/.244240) _(Overgeared)_
-  Game is based on Overgeared web novel, webtoon that have 1.3+ billion combined views on Kakao Page in South Korea
-- **28.11 · Anime News Network** — [Japanese Animation TV Ranking, November 16-22](https://www.animenewsnetwork.com/news/2026-11-28/japanese-animation-tv-ranking-november-16-22/.244250) _(The Apothecary Diaries)_
-  The Apothecary Diaries season 3 earns 3.6% rating
-- **26.11 · Anime News Network** — [1st Witch on the Holy Night Film Opens at #2](https://www.animenewsnetwork.com/news/2026-11-26/1st-witch-on-the-holy-night-film-opens-at-no.2/.244181) _(Godzilla Minus Zero)_
-  Godzilla Minus Zero stays at #1 in 3rd weekend
-- **25.11 · Anime News Network** — [Frieren: Beyond Journey's End Manga Gets Spinoff Manga Mini-Series](https://www.animenewsnetwork.com/news/2026-11-24/frieren-beyond-journey-end-manga-gets-spinoff-manga-mini-series/.244165) _(Frieren)_
-  Sōsō no Frieren: Betsutan launches on December 2
-- **23.11 · Anime News Network** — [Firefly Wedding ‒ Episode 7](https://www.animenewsnetwork.com/review/firefly-wedding/episode-7/.244135) _(Firefly Wedding)_
-  Our boy Shinpei is just as much a prisoner as Satoko is.
-- **23.11 · Anime News Network** — [Blue Box Season 2 ‒ Episode 7](https://www.animenewsnetwork.com/review/blue-box-season-2/episode-7/.244120) _(Blue Box)_
-  Blue Box is finally paying off all those romantic promises made in that very first episode, and it's come with interest to spare, ensuring all accounts are settled in full.
-- **23.11 · Anime News Network** — [Black Clover Season 2 ‒ Episode 178](https://www.animenewsnetwork.com/review/black-clover-season-2/episode-178/.244066) _(Black Clover)_
-  Nice cinematic touch ya got going on here, Black Clover . Nice cinematic touch. Somewhere out there, the ghost of Sergei Eisenstein is blushing.
-- **23.11 · Anime News Network** — [Overgeared ‒ Episode 9](https://www.animenewsnetwork.com/review/overgeared/episode-9/.244103) _(Overgeared)_
-  As Overgeared keeps trying to let Grid cake and eat it too, all its attempts to subvert the usual expectations of a gamer fantasy just circle back to playing them straight.
-- **30.11 · TVLine** — [Rings Of Power: Sauron And The Balrog's Relationship Explained](https://www.tvline.com/2331182/rings-of-power-sauron-balrog-relationship-explained/) _(The Rings of Power)_
-  Sauron came face to face with the Balrog in "The Rings of Power" Season 3, but this wasn't their first meeting according to J.R.R. Tolkien's writings.
-- **30.11 · TVLine** — [Why Marek From Blade Runner 2099 Looks So Familiar](https://www.tvline.com/2329143/marek-blade-runner-2099-actor-johnny-harris/) _(Blade Runner 2099)_
-  If you've binge-watched "Blade Runner 2099" and you're wondering why the actor who plays Marek looks familiar, here's where you may have seen him in action.
-- **30.11 · TVLine** — [The Gilded Age: George's Addiction Turns President Cleveland's Visit Into The Dinner Party From Hell](https://www.tvline.com/2330353/the-gilded-age-season-4-episode-5-recap-george-laudanum-addiction-explained/) _(The Gilded Age)_
-  This week's recap of The Gilded Age, in which George's explosive behavior threatens everything the Russells have built, is brought to you by laudanum.
 
 ## Источники
-- PC Gamer: ок, подходящих 9
-- GameSpot: ок, подходящих 18
-- Eurogamer: ок, подходящих 35
-- Rock Paper Shotgun: ок, подходящих 10
-- VGC: ок, подходящих 7
-- Polygon: ок, подходящих 3
-- Kotaku: ок, подходящих 9
+- PC Gamer: ок, подходящих 8
+- GameSpot: ок, подходящих 11
+- Eurogamer: ок, подходящих 20
+- Rock Paper Shotgun: ок, подходящих 5
+- VGC: ок, подходящих 10
+- Polygon: ок, подходящих 1
+- Kotaku: ок, подходящих 4
 - GamesRadar: ок, подходящих 17
-- Anime News Network: ок, подходящих 15
-- TVLine: ок, подходящих 3
+- Anime News Network: ок, подходящих 24
+- TVLine: ок, подходящих 2
