@@ -145,7 +145,7 @@
       {
         "type": "world_premiere",
         "date": "2026-09-02",
-        "place": "Venice Film Festival",
+        "place": "Venice International Film Festival",
         "note": "World premiere at the Venice Film Festival",
         "sources": [
           {
@@ -288,9 +288,14 @@
             "host": "sg.news.yahoo.com",
             "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
             "quote": "StudioCanal will release the film in the UK on Jan 8."
+          },
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/12/ink-movie-danny-boyle-rupert-murdoch.html",
+            "quote": "In the UK, Studiocanal will release it exclusively in cinemas on the same date."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -302,25 +307,11 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q136391219",
             "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "2027-01-08",
-        "place": "Netflix",
-        "note": "Streaming release on Netflix in the US",
-        "sources": [
-          {
-            "host": "sg.news.yahoo.com",
-            "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
-            "quote": "before it lands on the streamer on Jan 8."
           },
           {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q136391219",
-            "quote": ""
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/12/ink-movie-danny-boyle-rupert-murdoch.html",
+            "quote": "before bringing it to its US and Latin American streaming platforms on January 8, 2027"
           }
         ],
         "status": "confirmed"
@@ -335,6 +326,20 @@
             "host": "timesofindia.indiatimes.com",
             "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/danny-boyles-ink-gets-release-date-guy-pearce-plays-rupert-murdoch-in-drama-about-the-suns-rise/articleshow/133140277.cms",
             "quote": "and the U.K. and Poland on January 8."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-08",
+        "place": "United States",
+        "note": "release in United States",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136391219",
+            "quote": ""
           }
         ],
         "status": "reported"
