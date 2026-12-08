@@ -129,7 +129,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-08",
     "facts": [
       {
         "type": "release_country",
@@ -144,6 +144,25 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-22",
+        "place": "Apple TV",
+        "note": "Releasing on Apple TV on January 22, 2027",
+        "sources": [
+          {
+            "host": "space.com",
+            "url": "https://www.space.com/entertainment/space-movies-shows/neuromancer-release-date-cast-and-everything-we-know-about-apple-tvs-new-cyberpunk-series",
+            "quote": "Apple TV's \"Neuromancer\" fires up on January 22, 2027."
+          },
+          {
+            "host": "analyticsinsight.net",
+            "url": "https://www.analyticsinsight.net/entertainment/upcoming-science-fiction-movies-web-series-to-watch-in-2027",
+            "quote": "Neuromancer, premieres on Apple TV on January 22."
+          }
+        ],
+        "status": "confirmed"
       }
     ],
     "threat": {
@@ -158,8 +177,7 @@
   "run": {
     "state": "upcoming",
     "ended": null,
-    "source": "tvmaze",
-    "checked": "2026-12-03"
+    "source": "wikidata"
   },
   "spoiler_safe_verified_by": "Антон, кнопка ✅ (2026-11-28)"
 }

@@ -140,18 +140,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-02",
         "place": "Venice Film Festival",
-        "note": "World premiere at the 83rd Venice International Film Festival",
+        "note": "World premiere at the Venice Film Festival",
         "sources": [
           {
-            "host": "sg.news.yahoo.com",
-            "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
-            "quote": "Danny Boyle’s ‘Ink’ received a five-minute standing ovation this evening at the Venice Film Festival."
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/12/ink-movie-danny-boyle-rupert-murdoch.html",
+            "quote": "Ink opened the 83rd Venice International Film Festival on September 2, 2026"
           }
         ],
         "status": "reported"
@@ -188,6 +188,76 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-06",
+        "place": "France",
+        "note": "Theatrical release in France",
+        "sources": [
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/danny-boyles-ink-gets-release-date-guy-pearce-plays-rupert-murdoch-in-drama-about-the-suns-rise/articleshow/133140277.cms",
+            "quote": "The international rollout begins January 6 in France and Belgium"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-06",
+        "place": "Belgium",
+        "note": "Theatrical release in Belgium",
+        "sources": [
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/danny-boyles-ink-gets-release-date-guy-pearce-plays-rupert-murdoch-in-drama-about-the-suns-rise/articleshow/133140277.cms",
+            "quote": "The international rollout begins January 6 in France and Belgium"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-07",
+        "place": "Netherlands",
+        "note": "Theatrical release in the Netherlands",
+        "sources": [
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/danny-boyles-ink-gets-release-date-guy-pearce-plays-rupert-murdoch-in-drama-about-the-suns-rise/articleshow/133140277.cms",
+            "quote": "followed by the Netherlands, Australia and New Zealand on January 7"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-07",
+        "place": "Australia",
+        "note": "Theatrical release in Australia",
+        "sources": [
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/danny-boyles-ink-gets-release-date-guy-pearce-plays-rupert-murdoch-in-drama-about-the-suns-rise/articleshow/133140277.cms",
+            "quote": "followed by the Netherlands, Australia and New Zealand on January 7"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-07",
+        "place": "New Zealand",
+        "note": "Theatrical release in New Zealand",
+        "sources": [
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/danny-boyles-ink-gets-release-date-guy-pearce-plays-rupert-murdoch-in-drama-about-the-suns-rise/articleshow/133140277.cms",
+            "quote": "followed by the Netherlands, Australia and New Zealand on January 7"
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "platform_later",
@@ -237,6 +307,53 @@
         "status": "reported"
       },
       {
+        "type": "platform_later",
+        "date": "2027-01-08",
+        "place": "Netflix",
+        "note": "Streaming release on Netflix in the US",
+        "sources": [
+          {
+            "host": "sg.news.yahoo.com",
+            "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
+            "quote": "before it lands on the streamer on Jan 8."
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136391219",
+            "quote": ""
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-08",
+        "place": "Poland",
+        "note": "Theatrical release in Poland",
+        "sources": [
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/danny-boyles-ink-gets-release-date-guy-pearce-plays-rupert-murdoch-in-drama-about-the-suns-rise/articleshow/133140277.cms",
+            "quote": "and the U.K. and Poland on January 8."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-02-18",
+        "place": "Italy",
+        "note": "Theatrical release in Italy",
+        "sources": [
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/danny-boyles-ink-gets-release-date-guy-pearce-plays-rupert-murdoch-in-drama-about-the-suns-rise/articleshow/133140277.cms",
+            "quote": "Italy opens February 18, with Germany on February 25."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2027-02-25",
         "place": "Germany",
@@ -246,9 +363,14 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q136391219",
             "quote": ""
+          },
+          {
+            "host": "timesofindia.indiatimes.com",
+            "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/danny-boyles-ink-gets-release-date-guy-pearce-plays-rupert-murdoch-in-drama-about-the-suns-rise/articleshow/133140277.cms",
+            "quote": "Italy opens February 18, with Germany on February 25."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": {
