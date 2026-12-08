@@ -685,18 +685,18 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-08",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-10-28",
-        "place": "London",
-        "note": "Early fan screening held in London",
+        "place": "London, United Kingdom",
+        "note": "UK fan screening held in London",
         "sources": [
           {
             "host": "deseret.com",
             "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "following an early fan screening in London on Wednesday."
+            "quote": "The Hunger Games: Sunrise on the Reaping, which has drawn an outpouring of positive reactions following an early fan screening in London on Wednesday."
           },
           {
             "host": "wikidata.org",
@@ -749,6 +749,20 @@
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/inside-hunger-games-sunrise-reaping-131100572.html",
             "quote": "world premiere of The Hunger Games: Sunrise on the Reaping, held at Alice Tully Hall at Lincoln Center."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-11-16",
+        "place": "Alice Tully Hall at Lincoln Center, New York City",
+        "note": "World premiere held at Alice Tully Hall in New York City",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/inside-hunger-games-sunrise-reaping-131100572.html",
+            "quote": "Three generations of Hunger Games actors walked the red carpet at the world premiere of The Hunger Games: Sunrise on the Reaping, held at Alice Tully Hall at Lincoln Center."
           }
         ],
         "status": "reported"
