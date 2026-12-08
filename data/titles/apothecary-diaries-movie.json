@@ -696,8 +696,22 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-08",
     "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-12-05",
+        "place": "Tokyo",
+        "note": "Completion preview screening in Tokyo with stage greeting",
+        "sources": [
+          {
+            "host": "note.com",
+            "url": "https://note.com/mahaseg/n/n4cf1775cc28e?hl=en",
+            "quote": "December 5 : Completion preview screening in Tokyo (with stage greeting)."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-12-11",
@@ -747,12 +761,12 @@
       }
     ],
     "threat": {
-      "level": "whispers",
+      "level": "leaking",
       "whispers_from": "2026-11-27",
-      "leaking_from": "2026-12-08",
+      "leaking_from": "2026-12-05",
       "everyone_knows_from": "2026-12-19",
       "all_clear": "2027-01-01",
-      "first_out": "2026-12-11"
+      "first_out": "2026-12-05"
     },
     "weekly": {
       "official_day": "wednesday",
