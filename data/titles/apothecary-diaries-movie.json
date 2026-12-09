@@ -696,8 +696,36 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-03-26",
+        "place": "United States",
+        "note": "Theatrical release in the United States and Canada",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/the-apothecary-diaries-movie-confirms-u-s-release-date-with-new-trailer-watch/",
+            "quote": "Crunchyroll and Sony Pictures Entertainment will be bringing the film to the theaters in the United States and Canada on March 26th next year."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-03-26",
+        "place": "Canada",
+        "note": "Theatrical release in the United States and Canada",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/the-apothecary-diaries-movie-confirms-u-s-release-date-with-new-trailer-watch/",
+            "quote": "Crunchyroll and Sony Pictures Entertainment will be bringing the film to the theaters in the United States and Canada on March 26th next year."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-12-11",
@@ -747,7 +775,7 @@
       }
     ],
     "threat": {
-      "level": "whispers",
+      "level": "leaking",
       "whispers_from": "2026-11-27",
       "leaking_from": "2026-12-08",
       "everyone_knows_from": "2026-12-19",

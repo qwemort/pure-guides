@@ -675,7 +675,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "facts": [
       {
         "type": "merch_leak",
@@ -706,9 +706,14 @@
             "host": "cfjctoday.com",
             "url": "https://cfjctoday.com/2026/12/01/dune-part-three-world-premiere-postponed-due-to-l-a-flood-warnings/",
             "quote": "The event, originally scheduled for Tuesday at TCL Chinese Theatre in Hollywood, will now take place Wednesday, December 2."
+          },
+          {
+            "host": "deadline.com",
+            "url": "https://deadline.com/gallery/dune-part-three-premiere-red-carpet-photos-warner-bros/",
+            "quote": "The cast of Dune: Part Three reunited at the TCL Chinese Theater in Los Angeles to celebrate the film's world premiere."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "world_premiere",
@@ -739,6 +744,20 @@
         "status": "reported"
       },
       {
+        "type": "release_country",
+        "date": "2026-12-02",
+        "place": "Grauman's Chinese Theatre",
+        "note": "release in Grauman's Chinese Theatre",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q124714245",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-12-04",
         "place": "India",
@@ -762,6 +781,20 @@
             "host": "english.mathrubhumi.com",
             "url": "https://english.mathrubhumi.com/movies-music/news/dune-3-first-reactions-robert-pattinson-steals-the-show-timothee-chalamet-and-zendaya-earn-praise-lnlgkgnh",
             "quote": "Full critics’ reviews are expected after the review embargo lifts on December 9."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-10",
+        "place": "United Kingdom",
+        "note": "UK theatrical release",
+        "sources": [
+          {
+            "host": "the-sun.com",
+            "url": "https://www.the-sun.com/entertainment/17421159/stars-turn-heads-dune-premiere-london/",
+            "quote": "In the United Kingdom — where it opens on December 10"
           }
         ],
         "status": "reported"

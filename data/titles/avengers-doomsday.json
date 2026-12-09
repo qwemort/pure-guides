@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-09",
     "facts": [
       {
         "type": "merch_leak",
@@ -711,6 +711,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-14",
+        "place": "Intuit Dome",
+        "note": "release in Intuit Dome",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244839",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "review_embargo",
@@ -871,11 +885,23 @@
     ],
     "threat": {
       "level": "whispers",
-      "whispers_from": "2026-11-30",
+      "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
       "first_out": "2026-12-14"
+    },
+    "credits": {
+      "mid": 1,
+      "post": 1,
+      "sources": [
+        {
+          "host": "aol.com",
+          "url": "https://www.aol.com/articles/spider-man-brand-day-post-150803000.html"
+        }
+      ],
+      "status": "reported",
+      "checked": "2026-12-09"
     }
   },
   "run": {

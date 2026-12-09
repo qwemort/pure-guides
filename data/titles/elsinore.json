@@ -145,22 +145,8 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-09",
     "facts": [
-      {
-        "type": "world_premiere",
-        "date": "2026-09-04",
-        "place": "Telluride Film Festival",
-        "note": "Had its world premiere at the Telluride Film Festival.",
-        "sources": [
-          {
-            "host": "variety.com",
-            "url": "https://variety.com/2026/film/news/andrew-scott-elsinore-oscars-best-actor-telluride-1236847561/",
-            "quote": "which had its world premiere Friday night at the Telluride Film Festival"
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "release_country",
         "date": "2026-11-20",
@@ -179,6 +165,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-25",
+        "place": "United States",
+        "note": "Expands to more theaters",
+        "sources": [
+          {
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/190219/elsinore-release-date-when-andrew-scotts-ian-charleson-movie-expands-to-more-theaters/",
+            "quote": "‘Elsinore’ opened November 20 in select theaters, expands November 25 and goes nationwide on December 4."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",

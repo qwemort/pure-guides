@@ -685,18 +685,18 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-10-28",
         "place": "London",
-        "note": "Early fan screening held in London",
+        "note": "UK fan screening held in London",
         "sources": [
           {
             "host": "deseret.com",
             "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "following an early fan screening in London on Wednesday."
+            "quote": "Joseph Zada, left, and Whitney Peak pose for photographers upon arrival at 'The Hunger Games: Sunrise on the Reaping' UK fan screening on Wednesday, Oct. 28, 2026."
           },
           {
             "host": "wikidata.org",
@@ -853,9 +853,14 @@
             "host": "broadwayworld.com",
             "url": "https://www.broadwayworld.com/bwwtv/article/THE-HUNGER-GAMES-SUNRISE-ON-THE-REAPING-to-Hold-Early-Morning-Sunrise-Screenings-Nationwide-20261112",
             "quote": "At over 130 locations nationwide, the studio has worked with AMC, Regal, Cinemark, and select regional exhibitors to schedule special early-morning 'Sunrise Screenings' of The Hunger Games: Sunrise on the Reaping on Saturday, November 21"
+          },
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/hunger-games-sunrise-reaping-gets-195948587.html",
+            "quote": "The studio has announced Sunrise Screenings for The Hunger Games: Sunrise on the Reaping , inviting moviegoers to watch the film in their pajamas on November 21."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "platform_later",
