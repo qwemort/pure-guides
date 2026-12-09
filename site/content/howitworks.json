@@ -55,6 +55,7 @@
   "limits_p": "It reads text, not pictures: a spoiler that exists only in an image or a video frame is not caught. Sites change their layout, so some items can slip through until the next version fixes it.",
   "ver_h": "Version history",
   "versions": [
+   ["1.5.2", "9 December 2026", "Fixes: spaced-out titles with a stray letter are caught; labels fit on low blocks; the pictures option on YouTube no longer covers previews of unrelated videos; on TikTok, a slow page no longer ends up under one cover."],
    ["1.5.1", "3 December 2026", "The extension window no longer jumps when you click. The Firefox review link points to the new address. 63 ready lists: La bola negra, Neuromancer and You Can See Everything added. A Support link at the bottom of the window (just a link, nothing is sent)."],
    ["1.5.0", "29 November 2026", "New name Spoiler Blocker, Pure Mute. Firefox on Android. Links moved to mutespoilers.com. The video grid at the end of a YouTube video is now blurred too."],
    ["1.4.1", "15 November 2026", "Renamed to Pure Spoiler Blocker, same code."],
@@ -121,6 +122,7 @@
   "limits_p": "Воно читає текст, а не картинки: спойлер, який є тільки на зображенні чи в кадрі відео, не зловиться. Сайти змінюють верстку, тож щось може проскочити, доки це не виправить наступна версія.",
   "ver_h": "Історія версій",
   "versions": [
+   ["1.5.2", "9 грудня 2026", "Виправлення: ловиться назва, написана через пробіли з зайвою літерою; підписи вміщаються на низьких плашках; опція «картинки» на YouTube більше не закриває превʼю непов'язаних відео; на TikTok сторінка, що повільно вантажиться, більше не опиняється під однією плашкою."],
    ["1.5.1", "3 грудня 2026", "Вікно розширення більше не стрибає від кліків. Посилання на відгук у Firefox веде на нову адресу. 63 готові списки: додано La bola negra, Neuromancer і You Can See Everything. Посилання «Підтримати» внизу вікна (просто посилання, нічого не надсилається)."],
    ["1.5.0", "29 листопада 2026", "Нова назва Spoiler Blocker, Pure Mute. Firefox на Android. Посилання переїхали на mutespoilers.com. Сітка відео в кінці ролика на YouTube тепер теж розмивається."],
    ["1.4.1", "15 листопада 2026", "Нова назва Pure Spoiler Blocker, код той самий."],
@@ -187,6 +189,7 @@
   "limits_p": "Оно читает текст, а не картинки: спойлер, который есть только на изображении или в кадре видео, не поймается. Сайты меняют вёрстку, поэтому что-то может проскочить, пока это не исправит следующая версия.",
   "ver_h": "История версий",
   "versions": [
+   ["1.5.2", "9 декабря 2026", "Исправления: ловится название, написанное через пробелы с лишней буквой; подписи помещаются на низких плашках; опция «картинки» на YouTube больше не закрывает превью несвязанных роликов; на TikTok медленно загружающаяся страница больше не уходит под одну плашку."],
    ["1.5.1", "3 декабря 2026", "Окно расширения больше не прыгает от кликов. Ссылка на отзыв в Firefox ведёт на новый адрес. 63 готовых списка: добавлены La bola negra, Neuromancer и You Can See Everything. Ссылка «Поддержать» внизу окна (просто ссылка, ничего не отправляется)."],
    ["1.5.0", "29 ноября 2026", "Новое имя Spoiler Blocker, Pure Mute. Firefox на Android. Ссылки переехали на mutespoilers.com. Сетка видео в конце ролика на YouTube теперь тоже размывается."],
    ["1.4.1", "15 ноября 2026", "Новое имя Pure Spoiler Blocker, код тот же."],
@@ -253,6 +256,7 @@
   "limits_p": "Czyta tekst, nie obrazy: spoiler, który jest tylko na obrazku albo w klatce filmu, nie zostanie złapany. Strony zmieniają układ, więc coś może się prześlizgnąć, dopóki nie naprawi tego następna wersja.",
   "ver_h": "Historia wersji",
   "versions": [
+   ["1.5.2", "9 grudnia 2026", "Poprawki: wyłapuje tytuł pisany ze spacjami i zbędną literą; napisy mieszczą się na niskich zasłonach; opcja „obrazki” na YouTube nie zasłania już miniatur niezwiązanych filmów; na TikToku wolno ładująca się strona nie trafia już pod jedną zasłonę."],
    ["1.5.1", "3 grudnia 2026", "Okno rozszerzenia nie skacze już przy klikaniu. Link do opinii w Firefoksie prowadzi pod nowy adres. 63 gotowe listy: dodano La bola negra, Neuromancer i You Can See Everything. Link „Wesprzyj” na dole okna (zwykły link, nic nie jest wysyłane)."],
    ["1.5.0", "29 listopada 2026", "Nowa nazwa Spoiler Blocker, Pure Mute. Firefox na Androidzie. Linki przeniesione na mutespoilers.com. Siatka filmów na końcu nagrania na YouTube też jest teraz rozmyta."],
    ["1.4.1", "15 listopada 2026", "Nowa nazwa Pure Spoiler Blocker, ten sam kod."],
@@ -319,6 +323,7 @@
   "limits_p": "Ela lê texto, não imagens: um spoiler que só existe numa imagem ou num quadro de vídeo não é pego. Os sites mudam o layout, então algo pode escapar até a próxima versão corrigir.",
   "ver_h": "Histórico de versões",
   "versions": [
+   ["1.5.2", "9 de dezembro de 2026", "Correções: títulos escritos com espaços e uma letra sobrando são pegos; os textos cabem em coberturas baixas; a opção imagens no YouTube não cobre mais miniaturas de vídeos não relacionados; no TikTok, uma página que carrega devagar não fica mais sob uma única cobertura."],
    ["1.5.1", "3 de dezembro de 2026", "A janela da extensão não pula mais ao clicar. O link de avaliação no Firefox aponta para o novo endereço. 63 listas prontas: entraram La bola negra, Neuromancer e You Can See Everything. Um link Apoiar no fim da janela (só um link, nada é enviado)."],
    ["1.5.0", "29 de novembro de 2026", "Novo nome Spoiler Blocker, Pure Mute. Firefox no Android. Links passaram para mutespoilers.com. A grade de vídeos no fim de um vídeo do YouTube agora também é desfocada."],
    ["1.4.1", "15 de novembro de 2026", "Novo nome Pure Spoiler Blocker, mesmo código."],
