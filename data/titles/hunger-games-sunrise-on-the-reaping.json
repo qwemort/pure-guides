@@ -685,18 +685,18 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-09",
     "facts": [
       {
         "type": "early_screening",
         "date": "2026-10-28",
-        "place": "London",
-        "note": "Early fan screening held in London",
+        "place": "London, United Kingdom",
+        "note": "UK fan screening held in London",
         "sources": [
           {
             "host": "deseret.com",
             "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
-            "quote": "following an early fan screening in London on Wednesday."
+            "quote": "The Hunger Games: Sunrise on the Reaping UK fan screening on Wednesday, Oct. 28, 2026."
           },
           {
             "host": "wikidata.org",
@@ -705,6 +705,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "social_embargo",
+        "date": "2026-10-28",
+        "place": "",
+        "note": "First social reactions and reviews published",
+        "sources": [
+          {
+            "host": "deseret.com",
+            "url": "https://www.deseret.com/entertainment/2026/10/29/early-reactions-are-positive-for-the-hunger-games-sunrise-on-the-reaping/",
+            "quote": "Early reactions to ‘The Hunger Games: Sunrise on the Reaping’"
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "early_screening",
@@ -749,6 +763,20 @@
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/inside-hunger-games-sunrise-reaping-131100572.html",
             "quote": "world premiere of The Hunger Games: Sunrise on the Reaping, held at Alice Tully Hall at Lincoln Center."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-11-16",
+        "place": "New York, New York",
+        "note": "World premiere held at Alice Tully Hall at Lincoln Center",
+        "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/inside-hunger-games-sunrise-reaping-131100572.html",
+            "quote": "NEW YORK, NEW YORK - NOVEMBER 16: (L-R) Mckenna Grace and Rachel Zegler attend \"The Hunger Games: Sunrise On The Reaping\" Premiere In New York at Alice Tully Hall on November 16, 2026 in New York City."
           }
         ],
         "status": "reported"
@@ -870,15 +898,29 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "",
+        "place": "",
+        "note": "Available in 3D on Meta VR Glasses in spring",
+        "sources": [
+          {
+            "host": "thewrap.com",
+            "url": "https://www.thewrap.com/creative-content/movies/hunger-games-sunrise-on-the-reaping-3d-lionsgate-meta/",
+            "quote": "Following its theatrical release, the film will also be available in 3D on Meta VR Glasses when they launch in the spring."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
       "level": "everyone_knows",
       "whispers_from": "2026-11-06",
-      "leaking_from": "2026-11-12",
+      "leaking_from": "2026-10-28",
       "everyone_knows_from": "2026-11-28",
       "all_clear": "2026-12-11",
-      "first_out": "2026-11-12"
+      "first_out": "2026-10-28"
     },
     "credits": {
       "mid": 0,

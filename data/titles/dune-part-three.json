@@ -675,7 +675,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-09",
     "facts": [
       {
         "type": "merch_leak",
@@ -734,6 +734,20 @@
             "host": "cfjctoday.com",
             "url": "https://cfjctoday.com/2026/12/01/dune-part-three-world-premiere-postponed-due-to-l-a-flood-warnings/",
             "quote": "Warner Bros. has delayed the world premiere of Dune: Part Three by one day due to severe flood warnings in Los Angeles. The event, originally scheduled for Tuesday at TCL Chinese Theatre in Hollywood, will now take place Wednesday, December"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-02",
+        "place": "Grauman's Chinese Theatre",
+        "note": "release in Grauman's Chinese Theatre",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q124714245",
+            "quote": ""
           }
         ],
         "status": "reported"

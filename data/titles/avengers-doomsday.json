@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-09",
     "facts": [
       {
         "type": "merch_leak",
@@ -711,6 +711,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-14",
+        "place": "Intuit Dome",
+        "note": "release in Intuit Dome",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244839",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "review_embargo",
@@ -774,9 +788,14 @@
             "host": "timesnownews.com",
             "url": "https://www.timesnownews.com/entertainment-news/hollywood/real-or-fake-avengers-doomsday-doctor-doom-warns-thor-steve-rogers-no-miracle-coming-in-leaked-clip-fact-check-article-156560686",
             "quote": "Scheduled to release in Indian theatres on December 17, 2026"
+          },
+          {
+            "host": "glamsham.com",
+            "url": "https://glamsham.com/boc/nboc-international/avengers-doomsday-advance-booking-opens-india-ticket-prices-420/",
+            "quote": "Avengers: Doomsday will release in Indian cinemas on Thursday, December 17, 2026, a day before its scheduled US release."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
@@ -788,9 +807,14 @@
             "host": "piratesandprincesses.net",
             "url": "https://piratesandprincesses.net/avengers-doomsdays-final-trailer-hit-563m-views-a-disney-record/",
             "quote": "In Australia, it arrives a day earlier, on Dec. 17."
+          },
+          {
+            "host": "ibtimes.sg",
+            "url": "https://www.ibtimes.sg/chris-hemsworths-quick-reaction-caught-camera-man-breaches-avengers-doomsday-security-97068",
+            "quote": "The film is scheduled to open in Australian cinemas on Dec. 17, 2026, and in U.S. theaters on Dec. 18, 2026."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
@@ -871,7 +895,7 @@
     ],
     "threat": {
       "level": "whispers",
-      "whispers_from": "2026-11-30",
+      "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
