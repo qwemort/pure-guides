@@ -71,6 +71,29 @@ for (const { file, job, last } of missed) {
   try { await api(`actions/workflows/${file}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: job.inputs || {} }) }); done.push(tag); }
   catch (e) { held.push(`${tag} — не запустилась: ${e.message}`); }
 }
+// 09.12 (Антон: «уже 3 дня посты в Threads не идут»): с 07.12 пост дня выходит сам в publish_utc, но шаг «выложить»
+// никто не запускал (будильник ставит только черновик, у daily-post нет расписания). Догонялка идёт каждые 30 минут:
+// после publish_utc, если сегодняшний черновик есть, не вышел, Антон не нажал «❌» и неделя с кнопкой прошла — запускаем
+// daily-post step=publish. Только сегодняшний пост, старые не добираем. Двойного выхода нет: daily-post идёт по очереди
+// (concurrency), а шаг publish сам проверяет daily-posted-<дата>.txt.
+{
+  const PC = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'post-config.json'), 'utf8')); } catch { return {}; } })();
+  const T = now.toISOString().slice(0, 10);
+  const [ph, pm] = String(PC.publish_utc || '16:07').split(':').map(Number);
+  const due = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), ph, pm));
+  const q = (f) => fs.existsSync(path.join(ROOT, 'queue', f));
+  const approve = !PC.approve_until || T <= PC.approve_until;
+  if (now >= due && !approve && q(`daily-${T}.json`) && !q(`daily-posted-${T}.txt`) && !q(`daily-skip-${T}.txt`)) {
+    const busy = ((await api(`actions/workflows/daily-post.yml/runs?per_page=10&created=>=${due.toISOString()}`)).workflow_runs || [])
+      .some((r) => r.status !== 'completed');
+    if (busy) held.push('пост дня — выкладка уже идёт');
+    else if (DRY) done.push('пост дня: выложить [проба]');
+    else {
+      try { await api('actions/workflows/daily-post.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { step: 'publish', regen: '0', auto: '1' } }) }); done.push('пост дня: выложить ' + T); }
+      catch (e) { held.push(`пост дня — не запустился: ${e.message}`); }
+    }
+  }
+}
 console.log(done.length ? `догнал: ${done.join('; ')}` : 'всё по расписанию, догонять нечего');
 if (held.length) console.log(`отложено: ${held.join('; ')}`);
 fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
