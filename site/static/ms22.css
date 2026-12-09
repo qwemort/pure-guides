@@ -272,6 +272,8 @@ main.h22-home .ms-depth{max-width:1320px;margin:0 auto;padding:0 32px 48px;box-s
 .ms-top h1{font:56px/1.02 var(--f-head);text-transform:uppercase;max-width:none;margin:12px 0 16px}
 .ms-top h1 .nowrap{color:var(--kc)}
 .ms-top .t-lead{font-size:18px;line-height:1.55;color:var(--text)}
+/* 09.12: ответ «есть ли сцена после титров» первой строкой под заголовком вышедшего фильма */
+.ms-cr-ans{font-size:20px;line-height:1.45;font-weight:700;color:var(--text);border-left:3px solid var(--signal);padding:2px 0 2px 14px;margin:0 0 14px}
 /* быстрые ответы: как большая цифра на главной */
 .ms-vd{border-radius:6px;background:var(--card);border-color:var(--line)}
 .ms-vd>div{border-color:var(--line2)!important}
