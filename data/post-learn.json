@@ -62,6 +62,14 @@
    "key": "manual:hook-title-vs-comments",
    "mention": true,
    "views": 144
+  },
+  {
+   "date": "2026-12-09",
+   "threads_id": "18058698335809830",
+   "text": "завтра виходить professor layton and the new world of steam ставлю на те що перші спойлери з'являться раніше ніж сама гра запуститься в тг каналі попереджаю",
+   "kind": "release_soon",
+   "key": "release:professor-layton-new-world-of-steam",
+   "mention": false
   }
  ],
  "weights": {
