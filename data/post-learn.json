@@ -34,7 +34,7 @@
    "kind": "danger_now",
    "key": "danger:blade-runner-2099",
    "mention": true,
-   "views": 19
+   "views": 20
   },
   {
    "date": "2026-12-03",
@@ -68,7 +68,7 @@
   "credits": 0.374,
   "question": 0.383,
   "relatable": 0.029,
-  "danger_now": -0.139,
+  "danger_now": -0.138,
   "manual": 0.239
  },
  "rejected": [],
