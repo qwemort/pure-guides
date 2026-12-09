@@ -136,7 +136,7 @@
         "type": "world_premiere",
         "date": "2026-05-21",
         "place": "Cannes Film Festival",
-        "note": "Cannes Film Festival premiere",
+        "note": "The film premiered at the Cannes Film Festival",
         "sources": [
           {
             "host": "yahoo.com",
@@ -150,20 +150,29 @@
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Theatrical release in the United States",
+        "note": "Netflix released the film theatrically in the United States",
         "sources": [
           {
             "host": "variety.com",
             "url": "https://variety.com/2026/film/festivals/la-bola-negra-open-lgbtq-film-festival-newfest-1236855957/",
             "quote": "Netflix will release the film theatrically on Oct. 16, followed by a streaming debut on Dec. 2"
-          },
-          {
-            "host": "broadwayworld.com",
-            "url": "https://www.broadwayworld.com/bwwtv/article/Photos-LA-BOLA-NEGRA-Special-Screenings-in-New-York-and-Los-Angeles-Draw-Sofia-Coppola-Sarah-Jessica-Parker-and-Gwyneth-Paltrow-20261204",
-            "quote": "It opened theatrically on October 16, 2026, as previously reported by BroadwayWorld ."
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-06",
+        "place": "United Kingdom",
+        "note": "Released in select cinemas in the United Kingdom",
+        "sources": [
+          {
+            "host": "digitalspy.com",
+            "url": "https://www.digitalspy.com/movies/a74632373/la-bola-negra-uk-cinema/",
+            "quote": "La Bola Negra was released in select cinemas on 6 November in the UK and you can still book tickets now."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
