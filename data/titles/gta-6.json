@@ -983,7 +983,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-04",
+    "checked": "2026-12-10",
     "facts": [
       {
         "type": "leak",
@@ -1099,6 +1099,20 @@
         "status": "reported"
       },
       {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "Germany",
+        "note": "Germany console release on November 19",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/trending/gta-6-release-date-time-germany-when-can-players-start-playing-grand-theft-auto-vi-in-berlin-check-november-19-launch-time-ps5-xbox-pc-details-324151/",
+            "quote": "Grand Theft Auto VI launches on November 19, 2026, at midnight CET."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "leak",
         "date": "2026-12-04",
         "place": "",
@@ -1147,7 +1161,7 @@
       }
     ],
     "threat": {
-      "level": "everyone_knows",
+      "level": "archive",
       "whispers_from": "2026-11-05",
       "leaking_from": "2026-11-16",
       "everyone_knows_from": "2026-11-27",

@@ -145,13 +145,13 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-10",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-04",
         "place": "Telluride Film Festival",
-        "note": "Had its world premiere at the Telluride Film Festival.",
+        "note": "World premiere at the Telluride Film Festival",
         "sources": [
           {
             "host": "variety.com",
@@ -179,6 +179,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-25",
+        "place": "United States",
+        "note": "Expanded US theatrical release",
+        "sources": [
+          {
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/190219/elsinore-release-date-when-andrew-scotts-ian-charleson-movie-expands-to-more-theaters/",
+            "quote": "‘Elsinore’ opened November 20 in select theaters, expands November 25 and goes nationwide on December 4."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
@@ -232,9 +246,14 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q137722359",
             "quote": ""
+          },
+          {
+            "host": "deadline.com",
+            "url": "https://deadline.com/2026/09/elsinore-trailer-andrew-scott-1237115282/",
+            "quote": "StudioCanal will release the film in UK cinemas on January 29, 2027."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
