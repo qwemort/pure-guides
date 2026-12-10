@@ -130,13 +130,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-10",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-05-21",
         "place": "Cannes Film Festival",
-        "note": "The film premiered at the Cannes Film Festival",
+        "note": "World premiere at the Cannes Film Festival",
         "sources": [
           {
             "host": "yahoo.com",
@@ -150,12 +150,12 @@
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Netflix released the film theatrically in the United States",
+        "note": "Theatrical release rollout began in the United States",
         "sources": [
           {
             "host": "variety.com",
             "url": "https://variety.com/2026/film/festivals/la-bola-negra-open-lgbtq-film-festival-newfest-1236855957/",
-            "quote": "Netflix will release the film theatrically on Oct. 16, followed by a streaming debut on Dec. 2"
+            "quote": "Netflix will release the film theatrically on Oct. 16, followed by a streaming debut on Dec. 2, marking a record 47-day window for the streamer."
           }
         ],
         "status": "reported"
@@ -231,9 +231,14 @@
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/box-office-win-la-bola-150000134.html",
             "quote": "The Spanish drama La Bola Negra is set to make its Netflix debut on December 2, 2026, following a successful theatrical run."
+          },
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/festivals/la-bola-negra-open-lgbtq-film-festival-newfest-1236855957/",
+            "quote": "Netflix will release the film theatrically on Oct. 16, followed by a streaming debut on Dec. 2, marking a record 47-day window for the streamer."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",

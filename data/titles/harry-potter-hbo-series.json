@@ -721,41 +721,8 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-10",
     "facts": [
-      {
-        "type": "merch_leak",
-        "date": "2026-11-17",
-        "place": "Online",
-        "note": "A leak revealed a new LEGO minifigure of the lead actor.",
-        "sources": [
-          {
-            "host": "thedirect.com",
-            "url": "https://thedirect.com/article/harry-potter-hbo-lego-dominic-mclaughlin-minifigure",
-            "quote": "A recent LEGO leak unveiled the first high-res look at the brand-new, redesigned minifigure of Dominic McLaughlin's Harry Potter, who will debut in HBO's Harry Potter and the Philosopher's Stone in December."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "merch_leak",
-        "date": "2026-11-17",
-        "place": "",
-        "note": "LEGO minifigures and sets inspired by the HBO series leaked online.",
-        "sources": [
-          {
-            "host": "thedirect.com",
-            "url": "https://thedirect.com/article/harry-potter-hbo-lego-dominic-mclaughlin-minifigure",
-            "quote": "A recent LEGO leak unveiled the first high-res look at the brand-new, redesigned minifigure of Dominic McLaughlin's Harry Potter, who will debut in HBO's Harry Potter and the Philosopher's Stone in December."
-          },
-          {
-            "host": "notebookcheck.net",
-            "url": "https://www.notebookcheck.net/Details-about-the-upcoming-LEGO-Harry-Potter-sets-have-leaked.1456730.0.html",
-            "quote": "New information about the upcoming LEGO Harry Potter sets, reportedly based on the HBO TV series, has recently leaked."
-          }
-        ],
-        "status": "confirmed"
-      },
       {
         "type": "merch_leak",
         "date": "2026-11-22",
@@ -766,6 +733,20 @@
             "host": "notebookcheck.net",
             "url": "https://www.notebookcheck.net/Details-about-the-upcoming-LEGO-Harry-Potter-sets-have-leaked.1456730.0.html",
             "quote": "New information about the upcoming LEGO Harry Potter sets, reportedly based on the HBO TV series, has recently leaked."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-06",
+        "place": "Brazil",
+        "note": "Trailer footage showing Voldemort leaked at CCXP convention.",
+        "sources": [
+          {
+            "host": "outlookindia.com",
+            "url": "https://www.outlookindia.com/art-entertainment/harry-potter-hbo-series-voldermorts-first-look-revealed-heres-netizens-verdict",
+            "quote": "The face of Voldemort from the upcoming HBO Series was shown exclusively to the CCXP convention crowd in São Paulo and has not reached fans."
           }
         ],
         "status": "reported"
@@ -807,7 +788,7 @@
         "type": "merch_leak",
         "date": "",
         "place": "",
-        "note": "LEGO sets based on HBO series leaked for early 2027",
+        "note": "LEGO Harry Potter sets based on the HBO series leaked for early 2027.",
         "sources": [
           {
             "host": "notebookcheck.net",
