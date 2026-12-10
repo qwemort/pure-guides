@@ -48,6 +48,11 @@ const headJson = (rel) => { const s = git('show', `HEAD:${rel}`); try { return s
 // ---------- проверка одного тайтла: old (как на сайте) → nu (что принёс робот)
 async function judgeTitle(old, nu) {
   const reasons = [];   // причины держать
+  // 10.12 (Антон не понимает сводки «к Антону», кнопки без PR не работают): причина, которая касается одного нового
+  // факта, помечает этот факт; если других причин нет, ворота выбрасывают такие факты и выкладывают остальное
+  const bad = new Set();
+  const factMsgs = new Set();
+  const why = (f, msg) => { reasons.push(msg); bad.add(f); factMsgs.add(msg); };
   const notes = [];     // замечания, которые выкладку не держат
   const tokens = new Set();   // незнакомые имена (если Антон замержит — запомним как разрешённые)
   const t = nu;
@@ -78,36 +83,37 @@ async function judgeTitle(old, nu) {
 
   // G1: устройство (только новое: старое Антон уже видел)
   for (const f of fresh) {
-    if (!TYPES.includes(f.type)) reasons.push(`неизвестный тип факта «${f.type}»`);
-    if (f.date && !realDay(f.date)) reasons.push(`не дата: «${f.date}» (${RU_T[f.type] || f.type})`);
+    if (!TYPES.includes(f.type)) why(f, `неизвестный тип факта «${f.type}»`);
+    if (f.date && !realDay(f.date)) why(f, `не дата: «${f.date}» (${RU_T[f.type] || f.type})`);
     else if (f.date && days(f.date, TODAY) < -365) notes.push(`старая дата ${ru(f.date)} ${f.date.slice(0, 4)} (${RU_T[f.type]}) — на сайте не видна`);
     const hosts = new Set((f.sources || []).map((s) => s.host));
-    if (!(f.sources || []).length) reasons.push(`факт без источника: ${RU_T[f.type] || f.type} ${ru(f.date)}`);
+    if (!(f.sources || []).length) why(f, `факт без источника: ${RU_T[f.type] || f.type} ${ru(f.date)}`);
     for (const s of (f.sources || [])) {
-      try { const h = new URL(s.url).hostname.replace(/^www\./, ''); if (h !== s.host) reasons.push(`источник не совпадает с адресом: ${s.host}`); } catch { reasons.push('адрес источника не читается'); }
+      try { const h = new URL(s.url).hostname.replace(/^www\./, ''); if (h !== s.host) why(f, `источник не совпадает с адресом: ${s.host}`); } catch { why(f, 'адрес источника не читается'); }
     }
-    { const ys = [...String(f.note || "").matchAll(/\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|spring|summer|fall|autumn|winter|q[1-4]|h[12]|early|late|mid|in|by|until|of)\.?,?\s+(20\d{2})\b/gi)].map((m) => m[1]); if (realDay(f.date) && ys.length && !ys.includes(f.date.slice(0, 4))) reasons.push(`дата ${ru(f.date)} ${f.date.slice(0, 4)} спорит с заметкой («${f.note}»)`); }
-    if (f.status === 'confirmed' && hosts.size < 2) reasons.push(`«подтверждено», но источник один (${[...hosts].join(', ')}): ${RU_T[f.type]} ${ru(f.date)}`);
+    { const ys = [...String(f.note || "").matchAll(/\b(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|spring|summer|fall|autumn|winter|q[1-4]|h[12]|early|late|mid|in|by|until|of)\.?,?\s+(20\d{2})\b/gi)].map((m) => m[1]); if (realDay(f.date) && ys.length && !ys.includes(f.date.slice(0, 4))) why(f, `дата ${ru(f.date)} ${f.date.slice(0, 4)} спорит с заметкой («${f.note}»)`); }
+    if (f.status === 'confirmed' && hosts.size < 2) why(f, `«подтверждено», но источник один (${[...hosts].join(', ')}): ${RU_T[f.type]} ${ru(f.date)}`);
   }
 
   // G1б: правдивость (03.12, tools/lib/fact-sanity.mjs) — чужой продукт, выдуманная точность, место не того вида.
   // Робот это уже чинит сам; здесь страховка, если в файл попало мимо робота.
   for (const f of fresh) {
     const r = tidy(t, f);
-    if (r.drop) reasons.push(`${RU_T[f.type] || f.type} ${ru(f.date)}: ${r.drop} («${String(f.note || '').slice(0, 80)}»)`);
-    if (fakePrecision(f)) reasons.push(`${RU_T[f.type] || f.type} ${ru(f.date)}: ${fakePrecision(f)} («${String(f.note || '').slice(0, 80)}»)`);
-    for (const h of r.hold) reasons.push(`${RU_T[f.type] || f.type} ${ru(f.date)}: ${h} («${String(f.note || '').slice(0, 80)}»)`);
+    if (r.drop) why(f, `${RU_T[f.type] || f.type} ${ru(f.date)}: ${r.drop} («${String(f.note || '').slice(0, 80)}»)`);
+    if (fakePrecision(f)) why(f, `${RU_T[f.type] || f.type} ${ru(f.date)}: ${fakePrecision(f)} («${String(f.note || '').slice(0, 80)}»)`);
+    for (const h of r.hold) why(f, `${RU_T[f.type] || f.type} ${ru(f.date)}: ${h} («${String(f.note || '').slice(0, 80)}»)`);
   }
 
   // G2: тексты, которые увидит посетитель (только новое)
   const forAi = [];
+  const aiFact = [];   // какому факту принадлежит строка forAi (у расписания недели — нет)
   for (const f of fresh) {
     const kind = (f.type === 'leak' || f.type === 'merch_leak') ? 'leak' : VISIBLE_NOTE.has(f.type) ? 'note' : 'hidden';
     const probs = [...checkText(f.note, t, kind, allow), ...(VISIBLE_PLACE.has(f.type) ? checkText(f.place, t, 'place', allow) : checkText(f.place, t, 'hidden', allow)),
       ...(f.sources || []).flatMap((s) => checkText(s.url, t, 'url', allow))];
-    for (const p of probs) { reasons.push(`${RU_T[f.type] || f.type} ${ru(f.date)}: ${p.why}`); for (const x of (p.tokens || [])) tokens.add(x); }
-    if (VISIBLE_NOTE.has(f.type) && f.note) forAi.push(f.note);
-    if (VISIBLE_PLACE.has(f.type) && f.place) forAi.push(`(place) ${f.place}`);
+    for (const p of probs) { why(f, `${RU_T[f.type] || f.type} ${ru(f.date)}: ${p.why}`); for (const x of (p.tokens || [])) tokens.add(x); }
+    if (VISIBLE_NOTE.has(f.type) && f.note) { forAi.push(f.note); aiFact.push(f); }
+    if (VISIBLE_PLACE.has(f.type) && f.place) { forAi.push(`(place) ${f.place}`); aiFact.push(f); }
   }
   const w = intel.weekly, ow = old?.intel?.weekly;
   if (w) {
@@ -118,7 +124,7 @@ async function judgeTitle(old, nu) {
     if (ow?.official_day && ow.official_day !== w.official_day) reasons.push(`день выхода сменился: ${ow.official_day} → ${w.official_day} (проверь глазами)`);
     if (AUDIT || !ow || ow.platform !== w.platform) {
       for (const p of checkText(w.platform, t, 'platform', allow)) { reasons.push(`расписание недели: ${p.why}`); for (const x of (p.tokens || [])) tokens.add(x); }
-      if (w.platform) forAi.push(`(weekly platform) ${w.platform}`);
+      if (w.platform) { forAi.push(`(weekly platform) ${w.platform}`); aiFact.push(null); }
     }
     for (const s of (w.sources || [])) for (const p of checkText(s.url, t, 'url', allow)) reasons.push(`источник недели: ${p.why}`);
   }
@@ -140,7 +146,7 @@ async function judgeTitle(old, nu) {
     if (!realDay(f.date)) continue;
     const d = days(f.date, rel);
     const lim = f.type === 'platform_later' ? 900 : 400;
-    if (d < -180 || d > lim) reasons.push(`${RU_T[f.type]} ${ru(f.date)} слишком далеко от релиза ${ru(rel)}`);
+    if (d < -180 || d > lim) why(f, `${RU_T[f.type]} ${ru(f.date)} слишком далеко от релиза ${ru(rel)}`);
   }
   const oldN = (old?.intel?.facts || []).length;
   if (!AUDIT && oldN >= 3 && facts.length < Math.ceil(oldN / 2)) reasons.push(`фактов стало сильно меньше: было ${oldN}, стало ${facts.length}`);
@@ -162,7 +168,7 @@ async function judgeTitle(old, nu) {
       if (risky) reasons.push('ИИ-судья недоступен, а на странице появится новый текст — пусть посмотрит человек');
     } else {
       ai = 'проверил';
-      for (const x of r.items) if (x.spoiler) reasons.push(`ИИ-судья: «${forAi[x.i]}» — ${x.why || 'похоже на спойлер'}`);
+      for (const x of r.items) if (x.spoiler) { const msg = `ИИ-судья: «${forAi[x.i]}» — ${x.why || 'похоже на спойлер'}`; if (aiFact[x.i]) why(aiFact[x.i], msg); else reasons.push(msg); }
     }
   }
 
@@ -176,8 +182,8 @@ async function judgeTitle(old, nu) {
       aiType = 'проверил';
       for (const x of r.items) {
         const f = typed[x.i]; if (!f) continue;
-        if (x.same_work === false) reasons.push(`ИИ-судья: ${RU_T[f.type] || f.type} ${ru(f.date)} — это не сам тайтл (${x.why || 'другой продукт'}): «${String(f.note || '').slice(0, 80)}»`);
-        else if (x.type_ok === false) reasons.push(`ИИ-судья: ${RU_T[f.type] || f.type} ${ru(f.date)} — это не «${RU_T[f.type] || f.type}» (${x.why || 'другое событие'}): «${String(f.note || '').slice(0, 80)}»`);
+        if (x.same_work === false) why(f, `ИИ-судья: ${RU_T[f.type] || f.type} ${ru(f.date)} — это не сам тайтл (${x.why || 'другой продукт'}): «${String(f.note || '').slice(0, 80)}»`);
+        else if (x.type_ok === false) why(f, `ИИ-судья: ${RU_T[f.type] || f.type} ${ru(f.date)} — это не «${RU_T[f.type] || f.type}» (${x.why || 'другое событие'}): «${String(f.note || '').slice(0, 80)}»`);
       }
     }
   }
@@ -205,7 +211,7 @@ async function judgeTitle(old, nu) {
   const meaningful = AUDIT || !old || runChanged || fresh.length > 0 || gone.length > 0 || stripped.length > 0 || threatSig(th) !== threatSig(old?.intel?.threat) || wk(w) !== wk(ow)
     || (c ? `${c.mid}/${c.post}` : '') !== (oc ? `${oc.mid}/${oc.post}` : '');
   const weeklySig = w && (!ow || ow.official_day !== w.official_day || ow.platform !== w.platform) ? `${w.official_day}|${w.platform}` : '';
-  return { meaningful, slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai: aiType === 'не нужен' ? ai : `${ai}; тип: ${aiType}` };
+  return { meaningful, slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], badKeys: [...bad].map(fk), onlyFacts: bad.size > 0 && reasons.every((x) => factMsgs.has(x)), notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai: aiType === 'не нужен' ? ai : `${ai}; тип: ${aiType}` };
 }
 
 // ---------- запуск
@@ -259,7 +265,27 @@ for (const rel of changed) {
   const abs = path.join(ROOT, rel);
   if (!fs.existsSync(abs)) { results.push({ slug: path.basename(rel, '.json'), name: rel, reasons: ['робот удалил файл тайтла'], tokens: [], keys: [], lines: ['файл удалён'], file: rel, removed: true }); continue; }
   let nu; try { nu = JSON.parse(fs.readFileSync(abs, 'utf8')); } catch { results.push({ slug: path.basename(rel, '.json'), name: rel, reasons: ['файл не читается'], tokens: [], keys: [], lines: [], file: rel }); continue; }
-  const r = await judgeTitle(headJson(rel), nu);
+  let r = await judgeTitle(headJson(rel), nu);
+  const cut = [];
+  // 10.12: сомнения только в отдельных новых фактах — выбрасываем эти факты, остальное проверяем заново и выкладываем сами.
+  // Старые факты (уже на сайте) не трогаем: выбрасывается только новое. Не прошло и после этого — к Антону, как раньше.
+  for (let round = 0; round < 3 && r.reasons.length && r.onlyFacts && !HOLD_ALL; round++) {   // ИИ-судья смотрит после правил — может найти ещё
+    const old = headJson(rel);
+    const oldKeys = new Set(((old?.intel?.facts) || []).map(fk));
+    const drop = new Set(r.badKeys.filter((k) => !oldKeys.has(k)));
+    if (drop.size && drop.size === r.badKeys.length) {
+      const trimmed = JSON.parse(JSON.stringify(nu));
+      cut.push(...trimmed.intel.facts.filter((f) => drop.has(fk(f))));
+      trimmed.intel.facts = trimmed.intel.facts.filter((f) => !drop.has(fk(f)));
+      nu = trimmed;
+      r = await judgeTitle(old, nu);
+      if (!r.reasons.length) {
+        fs.writeFileSync(abs, JSON.stringify(nu, null, 2) + '\n');
+        r.lines.push(...cut.map((f) => `✂ не выложил (сомнение): ${ru(f.date)} · ${RU_T[f.type] || f.type}${f.place ? ` (${f.place})` : ''}`));
+        console.log(`  ${r.slug}: выбросил сомнительные факты (${cut.length}), остальное выкладываю`);
+      }
+    } else break;
+  }
   if (!r.meaningful) { const before = git('show', `HEAD:${rel}`); if (before !== null) fs.writeFileSync(abs, before); quiet.push(r.slug); continue; }
   results.push({ ...r, file: rel });
 }
