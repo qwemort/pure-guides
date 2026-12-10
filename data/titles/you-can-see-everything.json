@@ -131,7 +131,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-10",
     "facts": [
       {
         "type": "world_premiere",
@@ -142,7 +142,7 @@
           {
             "host": "sundayguardianlive.com",
             "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
-            "quote": "Following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
+            "quote": "A24 released the full trailer following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
           }
         ],
         "status": "reported"
@@ -150,8 +150,8 @@
       {
         "type": "release_country",
         "date": "2026-10-16",
-        "place": "North America",
-        "note": "The film released in North American cinemas",
+        "place": "United States",
+        "note": "Theatrical release in the United States",
         "sources": [
           {
             "host": "sundayguardianlive.com",
@@ -356,7 +356,7 @@
     ],
     "threat": {
       "level": "leaking",
-      "whispers_from": "2026-12-16",
+      "whispers_from": "2026-12-10",
       "leaking_from": "2026-12-01",
       "everyone_knows_from": "2027-01-07",
       "all_clear": "2027-01-20",

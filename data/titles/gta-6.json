@@ -1113,6 +1113,20 @@
         "status": "reported"
       },
       {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "China",
+        "note": "Not approved for official sale in mainland China",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/trending/gta-6-release-date-time-in-china-when-can-players-finally-play-grand-theft-auto-vi-check-mainland-release-status-price-ps5-availability-download-size-more-324082/",
+            "quote": "GTA 6 has not received approval for sale in mainland China, according to a Reuters report published on November 18."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "leak",
         "date": "2026-12-04",
         "place": "",
@@ -1136,9 +1150,14 @@
             "host": "mashable.com",
             "url": "https://mashable.com/entertainment/gta-6-pc-release-date-port-rumors",
             "quote": "GamesBeat reports that GTA 6 will get a PC release sometime in Q1 of 2027."
+          },
+          {
+            "host": "playstationlifestyle.net",
+            "url": "https://www.playstationlifestyle.net/2026/12/10/gta-6-online-multiplayer-release-date-window-leak",
+            "quote": "GTA 6 Online reportedly won’t release until Summer 2027 at the earliest"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "leak",

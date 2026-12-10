@@ -677,22 +677,8 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-10",
     "facts": [
-      {
-        "type": "merch_leak",
-        "date": "2026-11-10",
-        "place": "",
-        "note": "Official visual dictionary book on sale date",
-        "sources": [
-          {
-            "host": "piratesandprincesses.net",
-            "url": "https://piratesandprincesses.net/avengers-doomsday-world-tour-names-9-cities-but-no-dates-yet/",
-            "quote": "From Endgame to Doomsday: A Marvel Studios Visual Dictionary: Avengers, Allies, and Foes , an official DK tie-in book... goes on sale Nov. 10"
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "world_premiere",
         "date": "2026-12-14",
@@ -774,9 +760,14 @@
             "host": "timesnownews.com",
             "url": "https://www.timesnownews.com/entertainment-news/hollywood/real-or-fake-avengers-doomsday-doctor-doom-warns-thor-steve-rogers-no-miracle-coming-in-leaked-clip-fact-check-article-156560686",
             "quote": "Scheduled to release in Indian theatres on December 17, 2026"
+          },
+          {
+            "host": "glamsham.com",
+            "url": "https://glamsham.com/boc/nboc-international/avengers-doomsday-advance-booking-opens-india-ticket-prices-420/",
+            "quote": "Avengers: Doomsday will release in Indian cinemas on Thursday, December 17, 2026, a day before its scheduled US release."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
@@ -788,9 +779,14 @@
             "host": "piratesandprincesses.net",
             "url": "https://piratesandprincesses.net/avengers-doomsdays-final-trailer-hit-563m-views-a-disney-record/",
             "quote": "In Australia, it arrives a day earlier, on Dec. 17."
+          },
+          {
+            "host": "ibtimes.sg",
+            "url": "https://www.ibtimes.sg/chris-hemsworths-quick-reaction-caught-camera-man-breaches-avengers-doomsday-security-97068",
+            "quote": "The film is scheduled to open in Australian cinemas on Dec. 17, 2026, and in U.S. theaters on Dec. 18, 2026."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
@@ -810,6 +806,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-17",
+        "place": "United Arab Emirates",
+        "note": "UAE theatrical release date",
+        "sources": [
+          {
+            "host": "tbreak.com",
+            "url": "https://tbreak.com/avengers-doomsday-uae-release-date-tickets-cast/",
+            "quote": "Avengers: Doomsday opens at VOX UAE on 16 December, two days before the US release."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
@@ -867,15 +877,63 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "leak",
+        "date": "",
+        "place": "",
+        "note": "Soundtrack tracklist leaked online",
+        "sources": [
+          {
+            "host": "maxblizz.com",
+            "url": "https://maxblizz.com/avengers-doomsday-soundtrack-tracklist-leaked/",
+            "quote": "Following its release, the full 28-track soundtrack list has been revealed, including a few potential spoilers."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "",
+        "place": "",
+        "note": "Merchandise revealed character names and figures",
+        "sources": [
+          {
+            "host": "maxblizz.com",
+            "url": "https://maxblizz.com/avengers-doomsday-haazareth-emerald-latverian-witch/",
+            "quote": "Now, new Avengers: Doomsday merchandise has revealed the official name of one of the Latverian witches."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
       "level": "whispers",
-      "whispers_from": "2026-11-30",
+      "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
       "first_out": "2026-12-14"
+    },
+    "credits": {
+      "mid": null,
+      "post": 1,
+      "sources": [
+        {
+          "host": "comicbookmovie.com",
+          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/update-spider-man-brand-new-day-re-releases-avengers-doomsday-post-credits-scene-leaks-spoiler-returns-a231286"
+        },
+        {
+          "host": "nerdist.com",
+          "url": "https://nerdist.com/article/spider-man-brand-new-day-rerelease-post-credits-scene-explained/"
+        },
+        {
+          "host": "timesnownews.com",
+          "url": "https://www.timesnownews.com/entertainment-news/hollywood/spider-man-brand-new-day-post-credits-scene-explained-leaked-doctor-strange-wong-connection-with-avengers-doomsday-article-156606562"
+        }
+      ],
+      "status": "confirmed",
+      "checked": "2026-12-10"
     }
   },
   "run": {

@@ -674,7 +674,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-10",
     "facts": [
       {
         "type": "release_country",
@@ -712,16 +712,16 @@
       }
     ],
     "threat": {
-      "level": "whispers",
+      "level": "leaking",
       "whispers_from": "2026-11-26",
-      "leaking_from": "2026-12-07",
+      "leaking_from": "2026-12-03",
       "everyone_knows_from": "2026-12-18",
       "all_clear": "2026-12-31",
-      "first_out": "2026-12-10"
+      "first_out": "2026-12-03"
     }
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
     "source": "wikidata"
   }

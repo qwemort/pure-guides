@@ -675,7 +675,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-06",
+    "checked": "2026-12-10",
     "facts": [
       {
         "type": "merch_leak",
@@ -762,6 +762,20 @@
             "host": "english.mathrubhumi.com",
             "url": "https://english.mathrubhumi.com/movies-music/news/dune-3-first-reactions-robert-pattinson-steals-the-show-timothee-chalamet-and-zendaya-earn-praise-lnlgkgnh",
             "quote": "Full critics’ reviews are expected after the review embargo lifts on December 9."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-10",
+        "place": "United Kingdom",
+        "note": "Theatrical release in the United Kingdom",
+        "sources": [
+          {
+            "host": "the-sun.com",
+            "url": "https://www.the-sun.com/entertainment/17421159/stars-turn-heads-dune-premiere-london/",
+            "quote": "In the United Kingdom — where it opens on December 10 — it has sold a remarkable 33,000 ticket sales for London’s BFI IMAX in the just 24 hours"
           }
         ],
         "status": "reported"
@@ -1000,6 +1014,18 @@
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
       "first_out": "2026-12-02"
+    },
+    "credits": {
+      "mid": 0,
+      "post": 0,
+      "sources": [
+        {
+          "host": "comingsoon.net",
+          "url": "https://www.comingsoon.net/movies/news/2242442-dune-part-three-post-mid-credits-scene-end"
+        }
+      ],
+      "status": "reported",
+      "checked": "2026-12-10"
     }
   },
   "run": {
