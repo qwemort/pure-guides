@@ -140,18 +140,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-10",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-02",
-        "place": "Venice International Film Festival",
-        "note": "World premiere at the Venice Film Festival",
+        "place": "Venice Film Festival",
+        "note": "World premiere at Venice International Film Festival",
         "sources": [
           {
             "host": "theweek.in",
             "url": "https://www.theweek.in/news/entertainment/2026/11/12/ink-movie-danny-boyle-rupert-murdoch.html",
-            "quote": "Ink opened the 83rd Venice International Film Festival on September 2, 2026"
+            "quote": "\"Ink\" opened the 83rd Venice International Film Festival on September 2, 2026"
           }
         ],
         "status": "reported"
@@ -340,9 +340,14 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q136391219",
             "quote": ""
+          },
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/12/ink-movie-danny-boyle-rupert-murdoch.html",
+            "quote": "before bringing it to its US and Latin American streaming platforms on January 8, 2027"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",

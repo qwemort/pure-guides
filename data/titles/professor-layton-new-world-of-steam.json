@@ -674,8 +674,22 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-10",
     "facts": [
+      {
+        "type": "review_embargo",
+        "date": "2026-12-03",
+        "place": "Japan",
+        "note": "First review published by Famitsu",
+        "sources": [
+          {
+            "host": "nintendolife.com",
+            "url": "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in",
+            "quote": "The very first review from the famous Japanese outlet Famitsu has now officially gone live"
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2026-12-10",
@@ -712,16 +726,16 @@
       }
     ],
     "threat": {
-      "level": "whispers",
+      "level": "leaking",
       "whispers_from": "2026-11-26",
-      "leaking_from": "2026-12-07",
+      "leaking_from": "2026-12-03",
       "everyone_knows_from": "2026-12-18",
       "all_clear": "2026-12-31",
-      "first_out": "2026-12-10"
+      "first_out": "2026-12-03"
     }
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
     "source": "wikidata"
   }
