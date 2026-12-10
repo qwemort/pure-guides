@@ -70,6 +70,14 @@
    "kind": "release_soon",
    "key": "release:professor-layton-new-world-of-steam",
    "mention": false
+  },
+  {
+   "date": "2026-12-10",
+   "threads_id": "18115544573241423",
+   "text": "хто з ваших друзів чемно мовчить про нові серії а хто пише головний сюжет у першому ж повідомленні",
+   "kind": "question",
+   "key": "question:2026-12-10",
+   "mention": false
   }
  ],
  "weights": {
