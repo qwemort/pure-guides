@@ -158,7 +158,8 @@ def discord_titles(titles, vocab_all):
         if 'en' not in rx:
             continue
         th = (t.get('intel') or {}).get('threat') or {}
-        out.append({'slug': t['slug'], 'name': t['names'].get('en') or t['slug'], 'media': t.get('media', ''),
+        alt = sorted({n.lower() for n in (t.get('names') or {}).values() if n} - {(t['names'].get('en') or '').lower()})   # 11.12: поиск в /protect по названию на любом языке
+        out.append({'slug': t['slug'], 'name': t['names'].get('en') or t['slug'], 'alt': alt, 'media': t.get('media', ''),
                     'release': (t.get('release') or {}).get('date') or '', 'until': th.get('all_clear') or '', 'rx': rx, 'kw': kw})
     out.sort(key=lambda x: x['name'].lower())
     return out
