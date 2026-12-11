@@ -79,6 +79,14 @@
    "kind": "question",
    "key": "question:2026-12-10",
    "mention": false
+  },
+  {
+   "date": "2026-12-11",
+   "threads_id": "18095561111398075",
+   "text": "нові серії tokyo revengers виходять а люди з мангою вже все розповіли в коментарях я просто написав розширення яке блюрить спойлери в соцмережах в тг каналі попереджаю https://mutespoilers.com/anime/tokyo-revengers/",
+   "kind": "weekly_today",
+   "key": "weekly:tokyo-revengers:2026-12-11",
+   "mention": true
   }
  ],
  "weights": {
