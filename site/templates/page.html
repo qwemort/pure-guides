@@ -5,6 +5,7 @@
 <article class="ms-page-main">
  <h1>{{ h1 }}</h1>
  <p class="t-lead">{{ lead }}</p>
+ {% if top_buttons is defined and top_buttons %}<p class="ms-actions">{% for b in top_buttons %}<a class="{{ b.cls }}" href="{{ b.href }}">{{ b.label }}</a>{% endfor %}</p>{% endif %}
  {% if steps %}<h2>{{ steps_h }}</h2><ol class="ms-steps">{% for s in steps %}<li>{{ s }}</li>{% endfor %}</ol>{% endif %}
  {% if notes %}<h2>{{ notes_h }}</h2><ul class="ms-notes">{% for s in notes %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
  {% for b in blocks %}<section><h2>{{ b[0] }}</h2><p>{{ b[1] }}</p></section>{% endfor %}

@@ -19,7 +19,7 @@ const JOBS = {
   'cws-stats.yml': { inputs: { week: 'false' } },          // сводку по понедельникам скрипт включает сам
   'dom-canary.yml': {}, 'pain-radar.yml': {}, 'store-rank.yml': {}, 'store-stats.yml': {}, 'threads-stats.yml': {}, 'watchdog.yml': {},
   'anime-radar.yml': {}, 'mutelists.yml': {}, 'news.yml': {}, 'spoiler-danger.yml': {}, 'title-dates.yml': {}, 'weekly-report.yml': {},
-  'fp-fuzzer.yml': {}, 'privacy-proof.yml': {},
+  'fp-fuzzer.yml': {}, 'privacy-proof.yml': {}, 'discord.yml': {},   // 11.12: Discord-бот, синк раз в день
   'daily-post.yml': { inputs: { step: 'draft', regen: '0' }, crons: ['59 8 * * *'] },   // 02.12: черновик в 09:59 Варшавы ставит будильник pure-cron, здесь — запасной; 01.12: утренний черновик поста дня GitHub пропустил; только черновик (в режиме одобрения не публикует, вечерний выход — отдельный cron)
   'episodes.yml': { crons: ['11 4 * * *'] },   // 01.12: расписание серий раз в день
   'title-intel.yml': {}, 'new-titles.yml': { inputs: { max: '3', dry: '0' } },   // 29.11: разведка опоздала на 9 ч, воскресные тайтлы GitHub пропустил
