@@ -677,8 +677,22 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "facts": [
+      {
+        "type": "platform_later",
+        "date": "2026-11-13",
+        "place": "Disney+",
+        "note": "Avengers: Endgame Encore streaming on Disney+ on November 13",
+        "sources": [
+          {
+            "host": "english.mathrubhumi.com",
+            "url": "https://english.mathrubhumi.com/movies-music/hollywood/avengers-endgame-encore-ott-release-date-platform-oxetn67f",
+            "quote": "The special edition of ‘Avengers: Endgame’ will be available to stream worldwide on Disney+ from November 13, Friday."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "world_premiere",
         "date": "2026-12-14",
