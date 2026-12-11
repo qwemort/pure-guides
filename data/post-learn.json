@@ -43,7 +43,7 @@
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
    "mention": true,
-   "views": 469
+   "views": 473
   },
   {
    "date": "2026-12-04",
@@ -69,7 +69,8 @@
    "text": "завтра виходить professor layton and the new world of steam ставлю на те що перші спойлери з'являться раніше ніж сама гра запуститься в тг каналі попереджаю",
    "kind": "release_soon",
    "key": "release:professor-layton-new-world-of-steam",
-   "mention": false
+   "mention": false,
+   "views": 149
   },
   {
    "date": "2026-12-10",
@@ -85,7 +86,8 @@
   "question": 0.383,
   "relatable": 0.029,
   "danger_now": -0.138,
-  "manual": 0.239
+  "manual": 0.241,
+  "release_soon": 0.052
  },
  "rejected": [],
  "median": 108
