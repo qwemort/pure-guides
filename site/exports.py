@@ -103,22 +103,61 @@ def build(titles, dist, base):
     return n
 
 
-def discord_titles(titles, vocab):
-    """11.12 (Discord-бот MuteSpoilers): что бот может защищать. rx — «только спойлеры» (regex ≤260, Rust),
-    kw — «всё» (ключевые слова ≤60), until — дата «безопасно» (после неё защита снимается сама)."""
+# 11.12 (Антон: «ебани на все языки, которые мы используем»): спойлер-слова для Discord по языкам.
+# База — data/vocab.json (spoiler, ending, leak, …), плюс «умирает/умер» и т. п. — без них «X умирает» не ловилось.
+DEATH = {
+    'en': ['dies', 'died', 'death', 'killed', 'finale'],
+    'ru': ['умирает', 'умрет', 'умрёт', 'умер', 'умерла', 'погибает', 'погиб', 'погибла', 'убили', 'убьют', 'смерть'],
+    'uk': ['помирає', 'помре', 'помер', 'померла', 'гине', 'загинув', 'загинула', 'вбили', 'вб\'ють', 'смерть'],
+    'pl': ['umiera', 'umrze', 'umarł', 'umarła', 'ginie', 'zginął', 'zginęła', 'zabili', 'śmierć'],
+    'pt-BR': ['morre', 'morreu', 'morte', 'mataram', 'final'],
+    'de': ['stirbt', 'gestorben', 'tod', 'getötet'],
+    'fr': ['meurt', 'mort', 'morte', 'tué'],
+    'es': ['muere', 'murió', 'muerte', 'matan'],
+    'it': ['muore', 'morto', 'morta', 'morte', 'uccidono'],
+    'tr': ['ölüyor', 'öldü', 'ölümü', 'öldürüldü'],
+    'ja': ['死ぬ', '死亡', '死んだ', '殺される'],
+    'ko': ['죽음', '죽는다', '죽었다', '사망'],
+    'zh-CN': ['死了', '死亡', '被杀'],
+}
+CJK = {'ja', 'ko', 'zh-CN'}
+
+
+def _rx_lang(names, spo, lang, limit=260):
+    """«имя … спойлер-слово» для одного языка, ≤ limit символов (Rust regex, флаг i у Discord)."""
+    if lang in CJK:   # без пробелов между словами: имя и спойлер-слово в пределах 15 знаков
+        gap = r'.{0,15}'
+        s = _alts(spo, 90)
+        n = _alts(names, limit - len(s) - len(gap) - 10)
+        return f'(?:{n}){gap}(?:{s})' if n and s else ''
+    # короткий разрыв: до 3 знаков окончания у имени («тора», «мстителей»), потом до 5 слов; \s/\S компилируются маленькими
+    gap = r'\S{0,3}\s+(?:\S+\s+){0,5}'
+    s = _alts(spo, 110)
+    n = _alts(names, limit - len(s) - len(gap) - 14)
+    return rf'\b(?:{n}){gap}(?:{s})\b' if n and s else ''
+
+
+def discord_titles(titles, vocab_all):
+    """11.12 (Discord-бот MuteSpoilers): что бот может защищать, по языкам.
+    rx[lang] — «только спойлеры» (regex ≤260), kw[lang] — «всё» (ключевые слова ≤60), until — дата «безопасно»."""
     out = []
     for t in titles:
-        W = (t.get('words') or {}).get('en')
-        if not W:
-            continue
-        names = [w for w in W.get('basic', []) + W.get('balanced', []) if w]
-        if not names:
+        rx, kw = {}, {}
+        for lang, W in (t.get('words') or {}).items():
+            names = [w for w in (W.get('basic', []) + W.get('balanced', [])) if w]
+            if not names:
+                continue
+            if lang == 'en':
+                r = combo(names, vocab_all.get('en', []), 260)
+            else:
+                spo = DEATH.get(lang, []) + [x for x in vocab_all.get(lang, []) if len(x) <= 14]   # сначала «умирает», длинные фразы не берём
+                r = _rx_lang(names, spo, lang)
+            k = [w for w in dict.fromkeys(x.lower().strip() for x in names) if (2 if lang in CJK else 3) <= len(w) <= 60][:200]
+            if r and len(r) <= 260 and k:
+                rx[lang], kw[lang] = r, k
+        if 'en' not in rx:
             continue
         th = (t.get('intel') or {}).get('threat') or {}
-        kw = [w for w in dict.fromkeys(x.lower().strip() for x in names) if 3 <= len(w) <= 60][:200]
-        rx = combo(names, vocab, 260)
-        if len(rx) > 260 or not kw:
-            continue
         out.append({'slug': t['slug'], 'name': t['names'].get('en') or t['slug'], 'media': t.get('media', ''),
                     'release': (t.get('release') or {}).get('date') or '', 'until': th.get('all_clear') or '', 'rx': rx, 'kw': kw})
     out.sort(key=lambda x: x['name'].lower())

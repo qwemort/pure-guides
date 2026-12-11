@@ -17,12 +17,24 @@ export const MESSAGE = '🛡 Hidden by MuteSpoilers: this looks like a spoiler. 
 const TAG = 'mutespoilers:';
 export const MAX_RX = 10, MAX_KW = 1000;
 
-// что защищено сейчас: [{slug, mode}] из правила (или пусто)
+// 11.12: языки (Антон: «на все, которые мы используем»). По умолчанию английский + язык сервера (guild_locale).
+export const LANGS = { en: 'English', ru: 'Русский', uk: 'Українська', pl: 'Polski', 'pt-BR': 'Português (BR)', de: 'Deutsch', fr: 'Français',
+  es: 'Español', it: 'Italiano', tr: 'Türkçe', ja: '日本語', ko: '한국어', 'zh-CN': '中文' };
+export function localeLang(loc) {
+  if (!loc) return null;
+  if (LANGS[loc]) return loc;
+  const base = String(loc).split('-')[0];
+  if (base === 'zh') return 'zh-CN';
+  if (base === 'pt') return 'pt-BR';
+  return LANGS[base] ? base : null;
+}
+
+// что защищено сейчас: [{slug, mode, lang}] из правила (или пусто); старые метки без языка — английский
 export function stateOf(rule) {
   const out = [];
   for (const a of rule?.trigger_metadata?.allow_list || []) {
-    const m = /^mutespoilers:([a-z0-9-]+):([se])$/.exec(a);
-    if (m) out.push({ slug: m[1], mode: m[2] });
+    const m = /^mutespoilers:([a-z0-9-]+):([se])(?::([a-zA-Z-]{2,5}))?$/.exec(a);
+    if (m) out.push({ slug: m[1], mode: m[2], lang: m[3] || 'en' });
   }
   return out;
 }
@@ -39,17 +51,20 @@ export function ruleBody(state, titles, channels) {
   const missing = state.filter((x) => !by.has(x.slug));
   if (missing.length) return { error: 'The title list is updating. Please try again in a few minutes.', missing };
   const rx = [], kw = [], allow = [];
-  for (const { slug, mode } of state) {
+  const seen = new Set();
+  for (const { slug, mode, lang = 'en' } of state) {
     const t = by.get(slug);
-    if (!t) continue;
-    allow.push(`${TAG}${slug}:${mode}`);
-    if (mode === 'e') kw.push(...t.kw); else rx.push(t.rx);
+    const tag = `${TAG}${slug}:${mode}:${lang}`;
+    if (!t || !t.rx[lang] || seen.has(tag)) continue;
+    seen.add(tag);
+    allow.push(tag);
+    if (mode === 'e') kw.push(...t.kw[lang]); else rx.push(t.rx[lang]);
   }
   const words = [...new Set(kw)];
   if (!allow.length) return { empty: true };
   if (words.length > MAX_KW) return { error: 'Too many "every mention" titles for one Discord filter. Switch one to "spoilers only" or /unprotect it.' };
   if (allow.length > 100) return { error: 'Too many protected titles. /unprotect one first.' };
-  if (rx.length > MAX_RX) return { error: `Discord allows ${MAX_RX} "spoilers only" titles per server. Remove one with /unprotect first.` };
+  if (rx.length > MAX_RX) return { error: `Discord allows ${MAX_RX} "spoilers only" filters per server (one per title and language). Remove a title with /unprotect first.` };
   return {
     body: {
       name: RULE_NAME, event_type: 1, trigger_type: 1, enabled: true,
@@ -112,6 +127,8 @@ export const COMMANDS = [
         { name: 'Every mention (release week)', value: 'e' },
       ] },
       { type: 7, name: 'spoilers_channel', description: 'A channel where spoilers are allowed', required: false, channel_types: [0, 5, 15] },
+      { type: 3, name: 'language', description: 'Extra language to block in (English and the server language are on by default)', required: false,
+        choices: Object.entries(LANGS).map(([value, name]) => ({ name, value })) },
     ],
   },
   {
