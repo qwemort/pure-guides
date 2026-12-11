@@ -1,6 +1,10 @@
 {
   "date": "2026-12-11",
-  "servers": 0,
-  "protections": 0,
-  "top": {}
+  "servers": 1,
+  "protections": 3,
+  "top": {
+    "avengers-doomsday": 1,
+    "dune-part-three": 1,
+    "harry-potter-hbo-series": 1
+  }
 }
