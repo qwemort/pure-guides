@@ -1,6 +1,6 @@
 <!doctype html><meta charset=utf-8><link rel=stylesheet href=card.css>
 <style>
-.card{height:330px}
+.card{height:360px}
 h2{font-size:64px}
 h2 .bar{padding:0 12px;margin-left:-12px}
 .cmd{margin-top:36px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px 26px;display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center;font-size:20px}
@@ -9,12 +9,15 @@ h2 .bar{padding:0 12px;margin-left:-12px}
 .opt i{font-style:normal;color:var(--muted)}
 .row{margin-top:24px;display:flex;gap:40px;font-size:16px;color:var(--muted)}
 .row b{color:var(--ink)}
+#stamp{position:absolute;right:64px;top:128px;font-family:Anton,Impact,sans-serif;font-size:44px;text-transform:uppercase;background:var(--signal);color:#0D1117;padding:6px 18px;transform:rotate(-6deg);visibility:hidden}
 </style>
-<div class=card>
- <h2>One command. <span class=bar>One rule.</span></h2>
- <div class=cmd><span class=sl>/protect</span>
-  <span class=opt><i>title</i> Dune: Part Three</span>
-  <span class=opt><i>mode</i> Spoilers only</span>
-  <span class=opt><i>spoilers_channel</i> #spoilers</span></div>
- <div class=row><span><b>/unprotect</b> stops it</span><span><b>/status</b> shows what is protected and until when</span></div>
+<div class=card><div id=stamp>Blocking on</div>
+ <h2><span id=l1>One command.</span> <span class=bar id=l2>One rule.</span></h2>
+ <div class=cmd id=cmd><span class=sl id=sl>/protect</span>
+  <span class=opt id=o1><i>title</i> Dune: Part Three</span>
+  <span class=opt id=o2><i>mode</i> Spoilers only</span>
+  <span class=opt id=o3><i>spoilers_channel</i> #spoilers</span></div>
+ <div class=row id=row><span><b>/unprotect</b> stops it</span><span><b>/status</b> shows what is protected and until when</span></div>
 </div>
+
+<script src=common.js></script><script src=command.js></script>

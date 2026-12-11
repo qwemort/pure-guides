@@ -11,10 +11,12 @@ h2 .bar{padding:0 12px;margin-left:-12px}
 .lab small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
 </style>
 <div class=card>
- <h2>It switches <span class=bar>itself off.</span></h2>
+ <h2><span id=l1>It switches</span> <span class=bar id=l2>itself off.</span></h2>
  <div class=line>
-  <div class=track></div><div class=on></div>
-  <div class=tick style="left:0"></div><div class=lab style="left:0"><b>/protect</b><small>blocking starts</small></div>
-  <div class=tick style="left:78%"></div><div class=lab style="left:78%;transform:translateX(-50%)"><b>Safe to talk</b><small>protection ends by itself</small></div>
+  <div class=track></div><div class=on id=on></div>
+  <div class=tick style="left:0"></div><div class=lab id=lab1 style="left:0"><b>/protect</b><small>blocking starts</small></div>
+  <div class=tick id=tick2 style="left:78%"></div><div class=lab id=lab2 style="left:78%;transform:translateX(-50%)"><b>Safe to talk</b><small>protection ends by itself</small></div>
  </div>
 </div>
+
+<script src=common.js></script><script src=ends.js></script>
