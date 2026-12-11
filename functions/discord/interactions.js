@@ -1,0 +1,120 @@
+// Cloudflare Pages Function: Discord-бот MuteSpoilers (11.12.2026). Адрес для Discord: https://mutespoilers.com/discord/interactions
+// Секрет в настройках Pages: DISCORD_BOT_TOKEN (кладётся из секретов репо в ms-build.yml). Логика правила — tools/lib/discord-rule.mjs.
+// Бот не читает сообщения и ничего не хранит: всё состояние лежит в правиле AutoMod самого сервера.
+import { PUBLIC_KEY, APP_ID, SITE, INVITE, ours, stateOf, applyState, api, expired, fmtDate } from '../../tools/lib/discord-rule.mjs';
+
+const hex = (s) => new Uint8Array(s.match(/../g).map((b) => parseInt(b, 16)));
+const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json' } });
+const EPHEMERAL = 64;
+
+async function verify(request, body) {
+  const sig = request.headers.get('X-Signature-Ed25519');
+  const ts = request.headers.get('X-Signature-Timestamp');
+  if (!sig || !ts || !/^[0-9a-f]{128}$/i.test(sig)) return false;
+  const data = new TextEncoder().encode(ts + body);
+  for (const alg of [{ name: 'Ed25519' }, { name: 'NODE-ED25519', namedCurve: 'NODE-ED25519' }]) {
+    try {
+      const key = await crypto.subtle.importKey('raw', hex(PUBLIC_KEY), alg, false, ['verify']);
+      return await crypto.subtle.verify(alg.name === 'Ed25519' ? 'Ed25519' : alg, key, hex(sig), data);
+    } catch { /* этот вариант имени алгоритма не поддерживается — пробуем следующий */ }
+  }
+  return false;
+}
+
+let cache = null, cacheAt = 0;
+async function titles(env, request) {
+  if (cache && Date.now() - cacheAt < 10 * 60 * 1000) return cache;
+  const r = await env.ASSETS.fetch(new URL('/discord/titles.json', request.url));
+  cache = r.ok ? await r.json() : (cache || []);
+  cacheAt = Date.now();
+  return cache;
+}
+const today = () => new Date().toISOString().slice(0, 10);
+const opt = (data, name) => (data.options || []).find((o) => o.name === name)?.value;
+
+// ответ на исходное «бот думает…»
+const reply = (token, content) => fetch(`https://discord.com/api/v10/webhooks/${APP_ID}/${token}/messages/@original`, {
+  method: 'PATCH', headers: { 'content-type': 'application/json' },
+  body: JSON.stringify({ content, allowed_mentions: { parse: [] } }),
+});
+
+async function protect(env, i, list) {
+  const g = i.guild_id, d = i.data;
+  const slug = opt(d, 'title'), mode = opt(d, 'mode') === 'e' ? 'e' : 's', ch = opt(d, 'spoilers_channel');
+  const t = list.find((x) => x.slug === slug) || list.find((x) => x.name.toLowerCase() === String(slug || '').toLowerCase());
+  if (!t) return reply(i.token, `I don't know this title yet. Pick one from the list, or ask for it: ${SITE}/request/`);
+  if (expired(t, today())) return reply(i.token, `**${t.name}** is already safe to talk about (spoiler window ended ${fmtDate(t.until)}).`);
+  const rules = await api(env.DISCORD_BOT_TOKEN, `/guilds/${g}/auto-moderation/rules`);
+  if (rules.status === 403) return reply(i.token, `I need the **Manage Server** permission to set up AutoMod. Re-invite me: ${INVITE}`);
+  if (!rules.ok) return reply(i.token, `Discord didn't answer (${rules.status}). Please try again in a minute.`);
+  const rule = ours(rules.json);
+  const state = stateOf(rule).filter((x) => x.slug !== t.slug).concat([{ slug: t.slug, mode }]);
+  const channels = (rule?.exempt_channels || []).concat(ch ? [ch] : []);
+  const r = await applyState(env.DISCORD_BOT_TOKEN, g, rule, state, list, channels);
+  if (!r.ok) return reply(i.token, r.error);
+  const until = t.until ? ` until **${fmtDate(t.until)}**` : '';
+  const where = ch ? ` Spoilers go in <#${ch}>.` : '';
+  const what = mode === 'e' ? 'every mention of it is hidden' : 'people can still talk about it, spoilers get blocked';
+  return reply(i.token, `🛡 This server is now protected from **${t.name}** spoilers${until} (${what}).${where}\nDiscord AutoMod does the blocking, the bot can't read messages. Protect your server too: <${SITE}/discord/>`);
+}
+
+async function unprotect(env, i, list) {
+  const g = i.guild_id, slug = opt(i.data, 'title');
+  const rules = await api(env.DISCORD_BOT_TOKEN, `/guilds/${g}/auto-moderation/rules`);
+  if (!rules.ok) return reply(i.token, rules.status === 403 ? `I need the **Manage Server** permission. Re-invite me: ${INVITE}` : `Discord didn't answer (${rules.status}). Please try again.`);
+  const rule = ours(rules.json);
+  const st = stateOf(rule);
+  if (!st.some((x) => x.slug === slug)) return reply(i.token, 'This title is not protected here. See /status.');
+  const r = await applyState(env.DISCORD_BOT_TOKEN, g, rule, st.filter((x) => x.slug !== slug), list, rule?.exempt_channels);
+  const name = list.find((x) => x.slug === slug)?.name || slug;
+  return reply(i.token, r.ok ? `Done: **${name}** spoilers are no longer blocked.` : r.error);
+}
+
+async function status(env, i, list) {
+  const rules = await api(env.DISCORD_BOT_TOKEN, `/guilds/${i.guild_id}/auto-moderation/rules`);
+  if (!rules.ok) return reply(i.token, rules.status === 403 ? `I need the **Manage Server** permission. Re-invite me: ${INVITE}` : `Discord didn't answer (${rules.status}).`);
+  const st = stateOf(ours(rules.json));
+  if (!st.length) return reply(i.token, 'Nothing is protected yet. Try `/protect`.');
+  const lines = st.map(({ slug, mode }) => {
+    const t = list.find((x) => x.slug === slug);
+    return `• **${t?.name || slug}** — ${mode === 'e' ? 'every mention' : 'spoilers only'}${t?.until ? `, until ${fmtDate(t.until)}` : ''}`;
+  });
+  return reply(i.token, `🛡 Protected on this server:\n${lines.join('\n')}`);
+}
+
+function suggest(i, list) {
+  const q = String((i.data.options || []).find((o) => o.focused)?.value || '').toLowerCase().trim();
+  const day = today();
+  const live = list.filter((t) => !expired(t, day));
+  const hit = (t) => !q || t.name.toLowerCase().includes(q) || t.slug.includes(q.replace(/\s+/g, '-'));
+  // сначала то, что выходит скоро (по дате выхода), потом остальное по алфавиту
+  const soon = live.filter((t) => t.release && t.release >= day).sort((a, b) => a.release.localeCompare(b.release));
+  const rest = live.filter((t) => !soon.includes(t));
+  const choices = [...soon, ...rest].filter(hit).slice(0, 25).map((t) => ({ name: (t.release ? `${t.name} (${t.release.slice(0, 4)})` : t.name).slice(0, 100), value: t.slug }));
+  return json({ type: 8, data: { choices } });
+}
+
+export async function onRequestPost(context) {
+  const { request, env } = context;
+  if (Number(request.headers.get('Content-Length') || 0) > 50000) return new Response('too big', { status: 413 });
+  const body = await request.text();
+  if (!(await verify(request, body))) return new Response('bad signature', { status: 401 });
+  let i; try { i = JSON.parse(body); } catch { return new Response('bad json', { status: 400 }); }
+  if (i.type === 1) return json({ type: 1 });                                     // PING от Discord
+  const list = await titles(env, request);
+  if (i.type === 4) return suggest(i, list);
+  if (i.type === 2 && !list.length) return json({ type: 4, data: { content: 'The title list is updating. Please try again in a few minutes.', flags: EPHEMERAL } });                                      // подсказки названий
+  if (i.type !== 2) return json({ type: 4, data: { content: 'Unknown action.', flags: EPHEMERAL } });
+  if (!i.guild_id) return json({ type: 4, data: { content: 'Add me to a server first: ' + INVITE, flags: EPHEMERAL } });
+  if (!env.DISCORD_BOT_TOKEN) return json({ type: 4, data: { content: 'The bot is being set up. Try again later.', flags: EPHEMERAL } });
+  const name = i.data?.name;
+  const run = { protect, unprotect, status }[name];
+  if (!run) return json({ type: 4, data: { content: 'Unknown command.', flags: EPHEMERAL } });
+  // «думаю…» сразу (у Discord 3 секунды), работа — после ответа; /status видит только тот, кто спросил
+  context.waitUntil(run(env, i, list).catch(() => reply(i.token, 'Something went wrong. Please try again.')));
+  return json({ type: 5, data: name === 'status' ? { flags: EPHEMERAL } : {} });
+}
+
+export async function onRequestGet() {
+  return Response.redirect(SITE + '/discord/', 302);
+}

@@ -29,14 +29,17 @@ def _alts(words, budget=10**6):
 
 SPO = ['spoiler', 'spoilers', 'ending', 'dies', 'died', 'death', 'killed', 'finale', 'twist', 'leak', 'leaked', 'post credits', 'who dies']
 GAP = r'\W+(?:\w+\W+){0,5}'
+# 11.12 (ревью Discord-бота): для Discord — границы слов (иначе «thor» ловился внутри «author») и ASCII-разрыв
+# (\W/\w с флагами Unicode у Discord компилируются в ~517 KB — выше предела; этот вариант ~7 KB)
+GAP_D = r"[^a-z0-9]+(?:[a-z0-9']+[^a-z0-9]+){0,5}"
 
 
 def combo(names, vocab, limit=None):
     """limit (Discord, 260): только «имя … спойлер-слово»; без limit — оба порядка и все слова."""
     if limit:
         spo = _alts(SPO, 80)
-        nm = _alts(names, limit - len(spo) - len(GAP) - 10)
-        return f'(?:{nm}){GAP}(?:{spo})'
+        nm = _alts(names, limit - len(spo) - len(GAP_D) - 14)
+        return rf'\b(?:{nm}){GAP_D}(?:{spo})\b'
     spo = _alts(vocab + SPO)
     nm = _alts(names)
     return f'(?:{nm}){GAP}(?:{spo})|(?:{spo}){GAP}(?:{nm})'
@@ -98,3 +101,25 @@ def build(titles, dist, base):
             + ''.join(f'www.reddit.com##{s}:has-text(/{js}/i)\n' for s in sel_rd), encoding='utf-8')
         n += 1
     return n
+
+
+def discord_titles(titles, vocab):
+    """11.12 (Discord-бот MuteSpoilers): что бот может защищать. rx — «только спойлеры» (regex ≤260, Rust),
+    kw — «всё» (ключевые слова ≤60), until — дата «безопасно» (после неё защита снимается сама)."""
+    out = []
+    for t in titles:
+        W = (t.get('words') or {}).get('en')
+        if not W:
+            continue
+        names = [w for w in W.get('basic', []) + W.get('balanced', []) if w]
+        if not names:
+            continue
+        th = (t.get('intel') or {}).get('threat') or {}
+        kw = [w for w in dict.fromkeys(x.lower().strip() for x in names) if 3 <= len(w) <= 60][:200]
+        rx = combo(names, vocab, 260)
+        if len(rx) > 260 or not kw:
+            continue
+        out.append({'slug': t['slug'], 'name': t['names'].get('en') or t['slug'], 'media': t.get('media', ''),
+                    'release': (t.get('release') or {}).get('date') or '', 'until': th.get('all_clear') or '', 'rx': rx, 'kw': kw})
+    out.sort(key=lambda x: x['name'].lower())
+    return out

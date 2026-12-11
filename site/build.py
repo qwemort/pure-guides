@@ -134,6 +134,13 @@ def service_pages(titles, sitemap):
             emit(slug, 'page.html', X['h1'], X['title'], X['lead'], lead=X['lead'], steps=[], notes=[],
                  blocks=[(h, t.replace('{email}', email)) for h, t in X['blocks']], buttons=[], small='',
                  side_h=PAGES['footer'][lang]['proj'], side_links=[l for l in footer(lang)[2]['links'] if not l['href'].endswith(f'/{slug}/')], side_note='', side_btn=None)
+        # 11.12: страница Discord-бота MuteSpoilers (на неё ведёт текст, который Discord показывает автору заблокированного спойлера)
+        X = PAGES['discord'][lang]
+        emit('discord', 'page.html', X['h1'], X['title'], X['lead'], lead=X['lead'], steps=[], notes=[], blocks=X['blocks'],
+             buttons=[{'cls': 'ms-btn', 'href': 'https://discord.com/oauth2/authorize?client_id=1581049047458906235&scope=bot+applications.commands&permissions=32', 'label': X['add']},
+                      {'cls': 'ms-ghost', 'href': f'{P}/streamers/' if lang == 'en' else f'{P}/extension/', 'label': 'For streamers and mods' if lang == 'en' else E['h1']}],
+             top_buttons=[{'cls': 'ms-btn', 'href': 'https://discord.com/oauth2/authorize?client_id=1581049047458906235&scope=bot+applications.commands&permissions=32', 'label': X['add']}],
+             small='', side_h=PAGES['footer'][lang]['proj'], side_links=footer(lang)[2]['links'], side_note='', side_btn=None)
         Rq = {k: (v.replace('{email}', email) if isinstance(v, str) else v) for k, v in PAGES['request'][lang].items()}
         emit('request', 'request.html', Rq['h1'], Rq['title'], Rq['lead'], lead=Rq['lead'], steps=[], notes=[], blocks=[], buttons=[], small='',
              R=Rq, turnstile_key=C.get('turnstile_sitekey', ''), side_h=PAGES['footer'][lang]['proj'],
@@ -420,6 +427,12 @@ def main():
     shutil.copy(R / 'img/spoiler-link.png', DIST / 'img/spoiler-link.png')
     titles = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((R / 'data/titles').glob('*.json'))]
     print(f'списков для модераторов и uBlock: {exports.build(titles, DIST, BASE)}')
+    # 11.12: данные для Discord-бота MuteSpoilers (functions/discord/interactions.js и tools/discord-sync.mjs)
+    _dv = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']['en']
+    (DIST / 'discord').mkdir(exist_ok=True)
+    _dt = exports.discord_titles(titles, _dv)
+    (DIST / 'discord' / 'titles.json').write_text(json.dumps(_dt, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    print(f'тайтлов для Discord-бота: {len(_dt)}')
     sitemap = {}          # lang -> [(loc, lastmod)]
     sitemap.setdefault('en', []).append((BASE + '/s/', None))   # ссылка-спойлер: полезная страница, /bye/ закрыта от поиска
     for t in titles:

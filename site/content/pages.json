@@ -48,5 +48,147 @@
   "uk": {"title": "Відкриті до співпраці", "h1": "Відкриті до співпраці", "lead": "mutespoilers — невеликий незалежний проєкт, і нам приємно працювати з тими, хто розповідає про фільми, серіали, ігри та аніме. Що ми можемо запропонувати і як з нами зв’язатися — нижче.", "blocks": [["Що в нас є", "Дати виходу, дні, коли зазвичай починаються спойлери, і готові списки слів для кожного тайтлу. На кожній сторінці є й проста відповідь: чи є сцена після титрів."], ["З ким хочемо працювати", "Зі стримерами й модераторами, яким потрібен фільтр спойлерів для чату. З журналістами, блогерами й авторами каналів, які хочуть додати поруч із текстом безпечні дати або відповідь про сцену після титрів. З кінопорталами й застосунками, яким потрібен значок або невеликий віджет. З авторами інших розширень та інструментів: можемо вбудуватися до твого, або ти до нашого."], ["Одне правило", "Дані про користувачів не виходять із браузера, і ми не робимо нічого, що потребує їх збору. Якщо ідея працює лише зі стеженням, вона не для нас."], ["Як написати", "Напиши кілька рядків на {email}: хто ти, хто твоя аудиторія і що ти задумав. Відповідаємо всім, зокрема простим «ні»."]]},
   "pl": {"title": "Otwarci na współpracę", "h1": "Otwarci na współpracę", "lead": "mutespoilers to mały, niezależny projekt i chętnie współpracujemy z osobami, które opowiadają o filmach, serialach, grach i anime. Poniżej: co możemy zaoferować i jak się z nami skontaktować.", "blocks": [["Co mamy", "Daty premier, dni, w których zwykle zaczynają się spoilery, i gotowe listy słów dla każdego tytułu. Każda strona odpowiada też na proste pytanie: czy jest scena po napisach."], ["Z kim chcemy pracować", "Ze streamerami i moderatorami, którzy chcą filtra spoilerów na czacie. Z dziennikarzami, blogerami i autorami kanałów, którzy chcą dodać obok tekstu bezpieczne daty albo odpowiedź o scenie po napisach. Z portalami filmowymi i aplikacjami, którym przyda się plakietka lub mały widżet. Z twórcami innych rozszerzeń i narzędzi: możemy wpiąć się do was albo wy do nas."], ["Jedna zasada", "Dane o użytkownikach nie opuszczają przeglądarki i nie robimy niczego, co wymaga ich zbierania. Jeśli pomysł działa tylko ze śledzeniem, to nie dla nas."], ["Jak napisać", "Napisz kilka zdań na {email}: kim jesteś, kim jest twoja publiczność i co masz na myśli. Odpowiadamy każdemu, także zwykłym „nie”."]]},
   "pt-BR": {"title": "Abertos a parcerias", "h1": "Abertos a parcerias", "lead": "O mutespoilers é um projeto pequeno e independente, e queremos trabalhar com quem fala de filmes, séries, jogos e anime. Abaixo: o que podemos oferecer e como falar com a gente.", "blocks": [["O que temos", "Datas de lançamento, os dias em que os spoilers costumam começar e listas de palavras prontas para cada título. Cada página também responde à pergunta simples: tem cena pós-créditos?"], ["Com quem queremos trabalhar", "Streamers e moderadores que querem um filtro de spoilers para o chat. Jornalistas, blogueiros e autores de canais que querem colocar ao lado do texto as datas seguras ou a resposta sobre a cena pós-créditos. Portais de cinema e apps que querem um selo ou um widget pequeno. Quem faz outras extensões e ferramentas: podemos nos integrar à sua, ou você à nossa."], ["Uma regra", "Nenhum dado sobre os usuários sai do navegador, e não fazemos nada que precise coletá-los. Se a ideia só funciona com rastreamento, não é para nós."], ["Como escrever", "Mande algumas linhas para {email}: quem você é, quem é o seu público e o que você tem em mente. Respondemos a todos, inclusive com um simples não."]]}
+ },
+ "discord": {
+  "en": {
+   "title": "MuteSpoilers for Discord: block spoilers with AutoMod",
+   "h1": "Block spoilers on your Discord server",
+   "add": "Add to Discord",
+   "lead": "Add MuteSpoilers, type /protect and pick a game, show, film or anime. Discord’s own AutoMod blocks the spoilers, and people can still talk about the title.",
+   "blocks": [
+    [
+     "How it works",
+     "1. Add the bot. It asks for the Manage Server permission: Discord requires it to change AutoMod. 2. Type /protect, pick a title and, if you like, a channel where spoilers are allowed. 3. Messages that spoil it are blocked, and the author sees a short note. Protection ends by itself when the title is safe to talk about."
+    ],
+    [
+     "What the bot can’t do",
+     "It can’t read messages: the blocking happens inside Discord AutoMod. It keeps no data about your members. All it sets up is one AutoMod rule called MuteSpoilers, which you can see and change in Server Settings → AutoMod."
+    ],
+    [
+     "Commands",
+     "/protect starts protecting a title, /unprotect stops, /status shows what is protected and until when. Only people with the Manage Server permission see these commands."
+    ],
+    [
+     "Limits",
+     "Discord allows up to 10 “spoilers only” titles at once and 6 keyword rules per server; MuteSpoilers uses one of them. Word lists are in English for now, come from mutespoilers.com and are updated every day."
+    ],
+    [
+     "Free",
+     "No payment and no premium. Made by the authors of the Pure Spoiler Blocker browser extension."
+    ]
+   ]
+  },
+  "ru": {
+   "title": "MuteSpoilers для Discord: блокировка спойлеров через AutoMod",
+   "h1": "Блокируйте спойлеры на своём Discord-сервере",
+   "add": "Добавить в Discord",
+   "lead": "Добавьте MuteSpoilers, напишите /protect и выберите игру, сериал, фильм или аниме. Спойлеры блокирует сам Discord AutoMod, а обсуждать тайтл по-прежнему можно.",
+   "blocks": [
+    [
+     "Как это работает",
+     "1. Добавьте бота. Он просит право «Управлять сервером»: без него Discord не даёт менять AutoMod. 2. Напишите /protect, выберите тайтл и, если хотите, канал, где спойлеры разрешены. 3. Сообщения со спойлерами блокируются, автор видит короткую подсказку. Защита снимается сама, когда о тайтле уже можно говорить спокойно."
+    ],
+    [
+     "Чего бот не может",
+     "Читать сообщения: блокирует сам Discord AutoMod. Бот не хранит данных об участниках. Всё, что он ставит, это одно правило AutoMod «MuteSpoilers», его видно и можно изменить в настройках сервера → AutoMod."
+    ],
+    [
+     "Команды",
+     "/protect включает защиту тайтла, /unprotect выключает, /status показывает, что защищено и до какого числа. Команды видят только те, у кого есть право «Управлять сервером»."
+    ],
+    [
+     "Ограничения",
+     "Discord разрешает до 10 тайтлов в режиме «только спойлеры» одновременно и 6 правил по словам на сервер; MuteSpoilers занимает одно. Списки слов пока на английском, берутся с mutespoilers.com и обновляются каждый день."
+    ],
+    [
+     "Бесплатно",
+     "Без оплаты и без премиума. Сделано авторами расширения Pure Spoiler Blocker."
+    ]
+   ]
+  },
+  "uk": {
+   "title": "MuteSpoilers для Discord: блокування спойлерів через AutoMod",
+   "h1": "Блокуй спойлери на своєму Discord-сервері",
+   "add": "Додати в Discord",
+   "lead": "Додай MuteSpoilers, напиши /protect і вибери гру, серіал, фільм чи аніме. Спойлери блокує сам Discord AutoMod, а обговорювати тайтл і далі можна.",
+   "blocks": [
+    [
+     "Як це працює",
+     "1. Додай бота. Він просить право «Керувати сервером»: без нього Discord не дає змінювати AutoMod. 2. Напиши /protect, вибери тайтл і, якщо хочеш, канал, де спойлери дозволені. 3. Повідомлення зі спойлерами блокуються, автор бачить коротку підказку. Захист знімається сам, коли про тайтл уже можна говорити спокійно."
+    ],
+    [
+     "Чого бот не може",
+     "Читати повідомлення: блокує сам Discord AutoMod. Бот не зберігає даних про учасників. Усе, що він ставить, це одне правило AutoMod «MuteSpoilers», його видно й можна змінити в налаштуваннях сервера → AutoMod."
+    ],
+    [
+     "Команди",
+     "/protect вмикає захист тайтлу, /unprotect вимикає, /status показує, що захищено і до якої дати. Команди бачать лише ті, хто має право «Керувати сервером»."
+    ],
+    [
+     "Обмеження",
+     "Discord дозволяє до 10 тайтлів у режимі «лише спойлери» одночасно і 6 правил за словами на сервер; MuteSpoilers займає одне. Списки слів поки англійською, беруться з mutespoilers.com і оновлюються щодня."
+    ],
+    [
+     "Безкоштовно",
+     "Без оплати й без преміуму. Зроблено авторами розширення Pure Spoiler Blocker."
+    ]
+   ]
+  },
+  "pl": {
+   "title": "MuteSpoilers dla Discorda: blokowanie spoilerów przez AutoMod",
+   "h1": "Blokuj spoilery na swoim serwerze Discord",
+   "add": "Dodaj do Discorda",
+   "lead": "Dodaj MuteSpoilers, wpisz /protect i wybierz grę, serial, film lub anime. Spoilery blokuje sam Discord AutoMod, a o tytule nadal można rozmawiać.",
+   "blocks": [
+    [
+     "Jak to działa",
+     "1. Dodaj bota. Prosi o uprawnienie „Zarządzanie serwerem”: bez niego Discord nie pozwala zmieniać AutoMod. 2. Wpisz /protect, wybierz tytuł i, jeśli chcesz, kanał, na którym spoilery są dozwolone. 3. Wiadomości ze spoilerami są blokowane, a autor widzi krótką notkę. Ochrona wyłącza się sama, gdy o tytule można już spokojnie rozmawiać."
+    ],
+    [
+     "Czego bot nie potrafi",
+     "Czytać wiadomości: blokuje sam Discord AutoMod. Bot nie przechowuje danych o członkach. Ustawia tylko jedną regułę AutoMod „MuteSpoilers”, którą widać i można zmienić w Ustawieniach serwera → AutoMod."
+    ],
+    [
+     "Komendy",
+     "/protect włącza ochronę tytułu, /unprotect ją wyłącza, /status pokazuje, co jest chronione i do kiedy. Komendy widzą tylko osoby z uprawnieniem „Zarządzanie serwerem”."
+    ],
+    [
+     "Ograniczenia",
+     "Discord pozwala na maks. 10 tytułów w trybie „tylko spoilery” naraz i 6 reguł słów na serwer; MuteSpoilers zajmuje jedną. Listy słów są na razie po angielsku, pochodzą z mutespoilers.com i są aktualizowane codziennie."
+    ],
+    [
+     "Za darmo",
+     "Bez opłat i bez wersji premium. Od autorów rozszerzenia Pure Spoiler Blocker."
+    ]
+   ]
+  },
+  "pt-BR": {
+   "title": "MuteSpoilers para Discord: bloqueie spoilers com o AutoMod",
+   "h1": "Bloqueie spoilers no seu servidor do Discord",
+   "add": "Adicionar ao Discord",
+   "lead": "Adicione o MuteSpoilers, digite /protect e escolha um jogo, série, filme ou anime. O próprio AutoMod do Discord bloqueia os spoilers, e as pessoas continuam podendo falar do título.",
+   "blocks": [
+    [
+     "Como funciona",
+     "1. Adicione o bot. Ele pede a permissão Gerenciar servidor: o Discord exige isso para mudar o AutoMod. 2. Digite /protect, escolha um título e, se quiser, um canal onde spoilers são permitidos. 3. Mensagens com spoiler são bloqueadas, e o autor vê um aviso curto. A proteção termina sozinha quando já dá para falar do título."
+    ],
+    [
+     "O que o bot não faz",
+     "Não lê mensagens: o bloqueio acontece dentro do AutoMod do Discord. Não guarda dados dos membros. Ele só cria uma regra do AutoMod chamada MuteSpoilers, que você vê e muda em Configurações do servidor → AutoMod."
+    ],
+    [
+     "Comandos",
+     "/protect começa a proteger um título, /unprotect para, /status mostra o que está protegido e até quando. Só quem tem a permissão Gerenciar servidor vê esses comandos."
+    ],
+    [
+     "Limites",
+     "O Discord permite até 10 títulos no modo “só spoilers” ao mesmo tempo e 6 regras de palavras por servidor; o MuteSpoilers usa uma. As listas de palavras por enquanto são em inglês, vêm do mutespoilers.com e são atualizadas todo dia."
+    ],
+    [
+     "Grátis",
+     "Sem pagamento e sem premium. Feito pelos autores da extensão Pure Spoiler Blocker."
+    ]
+   ]
+  }
  }
 }

@@ -58,8 +58,9 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TURNSTILE_SECRET: ${{ secrets.TURNSTILE_SECRET }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}   # 11.12: Discord-бот (functions/discord/interactions.js)
         run: |
-          for k in TELEGRAM_BOT_TOKEN TELEGRAM_CHAT_ID TURNSTILE_SECRET; do
+          for k in TELEGRAM_BOT_TOKEN TELEGRAM_CHAT_ID TURNSTILE_SECRET DISCORD_BOT_TOKEN; do
             v="${!k}"; [ -z "$v" ] && { echo "$k: нет в секретах, пропуск"; continue; }
             printf '%s' "$v" | npx -y wrangler@4 pages secret put "$k" --project-name "$PROJECT" >/dev/null && echo "$k: ок"
           done

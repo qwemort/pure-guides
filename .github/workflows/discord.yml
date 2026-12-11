@@ -1,0 +1,42 @@
+# Discord-бот MuteSpoilers (Антон 11.12.2026). Как устроен — шапка tools/discord-sync.mjs и tools/lib/discord-rule.mjs.
+# Каждый день 06:23 UTC и после каждой выкладки сайта: у всех серверов обновляются слова (от разведки), истёкшие защиты снимаются.
+# После выкладки ещё и --setup: команды бота, адрес https://mutespoilers.com/discord/interactions и описание приложения.
+# В Telegram пишет только когда изменилось число серверов.
+name: discord
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_run:
+    workflows: [ms-build]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      setup: { description: 'Заново зарегистрировать команды и адрес (1 = да)', default: '0' }
+permissions:
+  contents: write
+concurrency: { group: discord, cancel-in-progress: false }
+jobs:
+  discord:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - name: Синк серверов
+        env:
+          SETUP_INPUT: ${{ github.event.inputs.setup }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          mkdir -p out
+          python3 tools/discord-titles.py out/discord-titles.json
+          SETUP=""; { [ "$EVENT" = workflow_run ] || [ "$SETUP_INPUT" = 1 ]; } && SETUP=--setup
+          node tools/discord-sync.mjs out/discord-titles.json $SETUP | tee out/discord.txt
+          cat out/discord.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Записать числа
+        run: bash tools/push-main.sh "Discord-бот: числа $(date -u +%F)" data/discord-stats.json
