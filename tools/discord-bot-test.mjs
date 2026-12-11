@@ -53,6 +53,8 @@ ok((await send({ type: 1 })).type === 1, 'PING');
 rules = [{ id: 'mod', name: 'MuteSpoilers', trigger_type: 1, creator_id: '42', trigger_metadata: { keyword_filter: ['badword'], allow_list: [] }, exempt_channels: [] }];
 const ac = await send({ type: 4, data: { name: 'protect', options: [{ name: 'title', value: 'aveng', focused: true }] } });
 ok(ac.type === 8 && ac.data.choices.some((c) => c.value === 'avengers-doomsday'), 'подсказка находит Мстителей', ac);
+const acRu = await send({ type: 4, data: { name: 'protect', options: [{ name: 'title', value: 'мстители', focused: true }] } });
+ok(acRu.data.choices.some((c) => c.value === 'avengers-doomsday'), 'подсказка находит «мстители» по-русски', acRu);
 const r1 = await send({ type: 2, guild_id: 'g1', guild_locale: 'ru', token: 't', data: { name: 'protect', options: [{ name: 'title', value: 'avengers-doomsday' }, { name: 'spoilers_channel', value: '555' }] } });
 ok(r1.type === 4 && !r1.data.flags, '/protect отвечает сразу и публично', r1);
 const post = calls.find((c) => c[0] === 'POST' && c[1].endsWith('/rules'));

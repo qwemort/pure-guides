@@ -398,3 +398,9 @@ main.h22-home .ms-depth{max-width:1320px;margin:0 auto;padding:0 32px 48px;box-s
  .h22-sheet{min-width:min(280px,calc(100vw - 32px))}
 }
 .hw-zero{align-items:flex-end;gap:18px}
+
+/* 11.12: бот MuteSpoilers во вкладке «Discord · Reddit» на странице тайтла — первое действие, без рамок-карточек */
+.ms-bot{border-left:3px solid var(--signal);padding:2px 0 2px 14px;margin:0 0 18px}
+.ms-bot p{margin:0 0 10px}
+.ms-bot-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.ms-bot-act a:not(.ms-btn){color:var(--text)}
