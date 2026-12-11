@@ -1,11 +1,11 @@
 {
- "threads": "поставив розширення, яке ховає спойлери. норм гта 6?\nhttps://mutespoilers.com/extension/",
- "kind": "product",
- "key": "product:2026-12-11",
+ "threads": "нові серії tokyo revengers виходять а люди з мангою вже все розповіли в коментарях\nя просто написав розширення яке блюрить спойлери в соцмережах\nв тг каналі попереджаю\nhttps://mutespoilers.com/anime/tokyo-revengers/",
+ "kind": "weekly_today",
+ "key": "weekly:tokyo-revengers:2026-12-11",
  "mention": true,
- "score": 9.8,
- "release": null,
+ "score": 8.6,
+ "release": "tokyo-revengers",
  "auto": true,
  "daily": true,
- "created": "2026-12-11T09:00:17.666Z"
+ "created": "2026-12-11T09:36:42.208Z"
 }
