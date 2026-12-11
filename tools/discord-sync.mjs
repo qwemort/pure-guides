@@ -49,17 +49,19 @@ for (const g of guilds) {
   const rule = mine[0];
   const st = [...new Map(mine.flatMap(stateOf).map((x) => [x.slug, x])).values()];
   if (!st.length) continue;                           // нет наших меток — правило не трогаем
-  for (const extra of mine.slice(1)) if (stateOf(extra).length) await api(TOKEN, `/guilds/${g.id}/auto-moderation/rules/${extra.id}`, { method: 'DELETE' });
   const by = new Map(titles.map((t) => [t.slug, t]));
   if (st.some((x) => !by.has(x.slug))) { console.log(`  ${g.id}: тайтла нет в данных — защиту не трогаю`); protections += st.length; continue; }
   const keep = st.filter((x) => !expired(by.get(x.slug), today));
   removed += st.length - keep.length;
   const want = ruleBody(keep, titles, [...new Set(mine.flatMap((r) => r.exempt_channels || []))]).body;
   const now = { keyword_filter: rule.trigger_metadata?.keyword_filter || [], regex_patterns: rule.trigger_metadata?.regex_patterns || [], allow_list: rule.trigger_metadata?.allow_list || [] };
+  let good = true;
   if (!want || !same(want.trigger_metadata, now)) {
     const r = await applyState(TOKEN, g.id, rule, keep, titles, [...new Set(mine.flatMap((r) => r.exempt_channels || []))]);
-    if (r.ok) changed++; else failed++;
+    if (r.ok) changed++; else { failed++; good = false; }
   }
+  // лишние наши правила удаляем только после того, как основное записалось (ревью 11.12)
+  if (good) for (const extra of mine.slice(1)) if (stateOf(extra).length) await api(TOKEN, `/guilds/${g.id}/auto-moderation/rules/${extra.id}`, { method: 'DELETE' });
   protections += keep.length;
   for (const x of keep) per[x.slug] = (per[x.slug] || 0) + 1;
   await new Promise((r) => setTimeout(r, 300));   // бережно к лимитам Discord
