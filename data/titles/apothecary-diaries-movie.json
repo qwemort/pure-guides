@@ -923,15 +923,15 @@
       "first_out": "2026-12-05"
     },
     "weekly": {
-      "official_day": "wednesday",
+      "official_day": "saturday",
       "platform": "Crunchyroll",
       "leak_day": "",
       "scan_day": "",
       "break_until": "",
       "sources": [
         {
-          "host": "in.ign.com",
-          "url": "https://in.ign.com/the-apothecary-diaries/274003/the-apothecary-diaries-movie-set-to-release-in-indian-theatres"
+          "host": "comicbook.com",
+          "url": "https://comicbook.com/anime/news/the-apothecary-diaries-movie-confirms-u-s-release-date-with-new-trailer-watch/"
         }
       ]
     }

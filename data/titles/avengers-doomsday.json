@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "facts": [
       {
         "type": "world_premiere",
@@ -697,6 +697,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-14",
+        "place": "Intuit Dome",
+        "note": "release in Intuit Dome",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q113244839",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "review_embargo",
