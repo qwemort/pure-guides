@@ -29,7 +29,7 @@
    {% for r in H.table %}<tr class="lv-{{ r.lv }} ar">
     <td><a class="g-t" href="{{ r.href }}">{{ r.name }}</a><span class="g-sub">{{ r.media }} · {{ r.out }}</span></td>
     <td><span class="lv lvb-{{ r.lv }}">{{ r.lvn }}</span><span class="meter m{{ r.lvi }}"><i></i><i></i><i></i><i></i></span></td>
-    <td>{% if r.nd %}{{ r.nd }}{% else %}<span class="g-muted">·</span>{% endif %}</td>
+    <td>{% if r.nd %}{{ r.nd }}{% else %}<span class="g-muted" aria-label="—">—</span>{% endif %}</td>
     <td>{{ r.clr }}</td>
     <td><a class="mb" href="{{ r.href }}">{{ H.mute_it }}</a></td>
    </tr>{% endfor %}
@@ -37,7 +37,7 @@
    {% for r in H.table_out %}<tr class="lv-{{ r.lv }} ar">
     <td><a class="g-t" href="{{ r.href }}">{{ r.name }}</a><span class="g-sub">{{ r.media }} · {{ r.out }}</span></td>
     <td><span class="lv lvb-{{ r.lv }}">{{ r.lvn }}</span><span class="meter m{{ r.lvi }}"><i></i><i></i><i></i><i></i></span></td>
-    <td>{% if r.nd %}{{ r.nd }}{% else %}<span class="g-muted">·</span>{% endif %}</td>
+    <td>{% if r.nd %}{{ r.nd }}{% else %}<span class="g-muted" aria-label="—">—</span>{% endif %}</td>
     <td>{{ r.clr }}</td>
     <td><a class="mb" href="{{ r.href }}">{{ H.mute_it }}</a></td>
    </tr>{% endfor %}{% endif %}

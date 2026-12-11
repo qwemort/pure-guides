@@ -117,7 +117,13 @@ def service_pages(titles, sitemap):
              buttons=[{'cls': 'ms-ghost', 'href': l['href'], 'label': l['label']} for l in glinks], small='',
              side_h=U['lists'], side_links=lists, side_note=U['ext'], side_btn=side_btn)
         E = PAGES['extension'][lang]
-        emit('extension', 'page.html', E['h1'], E['title'], E['lead'], lead=E['lead'], steps=[], notes=[], blocks=[[str(x).replace('{ext_n}', str(len(titlepage.EXT)) if titlepage.EXT is not None else '60') for x in b] for b in E['blocks']],
+        # 11.12 (Gemini/Антон): «63 списка» рядом с «65 тайтлами» путало — если в расширении меньше, чем на сайте, говорим об этом прямо
+        _ext_n = len(titlepage.EXT) if titlepage.EXT is not None else None
+        _site_n = len(list((R / 'data/titles').glob('*.json')))
+        def ext_count(x, a=_ext_n, b=_site_n):
+            x = x.replace('{ext_n}', str(a if a is not None else b)).replace('{site_n}', str(b))
+            return re.sub(r'\[\[(.*?)\]\]', (lambda m: m.group(1)) if a is not None and a < b else '', x)
+        emit('extension', 'page.html', E['h1'], E['title'], E['lead'], lead=E['lead'], steps=[], notes=[], blocks=[[ext_count(str(x)) for x in b] for b in E['blocks']],
              buttons=[{'cls': 'ms-btn', 'href': CHR, 'label': E['chrome']}, {'cls': 'ms-ghost', 'href': FFX, 'label': E['firefox']},
                       {'cls': 'ms-ghost', 'href': f'{P}/extension/how-it-works/', 'label': HOW[lang]['h1']},
                       {'cls': 'ms-ghost', 'href': f'{P}/extension/compare/', 'label': CMP[lang]['h1']},
