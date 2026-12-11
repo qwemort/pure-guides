@@ -48,15 +48,14 @@ rules = [{ id: 'mod', name: 'MuteSpoilers', trigger_type: 1, creator_id: '42', t
 const ac = await send({ type: 4, data: { name: 'protect', options: [{ name: 'title', value: 'aveng', focused: true }] } });
 ok(ac.type === 8 && ac.data.choices.some((c) => c.value === 'avengers-doomsday'), 'подсказка находит Мстителей', ac);
 const r1 = await send({ type: 2, guild_id: 'g1', token: 't', data: { name: 'protect', options: [{ name: 'title', value: 'avengers-doomsday' }, { name: 'spoilers_channel', value: '555' }] } });
-ok(r1.type === 5 && !r1.data.flags, '/protect отвечает публично');
+ok(r1.type === 4 && !r1.data.flags, '/protect отвечает сразу и публично', r1);
 const post = calls.find((c) => c[0] === 'POST' && c[1].endsWith('/rules'));
 ok(post && post[2].trigger_metadata.regex_patterns[0] === av.rx && post[2].exempt_channels[0] === '555' && post[2].actions[0].metadata.custom_message === MESSAGE, 'правило создано', post);
-const msg = calls.filter((c) => c[1].includes('/webhooks/')).pop();
-ok(msg && /protected from \*\*Avengers: Doomsday\*\*/.test(msg[2].content) && /<#555>/.test(msg[2].content), 'ответ модератору', msg && msg[2]);
+ok(/protected from \*\*Avengers: Doomsday\*\*/.test(r1.data.content) && /<#555>/.test(r1.data.content) && !calls.some((c) => c[1].includes('/webhooks/')), 'ответ модератору в том же запросе', r1.data);
 await send({ type: 2, guild_id: 'g1', token: 't', data: { name: 'protect', options: [{ name: 'title', value: titles[0].slug }, { name: 'mode', value: 'e' }] } });
 { const r1 = rules.find((r) => r.id === 'r1'); ok(rules.filter((r) => r.id === 'r1').length === 1 && r1.trigger_metadata.allow_list.length === 2 && r1.trigger_metadata.keyword_filter.length > 0, 'второй тайтл добавлен в то же правило', r1); }
 const st = await send({ type: 2, guild_id: 'g1', token: 't', data: { name: 'status' } });
-ok(st.data.flags === 64 && /Avengers/.test(calls.filter((c) => c[1].includes('/webhooks/')).pop()[2].content), '/status видит только спросивший и показывает тайтлы');
+ok(st.type === 4 && st.data.flags === 64 && /Avengers/.test(st.data.content), '/status видит только спросивший и показывает тайтлы', st);
 await send({ type: 2, guild_id: 'g1', token: 't', data: { name: 'unprotect', options: [{ name: 'title', value: 'avengers-doomsday' }] } });
 await send({ type: 2, guild_id: 'g1', token: 't', data: { name: 'unprotect', options: [{ name: 'title', value: titles[0].slug }] } });
 ok(!rules.some((r) => r.id === 'r1') && rules.some((r) => r.id === 'mod'), 'снято всё — наше правило удалено, правило модератора на месте');

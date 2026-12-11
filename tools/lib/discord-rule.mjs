@@ -68,11 +68,12 @@ export const fmtDate = (iso) => {
 
 // Discord REST с токеном бота
 export async function api(token, path, opt = {}) {
+  const { _retried, ...o } = opt;
   const r = await fetch('https://discord.com/api/v10' + path, {
-    ...opt,
-    headers: { Authorization: `Bot ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'MuteSpoilers (https://mutespoilers.com, 1.0)', ...(opt.headers || {}) },
+    ...o, signal: AbortSignal.timeout(9000),   // 11.12: зависший запрос не держит бота вечно
+    headers: { Authorization: `Bot ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'MuteSpoilers (https://mutespoilers.com, 1.0)', ...(o.headers || {}) },
   });
-  if (r.status === 429 && !opt._retried) {
+  if (r.status === 429 && !_retried) {
     const wait = Math.min(10, Number(r.headers.get('retry-after') || 1));
     await new Promise((s) => setTimeout(s, wait * 1000));
     return api(token, path, { ...opt, _retried: true });

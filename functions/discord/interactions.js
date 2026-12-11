@@ -32,7 +32,7 @@ async function titles(env, request) {
 const today = () => new Date().toISOString().slice(0, 10);
 const opt = (data, name) => (data.options || []).find((o) => o.name === name)?.value;
 
-// ответ на исходное «бот думает…»
+// ответ на исходное «бот думает…» (если не успели ответить сразу)
 const reply = (token, content) => fetch(`https://discord.com/api/v10/webhooks/${APP_ID}/${token}/messages/@original`, {
   method: 'PATCH', headers: { 'content-type': 'application/json' },
   body: JSON.stringify({ content, allowed_mentions: { parse: [] } }),
@@ -42,44 +42,44 @@ async function protect(env, i, list) {
   const g = i.guild_id, d = i.data;
   const slug = opt(d, 'title'), mode = opt(d, 'mode') === 'e' ? 'e' : 's', ch = opt(d, 'spoilers_channel');
   const t = list.find((x) => x.slug === slug) || list.find((x) => x.name.toLowerCase() === String(slug || '').toLowerCase());
-  if (!t) return reply(i.token, `I don't know this title yet. Pick one from the list, or ask for it: ${SITE}/request/`);
-  if (expired(t, today())) return reply(i.token, `**${t.name}** is already safe to talk about (spoiler window ended ${fmtDate(t.until)}).`);
+  if (!t) return (`I don't know this title yet. Pick one from the list, or ask for it: ${SITE}/request/`);
+  if (expired(t, today())) return (`**${t.name}** is already safe to talk about (spoiler window ended ${fmtDate(t.until)}).`);
   const rules = await api(env.DISCORD_BOT_TOKEN, `/guilds/${g}/auto-moderation/rules`);
-  if (rules.status === 403) return reply(i.token, `I need the **Manage Server** permission to set up AutoMod. Re-invite me: ${INVITE}`);
-  if (!rules.ok) return reply(i.token, `Discord didn't answer (${rules.status}). Please try again in a minute.`);
+  if (rules.status === 403) return (`I need the **Manage Server** permission to set up AutoMod. Re-invite me: ${INVITE}`);
+  if (!rules.ok) return (`Discord didn't answer (${rules.status}). Please try again in a minute.`);
   const rule = ours(rules.json);
   const state = stateOf(rule).filter((x) => x.slug !== t.slug).concat([{ slug: t.slug, mode }]);
   const channels = (rule?.exempt_channels || []).concat(ch ? [ch] : []);
   const r = await applyState(env.DISCORD_BOT_TOKEN, g, rule, state, list, channels);
-  if (!r.ok) return reply(i.token, r.error);
+  if (!r.ok) return (r.error);
   const until = t.until ? ` until **${fmtDate(t.until)}**` : '';
   const where = ch ? ` Spoilers go in <#${ch}>.` : '';
   const what = mode === 'e' ? 'every mention of it is hidden' : 'people can still talk about it, spoilers get blocked';
-  return reply(i.token, `🛡 This server is now protected from **${t.name}** spoilers${until} (${what}).${where}\nDiscord AutoMod does the blocking, the bot can't read messages. Protect your server too: <${SITE}/discord/>`);
+  return (`🛡 This server is now protected from **${t.name}** spoilers${until} (${what}).${where}\nDiscord AutoMod does the blocking, the bot can't read messages. Protect your server too: <${SITE}/discord/>`);
 }
 
 async function unprotect(env, i, list) {
   const g = i.guild_id, slug = opt(i.data, 'title');
   const rules = await api(env.DISCORD_BOT_TOKEN, `/guilds/${g}/auto-moderation/rules`);
-  if (!rules.ok) return reply(i.token, rules.status === 403 ? `I need the **Manage Server** permission. Re-invite me: ${INVITE}` : `Discord didn't answer (${rules.status}). Please try again.`);
+  if (!rules.ok) return (rules.status === 403 ? `I need the **Manage Server** permission. Re-invite me: ${INVITE}` : `Discord didn't answer (${rules.status}). Please try again.`);
   const rule = ours(rules.json);
   const st = stateOf(rule);
-  if (!st.some((x) => x.slug === slug)) return reply(i.token, 'This title is not protected here. See /status.');
+  if (!st.some((x) => x.slug === slug)) return ('This title is not protected here. See /status.');
   const r = await applyState(env.DISCORD_BOT_TOKEN, g, rule, st.filter((x) => x.slug !== slug), list, rule?.exempt_channels);
   const name = list.find((x) => x.slug === slug)?.name || slug;
-  return reply(i.token, r.ok ? `Done: **${name}** spoilers are no longer blocked.` : r.error);
+  return (r.ok ? `Done: **${name}** spoilers are no longer blocked.` : r.error);
 }
 
 async function status(env, i, list) {
   const rules = await api(env.DISCORD_BOT_TOKEN, `/guilds/${i.guild_id}/auto-moderation/rules`);
-  if (!rules.ok) return reply(i.token, rules.status === 403 ? `I need the **Manage Server** permission. Re-invite me: ${INVITE}` : `Discord didn't answer (${rules.status}).`);
+  if (!rules.ok) return (rules.status === 403 ? `I need the **Manage Server** permission. Re-invite me: ${INVITE}` : `Discord didn't answer (${rules.status}).`);
   const st = stateOf(ours(rules.json));
-  if (!st.length) return reply(i.token, 'Nothing is protected yet. Try `/protect`.');
+  if (!st.length) return ('Nothing is protected yet. Try `/protect`.');
   const lines = st.map(({ slug, mode }) => {
     const t = list.find((x) => x.slug === slug);
     return `• **${t?.name || slug}** — ${mode === 'e' ? 'every mention' : 'spoilers only'}${t?.until ? `, until ${fmtDate(t.until)}` : ''}`;
   });
-  return reply(i.token, `🛡 Protected on this server:\n${lines.join('\n')}`);
+  return (`🛡 Protected on this server:\n${lines.join('\n')}`);
 }
 
 function suggest(i, list) {
@@ -110,11 +110,25 @@ export async function onRequestPost(context) {
   const name = i.data?.name;
   const run = { protect, unprotect, status }[name];
   if (!run) return json({ type: 4, data: { content: 'Unknown command.', flags: EPHEMERAL } });
-  // «думаю…» сразу (у Discord 3 секунды), работа — после ответа; /status видит только тот, кто спросил
-  context.waitUntil(run(env, i, list).catch(() => reply(i.token, 'Something went wrong. Please try again.')));
-  return json({ type: 5, data: name === 'status' ? { flags: EPHEMERAL } : {} });
+  const flags = name === 'status' ? EPHEMERAL : 0;
+  // 11.12: сначала пробуем сделать всё и ответить в этом же запросе (у Discord 3 секунды) — без отдельного запроса
+  // с ответом, который из Cloudflare иногда зависает. Не успели — «думаю…», ответ отдельным запросом позже.
+  const work = run(env, i, list).catch((e) => `Something went wrong (${String(e?.message || e).slice(0, 80)}). Please try again.`);
+  const quick = await Promise.race([work, new Promise((r) => setTimeout(() => r(null), 2300))]);
+  if (quick !== null) return json({ type: 4, data: { content: quick, flags, allowed_mentions: { parse: [] } } });
+  context.waitUntil(work.then((content) => reply(i.token, content)));
+  return json({ type: 5, data: flags ? { flags } : {} });
 }
 
-export async function onRequestGet() {
-  return Response.redirect(SITE + '/discord/', 302);
+// GET ?check=1 — проверка, пускает ли Discord запросы с Cloudflare (статус и время, без токена и данных)
+export async function onRequestGet({ request, env }) {
+  if (new URL(request.url).searchParams.get('check') !== '1') return Response.redirect(SITE + '/discord/', 302);
+  const t0 = Date.now();
+  let out;
+  try {
+    const r = await fetch('https://discord.com/api/v10/users/@me', { headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, 'User-Agent': 'MuteSpoilers (https://mutespoilers.com, 1.0)' }, signal: AbortSignal.timeout(8000) });
+    const body = await r.text();
+    out = { status: r.status, ms: Date.now() - t0, ok: r.ok, blocked: /1015|cloudflare/i.test(body) && !r.ok, retry_after: r.headers.get('retry-after') };
+  } catch (e) { out = { error: String(e?.name || e), ms: Date.now() - t0 }; }
+  return json({ token: !!env.DISCORD_BOT_TOKEN, discord: out });
 }
