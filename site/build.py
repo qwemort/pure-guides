@@ -431,6 +431,8 @@ def main():
         html = (R / d / 'index.html').read_text(encoding='utf-8').replace('https://qwemort.github.io/pure-guides/', BASE + '/')
         (DIST / d / 'index.html').write_text(html, encoding='utf-8')
     shutil.copy(R / 'img/spoiler-link.png', DIST / 'img/spoiler-link.png')
+    # 11.12: картинки для карточек бота в каталогах (top.gg): на них ссылается описание бота, поэтому должны лежать на сайте
+    shutil.copytree(R / 'img/discord', DIST / 'img/discord')
     titles = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((R / 'data/titles').glob('*.json'))]
     print(f'списков для модераторов и uBlock: {exports.build(titles, DIST, BASE)}')
     # 11.12: данные для Discord-бота MuteSpoilers (functions/discord/interactions.js и tools/discord-sync.mjs)
