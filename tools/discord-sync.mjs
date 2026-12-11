@@ -21,7 +21,8 @@ if (SETUP) {
   console.log(`команды: ${c.ok ? 'ок' : c.status + ' ' + c.text.slice(0, 200)}`);
   const a = await api(TOKEN, '/applications/@me', { method: 'PATCH', body: JSON.stringify({
     interactions_endpoint_url: `${SITE}/discord/interactions`,
-    description: `Blocks game, show, film and anime spoilers on your server with Discord AutoMod. Can't read messages. ${SITE}/discord/`,
+    // текст профиля (Антон 11.12: «только не нейрослоп»)
+    description: "Stops spoilers in your server.\n/protect a game, show, film or anime, and Discord AutoMod blocks messages that spoil it. Talking about the title is still fine. Protection turns off by itself once it's safe.\nThe bot can't read messages and keeps no data.\nFree. mutespoilers.com/discord",
   }) });
   console.log(`адрес и описание: ${a.ok ? 'ок' : a.status + ' ' + a.text.slice(0, 300)}`);
   if (!c.ok || !a.ok) process.exitCode = 1;
