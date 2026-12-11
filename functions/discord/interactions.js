@@ -41,7 +41,8 @@ const reply = (token, content) => fetch(`https://discord.com/api/v10/webhooks/${
 async function protect(env, i, list) {
   const g = i.guild_id, d = i.data;
   const slug = opt(d, 'title'), mode = opt(d, 'mode') === 'e' ? 'e' : 's', ch = opt(d, 'spoilers_channel');
-  const t = list.find((x) => x.slug === slug) || list.find((x) => x.name.toLowerCase() === String(slug || '').toLowerCase());
+  const typed = String(slug || '').toLowerCase().trim();
+  const t = list.find((x) => x.slug === slug) || list.find((x) => x.name.toLowerCase() === typed || (x.alt || []).includes(typed));
   if (!t) return (`I don't know this title yet. Pick one from the list, or ask for it: ${SITE}/request/`);
   if (expired(t, today())) return (`**${t.name}** is already safe to talk about (spoiler window ended ${fmtDate(t.until)}).`);
   const rules = await api(env.DISCORD_BOT_TOKEN, `/guilds/${g}/auto-moderation/rules`);
@@ -91,7 +92,7 @@ function suggest(i, list) {
   const q = String((i.data.options || []).find((o) => o.focused)?.value || '').toLowerCase().trim();
   const day = today();
   const live = list.filter((t) => !expired(t, day));
-  const hit = (t) => !q || t.name.toLowerCase().includes(q) || t.slug.includes(q.replace(/\s+/g, '-'));
+  const hit = (t) => !q || t.name.toLowerCase().includes(q) || t.slug.includes(q.replace(/\s+/g, '-')) || (t.alt || []).some((a) => a.includes(q));
   // сначала то, что выходит скоро (по дате выхода), потом остальное по алфавиту
   const soon = live.filter((t) => t.release && t.release >= day).sort((a, b) => a.release.localeCompare(b.release));
   const rest = live.filter((t) => !soon.includes(t));

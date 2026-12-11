@@ -26,6 +26,8 @@ FF = 'https://addons.mozilla.org/firefox/addon/pure-mute/?utm_source=mutespoiler
 
 
 def esc(s): return _e(str(s), quote=True)
+DISCORD_INVITE = 'https://discord.com/oauth2/authorize?client_id=1581049047458906235&amp;scope=bot+applications.commands&amp;permissions=32'   # 11.12: бот MuteSpoilers
+DISCORD_LANGS = {'ru', 'uk', 'pl', 'pt-BR'}   # языки, где есть /<lang>/discord/
 
 
 # 06.12.2026, Антон: ссылку на Telegram-канал выделить и на телефоне поднять выше (порядок в ms.css). uk и pl (из Польши больше всего кликов из поиска).
@@ -59,6 +61,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     M = MS.get(lang, MS['en'])
     name = t['names'].get(lang) or t['names']['en']
     kind, u = gen_texts(t, lang, S, name)
+    P = f'/{lang.lower()}' if lang in DISCORD_LANGS else ''
     rel = t['release']
     d = dt.date.fromisoformat(rel['date']) if rel.get('date') else None
     first = dt.date.fromisoformat(rel['first_anywhere']) if rel.get('first_anywhere') else None
@@ -152,7 +155,11 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
         ('threads', 'Threads · Instagram', f'<p>{S["plat_threads"]}</p><p class="muted">{esc(M["line_how"])}</p>' + one(line)),
         ('tiktok', 'TikTok', f'<p>{S["plat_tiktok"]}</p><p class="muted">{esc(M["tt_how"])}</p>' + one(', '.join(roots))),
         ('bluesky', 'Bluesky', f'<p>{esc(M["bsky"])}</p><p class="muted">{esc(M["x_how"]).replace("X", "Bluesky")}</p>' + queue(strict + core[:8])),
-        ('mods', 'Discord · Reddit', f'<p>{esc(M["mods"])}</p><p class="muted">{esc(M["mods_how"])}</p>'
+        # 11.12: сначала бот MuteSpoilers (одна команда), ниже — готовые файлы для тех, кто ставит фильтры руками
+        ('mods', 'Discord · Reddit', f'<div class="ms-bot"><p>{esc(M["mods_bot"].format(name=name))}</p>'
+                                    f'<p class="ms-bot-act"><a class="ms-btn" href="{DISCORD_INVITE}" rel="noopener">{esc(M["mods_bot_btn"])}</a> '
+                                    f'<a href="{P}/discord/">{esc(M["mods_bot_more"])}</a></p></div>'
+                                    f'<p>{esc(M["mods"])}</p><p class="muted">{esc(M["mods_how"])}</p>'
                                     f'<p><a href="/lists/{t["slug"]}/discord.txt">Discord AutoMod</a> · <a href="/lists/{t["slug"]}/reddit-automod.yaml">Reddit AutoModerator</a> · <a href="/lists/{t["slug"]}/ublock.txt">uBlock Origin</a></p>'),
         ('youtube', 'YouTube', f'<p><b data-no="{esc(S["no_mute"])}">YouTube</b> {S["plat_youtube"]}</p><p>{esc(M["yt_more"])}</p>'
                                f'<a class="ms-mail" href="{esc(mail)}">{esc(M["send_pc"])}</a>'),
