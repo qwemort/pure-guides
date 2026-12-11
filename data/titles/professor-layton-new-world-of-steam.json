@@ -674,8 +674,27 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "facts": [
+      {
+        "type": "release_country",
+        "date": "2026-12-09",
+        "place": "United States",
+        "note": "Launches on Steam and US Nintendo eShops on December 9, 2026",
+        "sources": [
+          {
+            "host": "dlcompare.com",
+            "url": "https://www.dlcompare.com/gaming-news/professor-layton-and-the-new-world-of-steam-launch-day-guide",
+            "quote": "Professor Layton and the New World of Steam launches on December 9, 2026, on Steam and the US Nintendo Switch and Switch 2 eShops"
+          },
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/professor-layton-new-world-of-steam-release-time-193724/",
+            "quote": "Professor Layton and the New World of Steam is launching simultaneously worldwide!"
+          }
+        ],
+        "status": "confirmed"
+      },
       {
         "type": "release_country",
         "date": "2026-12-10",

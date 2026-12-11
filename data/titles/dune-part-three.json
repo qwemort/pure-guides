@@ -675,7 +675,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "facts": [
       {
         "type": "merch_leak",
@@ -695,6 +695,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2026-11-30",
+        "place": "",
+        "note": "Art book and companion merchandise announced",
+        "sources": [
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/movies/710458-dune-part-three-surprise-sandworm-prop-behind-the-scenes",
+            "quote": "The film’s release will be followed by the launch of “The Art and Soul of Dune: Part Three,” a book detailing the journey of bringing Dune Messiah to life."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "world_premiere",
@@ -1025,7 +1039,7 @@
         }
       ],
       "status": "reported",
-      "checked": "2026-12-10"
+      "checked": "2026-12-11"
     }
   },
   "run": {

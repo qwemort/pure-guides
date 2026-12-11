@@ -131,7 +131,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "facts": [
       {
         "type": "world_premiere",
@@ -151,7 +151,7 @@
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Theatrical release in the United States",
+        "note": "Released theatrically in the United States",
         "sources": [
           {
             "host": "sundayguardianlive.com",
@@ -356,7 +356,7 @@
     ],
     "threat": {
       "level": "leaking",
-      "whispers_from": "2026-12-10",
+      "whispers_from": "2026-12-16",
       "leaking_from": "2026-12-01",
       "everyone_knows_from": "2027-01-07",
       "all_clear": "2027-01-20",

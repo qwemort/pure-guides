@@ -129,7 +129,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-11",
     "facts": [
       {
         "type": "release_country",
@@ -168,6 +168,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-22",
+        "place": "India",
+        "note": "Global premiere on Apple TV, available in India.",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/12/10/apple-tv-cyberpunk-show-neuromancer-release-cast-plot-details.html",
+            "quote": "The series will also be available in India."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
