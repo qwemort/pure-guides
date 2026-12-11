@@ -70,7 +70,7 @@
     ],
     [
      "Limits",
-     "Discord allows up to 10 “spoilers only” titles at once and 6 keyword rules per server; MuteSpoilers uses one of them. Word lists are in English for now, come from mutespoilers.com and are updated every day."
+     "Discord allows up to 10 “spoilers only” filters at once (one per title and language) and 6 keyword rules per server; MuteSpoilers uses one of them. By default it blocks in English and in your server’s language (13 languages in total); word lists come from mutespoilers.com and are updated every day."
     ],
     [
      "Free",
@@ -98,7 +98,7 @@
     ],
     [
      "Ограничения",
-     "Discord разрешает до 10 тайтлов в режиме «только спойлеры» одновременно и 6 правил по словам на сервер; MuteSpoilers занимает одно. Списки слов пока на английском, берутся с mutespoilers.com и обновляются каждый день."
+     "Discord разрешает до 10 тайтлов в режиме «только спойлеры» одновременно и 6 правил по словам на сервер; MuteSpoilers занимает одно. По умолчанию бот блокирует на английском и на языке сервера (всего 13 языков); списки слов берутся с mutespoilers.com и обновляются каждый день."
     ],
     [
      "Бесплатно",
@@ -126,7 +126,7 @@
     ],
     [
      "Обмеження",
-     "Discord дозволяє до 10 тайтлів у режимі «лише спойлери» одночасно і 6 правил за словами на сервер; MuteSpoilers займає одне. Списки слів поки англійською, беруться з mutespoilers.com і оновлюються щодня."
+     "Discord дозволяє до 10 тайтлів у режимі «лише спойлери» одночасно і 6 правил за словами на сервер; MuteSpoilers займає одне. За замовчуванням бот блокує англійською і мовою сервера (усього 13 мов); списки слів беруться з mutespoilers.com і оновлюються щодня."
     ],
     [
      "Безкоштовно",
@@ -154,7 +154,7 @@
     ],
     [
      "Ograniczenia",
-     "Discord pozwala na maks. 10 tytułów w trybie „tylko spoilery” naraz i 6 reguł słów na serwer; MuteSpoilers zajmuje jedną. Listy słów są na razie po angielsku, pochodzą z mutespoilers.com i są aktualizowane codziennie."
+     "Discord pozwala na maks. 10 tytułów w trybie „tylko spoilery” naraz i 6 reguł słów na serwer; MuteSpoilers zajmuje jedną. Domyślnie blokuje po angielsku i w języku serwera (łącznie 13 języków); listy słów pochodzą z mutespoilers.com i są aktualizowane codziennie."
     ],
     [
      "Za darmo",
@@ -182,7 +182,7 @@
     ],
     [
      "Limites",
-     "O Discord permite até 10 títulos no modo “só spoilers” ao mesmo tempo e 6 regras de palavras por servidor; o MuteSpoilers usa uma. As listas de palavras por enquanto são em inglês, vêm do mutespoilers.com e são atualizadas todo dia."
+     "O Discord permite até 10 títulos no modo “só spoilers” ao mesmo tempo e 6 regras de palavras por servidor; o MuteSpoilers usa uma. Por padrão bloqueia em inglês e no idioma do servidor (13 idiomas no total); as listas de palavras vêm do mutespoilers.com e são atualizadas todo dia."
     ],
     [
      "Grátis",

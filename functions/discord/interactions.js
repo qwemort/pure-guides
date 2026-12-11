@@ -1,7 +1,7 @@
 // Cloudflare Pages Function: Discord-бот MuteSpoilers (11.12.2026). Адрес для Discord: https://mutespoilers.com/discord/interactions
 // Секрет в настройках Pages: DISCORD_BOT_TOKEN (кладётся из секретов репо в ms-build.yml). Логика правила — tools/lib/discord-rule.mjs.
 // Бот не читает сообщения и ничего не хранит: всё состояние лежит в правиле AutoMod самого сервера.
-import { PUBLIC_KEY, APP_ID, SITE, INVITE, ours, stateOf, applyState, api, expired, fmtDate } from '../../tools/lib/discord-rule.mjs';
+import { PUBLIC_KEY, APP_ID, SITE, INVITE, LANGS, localeLang, ours, stateOf, applyState, api, expired, fmtDate } from '../../tools/lib/discord-rule.mjs';
 
 const hex = (s) => new Uint8Array(s.match(/../g).map((b) => parseInt(b, 16)));
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json' } });
@@ -48,14 +48,17 @@ async function protect(env, i, list) {
   if (rules.status === 403) return (`I need the **Manage Server** permission to set up AutoMod. Re-invite me: ${INVITE}`);
   if (!rules.ok) return (`Discord didn't answer (${rules.status}). Please try again in a minute.`);
   const rule = ours(rules.json);
-  const state = stateOf(rule).filter((x) => x.slug !== t.slug).concat([{ slug: t.slug, mode }]);
+  // языки: английский + язык сервера + выбранный (только те, что есть у тайтла)
+  const langs = [...new Set(['en', localeLang(i.guild_locale), opt(d, 'language')].filter((l) => l && t.rx[l]))];
+  const state = stateOf(rule).filter((x) => x.slug !== t.slug).concat(langs.map((lang) => ({ slug: t.slug, mode, lang })));
   const channels = (rule?.exempt_channels || []).concat(ch ? [ch] : []);
   const r = await applyState(env.DISCORD_BOT_TOKEN, g, rule, state, list, channels);
   if (!r.ok) return (r.error);
   const until = t.until ? ` until **${fmtDate(t.until)}**` : '';
   const where = ch ? ` Spoilers go in <#${ch}>.` : '';
   const what = mode === 'e' ? 'every mention of it is hidden' : 'people can still talk about it, spoilers get blocked';
-  return (`🛡 This server is now protected from **${t.name}** spoilers${until} (${what}).${where}\nDiscord AutoMod does the blocking, the bot can't read messages. Protect your server too: <${SITE}/discord/>`);
+  const ln = langs.map((l) => LANGS[l]).join(', ');
+  return (`🛡 This server is now protected from **${t.name}** spoilers${until} (${what}; ${ln}).${where}\nDiscord AutoMod does the blocking, the bot can't read messages. Protect your server too: <${SITE}/discord/>`);
 }
 
 async function unprotect(env, i, list) {
@@ -75,9 +78,11 @@ async function status(env, i, list) {
   if (!rules.ok) return (rules.status === 403 ? `I need the **Manage Server** permission. Re-invite me: ${INVITE}` : `Discord didn't answer (${rules.status}).`);
   const st = stateOf(ours(rules.json));
   if (!st.length) return ('Nothing is protected yet. Try `/protect`.');
-  const lines = st.map(({ slug, mode }) => {
+  const by = new Map();
+  for (const x of st) { const g = by.get(x.slug) || { ...x, langs: [] }; g.langs.push(LANGS[x.lang] || x.lang); by.set(x.slug, g); }
+  const lines = [...by.values()].map(({ slug, mode, langs }) => {
     const t = list.find((x) => x.slug === slug);
-    return `• **${t?.name || slug}** — ${mode === 'e' ? 'every mention' : 'spoilers only'}${t?.until ? `, until ${fmtDate(t.until)}` : ''}`;
+    return `• **${t?.name || slug}** — ${mode === 'e' ? 'every mention' : 'spoilers only'} (${langs.join(', ')})${t?.until ? `, until ${fmtDate(t.until)}` : ''}`;
   });
   return (`🛡 Protected on this server:\n${lines.join('\n')}`);
 }

@@ -428,7 +428,7 @@ def main():
     titles = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((R / 'data/titles').glob('*.json'))]
     print(f'списков для модераторов и uBlock: {exports.build(titles, DIST, BASE)}')
     # 11.12: данные для Discord-бота MuteSpoilers (functions/discord/interactions.js и tools/discord-sync.mjs)
-    _dv = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']['en']
+    _dv = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']
     (DIST / 'discord').mkdir(exist_ok=True)
     _dt = exports.discord_titles(titles, _dv)
     (DIST / 'discord' / 'titles.json').write_text(json.dumps(_dt, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
