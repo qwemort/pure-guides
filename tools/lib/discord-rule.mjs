@@ -26,7 +26,9 @@ export function stateOf(rule) {
   }
   return out;
 }
-export const ours = (rules) => (rules || []).find((r) => r.name === RULE_NAME && r.trigger_type === 1) || null;
+// 11.12 (ревью): своё правило = создал наш бот (creator_id) — правило модератора с тем же именем не трогаем
+export const oursAll = (rules) => (rules || []).filter((r) => r.trigger_type === 1 && r.creator_id === APP_ID && r.name === RULE_NAME);
+export const ours = (rules) => oursAll(rules)[0] || null;
 
 // today — 'YYYY-MM-DD'; тайтл без даты «безопасно» (архив) защищается, пока его не снимут
 export const expired = (t, today) => !!(t && t.until && t.until < today);
@@ -34,6 +36,8 @@ export const expired = (t, today) => !!(t && t.until && t.until < today);
 // тело правила из списка защит; ошибка — строка для модератора
 export function ruleBody(state, titles, channels) {
   const by = new Map(titles.map((t) => [t.slug, t]));
+  const missing = state.filter((x) => !by.has(x.slug));
+  if (missing.length) return { error: 'The title list is updating. Please try again in a few minutes.', missing };
   const rx = [], kw = [], allow = [];
   for (const { slug, mode } of state) {
     const t = by.get(slug);
@@ -41,8 +45,10 @@ export function ruleBody(state, titles, channels) {
     allow.push(`${TAG}${slug}:${mode}`);
     if (mode === 'e') kw.push(...t.kw); else rx.push(t.rx);
   }
-  const words = [...new Set(kw)].slice(0, MAX_KW);
+  const words = [...new Set(kw)];
   if (!allow.length) return { empty: true };
+  if (words.length > MAX_KW) return { error: 'Too many "every mention" titles for one Discord filter. Switch one to "spoilers only" or /unprotect it.' };
+  if (allow.length > 100) return { error: 'Too many protected titles. /unprotect one first.' };
   if (rx.length > MAX_RX) return { error: `Discord allows ${MAX_RX} "spoilers only" titles per server. Remove one with /unprotect first.` };
   return {
     body: {
@@ -66,6 +72,11 @@ export async function api(token, path, opt = {}) {
     ...opt,
     headers: { Authorization: `Bot ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'MuteSpoilers (https://mutespoilers.com, 1.0)', ...(opt.headers || {}) },
   });
+  if (r.status === 429 && !opt._retried) {
+    const wait = Math.min(10, Number(r.headers.get('retry-after') || 1));
+    await new Promise((s) => setTimeout(s, wait * 1000));
+    return api(token, path, { ...opt, _retried: true });
+  }
   const text = await r.text();
   let json = null; try { json = text ? JSON.parse(text) : null; } catch { /* не JSON */ }
   return { ok: r.ok, status: r.status, json, text };
@@ -80,7 +91,7 @@ export async function applyState(token, guild, rule, state, titles, channels) {
     return { ok: true, rule: null };
   }
   const r = rule
-    ? await api(token, `/guilds/${guild}/auto-moderation/rules/${rule.id}`, { method: 'PATCH', body: JSON.stringify(b.body) })
+    ? await api(token, `/guilds/${guild}/auto-moderation/rules/${rule.id}`, { method: 'PATCH', body: JSON.stringify({ trigger_metadata: b.body.trigger_metadata, exempt_channels: b.body.exempt_channels }) })
     : await api(token, `/guilds/${guild}/auto-moderation/rules`, { method: 'POST', body: JSON.stringify(b.body) });
   if (r.ok) return { ok: true, rule: r.json };
   if (r.status === 403) return { ok: false, error: `I need the **Manage Server** permission to set up AutoMod. Re-invite me: ${INVITE}` };

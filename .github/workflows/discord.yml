@@ -29,10 +29,13 @@ jobs:
       - uses: actions/setup-node@v5
         with: { node-version: '22' }
       - name: Синк серверов
+        env:
+          SETUP_INPUT: ${{ github.event.inputs.setup }}
+          EVENT: ${{ github.event_name }}
         run: |
           mkdir -p out
           python3 tools/discord-titles.py out/discord-titles.json
-          SETUP=""; { [ "${{ github.event_name }}" = workflow_run ] || [ "${{ github.event.inputs.setup }}" = 1 ]; } && SETUP=--setup
+          SETUP=""; { [ "$EVENT" = workflow_run ] || [ "$SETUP_INPUT" = 1 ]; } && SETUP=--setup
           node tools/discord-sync.mjs out/discord-titles.json $SETUP | tee out/discord.txt
           cat out/discord.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Записать числа

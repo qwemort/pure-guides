@@ -29,14 +29,17 @@ def _alts(words, budget=10**6):
 
 SPO = ['spoiler', 'spoilers', 'ending', 'dies', 'died', 'death', 'killed', 'finale', 'twist', 'leak', 'leaked', 'post credits', 'who dies']
 GAP = r'\W+(?:\w+\W+){0,5}'
+# 11.12 (ревью Discord-бота): для Discord — границы слов (иначе «thor» ловился внутри «author») и ASCII-разрыв
+# (\W/\w с флагами Unicode у Discord компилируются в ~517 KB — выше предела; этот вариант ~7 KB)
+GAP_D = r"[^a-z0-9]+(?:[a-z0-9']+[^a-z0-9]+){0,5}"
 
 
 def combo(names, vocab, limit=None):
     """limit (Discord, 260): только «имя … спойлер-слово»; без limit — оба порядка и все слова."""
     if limit:
         spo = _alts(SPO, 80)
-        nm = _alts(names, limit - len(spo) - len(GAP) - 10)
-        return f'(?:{nm}){GAP}(?:{spo})'
+        nm = _alts(names, limit - len(spo) - len(GAP_D) - 14)
+        return rf'\b(?:{nm}){GAP_D}(?:{spo})\b'
     spo = _alts(vocab + SPO)
     nm = _alts(names)
     return f'(?:{nm}){GAP}(?:{spo})|(?:{spo}){GAP}(?:{nm})'

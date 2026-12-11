@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { APP_ID, COMMANDS, SITE, api, ours, stateOf, applyState, expired, ruleBody } from './lib/discord-rule.mjs';
+import { APP_ID, COMMANDS, SITE, api, oursAll, stateOf, applyState, expired, ruleBody } from './lib/discord-rule.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TOKEN = process.env.DISCORD_BOT_TOKEN;
@@ -43,16 +43,21 @@ const per = {};
 for (const g of guilds) {
   const rr = await api(TOKEN, `/guilds/${g.id}/auto-moderation/rules`);
   if (!rr.ok) { failed++; continue; }
-  const rule = ours(rr.json);
-  if (!rule) continue;
-  const st = stateOf(rule);
+  const mine = oursAll(rr.json);
+  if (!mine.length) continue;
+  // два /protect подряд на новом сервере могли создать два наших правила — сливаем в первое, лишние удаляем
+  const rule = mine[0];
+  const st = [...new Map(mine.flatMap(stateOf).map((x) => [x.slug, x])).values()];
+  if (!st.length) continue;                           // нет наших меток — правило не трогаем
+  for (const extra of mine.slice(1)) if (stateOf(extra).length) await api(TOKEN, `/guilds/${g.id}/auto-moderation/rules/${extra.id}`, { method: 'DELETE' });
   const by = new Map(titles.map((t) => [t.slug, t]));
-  const keep = st.filter((x) => by.has(x.slug) && !expired(by.get(x.slug), today));
+  if (st.some((x) => !by.has(x.slug))) { console.log(`  ${g.id}: тайтла нет в данных — защиту не трогаю`); protections += st.length; continue; }
+  const keep = st.filter((x) => !expired(by.get(x.slug), today));
   removed += st.length - keep.length;
-  const want = ruleBody(keep, titles, rule.exempt_channels).body;
+  const want = ruleBody(keep, titles, [...new Set(mine.flatMap((r) => r.exempt_channels || []))]).body;
   const now = { keyword_filter: rule.trigger_metadata?.keyword_filter || [], regex_patterns: rule.trigger_metadata?.regex_patterns || [], allow_list: rule.trigger_metadata?.allow_list || [] };
   if (!want || !same(want.trigger_metadata, now)) {
-    const r = await applyState(TOKEN, g.id, rule, keep, titles, rule.exempt_channels);
+    const r = await applyState(TOKEN, g.id, rule, keep, titles, [...new Set(mine.flatMap((r) => r.exempt_channels || []))]);
     if (r.ok) changed++; else failed++;
   }
   protections += keep.length;

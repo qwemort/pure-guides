@@ -102,7 +102,8 @@ export async function onRequestPost(context) {
   let i; try { i = JSON.parse(body); } catch { return new Response('bad json', { status: 400 }); }
   if (i.type === 1) return json({ type: 1 });                                     // PING от Discord
   const list = await titles(env, request);
-  if (i.type === 4) return suggest(i, list);                                      // подсказки названий
+  if (i.type === 4) return suggest(i, list);
+  if (i.type === 2 && !list.length) return json({ type: 4, data: { content: 'The title list is updating. Please try again in a few minutes.', flags: EPHEMERAL } });                                      // подсказки названий
   if (i.type !== 2) return json({ type: 4, data: { content: 'Unknown action.', flags: EPHEMERAL } });
   if (!i.guild_id) return json({ type: 4, data: { content: 'Add me to a server first: ' + INVITE, flags: EPHEMERAL } });
   if (!env.DISCORD_BOT_TOKEN) return json({ type: 4, data: { content: 'The bot is being set up. Try again later.', flags: EPHEMERAL } });
