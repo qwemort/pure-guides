@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=card.css>
+<style>
+.card{height:290px}
+h2{font-size:64px}
+h2 .bar{padding:0 12px;margin-left:-12px}
+.line{position:relative;margin-top:64px;height:20px}
+.track{position:absolute;left:0;right:0;top:0;height:20px;background:#21262d;border-radius:4px}
+.on{position:absolute;left:0;width:78%;top:0;height:20px;background:var(--signal);border-radius:4px 0 0 4px}
+.tick{position:absolute;top:-14px;width:2px;height:48px;background:var(--ink)}
+.lab{position:absolute;top:44px;font-size:16px;color:var(--ink);white-space:nowrap}
+.lab small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+</style>
+<div class=card>
+ <h2>It switches <span class=bar>itself off.</span></h2>
+ <div class=line>
+  <div class=track></div><div class=on></div>
+  <div class=tick style="left:0"></div><div class=lab style="left:0"><b>/protect</b><small>blocking starts</small></div>
+  <div class=tick style="left:78%"></div><div class=lab style="left:78%;transform:translateX(-50%)"><b>Safe to talk</b><small>protection ends by itself</small></div>
+ </div>
+</div>
