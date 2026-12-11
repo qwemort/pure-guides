@@ -39,4 +39,5 @@ jobs:
           node tools/discord-sync.mjs out/discord-titles.json $SETUP | tee out/discord.txt
           cat out/discord.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Записать числа
-        run: bash tools/push-main.sh "Discord-бот: числа $(date -u +%F)" data/discord-stats.json
+        run: |
+          bash tools/push-main.sh "Discord-бот, числа $(date -u +%F)" data/discord-stats.json
