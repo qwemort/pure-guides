@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=card.css>
+<style>
+.card{height:330px}
+h2{font-size:64px}
+h2 .bar{padding:0 12px;margin-left:-12px}
+.cmd{margin-top:36px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px 26px;display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center;font-size:20px}
+.cmd .sl{font-weight:700;color:var(--signal)}
+.opt{background:#0D1117;border:1px solid var(--line);border-radius:6px;padding:8px 14px}
+.opt i{font-style:normal;color:var(--muted)}
+.row{margin-top:24px;display:flex;gap:40px;font-size:16px;color:var(--muted)}
+.row b{color:var(--ink)}
+</style>
+<div class=card>
+ <h2>One command. <span class=bar>One rule.</span></h2>
+ <div class=cmd><span class=sl>/protect</span>
+  <span class=opt><i>title</i> Dune: Part Three</span>
+  <span class=opt><i>mode</i> Spoilers only</span>
+  <span class=opt><i>spoilers_channel</i> #spoilers</span></div>
+ <div class=row><span><b>/unprotect</b> stops it</span><span><b>/status</b> shows what is protected and until when</span></div>
+</div>
