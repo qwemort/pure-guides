@@ -204,6 +204,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
   <h1{h1_cls}>{h1_html}</h1>
   {cr_top_html}
   <p class="t-lead ms-bluf">{u["lead"]} {esc(bluf_tail)}</p>
+  <a class="ms-jump" href="#get-ext">{esc(M["jump_ext"])}</a>
   <p class="ms-checked muted">{checked}{src}</p>
  </div>
  {credits_html}
@@ -227,11 +228,12 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
 <aside class="ms-rail">
  <div class="cv cv-{t["legacy"].get("kind", "film")} ms-cv" aria-hidden="true"><div class="cv-tag"><i></i>{esc(cover_tag)}</div><div class="cv-h">{cover}</div><div class="cv-line">{esc(u["cover_line"])} <span class="cv-bar" data-t="{esc(S["click"])}"></span></div></div>
  <div class="t-date ms-dates-card" id="release-timeline">{table}{bar}</div>
- <div class="t-ext ms-ext"><h3>{esc(S["ext_h"])}</h3>
+ <div class="t-ext ms-ext" id="get-ext"><h3>{esc(S["ext_h"])}</h3>
   <div class="t-demo">{esc(u["demo"])}<span class="veil">{S["ext_veil"].format(name=esc(name))}</span></div>
   <p>{(S["ext_p"] if in_ext(t["slug"]) or "ext_p_new" not in S else S["ext_p_new"]).format(name=esc(name))}</p>
   <a class="cta" href="{CH}{t["slug"]}">{esc(S["cta"])}</a>
-  <small>{S["ext_small"].replace("<a>", f'<a href="{FF}{t["slug"]}">')}</small></div>
+  <small>{S["ext_small"].replace("<a>", f'<a href="{FF}{t["slug"]}">')}</small>
+  <p class="ms-ext-phone"><a class="cta ms-ff-android" href="{FF}{t["slug"]}-android" hidden>{esc(M["ff_android"])}</a><a class="ms-mail" href="{esc(mail)}">{esc(M["send_pc"])}</a></p></div>
  {TG_CARD.get(lang, lambda: '')()}
  <nav class="t-rel ms-rel" aria-label="{esc(M["more"])}"><p class="t-kicker">{esc(M["more"])}</p>{rel_html}</nav>
 </aside>
