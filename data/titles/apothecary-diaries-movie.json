@@ -696,7 +696,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-12",
     "facts": [
       {
         "type": "early_screening",
@@ -817,6 +817,48 @@
       },
       {
         "type": "release_country",
+        "date": "2027-03-25",
+        "place": "Colombia",
+        "note": "Theatrical release in Colombia",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/crunchyroll-brings-apothecary-diaries-movie-111915000.html",
+            "quote": "followed by a Thursday, March 25, release in Argentina, Brazil, Chile, Colombia, Costa Rica, Italy, Mexico and Peru."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-03-25",
+        "place": "Costa Rica",
+        "note": "Theatrical release in Costa Rica",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/crunchyroll-brings-apothecary-diaries-movie-111915000.html",
+            "quote": "followed by a Thursday, March 25, release in Argentina, Brazil, Chile, Colombia, Costa Rica, Italy, Mexico and Peru."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-03-25",
+        "place": "Peru",
+        "note": "Theatrical release in Peru",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/crunchyroll-brings-apothecary-diaries-movie-111915000.html",
+            "quote": "followed by a Thursday, March 25, release in Argentina, Brazil, Chile, Colombia, Costa Rica, Italy, Mexico and Peru."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
         "date": "2027-03-26",
         "place": "United States",
         "note": "The movie releases in the United States on March 26, 2027.",
@@ -862,6 +904,48 @@
         "date": "2027-03-26",
         "place": "United Kingdom",
         "note": "The movie releases in the United Kingdom on March 26, 2027.",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/crunchyroll-brings-apothecary-diaries-movie-111915000.html",
+            "quote": "The wider release takes place on Friday, March 26, covering India, Canada, Ireland, Poland, Spain, the United Kingdom and the United States."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-03-26",
+        "place": "Ireland",
+        "note": "Theatrical release in Ireland",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/crunchyroll-brings-apothecary-diaries-movie-111915000.html",
+            "quote": "The wider release takes place on Friday, March 26, covering India, Canada, Ireland, Poland, Spain, the United Kingdom and the United States."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-03-26",
+        "place": "Poland",
+        "note": "Theatrical release in Poland",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/crunchyroll-brings-apothecary-diaries-movie-111915000.html",
+            "quote": "The wider release takes place on Friday, March 26, covering India, Canada, Ireland, Poland, Spain, the United Kingdom and the United States."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-03-26",
+        "place": "Spain",
+        "note": "Theatrical release in Spain",
         "sources": [
           {
             "host": "aol.com",

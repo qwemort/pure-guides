@@ -131,7 +131,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-12",
     "facts": [
       {
         "type": "world_premiere",
@@ -218,9 +218,14 @@
             "host": "variety.com",
             "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
             "quote": "Despite the film’s blockbuster debut — the second-biggest opening weekend ever for a documentary, behind “Fahrenheit 9/11” — A24 isn’t releasing it in the U.K. and Australia until Nov. 20, more than a month after its U.S. bow."
+          },
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/10/24/you-can-see-everything-box-office-success.html",
+            "quote": "Its UK and Australian releases are scheduled for November 20, 2026."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",

@@ -709,32 +709,18 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-04",
+    "checked": "2026-12-12",
     "facts": [
       {
-        "type": "early_screening",
-        "date": "2026-11-12",
-        "place": "Los Angeles, California",
-        "note": "Los Angeles premiere held at the Academy Museum of Motion Pictures.",
-        "sources": [
-          {
-            "host": "deadline.com",
-            "url": "https://deadline.com/gallery/blade-runner-2099-red-carpet-michelle-yeoh-hunter-schafer-more/",
-            "quote": "Hunter Schafer and Michelle Yeoh attend the 'Blade Runner 2099' Los Angeles premiere."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "early_screening",
+        "type": "world_premiere",
         "date": "2026-11-12",
         "place": "Los Angeles",
-        "note": "Cast and creators attended the Los Angeles premiere event",
+        "note": "Los Angeles premiere held at Academy Museum of Motion Pictures",
         "sources": [
           {
             "host": "deadline.com",
             "url": "https://deadline.com/gallery/blade-runner-2099-red-carpet-michelle-yeoh-hunter-schafer-more/",
-            "quote": "Hunter Schafer and Michelle Yeoh attend the 'Blade Runner 2099' Los Angeles premiere."
+            "quote": "Michelle Yeoh attends Prime Video's ‘Blade Runner 2099' on November 12, 2026 at the Academy Museum of Motion Pictures in Los Angeles, California."
           }
         ],
         "status": "reported"
@@ -856,10 +842,10 @@
     "threat": {
       "level": "everyone_knows",
       "whispers_from": "2026-11-11",
-      "leaking_from": "2026-11-22",
+      "leaking_from": "2026-11-12",
       "everyone_knows_from": "2026-12-03",
       "all_clear": "2026-12-16",
-      "first_out": "2026-11-24"
+      "first_out": "2026-11-12"
     }
   },
   "run": {

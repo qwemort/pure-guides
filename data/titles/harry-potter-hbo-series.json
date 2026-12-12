@@ -721,7 +721,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-12",
     "facts": [
       {
         "type": "merch_leak",
@@ -733,6 +733,20 @@
             "host": "notebookcheck.net",
             "url": "https://www.notebookcheck.net/Details-about-the-upcoming-LEGO-Harry-Potter-sets-have-leaked.1456730.0.html",
             "quote": "New information about the upcoming LEGO Harry Potter sets, reportedly based on the HBO TV series, has recently leaked."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-12-18",
+        "place": "London",
+        "note": "Glitzy premiere taking place in London",
+        "sources": [
+          {
+            "host": "deadline.com",
+            "url": "https://deadline.com/2026/12/hbo-unveils-harry-potter-trailer-christmas-premiere-1237244185/",
+            "quote": "A glitzy premiere is taking place in London next week."
           }
         ],
         "status": "reported"
@@ -774,10 +788,10 @@
     "threat": {
       "level": "whispers",
       "whispers_from": "2026-12-11",
-      "leaking_from": "2026-12-22",
+      "leaking_from": "2026-12-18",
       "everyone_knows_from": "2027-01-02",
       "all_clear": "2027-01-15",
-      "first_out": "2026-12-25"
+      "first_out": "2026-12-18"
     },
     "weekly": {
       "official_day": "sunday",
