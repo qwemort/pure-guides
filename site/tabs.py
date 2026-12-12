@@ -32,8 +32,8 @@ def restructure(main_html, t, lang, M, S_fmt=None):
     words = re.search(r'<section id="mute-words"[\s\S]*?</section>', main_html)
     read = _cut(main_html, '<div class="ms-read">', '\n </div>\n</div>\n<aside class="ms-rail">', incl_end=False)
     cover = _cut(main_html, '<div class="cv cv-', '\n <div class="t-date ms-dates-card"', incl_end=False)
-    dates = _cut(main_html, '<div class="t-date ms-dates-card"', '\n <div class="t-ext ms-ext">', incl_end=False)
-    ext = _cut(main_html, '<div class="t-ext ms-ext">', '\n <nav class="t-rel ms-rel"', incl_end=False)
+    dates = _cut(main_html, '<div class="t-date ms-dates-card"', '\n <div class="t-ext ms-ext"', incl_end=False)
+    ext = _cut(main_html, '<div class="t-ext ms-ext"', '\n <nav class="t-rel ms-rel"', incl_end=False)
     rel = _cut(main_html, '<nav class="t-rel ms-rel"', '</nav>')
     if not (top and where and words and read and cover and dates and ext and rel):
         print('tabs: нет метки у', t['slug'], lang, '— страница без вкладок'); return main_html

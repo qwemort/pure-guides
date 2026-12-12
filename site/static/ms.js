@@ -3,6 +3,8 @@
 var copied=document.documentElement.getAttribute('data-copied')||'Copied';
 function copy(t,b){if(!navigator.clipboard)return;navigator.clipboard.writeText(t).then(function(){if(!b)return;var o=b.textContent;b.textContent=copied;setTimeout(function(){b.textContent=o},1200)},function(){})}
 // вкладки (клавиши влево/вправо)
+// 12.12: на Android есть Firefox с нашим расширением — показываем кнопку только там
+if(/Android/i.test(navigator.userAgent))document.querySelectorAll('.ms-ff-android').forEach(function(a){a.hidden=false});
 document.querySelectorAll('.ms-tabs').forEach(function(bar){
   var tabs=[].slice.call(bar.querySelectorAll('[role=tab]'));
   function sel(t,focus){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});if(focus)t.focus()}

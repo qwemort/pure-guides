@@ -68,7 +68,12 @@ main.ms-title{max-width:1320px;padding:24px 32px 64px}
   .ms-col>*,.ms-rail>*{min-width:0;max-width:100%}
   .ms-top h1{font-size:34px}
   .ms-ext .cta,.ms-ext small{display:none}
+  .ms-ext .ms-ext-phone{display:flex;flex-direction:column;gap:12px;margin:12px 0 0}   /* 12.12: на телефоне — Firefox для Android (только Android) и ссылка себе на комп */
+  .ms-ext .ms-ext-phone .ms-ff-android:not([hidden]){display:block;text-align:center}
+  .ms-ext .ms-ext-phone .ms-mail{text-align:center}
 }
+@media (min-width:821px){.ms-ext-phone,.ms-jump{display:none}}
+@media (max-width:820px){.ms-top .ms-jump{order:4;margin:0;font-size:15px;color:var(--muted);text-decoration:underline;text-underline-offset:3px;min-height:44px;display:flex;align-items:center}}   /* 12.12: на телефоне ссылка вниз к карточке расширения */
 .ms-dates th[scope=row]{width:38%}
 .ms-tabs [role=tab]:focus-visible,.ms-reset:focus-visible,.ms-share:focus-visible,.ms-mail:focus-visible{outline:3px solid var(--text);outline-offset:3px}
 .top .wrap,.foot .wrap{max-width:1320px;padding-left:32px;padding-right:32px}
