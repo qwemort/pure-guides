@@ -366,8 +366,9 @@ Rules: mid = scenes during/in the middle of the credits, post = scenes after all
 const isFilm = (t) => t.media === 'movies' || t.legacy?.tmpl === 'film';
 async function creditsFor(t) {
   if (!isFilm(t) || !DAY.test(t.release?.date || '')) return null;
-  const dd = days(t.release.date);
-  if (dd > 10 || dd < -150) return null;   // данные появляются с первых показов; через 5 месяцев искать уже нечего
+  const first = DAY.test(t.release?.first_anywhere || '') ? t.release.first_anywhere : t.release.date;
+  const dd = days(first);
+  if (dd > 0 || days(t.release.date) < -150) return null;   // 12.12: только с первого показа (до него статьи «post-credits» бывают про другой фильм: Doomsday ← Человек-паук); через 5 месяцев искать уже нечего
   const name = t.names?.en || t.slug;
   const pool = [];
   for (const q of ['"{name}" post-credits scene', '"{name}" mid-credits scene', '"{name}" end credits scene'].map((x) => fill(x, t))) for (const it of await news(q)) {
