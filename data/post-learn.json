@@ -78,7 +78,8 @@
    "text": "хто з ваших друзів чемно мовчить про нові серії а хто пише головний сюжет у першому ж повідомленні",
    "kind": "question",
    "key": "question:2026-12-10",
-   "mention": false
+   "mention": false,
+   "views": 27
   },
   {
    "date": "2026-12-11",
@@ -90,13 +91,13 @@
   }
  ],
  "weights": {
-  "credits": 0.374,
-  "question": 0.383,
-  "relatable": 0.029,
-  "danger_now": -0.138,
-  "manual": 0.241,
-  "release_soon": 0.052
+  "credits": 0.383,
+  "question": 0.282,
+  "relatable": 0.033,
+  "danger_now": -0.137,
+  "manual": 0.251,
+  "release_soon": 0.057
  },
  "rejected": [],
- "median": 108
+ "median": 105
 }
