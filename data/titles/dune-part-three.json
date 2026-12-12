@@ -29,7 +29,7 @@
   "wikidata": "Q124714245",
   "checked": "2026-11-21",
   "published": "2026-11-17",
-  "modified": "2026-11-18",
+  "modified": "2026-12-12",
   "words": {
     "en": {
       "basic": [
@@ -263,8 +263,9 @@
   "texts": {
     "en": {
       "name": "Dune: Part Three",
+      "title": "How to avoid Dune 3 spoilers (Dune: Part Three)",
       "desc": "Dune: Part Three is out {D}. It adapts Dune Messiah, so the story is already online. Words to mute on X, Threads and TikTok, and what no filter catches.",
-      "lead": "It adapts <em>Dune Messiah</em>, a novel from 1969, so the story is already out there. What to mute, where, and what no setting can catch.",
+      "lead": "Dune 3 adapts <em>Dune Messiah</em>, a novel from 1969, so the story is already out there. What to mute, where, and what no setting can catch.",
       "why_h": "The book is the biggest spoiler",
       "why": "<p>For most films spoilers start at the premiere. For this one they already exist: plot summaries of Dune Messiah are one search away, and book readers bring them up under trailers, in \"what to expect\" videos and in casting news. If you have not read it, treat anything that mentions Messiah as a spoiler.</p><p>Film details then arrive a few days before {D0} from premieres and press screenings, and \"book vs movie\" breakdowns appear on opening night. Do not mute plain \"Dune\": it also hides Dune: Prophecy and unrelated news.</p>",
       "unknown": "Changes the film makes to the book cannot be predicted.",
@@ -291,6 +292,7 @@
     },
     "uk": {
       "name": "Дюна: Частина третя",
+      "title": "Як уникнути спойлерів «Дюни 3» (Дюна: Частина третя)",
       "desc": "«Дюна: Частина третя» виходить {D}. Фільм знято за «Месією Дюни», тож сюжет уже є в мережі. Які слова заглушити в X, Threads і TikTok і що не ловить жоден фільтр.",
       "lead": "Фільм знято за «Месією Дюни», романом 1969 року, тож історія вже давно відома. Що заглушити, де саме і чого не зловить жодне налаштування.",
       "why_h": "Найбільший спойлер тут книга",
@@ -319,6 +321,7 @@
     },
     "ru": {
       "name": "Дюна: Часть третья",
+      "title": "Как избежать спойлеров «Дюны 3» (Дюна: Часть третья)",
       "desc": "«Дюна: Часть третья» выходит {D}. Фильм снят по «Мессии Дюны», так что сюжет уже есть в сети. Какие слова скрыть в X, Threads и TikTok и что не ловит ни один фильтр.",
       "lead": "Фильм снят по «Мессии Дюны», роману 1969 года, так что история давно известна. Что скрыть, где именно и чего не поймает ни одна настройка.",
       "why_h": "Главный спойлер тут книга",
@@ -347,6 +350,7 @@
     },
     "pl": {
       "name": "Diuna: Część trzecia",
+      "title": "Jak uniknąć spoilerów Diuny 3 (Diuna: Część trzecia)",
       "desc": "„Diuna: Część trzecia” wchodzi do kin {D}. Film powstał na podstawie „Mesjasza Diuny”, więc fabuła jest już w sieci. Jakie słowa wyciszyć na X, Threads i TikToku.",
       "lead": "Film powstał na podstawie „Mesjasza Diuny”, powieści z 1969 roku, więc historia jest znana od dawna. Co wyciszyć, gdzie i czego nie złapie żadne ustawienie.",
       "why_h": "Największym spoilerem jest książka",
@@ -487,6 +491,7 @@
     },
     "pt-BR": {
       "name": "Duna: Parte Três",
+      "title": "Como evitar spoilers de Duna 3 (Duna: Parte Três)",
       "desc": "Duna: Parte Três estreia em {D}. O filme adapta O Messias de Duna, então a história já está na internet. Quais palavras silenciar no X, Threads e TikTok.",
       "lead": "O filme adapta <em>O Messias de Duna</em>, um romance de 1969, então a história já é conhecida. O que silenciar, onde e o que nenhuma configuração pega.",
       "why_h": "O maior spoiler é o livro",
@@ -1028,18 +1033,6 @@
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
       "first_out": "2026-12-02"
-    },
-    "credits": {
-      "mid": 0,
-      "post": 0,
-      "sources": [
-        {
-          "host": "comingsoon.net",
-          "url": "https://www.comingsoon.net/movies/news/2242442-dune-part-three-post-mid-credits-scene-end"
-        }
-      ],
-      "status": "reported",
-      "checked": "2026-12-11"
     }
   },
   "run": {

@@ -914,26 +914,6 @@
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
       "first_out": "2026-12-14"
-    },
-    "credits": {
-      "mid": null,
-      "post": 1,
-      "sources": [
-        {
-          "host": "comicbookmovie.com",
-          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/update-spider-man-brand-new-day-re-releases-avengers-doomsday-post-credits-scene-leaks-spoiler-returns-a231286"
-        },
-        {
-          "host": "nerdist.com",
-          "url": "https://nerdist.com/article/spider-man-brand-new-day-rerelease-post-credits-scene-explained/"
-        },
-        {
-          "host": "timesnownews.com",
-          "url": "https://www.timesnownews.com/entertainment-news/hollywood/spider-man-brand-new-day-post-credits-scene-explained-leaked-doctor-strange-wong-connection-with-avengers-doomsday-article-156606562"
-        }
-      ],
-      "status": "confirmed",
-      "checked": "2026-12-10"
     }
   },
   "run": {

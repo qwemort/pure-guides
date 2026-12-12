@@ -117,6 +117,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     if t['media'] == 'movies' or t['legacy'].get('tmpl') == 'film':
         CS = {k: S.get(k) or EN_S.get(k) for k in ('cr_q', 'cr_yes', 'cr_none', 'cr_out', 'cr_soon', 'cr_src', 'cr_one')}
         c = (t.get('intel') or {}).get('credits')
+        if c and (first or d) and (today < (first or d) or (c.get('checked') or '') < (first or d).isoformat()): c = None   # 12.12: ответ про сцену после титров считается, только если проверен в день первого показа или позже (у Doomsday «да» до выхода оказалось про сцену Человека-паука)
         if c and (c.get('mid') or 0) + (c.get('post') or 0) > 0:
             cr_answer = CS['cr_yes'].format(mid=c.get('mid') if c.get('mid') is not None else '?', post=c.get('post') if c.get('post') is not None else '?')
         elif c and c.get('mid') == 0 and c.get('post') == 0:
