@@ -145,7 +145,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-12",
     "facts": [
       {
         "type": "world_premiere",
@@ -154,9 +154,9 @@
         "note": "World premiere at the Telluride Film Festival",
         "sources": [
           {
-            "host": "variety.com",
-            "url": "https://variety.com/2026/film/news/andrew-scott-elsinore-oscars-best-actor-telluride-1236847561/",
-            "quote": "which had its world premiere Friday night at the Telluride Film Festival"
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/montclair-film-festival-sets-wild-233332616.html",
+            "quote": "Andrew Scott's work in “Elsinore,” which had its world premiere Friday night at the Telluride Film Festival"
           }
         ],
         "status": "reported"
