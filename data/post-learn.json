@@ -88,6 +88,14 @@
    "kind": "weekly_today",
    "key": "weekly:tokyo-revengers:2026-12-11",
    "mention": true
+  },
+  {
+   "date": "2026-12-12",
+   "threads_id": "18121979443803657",
+   "text": "через чотири дні виходить la bola negra і скоро вся стрічка буде в спойлерах на моїй сторінці готові слова, вписуєш їх у налаштування threads, х чи тт, і пости зі спойлерами просто не показуються хто вже сховав стрічку? https://mutespoilers.com/movies/la-bola-negra/",
+   "kind": "release_soon",
+   "key": "release:la-bola-negra",
+   "mention": true
   }
  ],
  "weights": {
