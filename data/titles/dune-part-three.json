@@ -889,6 +889,20 @@
         "status": "reported"
       },
       {
+        "type": "merch_leak",
+        "date": "2026-12-15",
+        "place": "",
+        "note": "Behind-the-scenes book release featuring prop fragments",
+        "sources": [
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/movies/710458-dune-part-three-surprise-sandworm-prop-behind-the-scenes",
+            "quote": "Published by Legendary Publishing, the book arrives in stores on December 15, the same week as the film."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-12-16",
         "place": "India",

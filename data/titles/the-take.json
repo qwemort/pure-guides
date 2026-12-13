@@ -151,9 +151,14 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q136231215",
             "quote": ""
+          },
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/12/13/netflix-most-anticipated-january-2027-releases.html",
+            "quote": "The Take – January 15 Robert Pattinson and Denzel Washington lead this crime thriller"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": {
