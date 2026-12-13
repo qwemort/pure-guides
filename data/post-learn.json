@@ -43,7 +43,7 @@
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
    "mention": true,
-   "views": 473
+   "views": 476
   },
   {
    "date": "2026-12-04",
@@ -87,7 +87,8 @@
    "text": "нові серії tokyo revengers виходять а люди з мангою вже все розповіли в коментарях я просто написав розширення яке блюрить спойлери в соцмережах в тг каналі попереджаю https://mutespoilers.com/anime/tokyo-revengers/",
    "kind": "weekly_today",
    "key": "weekly:tokyo-revengers:2026-12-11",
-   "mention": true
+   "mention": true,
+   "views": 12
   },
   {
    "date": "2026-12-12",
@@ -103,8 +104,9 @@
   "question": 0.282,
   "relatable": 0.033,
   "danger_now": -0.137,
-  "manual": 0.251,
-  "release_soon": 0.057
+  "manual": 0.252,
+  "release_soon": 0.057,
+  "weekly_today": -0.152
  },
  "rejected": [],
  "median": 105
