@@ -97,6 +97,14 @@
    "kind": "release_soon",
    "key": "release:la-bola-negra",
    "mention": true
+  },
+  {
+   "date": "2026-12-13",
+   "threads_id": "18151541101584763",
+   "text": "яке кіно чи гру вам зіпсували найтупішим спойлером у коментарях? в тг каналі попереджаю",
+   "kind": "question",
+   "key": "question:2026-12-13",
+   "mention": false
   }
  ],
  "weights": {
