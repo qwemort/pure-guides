@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "facts": [
       {
         "type": "merch_leak",
@@ -795,6 +795,20 @@
             "host": "the-sun.com",
             "url": "https://www.the-sun.com/entertainment/17421159/stars-turn-heads-dune-premiere-london/",
             "quote": "In the United Kingdom — where it opens on December 10 — it has sold a remarkable 33,000 ticket sales for London’s BFI IMAX in the just 24 hours"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-14",
+        "place": "United States",
+        "note": "Early select IMAX showings.",
+        "sources": [
+          {
+            "host": "readersfusion.com",
+            "url": "https://www.readersfusion.com/entertainment/dune-part-three-release-date-cast-runtime-reviews/",
+            "quote": "Early screenings: select IMAX showings from Monday, December 14."
           }
         ],
         "status": "reported"

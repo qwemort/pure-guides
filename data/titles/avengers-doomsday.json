@@ -677,8 +677,36 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-10",
+    "checked": "2026-12-13",
     "facts": [
+      {
+        "type": "leak",
+        "date": "2026-12-03",
+        "place": "",
+        "note": "Major plot leak shared online.",
+        "sources": [
+          {
+            "host": "maxblizz.com",
+            "url": "https://maxblizz.com/avengers-doomsday-plot-leak-magneto-doctor-doom/",
+            "quote": "A new major plot leak hints at major details about Marvel's Avengers: Doomsday , shared by Heavy Spoilers (via YouTube )."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2026-12-11",
+        "place": "",
+        "note": "Official toys and merch unveiled for holiday season.",
+        "sources": [
+          {
+            "host": "marvel.com",
+            "url": "https://www.marvel.com/articles/gear/shop-marvel-must-haves-avengers-doomsday-doctor-doom-toys-merch-clothing",
+            "quote": "Get ready for Doctor Doom ’s Marvel Cinematic Universe debut with all-new toys, merch, and clothing unveiled throughout the holiday season."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "world_premiere",
         "date": "2026-12-14",
