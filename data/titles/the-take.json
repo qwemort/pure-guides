@@ -1,0 +1,168 @@
+{
+  "id": "the-take",
+  "slug": "the-take",
+  "media": "movies",
+  "url": "/movies/the-take/",
+  "names": {
+    "en": "The Take",
+    "ru": "Нажива",
+    "uk": "Насувається потоп",
+    "pl": "The Take",
+    "de": "The Take",
+    "fr": "The Take",
+    "es": "The Take",
+    "it": "The Take",
+    "pt-BR": "The Take",
+    "tr": "The Take",
+    "ja": "The Take",
+    "ko": "더 테이크",
+    "zh-CN": "The Take"
+  },
+  "release": {
+    "date": "2027-01-15",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q136231215",
+    "platforms": null,
+    "wikidata_date": "2027-01-15"
+  },
+  "season": null,
+  "wikidata": "Q136231215",
+  "checked": "2026-12-13",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "words": {
+    "en": {
+      "basic": [
+        "the take",
+        "the take movie",
+        "the take spoilers",
+        "the take ending",
+        "the take leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "the take",
+        "the take movie",
+        "the take spoilers",
+        "the take final",
+        "the take vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "the take",
+        "the take movie",
+        "the take spoilery",
+        "the take zakończenie",
+        "the take przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "нажива",
+        "the take",
+        "the take movie",
+        "нажива спойлеры",
+        "нажива концовка",
+        "нажива слив"
+      ],
+      "balanced": []
+    },
+    "uk": {
+      "basic": [
+        "насувається потоп",
+        "the take",
+        "the take movie",
+        "насувається потоп спойлери",
+        "насувається потоп кінцівка",
+        "насувається потоп злив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "The Take",
+      "desc": "The Take is out {D} on Netflix. Directed by Fernando Meirelles, the risk is press screenings and early clips. Words to mute on X, Threads and TikTok.",
+      "lead": "With a new film directed by Fernando Meirelles and distributed by Netflix, the risk is that press screenings, early reviews and clips spread before the release date.",
+      "why_h": "Press screenings and early clips",
+      "why": "<p>For films on Netflix, spoilers usually appear right after press screenings and early premieres. Reviewers and early viewers post details, clips and plot points across X, Reddit, TikTok and Instagram. Since the release happens worldwide on the same platform, discussions peak immediately on opening day, and algorithms push reaction videos to your feeds.</p><p>Mute the full title together with words like ending, spoilers and leak. Do not mute just \"The Take\" by itself, because it is a common phrase and shares a name with other unrelated works, which would hide everyday posts from your feed.</p>"
+    },
+    "pt-BR": {
+      "name": "The Take",
+      "desc": "The Take já está disponível {D} na Netflix. Dirigido por Fernando Meirelles, o risco são as exibições para a imprensa e os clipes antecipados. Palavras para silenciar no X, Threads e TikTok.",
+      "lead": "Com um novo filme dirigido por Fernando Meirelles e distribuído pela Netflix, o risco é que exibições para a imprensa, análises antecipadas e clipes se espalhem antes da data de lançamento.",
+      "why_h": "Exibições para a imprensa e clipes antecipados",
+      "why": "<p>Para filmes na Netflix, os spoilers costumam aparecer logo após as exibições para a imprensa e estreias antecipadas. Críticos e primeiros espectadores publicam detalhes, clipes e pontos da trama no X, Reddit, TikTok e Instagram. Como o lançamento acontece no mundo todo na mesma plataforma, as discussões atingem o pico imediatamente no dia da estreia, e os algoritmos empurram vídeos de reação para os seus feeds.</p><p>Silencie o título completo junto com palavras como final, spoilers e vazamento. Não silencie apenas \"The Take\" sozinho, porque é uma frase comum e compartilha o nome com outras obras não relacionadas, o que esconderia postagens cotidianas do seu feed.</p>"
+    },
+    "pl": {
+      "name": "The Take",
+      "desc": "The Take pojawi się {D} na Netflix. W reżyserii Fernando Meirellesa, ryzykiem są pokaz prasowe i wczesne klipy. Słowa do wyciszenia na X, Threads i TikTok.",
+      "lead": "Przy nowym filmie w reżyserii Fernando Meirellesa i dystrybucji Netflix ryzyko polega na tym, że pokazy prasowe, wczesne recenzje i klipy rozprzestrzenią się przed datą premiery.",
+      "why_h": "Pokazy prasowe i wczesne klipy",
+      "why": "<p>W przypadku filmów na Netflix spoilery pojawiają się zazwyczaj tuż po pokazach prasowych i wczesnych premierach. Recenzenci i pierwsi widzowie publikują szczegóły, klipy i elementy fabuły na X, Reddit, TikTok i Instagramie. Ponieważ premiera odbywa się na całym świecie na tej samej platformie, dyskusje osiągają szczyt natychmiast w dniu otwarcia, a algorytmy promują filmy z reakcjami w Twoich aktualnościach.</p><p>Wycisz pełny tytuł razem ze słowami takimi jak zakończenie, spoilery i wyciek. Nie wyciszaj samego tytułu \"The Take\", ponieważ jest to powszechne wyrażenie i dzieli nazwę z innymi niepowiązanymi dziełami, co ukryłoby codzienne wpisy z Twoich aktualności.</p>"
+    },
+    "ru": {
+      "name": "Нажива",
+      "desc": "Фильм Нажива вышел {D} на Netflix. Режиссер Фернанду Мейреллиш, главная опасность, пресс-показы и ранние отрывки. Слова, которые стоит скрыть в X, Threads и TikTok.",
+      "lead": "Поскольку вышел новый фильм режиссера Фернанду Мейреллиша от Netflix, есть риск, что пресс-показы, ранние рецензии и отрывки разойдутся в сети до даты релиза.",
+      "why_h": "Пресс-показы и ранние отрывки",
+      "why": "<p>У фильмов на Netflix спойлеры обычно появляются сразу после пресс-показов и ранних премьер. Критики и первые зрители публикуют подробности, отрывки и сюжетные повороты в X, Reddit, TikTok и Instagram. Поскольку релиз происходит по всему миру на одной платформе, обсуждения достигают пика в день премьеры, а алгоритмы продвигают видео с реакциями в твоих лентах.</p><p>Скрывай полное название вместе со словами вроде концовка, спойлеры и слив. Не скрывай просто «Нажива» саму по себе, потому что это общеупотребительное словосочетание и совпадает с названиями других не связанных работ, из-за чего из твоей ленты пропадут обычные публикации.</p>"
+    },
+    "uk": {
+      "name": "Насувається потоп",
+      "desc": "Фільм Насувається потоп виходить {D} на Netflix. Режисер Фернанду Мейрелліш, ризик виникає через преспокази та ранні уривки. Слова, які варто заглушити в X, Threads і TikTok.",
+      "lead": "Через новий фільм режисера Фернанду Мейрелліша, який виходить на Netflix, існує ризик того, що преспокази, ранні рецензії та уривки з’являться ще до прем’єри.",
+      "why_h": "Преспокази та ранні уривки",
+      "why": "<p>У випадку фільмів на Netflix спойлери зазвичай з’являються одразу після преспоказів та ранніх прем’єр. Рецензенти та перші глядачі публікують подробиці, уривки та сюжетні повороти в X, Reddit, TikTok та Instagram. Оскільки реліз відбувається по всьому світу на одній платформі, обговорення сягають піку одразу в день прем’єри, а алгоритми просувають відео з реакціями у твою стрічку.</p><p>Заглуши повну назву разом зі словами фінал, спойлери та злив. Не глуши лише «Насувається потоп» окремо, бо це загальна фраза, яка збігається з назвами інших сторонніх творів, через що у твоїй стрічці зникнуть звичайні дописи.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "film"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-13",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2027-01-15",
+        "place": "worldwide",
+        "note": "release in worldwide",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136231215",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2027-01-01",
+      "leaking_from": "2027-01-12",
+      "everyone_knows_from": "2027-01-23",
+      "all_clear": "2027-02-05",
+      "first_out": "2027-01-15"
+    }
+  }
+}
