@@ -1,0 +1,214 @@
+{
+  "id": "river",
+  "slug": "river",
+  "media": "movies",
+  "url": "/movies/river/",
+  "names": {
+    "en": "River",
+    "ru": "Река",
+    "uk": "River",
+    "pl": "River",
+    "de": "River – Kein Entkommen",
+    "fr": "River",
+    "es": "River",
+    "it": "River",
+    "pt-BR": "River",
+    "tr": "River",
+    "ja": "River",
+    "ko": "River",
+    "zh-CN": "暗流 (2027年電影)"
+  },
+  "release": {
+    "date": "2027-01-15",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q140930836",
+    "platforms": null,
+    "wikidata_date": "2027-01-15"
+  },
+  "season": null,
+  "wikidata": "Q140930836",
+  "checked": "2026-12-13",
+  "published": "2026-12-13",
+  "modified": "2026-12-13",
+  "words": {
+    "en": {
+      "basic": [
+        "river",
+        "river 2027",
+        "river spoilers",
+        "river ending",
+        "river leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "river",
+        "river 2027",
+        "river spoilers",
+        "river final",
+        "river vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "river",
+        "river 2027",
+        "river spoilery",
+        "river zakończenie",
+        "river przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "река",
+        "river",
+        "river 2027",
+        "река спойлеры",
+        "река концовка",
+        "река слив"
+      ],
+      "balanced": []
+    },
+    "uk": {
+      "basic": [
+        "river",
+        "river 2027",
+        "river спойлери",
+        "river кінцівка",
+        "river злив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "River",
+      "desc": "River is out {D}. With a new release from Shudder and Spooky Pictures, the risk is early reviews and clips. Words to mute on X, Threads and TikTok.",
+      "lead": "With a new film from Shudder and Spooky Pictures, the risk is early reviews and clips. One image in a thumbnail can be the surprise of the whole film. Stay cautious on social media platforms as the release date approaches.",
+      "why_h": "Early reviews and social media clips",
+      "why": "<p>Films from Shudder and Spooky Pictures often face spoilers from press screenings and early premieres. These details spread as short captions and reaction thumbnails on YouTube, Reddit, and X, often without any warning. Even a single frame from a scene can ruin the experience before you have a chance to watch.</p><p>Expect leaks to appear several days before {D0} as critics and early viewers share their thoughts. Mute the full title together with words like spoilers and leak to lower the risk. Do not mute the bare word River, as it is a common noun and will hide unrelated posts from your feed.</p>"
+    },
+    "pt-BR": {
+      "name": "River",
+      "desc": "River foi lançado {D}. Com um novo lançamento da Shudder e da Spooky Pictures, o risco são as críticas e os clipes antecipados. Palavras para silenciar no X, Threads e TikTok.",
+      "lead": "Com um novo filme da Shudder e da Spooky Pictures, o risco são as críticas e os clipes antecipados. Uma imagem em uma miniatura pode ser a surpresa de todo o filme. Fique atento nas redes sociais à medida que a data de lançamento se aproxima.",
+      "why_h": "Críticas antecipadas e clipes nas redes sociais",
+      "why": "<p>Filmes da Shudder e da Spooky Pictures frequentemente enfrentam spoilers de exibições para a imprensa e estreias antecipadas. Esses detalhes se espalham como legendas curtas e miniaturas de reação no YouTube, Reddit e X, muitas vezes sem qualquer aviso. Até mesmo um único quadro de uma cena pode arruinar a experiência antes que você tenha a chance de assistir.</p><p>Espere que vazamentos apareçam vários dias antes de {D0}, à medida que críticos e espectadores iniciais compartilham suas opiniões. Silencie o título completo junto com palavras como spoilers e vazamento para diminuir o risco. Não silencie apenas a palavra River, pois é um substantivo comum e esconderá postagens não relacionadas do seu feed.</p>"
+    },
+    "pl": {
+      "name": "River",
+      "desc": "River już wkrótce {D}. Przy nowej premierze od Shudder i Spooky Pictures ryzyko to wczesne recenzje i klipy. Słowa do wyciszenia na X, Threads i TikTok.",
+      "lead": "Przy nowym filmie od Shudder i Spooky Pictures ryzyko to wczesne recenzje i klipy. Jedno zdjęcie w miniaturce może być niespodianką całego filmu. Zachowaj ostrożność na platformach społecznościowych w miarę zbliżania się daty premiery.",
+      "why_h": "Wczesne recenzje i klipy w mediach społecznościowych",
+      "why": "<p>Filmy od Shudder i Spooky Pictures często stają się obiektem spoilerów z pokazów prasowych i wczesnych premier. Te szczegóły rozprzestrzeniają się jako krótkie podpisy i miniatury z reakcjami na YouTube, Reddit i X, często bez żadnego ostrzeżenia. Nawet pojedyncza klatka ze sceny może zepsuć seans, zanim zdążysz go obejrzeć.</p><p>Spodziewaj się wycieków na kilka dni przed {D0}, ponieważ krytycy i pierwsi widzowie dzielą się swoimi przemyśleniami. Wycisz pełny tytuł razem ze słowami takimi jak spoilery i wyciek, aby zmniejszyć ryzyko. Nie wyciszaj samego słowa River, ponieważ jest to powszechny rzeczownik i ukryje niepowiązane posty z Twojej tablicy.</p>"
+    },
+    "ru": {
+      "name": "Река",
+      "desc": "Река вышла {D}. С новым релизом от Shudder и Spooky Pictures всегда есть риск наткнуться на ранние рецензии и отрывки. Слова для мута в X, Threads и TikTok.",
+      "lead": "С новым фильмом от Shudder и Spooky Pictures всегда есть риск наткнуться на ранние рецензии и отрывки. Одно изображение на превью может испортить весь сюрприз от фильма. Будь осторожен в социальных сетях по мере приближения даты релиза.",
+      "why_h": "Ранние рецензии и отрывки в социальных сетях",
+      "why": "<p>Фильмы от Shudder и Spooky Pictures часто страдают от спойлеров после пресс-показов и ранних премьер. Эти детали распространяются в виде коротких подписей и реакций на превью в YouTube, Reddit и X, зачастую без каких-либо предупреждений. Даже один кадр из сцены может испортить впечатление до того, как ты успеешь посмотреть фильм.</p><p>Ожидай утечек за несколько дней до {D0}, когда критики и первые зрители начнут делиться своими мыслями. Добавь в мут полное название вместе со словами spoilers и leak, чтобы снизить риск. Не добавляй в мут просто слово Река, так как это обычное существительное, и ты скроешь из ленты много лишнего.</p>"
+    },
+    "uk": {
+      "name": "River",
+      "desc": "River вийшов {D}. З новим релізом від Shudder та Spooky Pictures з’являється ризик натрапити на ранні рецензії та уривки. Слова, які варто заглушити в X, Threads та TikTok.",
+      "lead": "З новим фільмом від Shudder та Spooky Pictures з’являється ризик натрапити на ранні рецензії та уривки. Одне зображення на прев’ю може зіпсувати сюрприз усього фільму. Будь обережним у соціальних мережах, коли наближається дата релізу.",
+      "why_h": "Ранні рецензії та уривки в соціальних мережах",
+      "why": "<p>Фільми від Shudder та Spooky Pictures часто стають жертвою спойлерів після прес-показів та ранніх прем’єр. Ці деталі поширюються як короткі підписи та реакції на прев’ю в YouTube, Reddit та X, часто без жодних попереджень. Навіть один кадр зі сцени може зіпсувати враження ще до того, як ти встигнеш подивитися фільм.</p><p>Очікуй на злив за кілька днів до {D0}, коли критики та перші глядачі почнуть ділитися своїми думками. Заглуши повну назву разом зі словами на кшталт спойлери та злив, щоб зменшити ризик. Не глуши саме слово River, оскільки це загальний іменник, і ти приховаєш зі своєї стрічки багато непов’язаних дописів.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "film"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-13",
+    "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-09-17",
+        "place": "Austin",
+        "note": "U.S. premiere screening at Fantastic Fest",
+        "sources": [
+          {
+            "host": "dreadcentral.com",
+            "url": "https://www.dreadcentral.com/festival-coverage/585641/shudder-and-ifc-acquire-river-ahead-of-tiff-world-premiere-fantastic-fest-screening-to-follow/",
+            "quote": "before heading to Austin for its U.S. premiere at Fantastic Fest, which runs September 17-24."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-15",
+        "place": "United States",
+        "note": "Theatrical release in the United States",
+        "sources": [
+          {
+            "host": "digitalspy.com",
+            "url": "https://www.digitalspy.com/movies/a74023306/river-horror-film-release-date/",
+            "quote": "River will be released in US cinemas on 15 January 2027."
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q140930836",
+            "quote": ""
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-28",
+        "place": "Germany",
+        "note": "release in Germany",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q140930836",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "",
+        "place": "Toronto International Film Festival",
+        "note": "World premiere at the Toronto International Film Festival",
+        "sources": [
+          {
+            "host": "dreadcentral.com",
+            "url": "https://www.dreadcentral.com/festival-coverage/585641/shudder-and-ifc-acquire-river-ahead-of-tiff-world-premiere-fantastic-fest-screening-to-follow/",
+            "quote": "River will make its world premiere as the Opening Night film of TIFF’s Midnight Madness program before heading to Austin for its U.S. premiere at Fantastic Fest"
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2027-01-01",
+      "leaking_from": "2027-01-12",
+      "everyone_knows_from": "2027-01-23",
+      "all_clear": "2027-02-05",
+      "first_out": "2027-01-15"
+    }
+  }
+}
