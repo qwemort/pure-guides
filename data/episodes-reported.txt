@@ -9,5 +9,6 @@
 - golden-kamuy: ничего не идёт и не анонсировано
 - harry-potter-hbo-series: не найден; НЕ показываю
 - jojo-steel-ball-run: ничего не идёт и не анонсировано
+- overgeared: ничего не идёт и не анонсировано
 - pride-and-prejudice-netflix: не найден; НЕ показываю
 Не показываем:
