@@ -43,7 +43,7 @@
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
    "mention": true,
-   "views": 476
+   "views": 478
   },
   {
    "date": "2026-12-04",
@@ -96,7 +96,8 @@
    "text": "через чотири дні виходить la bola negra і скоро вся стрічка буде в спойлерах на моїй сторінці готові слова, вписуєш їх у налаштування threads, х чи тт, і пости зі спойлерами просто не показуються хто вже сховав стрічку? https://mutespoilers.com/movies/la-bola-negra/",
    "kind": "release_soon",
    "key": "release:la-bola-negra",
-   "mention": true
+   "mention": true,
+   "views": 105
   },
   {
    "date": "2026-12-13",
@@ -112,8 +113,8 @@
   "question": 0.282,
   "relatable": 0.033,
   "danger_now": -0.137,
-  "manual": 0.252,
-  "release_soon": 0.057,
+  "manual": 0.253,
+  "release_soon": 0.043,
   "weekly_today": -0.152
  },
  "rejected": [],
