@@ -9,8 +9,197 @@ X-WR-TIMEZONE:Europe/Warsaw
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:2026-12-15-only-murders-in-the-building@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🛡 Only Murders in the Building · 2 episodes
+DESCRIPTION:Spoiler danger: Only Murders in the Building (2 episodes). Wo
+ rds to mute on X and Threads: https://qwemort.github.io/pure-guides/mute
+ -list/only-murders.html\nAll of this week: https://qwemort.github.io/pur
+ e-guides/spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/only-murders.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-the-apothecary-diaries-season-3@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🛡 The Apothecary Diaries Season 3 · episode 12
+DESCRIPTION:Spoiler danger: The Apothecary Diaries Season 3 (episode 12).
+  Words to mute on X and Threads: https://qwemort.github.io/pure-guides/m
+ ute-list/apothecary.html\nAll of this week: https://qwemort.github.io/pu
+ re-guides/spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/apothecary.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-bad-monkey@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🛡 Bad Monkey · season 2\, episode 3
+DESCRIPTION:Spoiler danger: Bad Monkey (season 2\, episode 3). Words to m
+ ute on X and Threads: https://qwemort.github.io/pure-guides/mute-list/ba
+ d-monkey.html\nAll of this week: https://qwemort.github.io/pure-guides/s
+ poiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/bad-monkey.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-black-clover-season-2@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🛡 Black Clover Season 2 · episode 12
+DESCRIPTION:Spoiler danger: Black Clover Season 2 (episode 12). Words to 
+ mute on X and Threads: https://qwemort.github.io/pure-guides/mute-list/b
+ lack-clover.html\nAll of this week: https://qwemort.github.io/pure-guide
+ s/spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/black-clover.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-yellowjackets@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🛡 Yellowjackets · season 4\, episode 5
+DESCRIPTION:Spoiler danger: Yellowjackets (season 4\, episode 5). Words t
+ o mute on X and Threads: https://qwemort.github.io/pure-guides/mute-list
+ /yellowjackets.html\nAll of this week: https://qwemort.github.io/pure-gu
+ ides/spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/yellowjackets.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-detective-conan@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🛡 Detective Conan · episode 1224
+DESCRIPTION:Spoiler danger: Detective Conan (episode 1224). Words to mute
+  on X and Threads: https://qwemort.github.io/pure-guides/mute-list/detec
+ tive-conan.html\nAll of this week: https://qwemort.github.io/pure-guides
+ /spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/detective-conan.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-the-institute@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🛡 The Institute · 2 episodes
+DESCRIPTION:Spoiler danger: The Institute (2 episodes). Words to mute on 
+ X and Threads: https://qwemort.github.io/pure-guides/mute-list/the-insti
+ tute.html\nAll of this week: https://qwemort.github.io/pure-guides/spoil
+ er-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/the-institute.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-the-exiled-heavy-knight-knows-how-to-game-the-system@qwemo
+ rt.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🛡 The Exiled Heavy Knight Knows How to Game the System · epis
+ ode 25
+DESCRIPTION:Spoiler danger: The Exiled Heavy Knight Knows How to Game the
+  System (episode 25). Words to mute on X and Threads: https://qwemort.gi
+ thub.io/pure-guides/mute-list/exiled-heavy-knight.html\nAll of this week
+ : https://qwemort.github.io/pure-guides/spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/exiled-heavy-knight.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-the-gilded-age@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🛡 The Gilded Age · season 4\, episode 8
+DESCRIPTION:Spoiler danger: The Gilded Age (season 4\, episode 8). Words 
+ to mute on X and Threads: https://qwemort.github.io/pure-guides/mute-lis
+ t/gilded-age.html\nAll of this week: https://qwemort.github.io/pure-guid
+ es/spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/gilded-age.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-firefly-wedding@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🛡 Firefly Wedding · episode 11
+DESCRIPTION:Spoiler danger: Firefly Wedding (episode 11). Words to mute o
+ n X and Threads: https://qwemort.github.io/pure-guides/mute-list/firefly
+ -wedding.html\nAll of this week: https://qwemort.github.io/pure-guides/s
+ poiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/firefly-wedding.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-fire-country@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🛡 Fire Country · season 5\, episode 8
+DESCRIPTION:Spoiler danger: Fire Country (season 5\, episode 8). Words to
+  mute on X and Threads: https://qwemort.github.io/pure-guides/spoiler-da
+ nger/2026-12-14.html\nAll of this week: https://qwemort.github.io/pure-g
+ uides/spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/spoiler-danger/2026-12-14.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-even-the-student-council-has-its-holes@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🛡 Even the Student Council Has Its Holes! · episode 11
+DESCRIPTION:Spoiler danger: Even the Student Council Has Its Holes! (epis
+ ode 11). Words to mute on X and Threads: https://qwemort.github.io/pure-
+ guides/spoiler-danger/2026-12-14.html\nAll of this week: https://qwemort
+ .github.io/pure-guides/spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/spoiler-danger/2026-12-14.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-
+ life@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🛡 The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Li
+ fe · episode 11
+DESCRIPTION:Spoiler danger: The Laid-Off Cheat-Granting Mage Enjoys a Sec
+ ond Lease on Life (episode 11). Words to mute on X and Threads: https://
+ qwemort.github.io/pure-guides/spoiler-danger/2026-12-14.html\nAll of thi
+ s week: https://qwemort.github.io/pure-guides/spoiler-danger/2026-12-14.
+ html
+URL:https://qwemort.github.io/pure-guides/spoiler-danger/2026-12-14.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-reincarnated-as-a-sword-season-2@qwemort.github.io
+DTSTAMP:20261214T090207Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🛡 Reincarnated as a Sword Season 2 · episode 12
+DESCRIPTION:Spoiler danger: Reincarnated as a Sword Season 2 (episode 12)
+ . Words to mute on X and Threads: https://qwemort.github.io/pure-guides/
+ mute-list/reincarnated-sword-2.html\nAll of this week: https://qwemort.g
+ ithub.io/pure-guides/spoiler-danger/2026-12-14.html
+URL:https://qwemort.github.io/pure-guides/mute-list/reincarnated-sword-2.
+ html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-08-only-murders-in-the-building@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:🛡 Only Murders in the Building · season 6 premiere
@@ -23,7 +212,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-the-apothecary-diaries-season-3@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🛡 The Apothecary Diaries Season 3 · episode 11
@@ -36,7 +225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-bad-monkey@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🛡 Bad Monkey · season 2\, episode 2
@@ -49,7 +238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-black-clover-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🛡 Black Clover Season 2 · episode 11
@@ -62,7 +251,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-yellowjackets@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🛡 Yellowjackets · season 4\, episode 4
@@ -75,7 +264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-overgeared@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🛡 Overgeared · episode 12
@@ -88,7 +277,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-percy-jackson-and-the-olympians@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🛡 Percy Jackson and the Olympians · 2 episodes
@@ -101,7 +290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-detective-conan@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🛡 Detective Conan · episode 1223
@@ -114,7 +303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-the-institute@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🛡 The Institute · season 2\, episode 6
@@ -128,7 +317,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-the-exiled-heavy-knight-knows-how-to-game-the-system@qwemo
  rt.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🛡 The Exiled Heavy Knight Knows How to Game the System · epis
@@ -143,7 +332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-the-gilded-age@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🛡 The Gilded Age · season 4\, episode 7
@@ -156,7 +345,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-firefly-wedding@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🛡 Firefly Wedding · episode 10
@@ -169,7 +358,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-even-the-student-council-has-its-holes@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🛡 Even the Student Council Has Its Holes! · episode 10
@@ -183,7 +372,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-
  life@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:🛡 The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Li
@@ -198,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-bad-monkey@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:🛡 Bad Monkey · season 2 premiere
@@ -211,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-the-apothecary-diaries-season-3@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🛡 The Apothecary Diaries Season 3 · episode 10
@@ -224,7 +413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-yellowjackets@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🛡 Yellowjackets · season 4\, episode 3
@@ -237,7 +426,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-black-clover-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:🛡 Black Clover Season 2 · episode 10
@@ -250,7 +439,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-percy-jackson-and-the-olympians@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🛡 Percy Jackson and the Olympians · 2 episodes
@@ -263,7 +452,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-detective-conan@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:🛡 Detective Conan · episode 1222
@@ -276,7 +465,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-the-institute@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:🛡 The Institute · season 2\, episode 5
@@ -290,7 +479,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-the-exiled-heavy-knight-knows-how-to-game-the-system@qwemo
  rt.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:🛡 The Exiled Heavy Knight Knows How to Game the System · epis
@@ -305,7 +494,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-the-gilded-age@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:🛡 The Gilded Age · season 4\, episode 6
@@ -318,7 +507,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-overgeared@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:🛡 Overgeared · episode 11
@@ -331,7 +520,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-the-chosen@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:🛡 The Chosen · season 6\, episode 6
@@ -344,7 +533,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-firefly-wedding@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🛡 Firefly Wedding · episode 9
@@ -357,7 +546,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-even-the-student-council-has-its-holes@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:🛡 Even the Student Council Has Its Holes! · episode 9
@@ -370,7 +559,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-reincarnated-as-a-sword-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:🛡 Reincarnated as a Sword Season 2 · episode 10
@@ -384,7 +573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-the-lord-of-the-rings-the-rings-of-power@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:🛡 The Lord of the Rings: The Rings of Power · 2 episodes
@@ -397,7 +586,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-the-apothecary-diaries-season-3@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:🛡 The Apothecary Diaries Season 3 · episode 9
@@ -410,7 +599,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-blade-runner-2099@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:🛡 Blade Runner 2099 · season 1\, full drop
@@ -424,7 +613,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-black-clover-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:🛡 Black Clover Season 2 · episode 9
@@ -437,7 +626,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-yellowjackets@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:🛡 Yellowjackets · season 4\, episode 2
@@ -451,7 +640,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-the-exiled-heavy-knight-knows-how-to-game-the-system@qwemo
  rt.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:🛡 The Exiled Heavy Knight Knows How to Game the System · epis
@@ -466,7 +655,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-percy-jackson-and-the-olympians@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:🛡 Percy Jackson and the Olympians · 2 episodes
@@ -479,7 +668,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-overgeared@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:🛡 Overgeared · episode 10
@@ -492,7 +681,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-the-institute@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:🛡 The Institute · season 2\, episode 4
@@ -505,7 +694,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-firefly-wedding@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:🛡 Firefly Wedding · episode 8
@@ -518,7 +707,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-the-gilded-age@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:🛡 The Gilded Age · season 4\, episode 5
@@ -531,7 +720,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-reincarnated-as-a-sword-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:🛡 Reincarnated as a Sword Season 2 · episode 9
@@ -545,7 +734,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-even-the-student-council-has-its-holes@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:🛡 Even the Student Council Has Its Holes! · episode 9
@@ -558,7 +747,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-blue-box-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:🛡 Blue Box Season 2 · episode 8
@@ -571,7 +760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-19-gta-vi@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:🛡 GTA VI · release\, PS5\, Xbox Series X|S
@@ -584,7 +773,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-the-hunger-games-sunrise-on-the-reaping@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:🛡 The Hunger Games: Sunrise on the Reaping · release\, in cin
@@ -599,7 +788,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-18-the-lord-of-the-rings-the-rings-of-power@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:🛡 The Lord of the Rings: The Rings of Power · 2 episodes
@@ -612,7 +801,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-the-apothecary-diaries-season-3@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:🛡 The Apothecary Diaries Season 3 · episode 8
@@ -625,7 +814,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-yellowjackets@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:🛡 Yellowjackets · season 4 premiere
@@ -638,7 +827,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-black-clover-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:🛡 Black Clover Season 2 · episode 8
@@ -651,7 +840,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-percy-jackson-and-the-olympians@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:🛡 Percy Jackson and the Olympians · season 3 premiere
@@ -664,7 +853,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-detective-conan@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:🛡 Detective Conan · episode 1221
@@ -677,7 +866,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-the-institute@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:🛡 The Institute · season 2\, episode 3
@@ -691,7 +880,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-19-the-exiled-heavy-knight-knows-how-to-game-the-system@qwemo
  rt.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:🛡 The Exiled Heavy Knight Knows How to Game the System · epis
@@ -706,7 +895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-the-gilded-age@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:🛡 The Gilded Age · season 4\, episode 4
@@ -719,7 +908,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-overgeared@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:🛡 Overgeared · episode 9
@@ -732,7 +921,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-the-chosen@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:🛡 The Chosen · season 6\, episode 4
@@ -745,7 +934,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-18-reincarnated-as-a-sword-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:🛡 Reincarnated as a Sword Season 2 · episode 8
@@ -759,7 +948,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-firefly-wedding@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:🛡 Firefly Wedding · episode 7
@@ -772,7 +961,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-even-the-student-council-has-its-holes@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:🛡 Even the Student Council Has Its Holes! · episode 8
@@ -785,7 +974,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-11-the-lord-of-the-rings-the-rings-of-power@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:🛡 The Lord of the Rings: The Rings of Power · season 3\, full
@@ -799,7 +988,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-13-the-apothecary-diaries-season-3@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:🛡 The Apothecary Diaries Season 3 · episode 7
@@ -812,7 +1001,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-10-visionquest@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:🛡 VisionQuest · season 1\, episode 8
@@ -825,7 +1014,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-14-black-clover-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:🛡 Black Clover Season 2 · episode 7
@@ -838,7 +1027,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-13-fire-country@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:🛡 Fire Country · season 5\, episode 6
@@ -851,7 +1040,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-14-detective-conan@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:🛡 Detective Conan · episode 1220
@@ -864,7 +1053,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-15-the-institute@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:🛡 The Institute · season 2\, episode 2
@@ -878,7 +1067,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-the-exiled-heavy-knight-knows-how-to-game-the-system@qwemo
  rt.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:🛡 The Exiled Heavy Knight Knows How to Game the System · epis
@@ -892,7 +1081,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-15-the-gilded-age@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:🛡 The Gilded Age · season 4\, episode 3
@@ -905,7 +1094,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-15-overgeared@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:🛡 Overgeared · episode 8
@@ -918,7 +1107,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-blue-skies@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:🛡 Blue Skies · season 2\, episode 7
@@ -931,7 +1120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-11-reincarnated-as-a-sword-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:🛡 Reincarnated as a Sword Season 2 · episode 7
@@ -944,7 +1133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-13-firefly-wedding@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:🛡 Firefly Wedding · episode 6
@@ -957,7 +1146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-15-blue-box-season-2@qwemort.github.io
-DTSTAMP:20261207T204927Z
+DTSTAMP:20261214T090207Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:🛡 Blue Box Season 2 · episode 6

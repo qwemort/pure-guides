@@ -6,7 +6,8 @@
    "2026-11-16",
    "2026-11-23",
    "2026-11-30",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-14"
   ],
   "ready": true
  },
@@ -82,17 +83,27 @@
   ],
   "ready": true
  },
- "VisionQuest": {
-  "kind": "series",
-  "source": "https://www.tvmaze.com/shows/64950/visionquest",
-  "weeks": [
-   "2026-11-09"
-  ],
-  "ready": false
- },
  "Fire Country": {
   "kind": "series",
   "source": "https://www.tvmaze.com/shows/60339/fire-country",
+  "weeks": [
+   "2026-11-09",
+   "2026-12-14"
+  ],
+  "ready": true
+ },
+ "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/207329",
+  "weeks": [
+   "2026-12-07",
+   "2026-12-14"
+  ],
+  "ready": true
+ },
+ "VisionQuest": {
+  "kind": "series",
+  "source": "https://www.tvmaze.com/shows/64950/visionquest",
   "weeks": [
    "2026-11-09"
   ],
@@ -103,14 +114,6 @@
   "source": "https://www.tvmaze.com/shows/89844/blue-skies",
   "weeks": [
    "2026-11-09"
-  ],
-  "ready": false
- },
- "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life": {
-  "kind": "anime",
-  "source": "https://anilist.co/anime/207329",
-  "weeks": [
-   "2026-12-07"
   ],
   "ready": false
  }
