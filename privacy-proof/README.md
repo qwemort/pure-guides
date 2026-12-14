@@ -2,7 +2,7 @@
 
 **✅ 0 network requests made by the extension**
 
-Last run: 2026-12-13. Extension version: 1.5.2. Built from [qwemort/pure-spoiler-shield@2da5c38](https://github.com/qwemort/pure-spoiler-shield/tree/2da5c38714a11f9c47584568c36a1d58a1050ef1). [Run log](https://github.com/qwemort/pure-guides/actions/runs/49106946972).
+Last run: 2026-12-14. Extension version: 1.5.2. Built from [qwemort/pure-spoiler-shield@2da5c38](https://github.com/qwemort/pure-spoiler-shield/tree/2da5c38714a11f9c47584568c36a1d58a1050ef1). [Run log](https://github.com/qwemort/pure-guides/actions/runs/49196771567).
 
 How it works (every week, automatically, code: [tools/privacy-proof.mjs](../tools/privacy-proof.mjs)):
 
