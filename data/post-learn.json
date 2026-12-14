@@ -106,6 +106,14 @@
    "kind": "question",
    "key": "question:2026-12-13",
    "mention": false
+  },
+  {
+   "date": "2026-12-14",
+   "threads_id": "18124404838968293",
+   "text": "скоро вся стрічка буде в спойлерах бо avengers: doomsday виходить через чотири дні на моїй сторінці готові слова, вписуєш їх у налаштування threads, х чи тт, і пости зі спойлерами просто не показуються як збираєтесь виживати в соцмережах весь цей час https://mutespoilers.com/movies/avengers-doomsday",
+   "kind": "release_soon",
+   "key": "release:avengers-doomsday",
+   "mention": true
   }
  ],
  "weights": {
