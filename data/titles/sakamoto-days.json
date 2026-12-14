@@ -301,7 +301,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-14",
     "facts": [
       {
         "type": "release_country",
@@ -373,10 +373,10 @@
     "threat": {
       "level": "quiet",
       "whispers_from": "2027-01-04",
-      "leaking_from": "2027-01-15",
+      "leaking_from": "2027-01-09",
       "everyone_knows_from": "2027-01-26",
       "all_clear": "2027-02-08",
-      "first_out": "2027-01-18"
+      "first_out": "2027-01-09"
     },
     "weekly": {
       "official_day": "monday",

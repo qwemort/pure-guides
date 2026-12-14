@@ -302,7 +302,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-14",
     "facts": [
       {
         "type": "world_premiere",
@@ -387,13 +387,19 @@
         "status": "confirmed"
       }
     ],
-    "threat": {
-      "level": "leaking",
-      "whispers_from": "2026-11-24",
-      "leaking_from": "2026-11-23",
-      "everyone_knows_from": "2026-12-16",
-      "all_clear": "2026-12-29",
-      "first_out": "2026-11-23"
+    "threat": null,
+    "weekly": {
+      "official_day": "tuesday",
+      "platform": "Hulu",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/magazines/panache/only-murders-in-the-building-season-6-ott-release-date-when-and-where-to-watch-selena-gomez-starrer-mystery-show-which-has-a-new-name/articleshow/135938623.cms"
+        }
+      ]
     }
   },
   "run": {

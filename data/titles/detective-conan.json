@@ -330,5 +330,23 @@
     "state": "ongoing",
     "ended": null,
     "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-14",
+    "facts": [],
+    "threat": null,
+    "weekly": {
+      "official_day": "saturday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "gamerant.com",
+          "url": "https://gamerant.com/detective-conan-two-detectives-30th-movie-2027-release/"
+        }
+      ]
+    }
   }
 }

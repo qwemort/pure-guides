@@ -330,5 +330,23 @@
     "ended": null,
     "source": "anilist",
     "checked": "2026-12-03"
+  },
+  "intel": {
+    "checked": "2026-12-14",
+    "facts": [],
+    "threat": null,
+    "weekly": {
+      "official_day": "friday",
+      "platform": "crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uTXYyMXJhYkd1Rm9KQldUTGQxY2tkVHZiTWVTXzBXdEdJX01hRkUxT3kxN29TYm1obEp4dGxsTEdWNWpqWnFhVEtUYzJGTExLT2VPM3FGTGVqcFV1ZlZqd1hWaGdtU1NmaGRv?oc=5"
+        }
+      ]
+    }
   }
 }

@@ -288,7 +288,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-14",
     "facts": [
       {
         "type": "platform_later",
@@ -300,9 +300,14 @@
             "host": "movieguide.org",
             "url": "https://www.movieguide.org/news-articles/the-chosen-season-6-release-date-schedule-how-to-watch.html",
             "quote": "THE CHOSEN Season 6 premieres Sunday, Nov. 15, exclusively on Prime Video, with three episodes dropping at once and new ..."
+          },
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/articles/guide-chosen-season-6-episodes-162108299.html",
+            "quote": "The Chosen season 6 episode 1 premiered on Prime Video November 15, 2026"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -364,9 +369,49 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-05-23",
+        "place": "Prime Video",
+        "note": "Joseph of Egypt limited series premieres globally.",
+        "sources": [
+          {
+            "host": "crosswalk.com",
+            "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/the-chosen-universe-expands-as-joseph-of-egypt-gets-a-prime-video-release-date.html",
+            "quote": "Prime Video has announced that \"Joseph of Egypt,\" the highly anticipated eight-episode limited series from the creators of \"The Chosen,\" will premiere globally on May 23 with all episodes dropping at once."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2028-03-31",
+        "place": "theaters",
+        "note": "Season 7 theatrical film release date.",
+        "sources": [
+          {
+            "host": "decider.com",
+            "url": "https://decider.com/2026/12/06/the-chosen-season-7-release-date-next-episode-chosen-movie/",
+            "quote": "with a theatrical film set to hit theaters on March 31, 2028."
+          },
+          {
+            "host": "thetab.com",
+            "url": "https://thetab.com/filmshrine/2026/12/07/the-chosen-release-schedule-christmas-special-season-6-finale-crucifixion-movie-season-7/",
+            "quote": "It’s set to arrive in cinemas on Friday, March 31, 2028."
+          }
+        ],
+        "status": "confirmed"
       }
     ],
-    "threat": null,
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2028-03-17",
+      "leaking_from": "2028-03-28",
+      "everyone_knows_from": "2028-04-08",
+      "all_clear": "2028-04-21",
+      "first_out": "2028-03-31"
+    },
     "weekly": {
       "official_day": "sunday",
       "platform": "Prime Video",

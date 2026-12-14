@@ -327,22 +327,8 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-14",
     "facts": [
-      {
-        "type": "platform_later",
-        "date": "2026-10-20",
-        "place": "Crunchyroll",
-        "note": "English dub for the Elbaph arc premieres on Crunchyroll",
-        "sources": [
-          {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/crunchyroll-announces-one-piece-elbaph-090000000.html",
-            "quote": "Crunchyroll announces One Piece Elbaph arc English dub premiere for October 2026"
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "leak",
         "date": "2026-11-18",
@@ -364,6 +350,20 @@
       },
       {
         "type": "platform_later",
+        "date": "2027-02-01",
+        "place": "Netflix",
+        "note": "The One Piece remake series to premiere on Netflix",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/one-piece-returns-netflix-with-levely-arc/",
+            "quote": "Netflix has confirmed a February 2027 premiere."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
         "date": "",
         "place": "Netflix",
         "note": "Wit Studio's THE ONE PIECE remake debuts in February 2027",
@@ -380,20 +380,6 @@
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "platform_later",
-        "date": "2027-02-01",
-        "place": "Netflix",
-        "note": "The One Piece remake series to premiere on Netflix",
-        "sources": [
-          {
-            "host": "fandomwire.com",
-            "url": "https://fandomwire.com/one-piece-returns-netflix-with-levely-arc/",
-            "quote": "Netflix has confirmed a February 2027 premiere."
-          }
-        ],
-        "status": "reported"
       },
       {
         "type": "release_country",
@@ -427,7 +413,7 @@
     "threat": null,
     "weekly": {
       "official_day": "sunday",
-      "platform": "Manga Plus",
+      "platform": "Manga Plus (manga)",
       "leak_day": "wednesday",
       "scan_day": "thursday",
       "break_until": "",
@@ -438,7 +424,7 @@
         },
         {
           "host": "superherohype.com",
-          "url": "https://www.superherohype.com/news/708916-one-piece-chapter-1200-spoilers-manga-plot-leaks"
+          "url": "https://www.superherohype.com/guides/711165-one-piece-chapter-1201-spoilers-manga-plot-leaks"
         }
       ]
     }

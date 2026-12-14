@@ -131,13 +131,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-14",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-06",
         "place": "Telluride Film Festival",
-        "note": "Surprise world premiere at the Telluride Film Festival.",
+        "note": "Surprise world premiere at the Telluride Film Festival",
         "sources": [
           {
             "host": "sundayguardianlive.com",
@@ -150,13 +150,13 @@
       {
         "type": "release_country",
         "date": "2026-10-16",
-        "place": "United States",
-        "note": "Released theatrically in the United States on October 16.",
+        "place": "India",
+        "note": "Theatrical release in India",
         "sources": [
           {
-            "host": "bollywoodhungama.com",
-            "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-you-cannot-see-everything-in-you-can-see-everything-cbfc-censors-12-seconds-nudity-visual-despite-a-certificate/",
-            "quote": "You Can See Everything was released theatrically in most markets on October 16"
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
+            "quote": "You Can See Everything is releasing on October 16."
           }
         ],
         "status": "reported"

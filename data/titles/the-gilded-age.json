@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-14",
     "facts": [
       {
         "type": "release_country",
@@ -352,21 +352,21 @@
           {
             "host": "techloy.com",
             "url": "https://www.techloy.com/the-gilded-age-season-4-release-schedule/",
-            "quote": "Its opening episode, “Ring the Bells”, premiered in the US on November 1, with the UK broadcast following on Sky Atlantic on November 2."
+            "quote": "with the UK broadcast following on Sky Atlantic on November 2."
           }
         ],
         "status": "reported"
       },
       {
-        "type": "release_country",
-        "date": "2026-11-02",
-        "place": "India",
-        "note": "Season 4 premiere on JioHotstar",
+        "type": "early_screening",
+        "date": "2026-11-09",
+        "place": "Central Park Boathouse",
+        "note": "HBO screened episode 3 early at a bridal luncheon",
         "sources": [
           {
-            "host": "sundayguardianlive.com",
-            "url": "https://sundayguardianlive.com/entertainment-news/the-gilded-age-season-4-full-release-schedule-when-will-new-episodes-arrive-season-3-recap-finale-date-and-where-to-watch-315922/",
-            "quote": "Indian viewers can expect new episodes on Mondays, with the season premiere arriving on November 2 on JioHotstar."
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/189464/the-gilded-age-season-4-episode-3-peggys-wedding-and-what-denee-benton-fought-for/",
+            "quote": "HBO screened the episode early for an invited audience at a bridal luncheon for the character at the Central Park Boathouse on November 9, 2026."
           }
         ],
         "status": "reported"

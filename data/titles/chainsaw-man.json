@@ -334,9 +334,8 @@
     "threat": null
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
-    "source": "anilist",
-    "checked": "2026-12-03"
+    "source": "wikidata"
   }
 }
