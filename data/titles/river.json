@@ -84,7 +84,7 @@
     }
   },
   "spoiler_blocklist": [],
-  "spoiler_safe_verified": false,
+  "spoiler_safe_verified": true,
   "texts": {
     "en": {
       "name": "River",
@@ -210,5 +210,6 @@
       "all_clear": "2027-02-05",
       "first_out": "2027-01-15"
     }
-  }
+  },
+  "spoiler_safe_verified_by": "Антон, кнопка ✅ (2026-12-13)"
 }

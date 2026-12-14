@@ -80,7 +80,7 @@
     }
   },
   "spoiler_blocklist": [],
-  "spoiler_safe_verified": false,
+  "spoiler_safe_verified": true,
   "texts": {
     "en": {
       "name": "Vought Rising",
@@ -164,5 +164,6 @@
       "all_clear": "2027-03-24",
       "first_out": "2027-03-03"
     }
-  }
+  },
+  "spoiler_safe_verified_by": "Антон, кнопка ✅ (2026-12-13)"
 }
