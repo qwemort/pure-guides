@@ -43,7 +43,7 @@
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
    "mention": true,
-   "views": 478
+   "views": 481
   },
   {
    "date": "2026-12-04",
@@ -70,7 +70,7 @@
    "kind": "release_soon",
    "key": "release:professor-layton-new-world-of-steam",
    "mention": false,
-   "views": 149
+   "views": 150
   },
   {
    "date": "2026-12-10",
@@ -79,7 +79,7 @@
    "kind": "question",
    "key": "question:2026-12-10",
    "mention": false,
-   "views": 27
+   "views": 29
   },
   {
    "date": "2026-12-11",
@@ -97,7 +97,7 @@
    "kind": "release_soon",
    "key": "release:la-bola-negra",
    "mention": true,
-   "views": 105
+   "views": 112
   },
   {
    "date": "2026-12-13",
@@ -105,7 +105,8 @@
    "text": "яке кіно чи гру вам зіпсували найтупішим спойлером у коментарях? в тг каналі попереджаю",
    "kind": "question",
    "key": "question:2026-12-13",
-   "mention": false
+   "mention": false,
+   "views": 206
   },
   {
    "date": "2026-12-14",
@@ -117,14 +118,14 @@
   }
  ],
  "weights": {
-  "credits": 0.383,
-  "question": 0.282,
-  "relatable": 0.033,
-  "danger_now": -0.137,
-  "manual": 0.253,
-  "release_soon": 0.043,
-  "weekly_today": -0.152
+  "credits": 0.374,
+  "question": 0.275,
+  "relatable": 0.029,
+  "danger_now": -0.138,
+  "manual": 0.245,
+  "release_soon": 0.044,
+  "weekly_today": -0.153
  },
  "rejected": [],
- "median": 105
+ "median": 108
 }
