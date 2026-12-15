@@ -1,131 +1,122 @@
 {
- "range": "14 Dec – 20 Dec 2026",
+ "range": "21 Dec – 27 Dec 2026",
  "items": [
   {
    "kind": "series",
    "title": "Only Murders in the Building",
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "day": "Tuesday",
-   "note": "2 episodes",
+   "note": "season 6, episode 5",
    "mute": "mute-list/only-murders.html",
    "source": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building"
   },
   {
    "kind": "anime",
-   "title": "The Apothecary Diaries Season 3",
-   "date": "2026-12-18",
-   "day": "Friday",
-   "note": "episode 12",
-   "mute": "mute-list/apothecary.html",
-   "source": "https://anilist.co/anime/195516"
-  },
-  {
-   "kind": "series",
-   "title": "Bad Monkey",
-   "date": "2026-12-16",
-   "day": "Wednesday",
-   "note": "season 2, episode 3",
-   "mute": "mute-list/bad-monkey.html",
-   "source": "https://www.tvmaze.com/shows/56778/bad-monkey"
-  },
-  {
-   "kind": "anime",
-   "title": "Black Clover Season 2",
-   "date": "2026-12-19",
-   "day": "Saturday",
-   "note": "episode 12",
-   "mute": "mute-list/black-clover.html",
-   "source": "https://anilist.co/anime/195604"
-  },
-  {
-   "kind": "series",
-   "title": "Yellowjackets",
-   "date": "2026-12-18",
-   "day": "Friday",
-   "note": "season 4, episode 5",
-   "mute": "mute-list/yellowjackets.html",
-   "source": "https://www.tvmaze.com/shows/36672/yellowjackets"
-  },
-  {
-   "kind": "anime",
-   "title": "Detective Conan",
-   "date": "2026-12-19",
-   "day": "Saturday",
-   "note": "episode 1224",
-   "mute": "mute-list/detective-conan.html",
-   "source": "https://anilist.co/anime/235"
-  },
-  {
-   "kind": "series",
-   "title": "The Institute",
-   "date": "2026-12-20",
-   "day": "Sunday",
-   "note": "2 episodes",
-   "mute": "mute-list/the-institute.html",
-   "source": "https://www.tvmaze.com/shows/77778/the-institute"
-  },
-  {
-   "kind": "anime",
    "title": "The Exiled Heavy Knight Knows How to Game the System",
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "day": "Thursday",
-   "note": "episode 25",
+   "note": "episode 26",
    "mute": "mute-list/exiled-heavy-knight.html",
    "source": "https://anilist.co/anime/180136"
   },
   {
    "kind": "series",
-   "title": "The Gilded Age",
-   "date": "2026-12-20",
-   "day": "Sunday",
-   "note": "season 4, episode 8",
-   "mute": "mute-list/gilded-age.html",
-   "source": "https://www.tvmaze.com/shows/34685/the-gilded-age"
+   "title": "Bad Monkey",
+   "date": "2026-12-23",
+   "day": "Wednesday",
+   "note": "season 2, episode 4",
+   "mute": "mute-list/bad-monkey.html",
+   "source": "https://www.tvmaze.com/shows/56778/bad-monkey"
+  },
+  {
+   "kind": "anime",
+   "title": "Detective Conan",
+   "date": "2026-12-26",
+   "day": "Saturday",
+   "note": "episode 1225",
+   "mute": "mute-list/detective-conan.html",
+   "source": "https://anilist.co/anime/235"
+  },
+  {
+   "kind": "series",
+   "title": "Yellowjackets",
+   "date": "2026-12-25",
+   "day": "Friday",
+   "note": "season 4, episode 6",
+   "mute": "mute-list/yellowjackets.html",
+   "source": "https://www.tvmaze.com/shows/36672/yellowjackets"
   },
   {
    "kind": "anime",
    "title": "Firefly Wedding",
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "day": "Friday",
-   "note": "episode 11",
+   "note": "episode 12",
    "mute": "mute-list/firefly-wedding.html",
    "source": "https://anilist.co/anime/205909"
   },
   {
    "kind": "series",
-   "title": "Fire Country",
-   "date": "2026-12-18",
+   "title": "Harry Potter",
+   "date": "2026-12-25",
    "day": "Friday",
-   "note": "season 5, episode 8",
+   "note": "season 1 premiere",
    "mute": null,
-   "source": "https://www.tvmaze.com/shows/60339/fire-country"
+   "source": "https://www.tvmaze.com/shows/68803/harry-potter"
   },
   {
    "kind": "anime",
    "title": "Even the Student Council Has Its Holes!",
-   "date": "2026-12-19",
+   "date": "2026-12-26",
    "day": "Saturday",
-   "note": "episode 11",
+   "note": "episode 12",
    "mute": null,
    "source": "https://anilist.co/anime/191656"
   },
   {
+   "kind": "series",
+   "title": "Campamento Desventura",
+   "date": "2026-12-26",
+   "day": "Saturday",
+   "note": "season 5, episode 25",
+   "mute": null,
+   "source": "https://www.tvmaze.com/shows/70093/campamento-desventura"
+  },
+  {
    "kind": "anime",
    "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "day": "Tuesday",
-   "note": "episode 11",
+   "note": "episode 12",
    "mute": null,
    "source": "https://anilist.co/anime/207329"
   },
   {
    "kind": "anime",
-   "title": "Reincarnated as a Sword Season 2",
-   "date": "2026-12-16",
-   "day": "Wednesday",
+   "title": "Blue Box Season 2",
+   "date": "2026-12-27",
+   "day": "Sunday",
    "note": "episode 12",
-   "mute": "mute-list/reincarnated-sword-2.html",
-   "source": "https://anilist.co/anime/159042"
+   "mute": "mute-list/blue-box.html",
+   "source": "https://anilist.co/anime/189123"
+  },
+  {
+   "kind": "anime",
+   "title": "The Ramparts of Ice Season 2",
+   "date": "2026-12-24",
+   "day": "Thursday",
+   "note": "episode 13",
+   "mute": null,
+   "source": "https://anilist.co/anime/213805"
+  },
+  {
+   "kind": "anime",
+   "title": "Tokyo Revengers: War of the Three Titans Arc",
+   "date": "2026-12-25",
+   "day": "Friday",
+   "note": "episode 13",
+   "mute": "mute-list/tokyo-revengers.html",
+   "source": "https://anilist.co/anime/178083"
   }
  ]
 }
