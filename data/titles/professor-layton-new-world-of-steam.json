@@ -728,6 +728,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-11",
+        "place": "",
+        "note": "Level-5 issued DMCA takedowns for Reddit posts containing puzzle spoilers.",
+        "sources": [
+          {
+            "host": "notebookcheck.net",
+            "url": "https://www.notebookcheck.net/Level-5-DMCAs-Professor-Layton-and-the-New-World-of-Steam-Reddit-posts-for-puzzle-spoilers.1474343.0.html",
+            "quote": "Level-5 DMCAs Professor Layton and the New World of Steam Reddit posts for puzzle spoilers"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
