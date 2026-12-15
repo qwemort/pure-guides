@@ -115,6 +115,14 @@
    "kind": "release_soon",
    "key": "release:avengers-doomsday",
    "mention": true
+  },
+  {
+   "date": "2026-12-15",
+   "threads_id": "18108691037457234",
+   "text": "18 грудня месники ставлю каву, шо через 3 години після прем'єри на ютубі буде відео «ВІН ПОМЕР?!» з обличчям героя на прев'ю хто бере? 18 числа порахую, хто вгадав",
+   "kind": "manual",
+   "key": "manual:bet-doomsday-youtube",
+   "mention": true
   }
  ],
  "weights": {
