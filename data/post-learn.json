@@ -97,7 +97,7 @@
    "kind": "release_soon",
    "key": "release:la-bola-negra",
    "mention": true,
-   "views": 112
+   "views": 114
   },
   {
    "date": "2026-12-13",
@@ -106,7 +106,7 @@
    "kind": "question",
    "key": "question:2026-12-13",
    "mention": false,
-   "views": 206
+   "views": 211
   },
   {
    "date": "2026-12-14",
@@ -114,7 +114,8 @@
    "text": "скоро вся стрічка буде в спойлерах бо avengers: doomsday виходить через чотири дні на моїй сторінці готові слова, вписуєш їх у налаштування threads, х чи тт, і пости зі спойлерами просто не показуються як збираєтесь виживати в соцмережах весь цей час https://mutespoilers.com/movies/avengers-doomsday",
    "kind": "release_soon",
    "key": "release:avengers-doomsday",
-   "mention": true
+   "mention": true,
+   "views": 89
   },
   {
    "date": "2026-12-15",
@@ -126,14 +127,14 @@
   }
  ],
  "weights": {
-  "credits": 0.374,
-  "question": 0.275,
-  "relatable": 0.029,
-  "danger_now": -0.138,
-  "manual": 0.245,
-  "release_soon": 0.044,
-  "weekly_today": -0.153
+  "credits": 0.383,
+  "question": 0.287,
+  "relatable": 0.033,
+  "danger_now": -0.137,
+  "manual": 0.254,
+  "release_soon": 0.03,
+  "weekly_today": -0.152
  },
  "rejected": [],
- "median": 108
+ "median": 105
 }
