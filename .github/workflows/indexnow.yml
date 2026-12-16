@@ -18,13 +18,17 @@ jobs:
       K: 658113910c13cdd1724ac74e4449ac14
       HOST: mutespoilers.com
     steps:
-      - name: Collect URLs from live sitemaps
+      - name: Collect changed URLs from live sitemaps
+        # 16.12: Bing ругался «Avoid IndexNow Batch Mode» — раньше после каждой выкладки слали ВЕСЬ sitemap.
+        # Теперь только страницы, у которых lastmod за последние сутки (новые и изменённые тайтлы).
         run: |
           sleep 20
+          SINCE=$(date -u -d '1 day ago' +%F)
           for sm in $(curl -fsS "https://$HOST/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<\/*loc>//g'); do
-            curl -fsS "$sm" | grep -o '<loc>[^<]*</loc>' | sed 's/<\/*loc>//g'
-          done | sort -u > urls.txt
-          echo "URL: $(wc -l < urls.txt)"
+            curl -fsS "$sm" | grep -o '<url><loc>[^<]*</loc><lastmod>[^<]*</lastmod>' \
+              | sed -E 's#<url><loc>([^<]*)</loc><lastmod>([^<]*)</lastmod>#\2 \1#'
+          done | awk -v s="$SINCE" 'substr($1,1,10) >= s {print $2}' | sort -u > urls.txt
+          echo "Изменённых URL с $SINCE: $(wc -l < urls.txt)"
       - name: Send to IndexNow
         run: |
           [ -s urls.txt ] || { echo "нечего отправлять"; exit 0; }
