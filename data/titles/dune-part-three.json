@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "facts": [
       {
         "type": "merch_leak",
@@ -758,6 +758,20 @@
         "status": "reported"
       },
       {
+        "type": "release_country",
+        "date": "2026-12-02",
+        "place": "Grauman's Chinese Theatre",
+        "note": "release in Grauman's Chinese Theatre",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q124714245",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-12-04",
         "place": "India",
@@ -781,9 +795,14 @@
             "host": "english.mathrubhumi.com",
             "url": "https://english.mathrubhumi.com/movies-music/news/dune-3-first-reactions-robert-pattinson-steals-the-show-timothee-chalamet-and-zendaya-earn-praise-lnlgkgnh",
             "quote": "Full critics’ reviews are expected after the review embargo lifts on December 9."
+          },
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/332467/20261210/dune-part-three-reviews-split-over-story-not-craft-77-rotten-tomatoes.htm",
+            "quote": "Denis Villeneuve's Dune: Part Three debuted at 77% on Rotten Tomatoes after the review embargo lifted at 5 p.m. ET on Wednesday, December 9"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -809,9 +828,14 @@
             "host": "readersfusion.com",
             "url": "https://www.readersfusion.com/entertainment/dune-part-three-release-date-cast-runtime-reviews/",
             "quote": "Early screenings: select IMAX showings from Monday, December 14."
+          },
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/332467/20261210/dune-part-three-reviews-split-over-story-not-craft-77-rotten-tomatoes.htm",
+            "quote": "and in North America on Friday, December 18, with select U.S. insider screenings beginning Monday, December 14 ."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
