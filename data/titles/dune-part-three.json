@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "facts": [
       {
         "type": "merch_leak",
@@ -809,9 +809,14 @@
             "host": "readersfusion.com",
             "url": "https://www.readersfusion.com/entertainment/dune-part-three-release-date-cast-runtime-reviews/",
             "quote": "Early screenings: select IMAX showings from Monday, December 14."
+          },
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/332467/20261210/dune-part-three-reviews-split-over-story-not-craft-77-rotten-tomatoes.htm",
+            "quote": "with select U.S. insider screenings beginning Monday, December 14 ."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "early_screening",
