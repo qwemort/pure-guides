@@ -138,18 +138,32 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-16",
     "facts": [
       {
-        "type": "early_screening",
-        "date": "2026-09-17",
-        "place": "Austin",
-        "note": "U.S. premiere screening at Fantastic Fest",
+        "type": "world_premiere",
+        "date": "2026-08-18",
+        "place": "Toronto International Film Festival",
+        "note": "River will make its world premiere at TIFF.",
         "sources": [
           {
             "host": "dreadcentral.com",
             "url": "https://www.dreadcentral.com/festival-coverage/585641/shudder-and-ifc-acquire-river-ahead-of-tiff-world-premiere-fantastic-fest-screening-to-follow/",
-            "quote": "before heading to Austin for its U.S. premiere at Fantastic Fest, which runs September 17-24."
+            "quote": "ahead of its upcoming World Premiere at the Toronto International Film Festival, with another major genre festival already lined up immediately afterward."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-09-17",
+        "place": "Austin",
+        "note": "U.S. premiere at Fantastic Fest.",
+        "sources": [
+          {
+            "host": "dreadcentral.com",
+            "url": "https://www.dreadcentral.com/festival-coverage/585641/shudder-and-ifc-acquire-river-ahead-of-tiff-world-premiere-fantastic-fest-screening-to-follow/",
+            "quote": "heading to Austin for its U.S. premiere at Fantastic Fest, which runs September 17-24."
           }
         ],
         "status": "reported"
