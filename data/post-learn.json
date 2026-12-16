@@ -124,6 +124,14 @@
    "kind": "manual",
    "key": "manual:bet-doomsday-youtube",
    "mention": true
+  },
+  {
+   "date": "2026-12-16",
+   "threads_id": "18131057788903922",
+   "text": "18 грудня в один день месники і дюна 3 тобто або дивишся обидва за день і виходиш з кіно з болем в сраці або тиждень живеш в інтернеті як сапер",
+   "kind": "manual",
+   "key": "manual:sapper-doomsday-dune",
+   "mention": true
   }
  ],
  "weights": {
