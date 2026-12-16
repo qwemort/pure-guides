@@ -721,7 +721,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-12",
+    "checked": "2026-12-16",
     "facts": [
       {
         "type": "merch_leak",
@@ -780,6 +780,20 @@
             "host": "theweek.in",
             "url": "https://www.theweek.in/news/entertainment/2026/10/30/harry-potter-hbo-series-jiohotstar-india-release.html",
             "quote": "\"Harry Potter and the Philosopher’s Stone\" will premiere in India on JioHotstar on 26 December 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "",
+        "place": "",
+        "note": "LEGO sets reportedly scheduled for early 2027",
+        "sources": [
+          {
+            "host": "notebookcheck.net",
+            "url": "https://www.notebookcheck.net/Details-about-the-upcoming-LEGO-Harry-Potter-sets-have-leaked.1456730.0.html",
+            "quote": "New information about the upcoming LEGO Harry Potter sets, reportedly based on the HBO TV series, has recently leaked. They are said to represent several locations from the franchise and are scheduled for early 2027."
           }
         ],
         "status": "reported"
