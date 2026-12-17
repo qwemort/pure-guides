@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-17",
     "facts": [
       {
         "type": "leak",
@@ -936,12 +936,24 @@
       }
     ],
     "threat": {
-      "level": "whispers",
+      "level": "leaking",
       "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
       "first_out": "2026-12-14"
+    },
+    "credits": {
+      "mid": 0,
+      "post": 1,
+      "sources": [
+        {
+          "host": "digitalspy.com",
+          "url": "https://www.digitalspy.com/movies/a74709951/avengers-doomsday-post-credit-scene/"
+        }
+      ],
+      "status": "reported",
+      "checked": "2026-12-17"
     }
   },
   "run": {
