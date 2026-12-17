@@ -674,7 +674,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "facts": [
       {
         "type": "release_country",
@@ -747,10 +747,10 @@
     "threat": {
       "level": "leaking",
       "whispers_from": "2026-11-26",
-      "leaking_from": "2026-12-07",
+      "leaking_from": "2026-12-03",
       "everyone_knows_from": "2026-12-18",
       "all_clear": "2026-12-31",
-      "first_out": "2026-12-09"
+      "first_out": "2026-12-03"
     }
   },
   "run": {
