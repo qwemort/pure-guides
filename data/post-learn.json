@@ -70,7 +70,7 @@
    "kind": "release_soon",
    "key": "release:professor-layton-new-world-of-steam",
    "mention": false,
-   "views": 150
+   "views": 151
   },
   {
    "date": "2026-12-10",
@@ -79,7 +79,7 @@
    "kind": "question",
    "key": "question:2026-12-10",
    "mention": false,
-   "views": 29
+   "views": 30
   },
   {
    "date": "2026-12-11",
@@ -123,7 +123,8 @@
    "text": "18 грудня месники ставлю каву, шо через 3 години після прем'єри на ютубі буде відео «ВІН ПОМЕР?!» з обличчям героя на прев'ю хто бере? 18 числа порахую, хто вгадав",
    "kind": "manual",
    "key": "manual:bet-doomsday-youtube",
-   "mention": true
+   "mention": true,
+   "views": 29
   },
   {
    "date": "2026-12-16",
@@ -135,14 +136,14 @@
   }
  ],
  "weights": {
-  "credits": 0.383,
-  "question": 0.287,
-  "relatable": 0.033,
-  "danger_now": -0.137,
-  "manual": 0.254,
-  "release_soon": 0.03,
-  "weekly_today": -0.152
+  "credits": 0.374,
+  "question": 0.278,
+  "relatable": 0.029,
+  "danger_now": -0.138,
+  "manual": 0.179,
+  "release_soon": 0.023,
+  "weekly_today": -0.153
  },
  "rejected": [],
- "median": 105
+ "median": 108
 }

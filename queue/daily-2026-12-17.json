@@ -1,0 +1,13 @@
+{
+ "threads": "друг, який вже подивився месників:\nя нічого не скажу\nпросто готуйся\nну ти побачиш\nДУЖЕ побачиш\n\nвсе, ясно, хтось помер",
+ "kind": "manual",
+ "key": "manual:friend-just-prepare",
+ "mention": true,
+ "channel": true,
+ "channel_text": "бот у тг пише, з якого дня по фільму вже повно спойлерів і до якої дати краще не лізти в тікток: {link}",
+ "score": 10,
+ "release": null,
+ "auto": true,
+ "daily": true,
+ "created": "2026-12-17T09:00:04.661Z"
+}
