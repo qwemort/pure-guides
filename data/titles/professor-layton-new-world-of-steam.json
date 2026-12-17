@@ -677,6 +677,20 @@
     "checked": "2026-12-17",
     "facts": [
       {
+        "type": "review_embargo",
+        "date": "2026-12-03",
+        "place": "Japan",
+        "note": "First review from Famitsu went live on December 3, 2026.",
+        "sources": [
+          {
+            "host": "nintendolife.com",
+            "url": "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in",
+            "quote": "The very first review from the famous Japanese outlet Famitsu has now officially gone live, and as usual it's delivered an overall score out of 40."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-12-09",
         "place": "United States",

@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "facts": [
       {
         "type": "merch_leak",
@@ -725,9 +725,14 @@
             "host": "cfjctoday.com",
             "url": "https://cfjctoday.com/2026/12/01/dune-part-three-world-premiere-postponed-due-to-l-a-flood-warnings/",
             "quote": "The event, originally scheduled for Tuesday at TCL Chinese Theatre in Hollywood, will now take place Wednesday, December 2."
+          },
+          {
+            "host": "english.mathrubhumi.com",
+            "url": "https://english.mathrubhumi.com/movies-music/news/dune-3-first-reactions-robert-pattinson-steals-the-show-timothee-chalamet-and-zendaya-earn-praise-lnlgkgnh",
+            "quote": "‘Dune: Part Three’ has received its first reactions following its world premiere at the TCL Chinese Theatre in Los Angeles on December 2."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "world_premiere",
@@ -781,9 +786,14 @@
             "host": "english.mathrubhumi.com",
             "url": "https://english.mathrubhumi.com/movies-music/news/dune-3-first-reactions-robert-pattinson-steals-the-show-timothee-chalamet-and-zendaya-earn-praise-lnlgkgnh",
             "quote": "Full critics’ reviews are expected after the review embargo lifts on December 9."
+          },
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/332467/20261210/dune-part-three-reviews-split-over-story-not-craft-77-rotten-tomatoes.htm",
+            "quote": "Denis Villeneuve's Dune: Part Three debuted at 77% on Rotten Tomatoes after the review embargo lifted at 5 p.m. ET on Wednesday, December 9"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -928,6 +938,20 @@
       },
       {
         "type": "release_country",
+        "date": "2026-12-16",
+        "place": "Italy",
+        "note": "release in Italy",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q124714245",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
         "date": "2026-12-17",
         "place": "Hungary",
         "note": "release in Hungary",
@@ -978,9 +1002,14 @@
             "host": "bollywoodhungama.com",
             "url": "https://www.bollywoodhungama.com/news/international/dune-part-one-and-dune-part-two-to-re-release-in-india-on-december-4-with-exclusive-preview-of-dune-part-three/",
             "quote": "The film will release in cinemas and IMAX across India on December 18, 2026, in English and Hindi"
+          },
+          {
+            "host": "english.mathrubhumi.com",
+            "url": "https://english.mathrubhumi.com/movies-music/news/dune-3-first-reactions-robert-pattinson-steals-the-show-timothee-chalamet-and-zendaya-earn-praise-lnlgkgnh",
+            "quote": "‘Dune: Part Three’ is scheduled to release in theatres worldwide on December 18, 2026."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
