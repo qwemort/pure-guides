@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-17",
     "facts": [
       {
         "type": "leak",
@@ -936,12 +936,32 @@
       }
     ],
     "threat": {
-      "level": "whispers",
+      "level": "leaking",
       "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
       "first_out": "2026-12-14"
+    },
+    "credits": {
+      "mid": 1,
+      "post": 1,
+      "sources": [
+        {
+          "host": "digitalspy.com",
+          "url": "https://www.digitalspy.com/movies/a74709951/avengers-doomsday-post-credit-scene/"
+        },
+        {
+          "host": "gamerant.com",
+          "url": "https://gamerant.com/avengers-doomsday-infinity-vision-post-credits-scene/"
+        },
+        {
+          "host": "thesun.co.uk",
+          "url": "https://www.thesun.co.uk/tv/41410468/avengers-doomsday-post-credit-scenes/"
+        }
+      ],
+      "status": "confirmed",
+      "checked": "2026-12-17"
     }
   },
   "run": {
