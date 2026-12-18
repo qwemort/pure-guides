@@ -142,6 +142,14 @@
    "kind": "manual",
    "key": "manual:friend-just-prepare",
    "mention": true
+  },
+  {
+   "date": "2026-12-18",
+   "threads_id": "18128749937018589",
+   "text": "я вже втретє за день заходжу в ютуб «тільки глянути шо нового» і втретє закриваю, бо там прев'ю з фіналом дюни ну я ж казав шо не буду капець",
+   "kind": "manual",
+   "key": "manual:yt-three-times",
+   "mention": true
   }
  ],
  "weights": {
