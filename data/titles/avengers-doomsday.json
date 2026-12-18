@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-17",
+    "checked": "2026-12-18",
     "facts": [
       {
         "type": "leak",
@@ -944,20 +944,24 @@
       "first_out": "2026-12-14"
     },
     "credits": {
-      "mid": 0,
+      "mid": 1,
       "post": 1,
       "sources": [
         {
           "host": "digitalspy.com",
           "url": "https://www.digitalspy.com/movies/a74709951/avengers-doomsday-post-credit-scene/"
+        },
+        {
+          "host": "gizmodo.com",
+          "url": "https://gizmodo.com/the-avengers-doomsday-end-credits-scene-wont-be-in-every-theater-2000853260"
         }
       ],
-      "status": "reported",
-      "checked": "2026-12-17"
+      "status": "confirmed",
+      "checked": "2026-12-18"
     }
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
     "source": "wikidata"
   }
