@@ -43,7 +43,7 @@
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
    "mention": true,
-   "views": 481
+   "views": 482
   },
   {
    "date": "2026-12-04",
@@ -124,7 +124,7 @@
    "kind": "manual",
    "key": "manual:bet-doomsday-youtube",
    "mention": true,
-   "views": 29
+   "views": 30
   },
   {
    "date": "2026-12-16",
@@ -132,7 +132,8 @@
    "text": "18 грудня в один день месники і дюна 3 тобто або дивишся обидва за день і виходиш з кіно з болем в сраці або тиждень живеш в інтернеті як сапер",
    "kind": "manual",
    "key": "manual:sapper-doomsday-dune",
-   "mention": true
+   "mention": true,
+   "views": 125
   },
   {
    "date": "2026-12-17",
@@ -148,7 +149,7 @@
   "question": 0.278,
   "relatable": 0.029,
   "danger_now": -0.138,
-  "manual": 0.179,
+  "manual": 0.165,
   "release_soon": 0.023,
   "weekly_today": -0.153
  },
