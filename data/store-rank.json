@@ -23284,6 +23284,12 @@
       "rating": "0.0"
      },
      {
+      "id": "pojiihbjgalgphlhbaoekglhoicdippl",
+      "name": "Video Veil — Timed Video Covers",
+      "users": "",
+      "rating": "0.0"
+     },
+     {
       "id": "dkepojnidpmbdihncgnfkoicnaidogpi",
       "name": "HideIt",
       "users": "",
@@ -23298,12 +23304,6 @@
      {
       "id": "mahaapdhmlmbgdpkmhhkfcfljhjbgkfp",
       "name": "Agent Monkey",
-      "users": "",
-      "rating": "0.0"
-     },
-     {
-      "id": "lakilkmdbkilmnabpjpngohpdihoelai",
-      "name": "FeedRule",
       "users": "",
       "rating": "0.0"
      }
@@ -23479,16 +23479,16 @@
       "rating": "5.0"
      },
      {
-      "id": "ghblpkpgmoelfodoplcdipaopmhfnmbl",
-      "name": "YouTube Spoiler Blocker",
-      "users": "",
-      "rating": "5.0"
-     },
-     {
       "id": "ajbibacfgfmalccemahijcnibimcnckm",
       "name": "GTA VI Spoiler Shield - Custom Keyword Filter",
       "users": "",
       "rating": "0.0"
+     },
+     {
+      "id": "ghblpkpgmoelfodoplcdipaopmhfnmbl",
+      "name": "YouTube Spoiler Blocker",
+      "users": "",
+      "rating": "5.0"
      },
      {
       "id": "gajcifjihldpaegdcnfdcjdjflgkiokc",
@@ -23503,10 +23503,10 @@
       "rating": "5.0"
      },
      {
-      "id": "bfalmejlnbglgegfohjmknkahghbmdpp",
-      "name": "Spoiler Shield",
+      "id": "dglgbepdhdpfihbiklibdcecpadcdcln",
+      "name": "Hide Spoilers: Block & Blur Spoilers",
       "users": "",
-      "rating": "0.0"
+      "rating": "5.0"
      }
     ]
    },
@@ -23558,6 +23558,12 @@
       "rating": "4.4"
      },
      {
+      "id": "apaamghhdnbmfbpifaibbokcnclcfbmg",
+      "name": "No Spoilers for GTA 6 - GTA VI Spoiler & Leak Blocker",
+      "users": "",
+      "rating": "5.0"
+     },
+     {
       "id": "knllbjmieejiihihaecdhamhcfadaadc",
       "name": "Twitch && Youtube spoiler-free",
       "users": "",
@@ -23566,12 +23572,6 @@
      {
       "id": "dglgbepdhdpfihbiklibdcecpadcdcln",
       "name": "Hide Spoilers: Block & Blur Spoilers",
-      "users": "",
-      "rating": "5.0"
-     },
-     {
-      "id": "lfeppohidgccmmihcmnpmohefpgnlfkl",
-      "name": "NoSpoilers",
       "users": "",
       "rating": "5.0"
      }
@@ -23747,6 +23747,12 @@
       "rating": "5.0"
      },
      {
+      "id": "ghblpkpgmoelfodoplcdipaopmhfnmbl",
+      "name": "YouTube Spoiler Blocker",
+      "users": "",
+      "rating": "5.0"
+     },
+     {
       "id": "djcpdelddgalfpbclakajffmfgbnpabo",
       "name": "YouTube Spoiler Blocker",
       "users": "",
@@ -23759,20 +23765,14 @@
       "rating": "3.0"
      },
      {
-      "id": "enafghmicnjmnebfmcnklceanlbpfolo",
-      "name": "Spoiler Shield",
-      "users": "",
-      "rating": "0.0"
-     },
-     {
       "id": "ipkiddebhlbpmkjmenacgjhebdboejaf",
       "name": "SpoilerBlock for YouTube",
       "users": "",
       "rating": "0.0"
      },
      {
-      "id": "biebcephpodngpmklmpelbpmefpgpeea",
-      "name": "YouTube Spoiler Blocker",
+      "id": "enafghmicnjmnebfmcnklceanlbpfolo",
+      "name": "Spoiler Shield",
       "users": "",
       "rating": "0.0"
      }
@@ -23826,16 +23826,16 @@
       "rating": "0.0"
      },
      {
-      "id": "biebcephpodngpmklmpelbpmefpgpeea",
-      "name": "YouTube Spoiler Blocker",
-      "users": "",
-      "rating": "0.0"
-     },
-     {
       "id": "lamohgmflgjjahpncbdbinocopikappa",
       "name": "Hide YouTube Time",
       "users": "",
       "rating": "5.0"
+     },
+     {
+      "id": "biebcephpodngpmklmpelbpmefpgpeea",
+      "name": "YouTube Spoiler Blocker",
+      "users": "",
+      "rating": "0.0"
      },
      {
       "id": "egkhkmhcfiekpcagdmgkehmodiniglck",
@@ -23936,6 +23936,12 @@
       "rating": "4.5"
      },
      {
+      "id": "apaamghhdnbmfbpifaibbokcnclcfbmg",
+      "name": "No Spoilers for GTA 6 - GTA VI Spoiler & Leak Blocker",
+      "users": "",
+      "rating": "5.0"
+     },
+     {
       "id": "kdfobmiledbcilmbfkkhakifnlgdcjhp",
       "name": "No Spoiler for GTA VI",
       "users": "",
@@ -23954,28 +23960,22 @@
       "rating": "0.0"
      },
      {
-      "id": "apaamghhdnbmfbpifaibbokcnclcfbmg",
-      "name": "No Spoilers for GTA 6 - GTA VI Spoiler & Leak Blocker",
-      "users": "",
-      "rating": "5.0"
-     },
-     {
       "id": "ielpokmhonjhamkandomcpbeddlkhdff",
       "name": "GTA 6 Anti-Spoiler",
       "users": "",
       "rating": "0.0"
      },
      {
-      "id": "jnbamieaacddlfcoanmbkclnpoafhmie",
-      "name": "ElementHider: Hide Content & Spoilers",
-      "users": "",
-      "rating": "4.4"
-     },
-     {
       "id": "bdoaaoleoaidnfjfhcoehkiakhlfbicb",
       "name": "Spoiler Blocker for GTA 6",
       "users": "",
       "rating": "4.7"
+     },
+     {
+      "id": "jnbamieaacddlfcoanmbkclnpoafhmie",
+      "name": "ElementHider: Hide Content & Spoilers",
+      "users": "",
+      "rating": "4.4"
      }
     ]
    },
@@ -24009,6 +24009,12 @@
       "rating": "4.5"
      },
      {
+      "id": "apaamghhdnbmfbpifaibbokcnclcfbmg",
+      "name": "No Spoilers for GTA 6 - GTA VI Spoiler & Leak Blocker",
+      "users": "",
+      "rating": "5.0"
+     },
+     {
       "id": "bdoaaoleoaidnfjfhcoehkiakhlfbicb",
       "name": "Spoiler Blocker for GTA 6",
       "users": "",
@@ -24037,12 +24043,6 @@
       "name": "Spoiler Blocker",
       "users": "",
       "rating": "0.0"
-     },
-     {
-      "id": "apaamghhdnbmfbpifaibbokcnclcfbmg",
-      "name": "No Spoilers for GTA 6 - GTA VI Spoiler & Leak Blocker",
-      "users": "",
-      "rating": "5.0"
      }
     ]
    }
