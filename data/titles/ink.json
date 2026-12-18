@@ -140,13 +140,13 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-02",
-        "place": "Venice International Film Festival",
-        "note": "World premiere at the Venice International Film Festival",
+        "place": "Venice Film Festival",
+        "note": "World premiere at Venice Film Festival",
         "sources": [
           {
             "host": "theweek.in",

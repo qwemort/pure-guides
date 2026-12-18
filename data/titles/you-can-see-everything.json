@@ -134,6 +134,34 @@
     "checked": "2026-12-18",
     "facts": [
       {
+        "type": "world_premiere",
+        "date": "2026-09-06",
+        "place": "Telluride Film Festival",
+        "note": "Surprise world premiere at the Telluride Film Festival",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
+            "quote": "following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-10-16",
+        "place": "United States",
+        "note": "Theatrical release in North America",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
+            "quote": "You Can See Everything is releasing on October 16."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-11-06",
         "place": "Poland",

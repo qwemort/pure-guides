@@ -145,18 +145,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-18",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-04",
         "place": "Telluride Film Festival",
-        "note": "World premiere at the Telluride Film Festival",
+        "note": "Elsinore had its world premiere at the Telluride Film Festival.",
         "sources": [
           {
             "host": "deadline.com",
             "url": "https://deadline.com/2026/09/telluride-film-festival-lineup-elsinore-the-debut-premieres-1237062950/",
-            "quote": "Making its world premiere in the Rockies will be Focus' anticipated Elsinore starring Andrew Scott playing Scottish actor Ian Charleson facing the fight of his life against AIDS as he prepares to play Hamlet at the National Theatre in Londo"
+            "quote": "Making its world premiere in the Rockies will be Focus' anticipated Elsinore starring Andrew Scott"
           }
         ],
         "status": "reported"
@@ -165,12 +165,12 @@
         "type": "early_screening",
         "date": "2026-10-07",
         "place": "London Film Festival",
-        "note": "Screened as the opening film at the London Film Festival",
+        "note": "The film had its European premiere at the BFI London Film Festival.",
         "sources": [
           {
-            "host": "deadline.com",
-            "url": "https://deadline.com/2026/10/london-film-festival-elsinore-homecoming-screening-opening-1237147810/",
-            "quote": "The 2026 BFI London Film Festival opened Wednesday evening with a passionate homecoming screening of Simon Stone’s buzzy awards season frontrunner Elsinore"
+            "host": "digitalspy.com",
+            "url": "https://www.digitalspy.com/movies/a73772080/elsinore-review-andrew-scott/",
+            "quote": "It will receive its European premiere at the BFI London Film Festival on 7 October."
           }
         ],
         "status": "reported"

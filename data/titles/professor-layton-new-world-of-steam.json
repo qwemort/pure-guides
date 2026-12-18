@@ -674,7 +674,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-17",
+    "checked": "2026-12-18",
     "facts": [
       {
         "type": "review_embargo",
@@ -756,10 +756,24 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "",
+        "place": "",
+        "note": "Soundtrack selection digital pre-order bonus announced",
+        "sources": [
+          {
+            "host": "dlcompare.com",
+            "url": "https://www.dlcompare.com/gaming-news/professor-layton-and-the-new-world-of-steam-launch-day-guide",
+            "quote": "an 11-track Layton Series Soundtrack Selection available as a digital pre-order bonus."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
-      "level": "leaking",
+      "level": "everyone_knows",
       "whispers_from": "2026-11-26",
       "leaking_from": "2026-12-03",
       "everyone_knows_from": "2026-12-18",

@@ -721,7 +721,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-18",
     "facts": [
       {
         "type": "merch_leak",
@@ -733,6 +733,20 @@
             "host": "notebookcheck.net",
             "url": "https://www.notebookcheck.net/Details-about-the-upcoming-LEGO-Harry-Potter-sets-have-leaked.1456730.0.html",
             "quote": "New information about the upcoming LEGO Harry Potter sets, reportedly based on the HBO TV series, has recently leaked."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-12-16",
+        "place": "London, United Kingdom",
+        "note": "World premiere held in London's Leicester Square.",
+        "sources": [
+          {
+            "host": "ibtimes.sg",
+            "url": "https://www.ibtimes.sg/passing-wand-what-daniel-radcliffe-told-new-harry-potter-star-dominic-mclaughlin-ahead-hbo-97649",
+            "quote": "At the world premiere of Harry Potter and the Philosopher's Stone in London's Leicester Square on Dec. 16, McLaughlin described his meeting with Radcliffe as a positive experience."
           }
         ],
         "status": "reported"
@@ -800,12 +814,12 @@
       }
     ],
     "threat": {
-      "level": "whispers",
+      "level": "leaking",
       "whispers_from": "2026-12-11",
-      "leaking_from": "2026-12-18",
+      "leaking_from": "2026-12-16",
       "everyone_knows_from": "2027-01-02",
       "all_clear": "2027-01-15",
-      "first_out": "2026-12-18"
+      "first_out": "2026-12-16"
     },
     "weekly": {
       "official_day": "sunday",
