@@ -957,7 +957,7 @@
     }
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
     "source": "wikidata"
   }
