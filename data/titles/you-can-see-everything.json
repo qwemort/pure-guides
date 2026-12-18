@@ -131,36 +131,8 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-17",
+    "checked": "2026-12-18",
     "facts": [
-      {
-        "type": "world_premiere",
-        "date": "2026-09-06",
-        "place": "Telluride Film Festival",
-        "note": "Surprise world premiere at the Telluride Film Festival",
-        "sources": [
-          {
-            "host": "sundayguardianlive.com",
-            "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
-            "quote": "A24 released the full trailer following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-10-16",
-        "place": "United States",
-        "note": "Theatrical release in most markets",
-        "sources": [
-          {
-            "host": "bollywoodhungama.com",
-            "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-you-cannot-see-everything-in-you-can-see-everything-cbfc-censors-12-seconds-nudity-visual-despite-a-certificate/",
-            "quote": "You Can See Everything was released theatrically in most markets on October 16"
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "release_country",
         "date": "2026-11-06",
@@ -232,6 +204,20 @@
         "date": "2026-11-20",
         "place": "Ireland",
         "note": "release in Ireland",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q141336617",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-20",
+        "place": "Republic of Ireland",
+        "note": "release in Republic of Ireland",
         "sources": [
           {
             "host": "wikidata.org",

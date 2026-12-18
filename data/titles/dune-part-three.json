@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-17",
+    "checked": "2026-12-18",
     "facts": [
       {
         "type": "merch_leak",
@@ -952,6 +952,20 @@
       },
       {
         "type": "release_country",
+        "date": "2026-12-16",
+        "place": "Sweden",
+        "note": "Theatrical premiere in Sweden",
+        "sources": [
+          {
+            "host": "techtimes.com",
+            "url": "https://www.techtimes.com/articles/332467/20261210/dune-part-three-reviews-split-over-story-not-craft-77-rotten-tomatoes.htm",
+            "quote": "Dune: Part Three opens in several international markets on Wednesday, December 16, including a Swedish premiere"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
         "date": "2026-12-17",
         "place": "Hungary",
         "note": "release in Hungary",
@@ -1095,10 +1109,30 @@
       "everyone_knows_from": "2026-12-26",
       "all_clear": "2027-01-08",
       "first_out": "2026-12-02"
+    },
+    "credits": {
+      "mid": 0,
+      "post": 0,
+      "sources": [
+        {
+          "host": "primetimer.com",
+          "url": "https://www.primetimer.com/features/is-there-a-post-credits-scene-in-dune-part-three-explained"
+        },
+        {
+          "host": "yahoo.com",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/dune-does-dune-part-three-130017243.html"
+        },
+        {
+          "host": "tribune.com.pk",
+          "url": "https://tribune.com.pk/story/2646032/does-dune-part-three-have-a-post-credits-scene-what-viewers-need-to-know"
+        }
+      ],
+      "status": "confirmed",
+      "checked": "2026-12-18"
     }
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
     "source": "wikidata"
   }
