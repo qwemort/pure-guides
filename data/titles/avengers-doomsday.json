@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-19",
     "facts": [
       {
         "type": "leak",
@@ -944,20 +944,24 @@
       "first_out": "2026-12-14"
     },
     "credits": {
-      "mid": 1,
+      "mid": 0,
       "post": 1,
       "sources": [
         {
-          "host": "digitalspy.com",
-          "url": "https://www.digitalspy.com/movies/a74709951/avengers-doomsday-post-credit-scene/"
+          "host": "deadline.com",
+          "url": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/"
         },
         {
-          "host": "gizmodo.com",
-          "url": "https://gizmodo.com/the-avengers-doomsday-end-credits-scene-wont-be-in-every-theater-2000853260"
+          "host": "yahoo.com",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-post-credits-scene-144500981.html"
+        },
+        {
+          "host": "justjared.com",
+          "url": "https://www.justjared.com/2026/12/17/what-happens-in-avengers-doomsday-end-credits-scenes-spoilers-for-two-scenes-revealed/"
         }
       ],
       "status": "confirmed",
-      "checked": "2026-12-18"
+      "checked": "2026-12-19"
     }
   },
   "run": {
