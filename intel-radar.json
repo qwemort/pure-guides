@@ -10,7 +10,7 @@
   },
   "fandomwire.com": {
    "hit": 84,
-   "seen": 233,
+   "seen": 236,
    "kinds": {
     "series": 81,
     "game": 2,
@@ -19,25 +19,25 @@
    "last": "2026-12-14"
   },
   "comicbook.com": {
-   "hit": 57,
-   "seen": 147,
+   "hit": 58,
+   "seen": 148,
    "kinds": {
-    "series": 57
+    "series": 58
    },
    "last": "2026-12-19"
   },
   "yahoo.com": {
-   "hit": 85,
-   "seen": 437,
+   "hit": 86,
+   "seen": 441,
    "kinds": {
     "series": 32,
-    "film": 53
+    "film": 54
    },
    "last": "2026-12-19"
   },
   "polygon.com": {
    "hit": 5,
-   "seen": 54,
+   "seen": 55,
    "kinds": {
     "series": 5
    },
@@ -58,7 +58,7 @@
   },
   "superherohype.com": {
    "hit": 50,
-   "seen": 133,
+   "seen": 134,
    "kinds": {
     "series": 22,
     "film": 28
@@ -67,7 +67,7 @@
   },
   "happygamer.com": {
    "hit": 46,
-   "seen": 131,
+   "seen": 133,
    "kinds": {
     "series": 13,
     "game": 33
@@ -114,10 +114,10 @@
    "last": "2026-12-14"
   },
   "aol.com": {
-   "hit": 90,
-   "seen": 222,
+   "hit": 91,
+   "seen": 223,
    "kinds": {
-    "series": 90
+    "series": 91
    },
    "last": "2026-12-19"
   },
@@ -166,32 +166,32 @@
    "last": "2026-12-04"
   },
   "collider.com": {
-   "hit": 32,
-   "seen": 112,
+   "hit": 33,
+   "seen": 116,
    "kinds": {
     "series": 13,
-    "film": 19
+    "film": 20
    },
    "last": "2026-12-19"
   },
   "fictionhorizon.com": {
    "hit": 0,
-   "seen": 31,
+   "seen": 32,
    "kinds": {}
   },
   "gram.pl": {
    "hit": 15,
-   "seen": 62,
+   "seen": 63,
    "kinds": {
     "film": 15
    },
    "last": "2026-12-07"
   },
   "digitalspy.com": {
-   "hit": 83,
-   "seen": 162,
+   "hit": 87,
+   "seen": 171,
    "kinds": {
-    "film": 83
+    "film": 87
    },
    "last": "2026-12-19"
   },
@@ -230,16 +230,16 @@
    "last": "2026-12-11"
   },
   "bollywoodhungama.com": {
-   "hit": 58,
-   "seen": 112,
+   "hit": 60,
+   "seen": 121,
    "kinds": {
-    "film": 58
+    "film": 60
    },
    "last": "2026-12-19"
   },
   "absolutegeeks.com": {
    "hit": 33,
-   "seen": 64,
+   "seen": 65,
    "kinds": {
     "film": 33
    },
@@ -257,7 +257,7 @@
   },
   "mashable.com": {
    "hit": 16,
-   "seen": 68,
+   "seen": 70,
    "kinds": {
     "game": 16
    },
@@ -270,7 +270,7 @@
   },
   "justjared.com": {
    "hit": 5,
-   "seen": 47,
+   "seen": 48,
    "kinds": {
     "series": 5
    },
@@ -283,7 +283,7 @@
   },
   "forbes.com": {
    "hit": 2,
-   "seen": 76,
+   "seen": 77,
    "kinds": {
     "game": 2
    },
@@ -300,13 +300,13 @@
    "kinds": {}
   },
   "notebookcheck.net": {
-   "hit": 31,
-   "seen": 65,
+   "hit": 32,
+   "seen": 67,
    "kinds": {
-    "series": 28,
+    "series": 29,
     "game": 3
    },
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "dsogaming.com": {
    "hit": 7,
@@ -335,17 +335,17 @@
    "last": "2026-12-14"
   },
   "theweek.in": {
-   "hit": 115,
-   "seen": 224,
+   "hit": 119,
+   "seen": 238,
    "kinds": {
-    "series": 78,
-    "film": 37
+    "series": 80,
+    "film": 39
    },
    "last": "2026-12-19"
   },
   "fanbolt.com": {
    "hit": 31,
-   "seen": 89,
+   "seen": 90,
    "kinds": {
     "series": 17,
     "film": 14
@@ -359,7 +359,7 @@
   },
   "firstshowing.net": {
    "hit": 5,
-   "seen": 30,
+   "seen": 32,
    "kinds": {
     "series": 5
    },
@@ -434,17 +434,17 @@
    "last": "2026-12-16"
   },
   "deadline.com": {
-   "hit": 58,
-   "seen": 192,
+   "hit": 60,
+   "seen": 198,
    "kinds": {
     "series": 28,
-    "film": 30
+    "film": 32
    },
    "last": "2026-12-19"
   },
   "pagesix.com": {
    "hit": 0,
-   "seen": 25,
+   "seen": 26,
    "kinds": {}
   },
   "primetimer.com": {
@@ -490,7 +490,7 @@
   },
   "gosugamers.net": {
    "hit": 2,
-   "seen": 31,
+   "seen": 32,
    "kinds": {
     "game": 2
    },
@@ -502,10 +502,10 @@
    "kinds": {}
   },
   "tbreak.com": {
-   "hit": 62,
-   "seen": 124,
+   "hit": 63,
+   "seen": 125,
    "kinds": {
-    "film": 32,
+    "film": 33,
     "series": 30
    },
    "last": "2026-12-19"
@@ -520,10 +520,10 @@
    "last": "2026-12-14"
   },
   "maxblizz.com": {
-   "hit": 55,
-   "seen": 111,
+   "hit": 56,
+   "seen": 112,
    "kinds": {
-    "film": 55
+    "film": 56
    },
    "last": "2026-12-19"
   },
@@ -558,10 +558,10 @@
    "last": "2026-12-14"
   },
   "sundayguardianlive.com": {
-   "hit": 44,
-   "seen": 86,
+   "hit": 45,
+   "seen": 87,
    "kinds": {
-    "film": 30,
+    "film": 31,
     "series": 9,
     "game": 5
    },
@@ -631,7 +631,7 @@
   },
   "25yearslatersite.com": {
    "hit": 34,
-   "seen": 66,
+   "seen": 68,
    "kinds": {
     "film": 34
    },
@@ -654,7 +654,7 @@
   },
   "broadwayworld.com": {
    "hit": 56,
-   "seen": 156,
+   "seen": 162,
    "kinds": {
     "film": 55,
     "series": 1
@@ -667,25 +667,25 @@
    "kinds": {}
   },
   "deseret.com": {
-   "hit": 75,
-   "seen": 149,
+   "hit": 77,
+   "seen": 151,
    "kinds": {
     "film": 23,
-    "series": 52
+    "series": 54
    },
    "last": "2026-12-19"
   },
   "gematsu.com": {
-   "hit": 44,
-   "seen": 124,
+   "hit": 45,
+   "seen": 127,
    "kinds": {
-    "game": 44
+    "game": 45
    },
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "gamingbolt.com": {
    "hit": 2,
-   "seen": 31,
+   "seen": 33,
    "kinds": {
     "game": 2
    },
@@ -715,10 +715,10 @@
    "kinds": {}
   },
   "variety.com": {
-   "hit": 51,
-   "seen": 253,
+   "hit": 52,
+   "seen": 259,
    "kinds": {
-    "film": 46,
+    "film": 47,
     "series": 4,
     "game": 1
    },
@@ -731,17 +731,17 @@
   },
   "courant.com": {
    "hit": 0,
-   "seen": 25,
+   "seen": 26,
    "kinds": {}
   },
   "hola.com": {
    "hit": 0,
-   "seen": 23,
+   "seen": 24,
    "kinds": {}
   },
   "film-book.com": {
    "hit": 3,
-   "seen": 9,
+   "seen": 10,
    "kinds": {
     "film": 3
    },
@@ -768,10 +768,10 @@
    "kinds": {}
   },
   "english.mathrubhumi.com": {
-   "hit": 33,
-   "seen": 65,
+   "hit": 34,
+   "seen": 66,
    "kinds": {
-    "film": 33
+    "film": 34
    },
    "last": "2026-12-19"
   },
@@ -804,10 +804,10 @@
    "last": "2026-11-29"
   },
   "whats-on-netflix.com": {
-   "hit": 15,
-   "seen": 39,
+   "hit": 16,
+   "seen": 40,
    "kinds": {
-    "film": 15
+    "film": 16
    },
    "last": "2026-12-19"
   },
@@ -828,7 +828,7 @@
   },
   "note.com": {
    "hit": 28,
-   "seen": 146,
+   "seen": 149,
    "kinds": {
     "series": 15,
     "game": 13
@@ -842,7 +842,7 @@
   },
   "techtimes.com": {
    "hit": 25,
-   "seen": 50,
+   "seen": 51,
    "kinds": {
     "series": 14,
     "film": 11
@@ -855,20 +855,20 @@
    "kinds": {}
   },
   "travel.yahoo.com": {
-   "hit": 31,
-   "seen": 60,
+   "hit": 32,
+   "seen": 63,
    "kinds": {
-    "film": 31
+    "film": 32
    },
    "last": "2026-12-19"
   },
   "thedirect.com": {
-   "hit": 23,
-   "seen": 49,
+   "hit": 24,
+   "seen": 50,
    "kinds": {
-    "series": 23
+    "series": 24
    },
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "wdwnt.com": {
    "hit": 0,
@@ -877,7 +877,7 @@
   },
   "in.ign.com": {
    "hit": 32,
-   "seen": 85,
+   "seen": 86,
    "kinds": {
     "series": 32
    },
@@ -908,7 +908,7 @@
   },
   "outlookindia.com": {
    "hit": 18,
-   "seen": 40,
+   "seen": 41,
    "kinds": {
     "series": 18
    },
@@ -938,16 +938,16 @@
    "kinds": {}
   },
   "space.com": {
-   "hit": 23,
-   "seen": 50,
+   "hit": 25,
+   "seen": 52,
    "kinds": {
-    "series": 23
+    "series": 25
    },
-   "last": "2026-12-17"
+   "last": "2026-12-19"
   },
   "en.softonic.com": {
    "hit": 0,
-   "seen": 29,
+   "seen": 30,
    "kinds": {}
   },
   "telegraphindia.com": {
@@ -1035,7 +1035,7 @@
   },
   "thewrap.com": {
    "hit": 5,
-   "seen": 23,
+   "seen": 25,
    "kinds": {
     "film": 5
    },
@@ -1110,7 +1110,7 @@
   },
   "kcrw.com": {
    "hit": 0,
-   "seen": 25,
+   "seen": 26,
    "kinds": {}
   },
   "msn.com": {
@@ -1160,7 +1160,7 @@
   },
   "hollywoodreporter.com": {
    "hit": 3,
-   "seen": 27,
+   "seen": 28,
    "kinds": {
     "series": 2,
     "film": 1
@@ -1198,11 +1198,11 @@
    "kinds": {}
   },
   "readersfusion.com": {
-   "hit": 15,
-   "seen": 30,
+   "hit": 18,
+   "seen": 36,
    "kinds": {
-    "series": 5,
-    "film": 10
+    "series": 6,
+    "film": 12
    },
    "last": "2026-12-19"
   },
@@ -1277,7 +1277,7 @@
   },
   "cfjctoday.com": {
    "hit": 28,
-   "seen": 60,
+   "seen": 61,
    "kinds": {
     "film": 28
    },
@@ -1356,7 +1356,7 @@
   },
   "ua.news": {
    "hit": 17,
-   "seen": 39,
+   "seen": 40,
    "kinds": {
     "series": 17
    },
@@ -1364,7 +1364,7 @@
   },
   "television.mxdwn.com": {
    "hit": 3,
-   "seen": 28,
+   "seen": 29,
    "kinds": {
     "series": 3
    },
@@ -1387,17 +1387,17 @@
   },
   "sortiraparis.com": {
    "hit": 12,
-   "seen": 48,
+   "seen": 49,
    "kinds": {
     "game": 12
    },
    "last": "2026-12-17"
   },
   "glamsham.com": {
-   "hit": 25,
-   "seen": 50,
+   "hit": 26,
+   "seen": 51,
    "kinds": {
-    "film": 25
+    "film": 26
    },
    "last": "2026-12-19"
   },
@@ -1460,11 +1460,11 @@
    "kinds": {}
   },
   "ibtimes.sg": {
-   "hit": 53,
-   "seen": 103,
+   "hit": 56,
+   "seen": 110,
    "kinds": {
-    "film": 50,
-    "series": 3
+    "film": 52,
+    "series": 4
    },
    "last": "2026-12-19"
   },
@@ -1590,7 +1590,7 @@
   },
   "sg.news.yahoo.com": {
    "hit": 4,
-   "seen": 30,
+   "seen": 31,
    "kinds": {
     "film": 4
    },
@@ -1608,7 +1608,7 @@
   },
   "indiewire.com": {
    "hit": 0,
-   "seen": 3,
+   "seen": 4,
    "kinds": {}
   },
   "vogue.com": {
@@ -1681,23 +1681,23 @@
   },
   "analyticsinsight.net": {
    "hit": 5,
-   "seen": 24,
+   "seen": 25,
    "kinds": {
     "series": 5
    },
    "last": "2026-12-17"
   },
   "techcrunch.com": {
-   "hit": 19,
-   "seen": 39,
+   "hit": 21,
+   "seen": 41,
    "kinds": {
-    "film": 19
+    "film": 21
    },
    "last": "2026-12-19"
   },
   "news.anibu.jp": {
    "hit": 0,
-   "seen": 37,
+   "seen": 39,
    "kinds": {}
   },
   "weareresonate.com": {
@@ -1738,7 +1738,7 @@
   },
   "dlcompare.com": {
    "hit": 15,
-   "seen": 37,
+   "seen": 39,
    "kinds": {
     "game": 15
    },
@@ -1760,12 +1760,12 @@
    "kinds": {}
   },
   "nintendolife.com": {
-   "hit": 15,
-   "seen": 34,
+   "hit": 16,
+   "seen": 35,
    "kinds": {
-    "game": 15
+    "game": 16
    },
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "indianexpress.com": {
    "hit": 0,
@@ -1794,7 +1794,7 @@
   },
   "sweetyhigh.com": {
    "hit": 2,
-   "seen": 20,
+   "seen": 21,
    "kinds": {
     "series": 2
    },
@@ -1802,7 +1802,7 @@
   },
   "9to5mac.com": {
    "hit": 2,
-   "seen": 20,
+   "seen": 21,
    "kinds": {
     "series": 2
    },
@@ -1830,7 +1830,7 @@
   },
   "inverse.com": {
    "hit": 2,
-   "seen": 19,
+   "seen": 20,
    "kinds": {
     "series": 2
    },
@@ -1876,10 +1876,10 @@
    "kinds": {}
   },
   "marvel.com": {
-   "hit": 13,
-   "seen": 31,
+   "hit": 14,
+   "seen": 32,
    "kinds": {
-    "film": 13
+    "film": 14
    },
    "last": "2026-12-19"
   },
@@ -1894,10 +1894,10 @@
    "kinds": {}
   },
   "dreadcentral.com": {
-   "hit": 9,
-   "seen": 22,
+   "hit": 10,
+   "seen": 24,
    "kinds": {
-    "film": 9
+    "film": 10
    },
    "last": "2026-12-19"
   },
@@ -1908,7 +1908,7 @@
   },
   "baltimoresun.com": {
    "hit": 1,
-   "seen": 13,
+   "seen": 14,
    "kinds": {
     "film": 1
    },
@@ -1939,7 +1939,7 @@
   },
   "tierragamer.com": {
    "hit": 1,
-   "seen": 11,
+   "seen": 12,
    "kinds": {
     "game": 1
    },
@@ -1977,7 +1977,7 @@
   },
   "ca.news.yahoo.com": {
    "hit": 1,
-   "seen": 11,
+   "seen": 12,
    "kinds": {
     "film": 1
    },
@@ -2199,7 +2199,7 @@
   },
   "fox21news.com": {
    "hit": 0,
-   "seen": 1,
+   "seen": 2,
    "kinds": {}
   },
   "ebony.com": {
@@ -2259,7 +2259,7 @@
   },
   "azfamily.com": {
    "hit": 0,
-   "seen": 3,
+   "seen": 4,
    "kinds": {}
   },
   "shiftdelete.net": {
@@ -2283,16 +2283,16 @@
    "kinds": {}
   },
   "koreaherald.com": {
-   "hit": 1,
-   "seen": 1,
+   "hit": 2,
+   "seen": 4,
    "kinds": {
-    "film": 1
+    "film": 2
    },
    "last": "2026-12-19"
   },
   "consequence.net": {
    "hit": 1,
-   "seen": 1,
+   "seen": 2,
    "kinds": {
     "film": 1
    },
@@ -2357,27 +2357,57 @@
    "hit": 0,
    "seen": 1,
    "kinds": {}
+  },
+  "financefeeds.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "ft.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "abc.net.au": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "dailysabah.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "rottentomatoes.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
+  },
+  "goodereader.com": {
+   "hit": 0,
+   "seen": 1,
+   "kinds": {}
   }
  },
  "queries": {
   "game": {
    "\"{name}\" release date": {
-    "runs": 63,
-    "hits": 70,
+    "runs": 64,
+    "hits": 71,
     "origin": "base"
    },
    "\"{name}\" leak": {
-    "runs": 63,
+    "runs": 64,
     "hits": 13,
     "origin": "base"
    },
    "\"{name}\" review embargo": {
-    "runs": 63,
+    "runs": 64,
     "hits": 41,
     "origin": "base"
    },
    "\"{name}\" PC release": {
-    "runs": 63,
+    "runs": 64,
     "hits": 28,
     "origin": "base"
    },
@@ -2387,27 +2417,27 @@
     "origin": "base"
    },
    "\"{name}\" release date timezone time": {
-    "runs": 45,
+    "runs": 46,
     "hits": 1,
     "origin": "ai 2026-12-02"
    },
    "\"{name}\" release time zone": {
-    "runs": 45,
+    "runs": 46,
     "hits": 3,
     "origin": "ai 2026-12-03"
    },
    "\"{name}\" preload release time": {
-    "runs": 39,
+    "runs": 40,
     "hits": 6,
     "origin": "ai 2026-12-05"
    },
    "\"{name}\" release date delay window": {
-    "runs": 28,
+    "runs": 29,
     "hits": 4,
     "origin": "ai 2026-12-08"
    },
    "\"{name}\" launch time timezone": {
-    "runs": 26,
+    "runs": 27,
     "hits": 1,
     "origin": "ai 2026-12-08"
    },
@@ -2427,44 +2457,44 @@
     "origin": "ai 2026-12-13"
    },
    "\"{name}\" release date timezone countdown": {
-    "runs": 6,
+    "runs": 7,
     "hits": 0,
     "origin": "ai 2026-12-16"
    },
    "\"{name}\" global launch time zones": {
-    "runs": 4,
+    "runs": 5,
     "hits": 0,
     "origin": "ai 2026-12-17"
    },
    "\"{name}\" global launch schedule timezone": {
-    "runs": 0,
+    "runs": 1,
     "hits": 0,
     "origin": "ai 2026-12-19"
    }
   },
   "film": {
    "\"{name}\" world premiere": {
-    "runs": 250,
-    "hits": 65,
+    "runs": 258,
+    "hits": 66,
     "origin": "base"
    },
    "\"{name}\" review embargo": {
-    "runs": 250,
+    "runs": 258,
     "hits": 53,
     "origin": "base"
    },
    "\"{name}\" UK release date": {
-    "runs": 250,
-    "hits": 120,
+    "runs": 258,
+    "hits": 123,
     "origin": "base"
    },
    "\"{name}\" international release": {
-    "runs": 250,
+    "runs": 258,
     "hits": 56,
     "origin": "base"
    },
    "\"{name}\" leak": {
-    "runs": 250,
+    "runs": 258,
     "hits": 19,
     "origin": "base"
    },
@@ -2474,8 +2504,8 @@
     "origin": "base"
    },
    "\"{name}\" early screenings": {
-    "runs": 250,
-    "hits": 80,
+    "runs": 258,
+    "hits": 82,
     "origin": "base"
    },
    "\"{name}\" LEGO leak": {
@@ -2484,12 +2514,12 @@
     "origin": "base"
    },
    "\"{name}\" release date countries": {
-    "runs": 217,
-    "hits": 15,
+    "runs": 225,
+    "hits": 16,
     "origin": "ai 2026-12-02"
    },
    "\"{name}\" international release date by country": {
-    "runs": 212,
+    "runs": 220,
     "hits": 19,
     "origin": "ai 2026-12-02"
    },
@@ -2499,8 +2529,8 @@
     "origin": "ai 2026-12-08"
    },
    "\"{name}\" world premiere festival date": {
-    "runs": 141,
-    "hits": 19,
+    "runs": 149,
+    "hits": 21,
     "origin": "ai 2026-12-09"
    },
    "\"{name}\" anime movie leak release date": {
@@ -2509,8 +2539,8 @@
     "origin": "ai 2026-12-13"
    },
    "\"{name}\" release date international schedule": {
-    "runs": 88,
-    "hits": 2,
+    "runs": 96,
+    "hits": 3,
     "origin": "ai 2026-12-13"
    },
    "\"{name}\" anime movie release date leaks": {
@@ -2539,11 +2569,16 @@
     "origin": "ai 2026-12-18"
    },
    "\"{name}\" box office release dates international": {
-    "runs": 8,
+    "runs": 16,
     "hits": 1,
     "origin": "ai 2026-12-18"
    },
    "\"{name}\" global theatrical release schedule": {
+    "runs": 8,
+    "hits": 0,
+    "origin": "ai 2026-12-19"
+   },
+   "\"{name}\" international theatrical release dates": {
     "runs": 0,
     "hits": 0,
     "origin": "ai 2026-12-19"
@@ -2561,7 +2596,7 @@
     "origin": "base"
    },
    "\"{name}\" international release": {
-    "runs": 399,
+    "runs": 402,
     "hits": 39,
     "origin": "base"
    },
@@ -2571,7 +2606,7 @@
     "origin": "base"
    },
    "\"{name}\" episode schedule": {
-    "runs": 375,
+    "runs": 376,
     "hits": 27,
     "origin": "base"
    },
@@ -2626,17 +2661,17 @@
     "origin": "ai 2026-11-28"
    },
    "\"{name}\" release schedule": {
-    "runs": 355,
-    "hits": 211,
+    "runs": 358,
+    "hits": 215,
     "origin": "ai 2026-11-29"
    },
    "\"{name}\" premiere date": {
-    "runs": 355,
+    "runs": 358,
     "hits": 54,
     "origin": "ai 2026-11-29"
    },
    "\"{name}\" episode release": {
-    "runs": 355,
+    "runs": 358,
     "hits": 86,
     "origin": "ai 2026-11-29"
    },
@@ -2731,7 +2766,7 @@
     "origin": "ai 2026-12-01"
    },
    "\"{name}\" release schedule time zones": {
-    "runs": 191,
+    "runs": 194,
     "hits": 14,
     "origin": "ai 2026-12-02"
    },
@@ -2806,8 +2841,8 @@
     "origin": "ai 2026-12-09"
    },
    "\"{name}\" release schedule premiere date": {
-    "runs": 112,
-    "hits": 27,
+    "runs": 115,
+    "hits": 29,
     "origin": "ai 2026-12-09"
    },
    "\"{name}\" chapter release day leak": {
@@ -2886,7 +2921,7 @@
     "origin": "ai 2026-12-14"
    },
    "\"{name}\" weekly episode release time": {
-    "runs": 23,
+    "runs": 25,
     "hits": 1,
     "origin": "ai 2026-12-16"
    },
@@ -2901,7 +2936,7 @@
     "origin": "ai 2026-12-16"
    },
    "\"{name}\" production filming schedule leak": {
-    "runs": 15,
+    "runs": 18,
     "hits": 1,
     "origin": "ai 2026-12-16"
    },
@@ -2926,21 +2961,26 @@
     "origin": "ai 2026-12-17"
    },
    "\"{name}\" manga chapter leaks schedule": {
-    "runs": 3,
+    "runs": 6,
     "hits": 0,
     "origin": "ai 2026-12-18"
    },
    "\"{name}\" production casting leak schedule": {
-    "runs": 3,
+    "runs": 6,
     "hits": 0,
     "origin": "ai 2026-12-18"
    },
    "\"{name}\" release date time zones": {
-    "runs": 0,
+    "runs": 3,
     "hits": 0,
     "origin": "ai 2026-12-19"
    },
    "\"{name}\" airing schedule release dates": {
+    "runs": 3,
+    "hits": 0,
+    "origin": "ai 2026-12-19"
+   },
+   "\"{name}\" manga chapter release schedule": {
     "runs": 0,
     "hits": 0,
     "origin": "ai 2026-12-19"
@@ -3013,8 +3053,8 @@
    "urls": [
     "https://www.digitalspy.com/movies/a73821246/avengers-doomsday-earlier-uk-release-date/?pubDate=20260924",
     "https://travel.yahoo.com/news/articles/disney-locks-early-avengers-doomsday-230300857.html",
-    "https://maxblizz.com/avengers-doomsday-plot-leak-magneto-doctor-doom/",
     "https://www.marvel.com/articles/movies/avengers-doomsday-world-premiere-live",
+    "https://maxblizz.com/avengers-doomsday-plot-leak-magneto-doctor-doom/",
     "https://glamsham.com/boc/nboc-international/avengers-doomsday-advance-booking-opens-india-ticket-prices-420/",
     "https://www.koreaherald.com/article/10971504",
     "https://tbreak.com/avengers-doomsday-uae-release-date-tickets-cast/",
@@ -3024,13 +3064,13 @@
   "dune-part-three": {
    "urls": [
     "https://english.mathrubhumi.com/movies-music/news/dune-3-first-reactions-robert-pattinson-steals-the-show-timothee-chalamet-and-zendaya-earn-praise-lnlgkgnh",
-    "https://www.techtimes.com/articles/332467/20261210/dune-part-three-reviews-split-over-story-not-craft-77-rotten-tomatoes.htm",
-    "https://www.ibtimes.sg/dune-3-release-date-when-can-you-watch-it-singapore-us-uk-96988",
     "https://www.bollywoodhungama.com/news/international/dune-part-one-and-dune-part-two-to-re-release-in-india-on-december-4-with-exclusive-preview-of-dune-part-three/",
+    "https://www.readersfusion.com/entertainment/dune-part-three-release-date-cast-runtime-reviews/",
+    "https://www.ibtimes.sg/dune-3-release-date-when-can-you-watch-it-singapore-us-uk-96988",
+    "https://www.techtimes.com/articles/332467/20261210/dune-part-three-reviews-split-over-story-not-craft-77-rotten-tomatoes.htm",
     "https://www.absolutegeeks.com/tv-2/dune-part-three-lands-in-uae-cinemas-before-america-sees-it/",
     "https://consequence.net/2026/12/dune-3-china-screening-canceled-dalai-lama/",
-    "https://cfjctoday.com/2026/12/01/dune-part-three-world-premiere-postponed-due-to-l-a-flood-warnings/",
-    "https://www.readersfusion.com/entertainment/dune-part-three-release-date-cast-runtime-reviews/"
+    "https://cfjctoday.com/2026/12/01/dune-part-three-world-premiere-postponed-due-to-l-a-flood-warnings/"
    ]
   },
   "gta-6": {
@@ -3268,9 +3308,9 @@
     "https://www.deseret.com/entertainment/2026/12/01/harry-potter-hbo-series-release-schedule/",
     "https://www.theweek.in/news/entertainment/2026/10/30/harry-potter-hbo-series-jiohotstar-india-release.html",
     "https://www.ibtimes.sg/passing-wand-what-daniel-radcliffe-told-new-harry-potter-star-dominic-mclaughlin-ahead-hbo-97649",
-    "https://ua.news/en/dovkolo-svitu/hbo-vipustit-pershi-dva-epizodi-serialu-garri-potter-25-grudnia-variety",
     "https://www.notebookcheck.net/Details-about-the-upcoming-LEGO-Harry-Potter-sets-have-leaked.1456730.0.html",
     "https://thedirect.com/article/harry-potter-hbo-lego-dominic-mclaughlin-minifigure",
+    "https://ua.news/en/dovkolo-svitu/hbo-vipustit-pershi-dva-epizodi-serialu-garri-potter-25-grudnia-variety",
     "https://www.superherohype.com/tv/696301-harry-potter-hbo-tv-show-mystery-unexpected-filming-location",
     "https://www.outlookindia.com/art-entertainment/harry-potter-hbo-series-voldermorts-first-look-revealed-heres-netizens-verdict"
    ]
@@ -3289,8 +3329,8 @@
   },
   "professor-layton-new-world-of-steam": {
    "urls": [
-    "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in",
     "https://www.gematsu.com/2026/09/professor-layton-and-the-new-world-of-steam-launches-december-10",
+    "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in",
     "https://www.dlcompare.com/gaming-news/professor-layton-and-the-new-world-of-steam-launch-day-guide",
     "https://happygamer.com/professor-layton-new-world-of-steam-release-time-193724/",
     "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/289288-professor-layton-and-the-new-world-of-steam-a-new-investigation-awaits-you",
@@ -3375,14 +3415,14 @@
   },
   "neuromancer": {
    "urls": [
-    "https://www.theweek.in/news/entertainment/2026/12/10/apple-tv-cyberpunk-show-neuromancer-release-cast-plot-details.html",
     "https://www.space.com/entertainment/space-movies-shows/neuromancer-release-date-cast-and-everything-we-know-about-apple-tvs-new-cyberpunk-series",
+    "https://www.theweek.in/news/entertainment/2026/12/10/apple-tv-cyberpunk-show-neuromancer-release-cast-plot-details.html",
+    "https://www.readersfusion.com/entertainment/neuromancer-apple-tv-release-date-cast-schedule-how-to-watch/",
     "https://www.analyticsinsight.net/entertainment/upcoming-science-fiction-movies-web-series-to-watch-in-2027",
     "https://www.inverse.com/entertainment/neuromancer-release-date-trailer-cast-plot",
     "https://www.firstshowing.net/2026/another-sneaky-geeky-teaser-for-apples-neuromancer-sci-fi-series/",
     "https://www.sweetyhigh.com/read/neuromancer-apple-tv-release-date",
-    "https://9to5mac.com/2026/12/09/apple-tv-debuts-neuromancer-teaser-the-future-that-defined-all-futures/",
-    "https://television.mxdwn.com/news/apple-tvs-neuromancer-releases-brand-new-vitals-teaser-trailer/"
+    "https://9to5mac.com/2026/12/09/apple-tv-debuts-neuromancer-teaser-the-future-that-defined-all-futures/"
    ]
   },
   "one-punch-man": {
@@ -3441,12 +3481,12 @@
    "urls": [
     "https://deadline.com/2026/09/telluride-film-festival-lineup-elsinore-the-debut-premieres-1237062950/",
     "https://deadline.com/2026/09/elsinore-trailer-andrew-scott-1237115282/",
+    "https://www.digitalspy.com/movies/a73617879/olivia-colman-andrew-scott-elsinore-first-look/",
     "https://www.broadwayworld.com/bwwtv/article/ELSINORE-to-Open-in-Select-Theaters-Official-Trailer-Released-20260928",
     "https://www.fanbolt.com/190219/elsinore-release-date-when-andrew-scotts-ian-charleson-movie-expands-to-more-theaters/",
     "https://www.digitalspy.com/movies/a73772080/elsinore-review-andrew-scott/",
     "https://deadline.com/2026/10/london-film-festival-elsinore-homecoming-screening-opening-1237147810/",
-    "https://www.yahoo.com/entertainment/movies/articles/montclair-film-festival-sets-wild-233332616.html",
-    "https://ca.news.yahoo.com/indie-holiday-push-minotaur-elsinore-213631516.html"
+    "https://www.yahoo.com/entertainment/movies/articles/montclair-film-festival-sets-wild-233332616.html"
    ]
   },
   "ink": {
@@ -3480,6 +3520,8 @@
   }
  },
  "log": [
+  "2026-12-19 + series: \"{name}\" manga chapter release schedule",
+  "2026-12-19 + film: \"{name}\" international theatrical release dates",
   "2026-12-19 + series: \"{name}\" airing schedule release dates",
   "2026-12-19 + game: \"{name}\" global launch schedule timezone",
   "2026-12-19 + film: \"{name}\" global theatrical release schedule",
@@ -3537,9 +3579,7 @@
   "2026-12-09 + game: \"{name}\" release time timezone countdown",
   "2026-12-09 + series: \"{name}\" weekly release schedule",
   "2026-12-09 + film: \"{name}\" anime movie release date",
-  "2026-12-09 + series: \"{name}\" airing schedule release date",
-  "2026-12-08 + film: \"{name}\" release date calendar",
-  "2026-12-08 + game: \"{name}\" launch time timezone"
+  "2026-12-09 + series: \"{name}\" airing schedule release date"
  ],
  "updated": "2026-12-19"
 }
