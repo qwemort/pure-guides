@@ -151,6 +151,14 @@
    "kind": "manual",
    "key": "manual:yt-three-times",
    "mention": true
+  },
+  {
+   "date": "2026-12-19",
+   "threads_id": "18134936731893142",
+   "text": "в мене є друг, який подивився месників в перший день і тепер ходить по кімнаті з обличчям людини, яка знає я не питаю я просто готуюсь",
+   "kind": "manual",
+   "key": "manual:friend-room-face",
+   "mention": true
   }
  ],
  "weights": {
