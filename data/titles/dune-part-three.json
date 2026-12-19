@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-19",
     "facts": [
       {
         "type": "merch_leak",
@@ -1083,6 +1083,20 @@
             "host": "kbc.co.ke",
             "url": "https://www.kbc.co.ke/dune-part-three-warns-of-messianism-in-sci-fi-trilogys-epic-end/",
             "quote": "Early screenings of 'Dune: Part Three' in Kenya begin on December 15 before country wide release on December 18."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-31",
+        "place": "China",
+        "note": "Official theatrical release in China",
+        "sources": [
+          {
+            "host": "consequence.net",
+            "url": "https://consequence.net/2026/12/dune-3-china-screening-canceled-dalai-lama/",
+            "quote": "The movie was previously scheduled to open there on December 31st"
           }
         ],
         "status": "reported"
