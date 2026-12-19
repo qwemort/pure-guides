@@ -97,7 +97,7 @@
    "kind": "release_soon",
    "key": "release:la-bola-negra",
    "mention": true,
-   "views": 114
+   "views": 115
   },
   {
    "date": "2026-12-13",
@@ -115,7 +115,7 @@
    "kind": "release_soon",
    "key": "release:avengers-doomsday",
    "mention": true,
-   "views": 89
+   "views": 90
   },
   {
    "date": "2026-12-15",
@@ -133,7 +133,7 @@
    "kind": "manual",
    "key": "manual:sapper-doomsday-dune",
    "mention": true,
-   "views": 125
+   "views": 127
   },
   {
    "date": "2026-12-17",
@@ -141,7 +141,8 @@
    "text": "друг, який вже подивився месників: я нічого не скажу просто готуйся ну ти побачиш ДУЖЕ побачиш все, ясно, хтось помер",
    "kind": "manual",
    "key": "manual:friend-just-prepare",
-   "mention": true
+   "mention": true,
+   "views": 298
   },
   {
    "date": "2026-12-18",
@@ -157,8 +158,8 @@
   "question": 0.278,
   "relatable": 0.029,
   "danger_now": -0.138,
-  "manual": 0.165,
-  "release_soon": 0.023,
+  "manual": 0.211,
+  "release_soon": 0.025,
   "weekly_today": -0.153
  },
  "rejected": [],
