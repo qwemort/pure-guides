@@ -677,8 +677,22 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-20",
     "facts": [
+      {
+        "type": "leak",
+        "date": "2026-09-20",
+        "place": "",
+        "note": "Unverified online leak claims surfaced on social media",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/has-avengers-doomsday-leaked-online-in-4k-full-movie-claims-and-robert-downey-jrs-doctor-doom-image-emerge-as-avengers-endgame-encore-returns-to-theatres-291073/",
+            "quote": "Reports circulating on social media now allege that the entire Avengers: Doomsday movie has leaked online, almost three months before its scheduled theatrical release."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "leak",
         "date": "2026-12-03",
@@ -944,7 +958,7 @@
       "first_out": "2026-12-14"
     },
     "credits": {
-      "mid": 0,
+      "mid": 1,
       "post": 1,
       "sources": [
         {
@@ -952,16 +966,16 @@
           "url": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/"
         },
         {
-          "host": "yahoo.com",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-post-credits-scene-144500981.html"
-        },
-        {
           "host": "justjared.com",
           "url": "https://www.justjared.com/2026/12/17/what-happens-in-avengers-doomsday-end-credits-scenes-spoilers-for-two-scenes-revealed/"
+        },
+        {
+          "host": "gizmodo.com",
+          "url": "https://gizmodo.com/the-avengers-doomsday-end-credits-scene-wont-be-in-every-theater-2000853260"
         }
       ],
       "status": "confirmed",
-      "checked": "2026-12-19"
+      "checked": "2026-12-20"
     }
   },
   "run": {
