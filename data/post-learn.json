@@ -43,7 +43,7 @@
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
    "mention": true,
-   "views": 482
+   "views": 483
   },
   {
    "date": "2026-12-04",
@@ -97,7 +97,7 @@
    "kind": "release_soon",
    "key": "release:la-bola-negra",
    "mention": true,
-   "views": 115
+   "views": 116
   },
   {
    "date": "2026-12-13",
@@ -133,7 +133,7 @@
    "kind": "manual",
    "key": "manual:sapper-doomsday-dune",
    "mention": true,
-   "views": 127
+   "views": 128
   },
   {
    "date": "2026-12-17",
@@ -142,7 +142,7 @@
    "kind": "manual",
    "key": "manual:friend-just-prepare",
    "mention": true,
-   "views": 298
+   "views": 300
   },
   {
    "date": "2026-12-18",
@@ -150,7 +150,8 @@
    "text": "я вже втретє за день заходжу в ютуб «тільки глянути шо нового» і втретє закриваю, бо там прев'ю з фіналом дюни ну я ж казав шо не буду капець",
    "kind": "manual",
    "key": "manual:yt-three-times",
-   "mention": true
+   "mention": true,
+   "views": 25
   },
   {
    "date": "2026-12-19",
@@ -166,8 +167,8 @@
   "question": 0.278,
   "relatable": 0.029,
   "danger_now": -0.138,
-  "manual": 0.211,
-  "release_soon": 0.025,
+  "manual": 0.169,
+  "release_soon": 0.026,
   "weekly_today": -0.153
  },
  "rejected": [],
