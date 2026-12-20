@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-20",
     "facts": [
       {
         "type": "merch_leak",
@@ -919,6 +919,20 @@
       },
       {
         "type": "early_screening",
+        "date": "2026-12-15",
+        "place": "China",
+        "note": "Reportedly canceled preview screenings in China",
+        "sources": [
+          {
+            "host": "consequence.net",
+            "url": "https://consequence.net/2026/12/dune-3-china-screening-canceled-dalai-lama/",
+            "quote": "According to The Hollywood Reporter , this weekend's preview screenings of Denis Villeneuve's sci-fi epic have been canceled"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
         "date": "2026-12-16",
         "place": "India",
         "note": "Paid previews in IMAX and premium formats",
@@ -1083,6 +1097,20 @@
             "host": "kbc.co.ke",
             "url": "https://www.kbc.co.ke/dune-part-three-warns-of-messianism-in-sci-fi-trilogys-epic-end/",
             "quote": "Early screenings of 'Dune: Part Three' in Kenya begin on December 15 before country wide release on December 18."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-19",
+        "place": "China",
+        "note": "Reportedly canceled previews at China National Film Museum",
+        "sources": [
+          {
+            "host": "tbreak.com",
+            "url": "https://tbreak.com/dune-part-three-china-previews-cancelled/",
+            "quote": "The China National Film Museum separately confirmed that its 19–20 December previews were cancelled."
           }
         ],
         "status": "reported"

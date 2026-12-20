@@ -165,20 +165,15 @@
         "type": "release_country",
         "date": "2026-11-06",
         "place": "Poland",
-        "note": "Theatrical release in Poland",
+        "note": "release in Poland",
         "sources": [
-          {
-            "host": "variety.com",
-            "url": "https://variety.com/2026/film/global/you-can-see-everything-sparks-frenzy-in-europe-1236938329/",
-            "quote": "a German fan who crossed the border to get to a preview screening in Poland (where it opens Nov. 6)"
-          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
       },
       {
         "type": "release_country",
@@ -197,36 +192,27 @@
       {
         "type": "release_country",
         "date": "2026-11-20",
-        "place": "Australia",
-        "note": "Theatrical release in Australia",
+        "place": "United Kingdom",
+        "note": "Theatrical release in the United Kingdom",
         "sources": [
           {
             "host": "theweek.in",
             "url": "https://www.theweek.in/news/entertainment/2026/10/24/you-can-see-everything-box-office-success.html",
             "quote": "Its UK and Australian releases are scheduled for November 20, 2026."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-20",
-        "place": "Republic of Ireland",
-        "note": "release in Republic of Ireland",
-        "sources": [
+          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
         "date": "2026-11-20",
-        "place": "United Kingdom",
-        "note": "release in United Kingdom",
+        "place": "Republic of Ireland",
+        "note": "release in Republic of Ireland",
         "sources": [
           {
             "host": "wikidata.org",
