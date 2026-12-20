@@ -160,6 +160,14 @@
    "kind": "manual",
    "key": "manual:friend-room-face",
    "mention": true
+  },
+  {
+   "date": "2026-12-20",
+   "threads_id": "18158879764530158",
+   "text": "від якого спойлера досі болить і де ви його зловили?",
+   "kind": "question",
+   "key": "question:2026-12-20",
+   "mention": false
   }
  ],
  "weights": {
