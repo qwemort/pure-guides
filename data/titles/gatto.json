@@ -1,0 +1,173 @@
+{
+  "id": "gatto",
+  "slug": "gatto",
+  "media": "movies",
+  "url": "/movies/gatto/",
+  "names": {
+    "en": "Gatto",
+    "ru": "Девять жизней кота Нерона",
+    "uk": "Ґатто: Дев'ять життів Неро",
+    "pl": "Gatto",
+    "de": "Gatto",
+    "fr": "Nero, chat noir",
+    "es": "Gatto",
+    "it": "Gatto",
+    "pt-BR": "Gatto",
+    "tr": "Gatto (film)",
+    "ja": "水の都のネロ",
+    "ko": "가토 (영화)",
+    "zh-CN": "貓 (2027年電影)"
+  },
+  "release": {
+    "date": "2027-03-05",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q135001892",
+    "platforms": null,
+    "wikidata_date": "2027-03-05"
+  },
+  "season": null,
+  "wikidata": "Q135001892",
+  "checked": "2026-12-20",
+  "published": "2026-12-20",
+  "modified": "2026-12-20",
+  "words": {
+    "en": {
+      "basic": [
+        "gatto",
+        "pixar gatto",
+        "gatto spoilers",
+        "gatto ending",
+        "gatto leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "gatto",
+        "pixar gatto",
+        "gatto spoilers",
+        "gatto final",
+        "gatto vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "gatto",
+        "pixar gatto",
+        "gatto spoilery",
+        "gatto zakończenie",
+        "gatto przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "девять жизней кота нерона",
+        "gatto",
+        "pixar gatto",
+        "девять жизней кота нерона спойлеры",
+        "девять жизней кота нерона концовка",
+        "девять жизней кота нерона слив"
+      ],
+      "balanced": []
+    },
+    "uk": {
+      "basic": [
+        "ґатто дев ять життів неро",
+        "gatto",
+        "pixar gatto",
+        "ґатто дев ять життів неро спойлери",
+        "ґатто дев ять життів неро кінцівка",
+        "ґатто дев ять життів неро злив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "Gatto",
+      "desc": "Gatto is out {D}. Pixar brings a new animated film. Words to mute on X, Threads and TikTok, and what no filter catches.",
+      "lead": "Pixar films bring risks from press screenings, early reviews, and premiere discussions. What to mute, where, and what no setting can catch.",
+      "why_h": "Press screenings and early reviews",
+      "why": "<p>Animated films from Pixar see spoilers arrive from early press screenings, festival appearances, and local premieres before the global release on {D0}. Reviewers and social media users discuss key scenes, character arcs, and emotional moments right after the first public viewings.</p><p>Mute the title together with words like spoilers, review, and leaks. Do not mute the bare word gatto by itself, because it is a common word in other languages and will hide unrelated posts in your feed.</p>"
+    },
+    "pt-BR": {
+      "name": "Gatto",
+      "desc": "Gatto foi lançado {D}. A Pixar traz um novo filme de animação. Palavras para silenciar no X, Threads e TikTok, e o que nenhum filtro consegue pegar.",
+      "lead": "Filmes da Pixar trazem riscos de exibições para a imprensa, críticas antecipadas e discussões sobre a estreia. O que silenciar, onde e o que nenhuma configuração consegue evitar.",
+      "why_h": "Exibições para a imprensa e críticas antecipadas",
+      "why": "<p>Filmes de animação da Pixar sofrem com spoilers que chegam de exibições antecipadas para a imprensa, participações em festivais e estreias locais antes do lançamento global em {D0}. Críticos e usuários de redes sociais discutem cenas importantes, arcos de personagens e momentos emocionantes logo após as primeiras exibições públicas.</p><p>Silencie o título junto com palavras como spoilers, crítica e vazamentos. Não silencie apenas a palavra gatto sozinha, pois é uma palavra comum em outros idiomas e esconderá publicações irrelevantes no seu feed.</p>"
+    },
+    "pl": {
+      "name": "Gatto",
+      "desc": "Film Gatto wchodzi na ekrany {D}. Pixar przedstawia nowy film animowany. Słowa do wyciszenia na X, Threads i TikTok oraz to, czego nie wychwyci żaden filtr.",
+      "lead": "Filmy Pixara wiążą się z ryzykiem związanym z pokazami prasowymi, wczesnymi recenzjami i dyskusjami o premierze. Co wyciszyć, gdzie i czego żadne ustawienie nie zdoła przechwycić.",
+      "why_h": "Pokazy prasowe i wczesne recenzje",
+      "why": "<p>W przypadku filmów animowanych od Pixara spoilery pojawiają się z wczesnych pokazów prasowych, występów festiwalowych i lokalnych premier przed globalną premierą {D0}. Recenzer y użytkownicy mediów społecznościowych omawiają kluczowe sceny, wątki postaci i emocjonalne momenty tuż po pierwszych publicznych seansach.</p><p>Wycisz tytuł razem ze słowami takimi jak spoilery, recenzja i wycieki. Nie wyciszaj samego słowa gatto, ponieważ jest to powszechne słowo w innych językach i ukryje w Twoim w suficie powiązane posty.</p>"
+    },
+    "ru": {
+      "name": "Девять жизней кота Нерона",
+      "desc": "Девять жизней кота Нерона выходит {D}. Pixar выпускает новый анимационный фильм. Слова для скрытия в X, Threads и TikTok, а также то, что не уловит ни один фильтр.",
+      "lead": "Фильмы Pixar несут риски из-за пресс-показов, ранних рецензий и обсуждений премьеры. Что скрывать, где и что не поймает ни одна настройка.",
+      "why_h": "Пресс-показы и ранние рецензии",
+      "why": "<p>Анимационные фильмы Pixar обрастают спойлерами из-за ранних пресс-показов, фестивалей и локальных премьер до мирового релиза {D0}. Рецензенты и пользователи соцсетей обсуждают ключевые сцены, развитие персонажей и эмоциональные моменты сразу после первых публичных просмотров.</p><p>Скрывай название вместе со словами вроде спойлеры, рецензия и сливы. Не скрывай просто слово gatto, потому что это обычное слово в других языках, и ты скроешь из ленты посты, не имеющие отношения к фильму.</p>"
+    },
+    "uk": {
+      "name": "Ґатто: Дев'ять життів Неро",
+      "desc": "Фільм Ґатто: Дев'ять життів Неро виходить {D}. Pixar випускає новий анімаційний фільм. Слова, які варто заглушити на X, Threads та TikTok, і те, чого не ловить жоден фільтр.",
+      "lead": "Мультфільми від Pixar несуть ризики через преспокази, ранні рецензії та обговорення прем'єри. Що заглушити, де саме і чого не здатне зловити жодне налаштування.",
+      "why_h": "Преспокази та ранні рецензії",
+      "why": "<p>Анімаційні фільми від Pixar стикаються зі зливами спойлерів через ранні преспокази, фестивальні показ та локальні прем'єри ще до світового релізу на {D0}. Рецензенти та користувачі соцмереж обговорюють ключові сцени, арки персонажів та емоційні моменти одразу після перших публічних показів.</p><p>Заглуши цю назву разом зі словами на кшталт спойлери, рецензія та злив. Не заглушай просте слово gatto саме по собі, оскільки воно є поширеним словом іншими мовами і приховає непов'язані дописи у твоїй стрічці.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "film"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-20",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-20",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2027-03-05",
+        "place": "India",
+        "note": "The film releases in Indian cinemas on March 5, 2027.",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/gatto/277075/gatto-pixars-new-animated-film-about-a-cat-in-venice-gets-trailer-ahead-of-march-2027-release",
+            "quote": "The film will arrive in Indian cinemas in both English and Hindi on March 5, 2027."
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q135001892",
+            "quote": ""
+          }
+        ],
+        "status": "confirmed"
+      }
+    ],
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2027-02-19",
+      "leaking_from": "2027-03-02",
+      "everyone_knows_from": "2027-03-13",
+      "all_clear": "2027-03-26",
+      "first_out": "2027-03-05"
+    }
+  }
+}
