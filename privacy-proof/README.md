@@ -2,13 +2,13 @@
 
 **✅ 0 network requests made by the extension**
 
-Last run: 2026-12-14. Extension version: 1.5.2. Built from [qwemort/pure-spoiler-shield@2da5c38](https://github.com/qwemort/pure-spoiler-shield/tree/2da5c38714a11f9c47584568c36a1d58a1050ef1). [Run log](https://github.com/qwemort/pure-guides/actions/runs/49196771567).
+Last run: 2026-12-20. Extension version: 1.5.2. Built from [qwemort/pure-spoiler-shield@2da5c38](https://github.com/qwemort/pure-spoiler-shield/tree/2da5c38714a11f9c47584568c36a1d58a1050ef1). [Run log](https://github.com/qwemort/pure-guides/actions/runs/50622349081).
 
 How it works (every week, automatically, code: [tools/privacy-proof.mjs](../tools/privacy-proof.mjs)):
 
 1. The extension is built from its public source and loaded into a real Chromium browser.
 2. **Self-test:** the extension's background script sends one test request on purpose. The check is valid only if the detector sees it. Result: seen ✅.
-3. With a spoiler shield turned on, the browser opens: YouTube, YouTube home, Reddit, extension popup, extension welcome page.
+3. With a spoiler shield turned on, the browser opens: YouTube, YouTube home, Reddit, X, extension popup, extension welcome page.
 4. Every request started by the extension is counted: from its background script, from its code running on those pages (detected by the call stack), and from its own windows.
 
 Requests by the extension: **0**
