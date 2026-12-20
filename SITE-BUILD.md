@@ -42,3 +42,6 @@
 - Главная (и её 12 языков) ведёт на страницу тайтла, если она есть (`gen-block.mjs` и `build.py` берут адрес из `data/titles.json`).
 - Actions `title-dates` (пн 05:41 UTC): сверка дат с Wikidata, при изменении `gen-title.py` + `build.py` и коммит.
 - Сейчас: Dune: Part Three, Avengers: Doomsday, The Apothecary Diaries movie, по 13 языков. Старые `block/<id>` и `mute-list/<id>` для них перенаправляют на страницу тайтла (gen-title.py пишет заглушки при каждой сборке, убирает их из sitemap, правит ссылки в списках и на главной). gen-title.py вызывается из build.py.
+
+## Счётчик посещений (20.12.2026)
+`templates/analytics.html` — ключ сайта **mutespoilers.com** в Cloudflare Web Analytics (`1635ff8b…`). До 20.12 там стоял ключ старого адреса qwemort.github.io (`00464bdc…`): после переезда 26.11 Cloudflare не принимал данные с mutespoilers.com, живые посещения не считались (с 07.12 — ноль). Меняется домен — менять и ключ.
