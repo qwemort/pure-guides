@@ -130,13 +130,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-20",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-05-21",
         "place": "Cannes Film Festival",
-        "note": "The film premiered at the Cannes Film Festival",
+        "note": "World premiered at the Cannes Film Festival",
         "sources": [
           {
             "host": "yahoo.com",
@@ -147,10 +147,24 @@
         "status": "reported"
       },
       {
+        "type": "early_screening",
+        "date": "2026-10-15",
+        "place": "New York City",
+        "note": "Opened New York City LGBTQ+ film festival NewFest",
+        "sources": [
+          {
+            "host": "baltimoresun.com",
+            "url": "https://www.baltimoresun.com/2026/10/14/los-javis-storm-global-cinema-with-la-bola-negra-it-might-mean-oscar-glory-for-netflix/",
+            "quote": "“La Bola Negra,” the Cannes-winning film from Javier Calvo and Javier Ambrossi, will open the New York City LGBTQ+ film festival NewFest38 on Oct. 15."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Netflix released the film theatrically in the United States",
+        "note": "Theatrical release in the US",
         "sources": [
           {
             "host": "variety.com",
@@ -164,7 +178,7 @@
         "type": "release_country",
         "date": "2026-11-06",
         "place": "United Kingdom",
-        "note": "La Bola Negra was released in select cinemas in the United Kingdom",
+        "note": "Released in select cinemas in the UK",
         "sources": [
           {
             "host": "digitalspy.com",

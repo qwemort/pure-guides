@@ -131,7 +131,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-20",
     "facts": [
       {
         "type": "world_premiere",
@@ -142,7 +142,7 @@
           {
             "host": "sundayguardianlive.com",
             "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
-            "quote": "following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
+            "quote": "A24 released the full trailer following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
           }
         ],
         "status": "reported"
@@ -151,7 +151,7 @@
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Theatrical release in North America",
+        "note": "Theatrical release in the United States",
         "sources": [
           {
             "host": "sundayguardianlive.com",
@@ -165,15 +165,20 @@
         "type": "release_country",
         "date": "2026-11-06",
         "place": "Poland",
-        "note": "release in Poland",
+        "note": "Theatrical release in Poland",
         "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/global/you-can-see-everything-sparks-frenzy-in-europe-1236938329/",
+            "quote": "a German fan who crossed the border to get to a preview screening in Poland (where it opens Nov. 6)"
+          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -192,46 +197,22 @@
       {
         "type": "release_country",
         "date": "2026-11-20",
-        "place": "United Kingdom",
-        "note": "Released in the United Kingdom",
-        "sources": [
-          {
-            "host": "variety.com",
-            "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
-            "quote": "A24’s “ You Can See Everything ” has become one of the year’s biggest box office surprises, opening to a staggering $15.6 million in the U.S. and generating a frenzy of headlines, spoilers, memes and online chatter. But for audiences outsid"
-          },
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q141336617",
-            "quote": ""
-          }
-        ],
-        "status": "confirmed"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-20",
         "place": "Australia",
-        "note": "Released in Australia",
+        "note": "Theatrical release in Australia",
         "sources": [
-          {
-            "host": "variety.com",
-            "url": "https://variety.com/2026/film/global/you-can-see-everything-a24-staggered-global-release-1236921765/",
-            "quote": "Despite the film’s blockbuster debut — the second-biggest opening weekend ever for a documentary, behind “Fahrenheit 9/11” — A24 isn’t releasing it in the U.K. and Australia until Nov. 20, more than a month after its U.S. bow."
-          },
           {
             "host": "theweek.in",
             "url": "https://www.theweek.in/news/entertainment/2026/10/24/you-can-see-everything-box-office-success.html",
             "quote": "Its UK and Australian releases are scheduled for November 20, 2026."
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
       },
       {
         "type": "release_country",
         "date": "2026-11-20",
-        "place": "Ireland",
-        "note": "release in Ireland",
+        "place": "Republic of Ireland",
+        "note": "release in Republic of Ireland",
         "sources": [
           {
             "host": "wikidata.org",
@@ -244,8 +225,8 @@
       {
         "type": "release_country",
         "date": "2026-11-20",
-        "place": "Republic of Ireland",
-        "note": "release in Republic of Ireland",
+        "place": "United Kingdom",
+        "note": "release in United Kingdom",
         "sources": [
           {
             "host": "wikidata.org",
@@ -293,6 +274,20 @@
             "host": "techcrunch.com",
             "url": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
             "quote": "You Can See Everything will be opening in many more countries over the next few months — starting with Mexico, Brazil, and Argentina on November 25 and 26"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-26",
+        "place": "Brazil",
+        "note": "Theatrical release in Brazil",
+        "sources": [
+          {
+            "host": "techcrunch.com",
+            "url": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
+            "quote": "starting with Mexico, Brazil, and Argentina on November 25 and 26"
           }
         ],
         "status": "reported"
@@ -349,9 +344,14 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
+          },
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/global/you-can-see-everything-sparks-frenzy-in-europe-1236938329/",
+            "quote": "opening dates running from Nov. 19 through Dec. 9... Germany (Dec. 3)"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
