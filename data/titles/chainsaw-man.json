@@ -314,29 +314,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-28",
-    "facts": [
-      {
-        "type": "platform_later",
-        "date": "2026-00-00",
-        "place": "Crunchyroll",
-        "note": "Crunchyroll to stream the Chainsaw Man anime film in spring",
-        "sources": [
-          {
-            "host": "animenewsnetwork.com",
-            "url": "https://www.animenewsnetwork.com/news/2026-02-10/crunchyroll-to-stream-chainsaw-man-reze-arc-anime-film-in-spring/.234000",
-            "quote": "Crunchyroll to Stream Chainsaw Man: Reze Arc Anime Film in Spring"
-          }
-        ],
-        "status": "reported"
-      }
-    ],
+    "checked": "2026-12-21",
+    "facts": [],
     "threat": null
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
-    "source": "anilist",
-    "checked": "2026-12-03"
+    "source": "wikidata"
   }
 }

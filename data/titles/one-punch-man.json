@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "release_country",
@@ -364,11 +364,11 @@
       "platform": "TV Tokyo",
       "leak_day": "",
       "scan_day": "",
-      "break_until": "2027-01-09",
+      "break_until": "",
       "sources": [
         {
-          "host": "fandomwire.com",
-          "url": "https://fandomwire.com/one-punch-man-season-3-part-2-new-trailer-january-2027-release-date/"
+          "host": "hypebeast.com",
+          "url": "https://hypebeast.com/2026/12/one-punch-man-season-3-part-2-trailer-cast-release-info"
         }
       ]
     }

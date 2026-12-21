@@ -134,7 +134,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "release_country",
@@ -163,6 +163,19 @@
       "everyone_knows_from": "2027-03-11",
       "all_clear": "2027-03-24",
       "first_out": "2027-03-03"
+    },
+    "weekly": {
+      "official_day": "tuesday",
+      "platform": "Prime Video",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "variety.com",
+          "url": "https://variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285/"
+        }
+      ]
     }
   },
   "spoiler_safe_verified_by": "Антон, кнопка ✅ (2026-12-13)"
