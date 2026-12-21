@@ -326,60 +326,18 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-21",
     "facts": [
-      {
-        "type": "release_country",
-        "date": "2025-07-18",
-        "place": "Japan",
-        "note": "Infinity Castle Part 1 debuted in Japan in July 2025.",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/demon-slayer-release-dvd-record-japan/",
-            "quote": "The movie first debuted in July 2025 in Japan, and it has since become one of the most successful endeavors of Ufotable Studio."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2025-09-12",
-        "place": "United States",
-        "note": "Infinity Castle Part 1 released in the US.",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/demon-slayer-infinity-castle-part-2-us-release-update/",
-            "quote": "This movie was first released in Japan in July 2025, and it was then released in the U.S. on September 12, 2025."
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "platform_later",
         "date": "2026-07-28",
-        "place": "Crunchyroll",
-        "note": "Infinity Castle Part 1 released on Crunchyroll in July.",
+        "place": "Netflix",
+        "note": "Infinity Castle Part 1 released on Netflix in the US",
         "sources": [
           {
             "host": "timesofindia.indiatimes.com",
             "url": "https://timesofindia.indiatimes.com/web-series/news/english/demon-slayer-infinity-castle-part-1-ott-release-japanese-anime-film-set-for-digital-debut-release-date-time-plot-and-other-details-revealed/articleshow/134229939.cms",
-            "quote": "The film initially remained available exclusively through Crunchyroll in the US following its digital release in July."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
-        "date": "2026-07-29",
-        "place": "Crunchyroll",
-        "note": "Crunchyroll streaming release for US audiences.",
-        "sources": [
-          {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/demon-slayer-prime-video-2026-release/",
-            "quote": "The platform has had the Infinity Castle movie for U.S. audiences since July 29, 2026 , a month before Prime Video."
+            "quote": "is finally heading to Netflix in the US and several international markets."
           }
         ],
         "status": "reported"
@@ -387,32 +345,27 @@
       {
         "type": "platform_later",
         "date": "2026-09-28",
-        "place": "Netflix",
-        "note": "Infinity Castle Part 1 coming to Netflix on September 28.",
+        "place": "Disney+",
+        "note": "Infinity Castle Part 1 comes to Hulu and Disney+",
         "sources": [
-          {
-            "host": "timesofindia.indiatimes.com",
-            "url": "https://timesofindia.indiatimes.com/web-series/news/english/demon-slayer-infinity-castle-part-1-ott-release-japanese-anime-film-set-for-digital-debut-release-date-time-plot-and-other-details-revealed/articleshow/134229939.cms",
-            "quote": "Netflix has announced that the film will begin streaming in the US and additional regions on September 28."
-          },
           {
             "host": "comicbook.com",
             "url": "https://comicbook.com/anime/news/demon-slayer-infinity-castle-confirms-hulu-release-date-its-very-soon/",
-            "quote": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I has now been confirmed to be hitting Hulu and Hulu on Disney+ on September 28th in the United States, and Disney+ in international territories."
+            "quote": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I will be hitting Hulu and Hulu on Disney+ on September 28th, and it will feature its Japanese and English language audio."
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
       },
       {
-        "type": "platform_later",
-        "date": "2026-10-13",
-        "place": "Prime Video",
-        "note": "All four seasons of Demon Slayer available on Prime Video.",
+        "type": "merch_leak",
+        "date": "2027-02-23",
+        "place": "United States",
+        "note": "Infinity Castle Part 1 Blu-ray release date",
         "sources": [
           {
-            "host": "gamerant.com",
-            "url": "https://gamerant.com/demon-slayer-prime-video-2026-release/",
-            "quote": "All four seasons of the Demon Slayer anime... are now available to watch on Prime Video... went live on October 13, 2026."
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/demon-slayer-infinity-castle-confirms-u-s-blu-ray-release-date-with-first-look/",
+            "quote": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I will be getting both a standard and deluxe edition Blu-ray release across the United States and Canada on February 23rd next year"
           }
         ],
         "status": "reported"

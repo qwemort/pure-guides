@@ -138,32 +138,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-16",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-08-18",
         "place": "Toronto International Film Festival",
-        "note": "River will make its world premiere at TIFF.",
+        "note": "World premiere at TIFF Midnight Madness",
         "sources": [
           {
             "host": "dreadcentral.com",
             "url": "https://www.dreadcentral.com/festival-coverage/585641/shudder-and-ifc-acquire-river-ahead-of-tiff-world-premiere-fantastic-fest-screening-to-follow/",
-            "quote": "ahead of its upcoming World Premiere at the Toronto International Film Festival, with another major genre festival already lined up immediately afterward."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "early_screening",
-        "date": "2026-09-17",
-        "place": "Austin",
-        "note": "U.S. premiere at Fantastic Fest.",
-        "sources": [
-          {
-            "host": "dreadcentral.com",
-            "url": "https://www.dreadcentral.com/festival-coverage/585641/shudder-and-ifc-acquire-river-ahead-of-tiff-world-premiere-fantastic-fest-screening-to-follow/",
-            "quote": "heading to Austin for its U.S. premiere at Fantastic Fest, which runs September 17-24."
+            "quote": "ahead of its upcoming World Premiere at the Toronto International Film Festival, with another major genre festival already lined up immediately afterward. River will make its world premiere as the Opening Night film of TIFF’s Midnight Madne"
           }
         ],
         "status": "reported"
@@ -186,6 +172,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-21",
+        "place": "Hungary",
+        "note": "release in Hungary",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q140930836",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",

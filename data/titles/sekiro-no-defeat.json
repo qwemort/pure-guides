@@ -301,18 +301,18 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "release_country",
         "date": "2026-09-04",
         "place": "Japan",
-        "note": "Theatrical cut released in Japan in September 2026.",
+        "note": "The theatrical version opened in Japan on September 4.",
         "sources": [
           {
             "host": "complex.com",
             "url": "https://www.complex.com/pop-culture/a/treyalston/sekiro-no-defeat-anime-crunchyroll-january-2027",
-            "quote": "It opened in Japanese theaters on September 4 with a planned three-week run"
+            "quote": "opened in Japan on September 4 with a planned three-week run"
           }
         ],
         "status": "reported"
@@ -337,7 +337,20 @@
         "status": "confirmed"
       }
     ],
-    "threat": null
+    "threat": null,
+    "weekly": {
+      "official_day": "sunday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "complex.com",
+          "url": "https://www.complex.com/pop-culture/a/treyalston/sekiro-no-defeat-anime-crunchyroll-january-2027"
+        }
+      ]
+    }
   },
   "run": {
     "state": "upcoming",

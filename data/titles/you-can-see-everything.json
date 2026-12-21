@@ -131,7 +131,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "world_premiere",
@@ -142,7 +142,7 @@
           {
             "host": "sundayguardianlive.com",
             "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
-            "quote": "A24 released the full trailer following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
+            "quote": "following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
           }
         ],
         "status": "reported"
@@ -179,15 +179,20 @@
         "type": "release_country",
         "date": "2026-11-12",
         "place": "Australia",
-        "note": "release in Australia",
+        "note": "Theatrical release in Australia",
         "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
+            "quote": "You Can See Everything opened in Australian cinemas on Thursday, November 12, 2026"
+          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",

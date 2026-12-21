@@ -301,7 +301,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "platform_later",
@@ -322,21 +322,20 @@
     "weekly": {
       "official_day": "wednesday",
       "platform": "Weekly Shonen Sunday (manga)",
-      "leak_day": "tuesday",
+      "leak_day": "",
       "scan_day": "",
       "break_until": "",
       "sources": [
         {
-          "host": "fandomwire.com",
-          "url": "https://fandomwire.com/frieren-beyond-journeys-end-confirms-final-2026-return-in-new-manga-series/"
+          "host": "comicbook.com",
+          "url": "https://comicbook.com/anime/news/frieren-beyond-journeys-end-to-officially-return-with-new-spinoff-amid-hiatus/"
         }
       ]
     }
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
-    "source": "anilist",
-    "checked": "2026-12-03"
+    "source": "wikidata"
   }
 }

@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "world_premiere",
@@ -339,9 +339,14 @@
             "host": "in.ign.com",
             "url": "https://in.ign.com/shangri-la-frontier/272126/shangri-la-frontier-season-3-has-set-its-2027-release-date",
             "quote": "Shangri-La Frontier Season 3 will premiere on January 10, 2027, and will run for two consecutive cours."
+          },
+          {
+            "host": "news.google.com",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV0ZYd3V0blp0YWl5Wk14QlRYREVRWGU0QTFEb1JuSUpIUE14Ulo4V0RPS3NHVGpLMklwU1VRU3VXeGtlX0xJUDJfWW9KdUdZdXJHU1hyTElrc0oxV3F4bHBQUWVLcnp0c2hJeXBMeVUySng3SjZuR2MzSXo5TnNfYkN3eXhySnNXM2xYMDZTYk40VlUyRUlRZXdnOHdpRkIxeDRldk5IcHV2cDdoNzVmVk94dW5jY0lEZkUxeWlXbU9oQQ?oc=5",
+            "quote": "Shangri-La Frontier Season 3 Anime Premieres on January 10, 2027"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "platform_later",
@@ -358,7 +363,14 @@
         "status": "reported"
       }
     ],
-    "threat": null
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2026-12-27",
+      "leaking_from": "2027-01-07",
+      "everyone_knows_from": "2027-01-18",
+      "all_clear": "2027-01-31",
+      "first_out": "2027-01-10"
+    }
   },
   "run": {
     "state": "ongoing",

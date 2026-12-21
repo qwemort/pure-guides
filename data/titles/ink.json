@@ -140,7 +140,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "world_premiere",
@@ -151,7 +151,7 @@
           {
             "host": "theweek.in",
             "url": "https://www.theweek.in/news/entertainment/2026/11/12/ink-movie-danny-boyle-rupert-murdoch.html",
-            "quote": "Ink opened the 83rd Venice International Film Festival on September 2, 2026"
+            "quote": "\"Ink\" opened the 83rd Venice International Film Festival on September 2, 2026"
           }
         ],
         "status": "reported"
@@ -409,6 +409,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-03-11",
+        "place": "Hungary",
+        "note": "release in Hungary",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136391219",
+            "quote": ""
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {

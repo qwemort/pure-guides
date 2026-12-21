@@ -145,18 +145,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-04",
         "place": "Telluride Film Festival",
-        "note": "World premiere at the 53rd Telluride Film Festival",
+        "note": "World premiere at Telluride Film Festival",
         "sources": [
           {
             "host": "deadline.com",
             "url": "https://deadline.com/2026/09/telluride-film-festival-lineup-elsinore-the-debut-premieres-1237062950/",
-            "quote": "Making its world premiere in the Rockies will be Focus' anticipated Elsinore starring Andrew Scott playing Scottish actor Ian Charleson"
+            "quote": "Making its world premiere in the Rockies will be Focus' anticipated Elsinore starring Andrew Scott"
           }
         ],
         "status": "reported"
@@ -164,7 +164,7 @@
       {
         "type": "early_screening",
         "date": "2026-10-07",
-        "place": "United Kingdom",
+        "place": "London Film Festival",
         "note": "European premiere at BFI London Film Festival",
         "sources": [
           {
@@ -179,12 +179,12 @@
         "type": "release_country",
         "date": "2026-11-20",
         "place": "United States",
-        "note": "Limited theatrical release in select theaters",
+        "note": "US limited theatrical release date",
         "sources": [
           {
-            "host": "broadwayworld.com",
-            "url": "https://www.broadwayworld.com/bwwtv/article/ELSINORE-to-Open-in-Select-Theaters-Official-Trailer-Released-20260928",
-            "quote": "Focus Features will release ELSINORE in select theaters on November 20th."
+            "host": "deadline.com",
+            "url": "https://deadline.com/2026/09/elsinore-trailer-andrew-scott-1237115282/",
+            "quote": "Focus has the U.S. rights and will open the film November 20."
           },
           {
             "host": "wikidata.org",

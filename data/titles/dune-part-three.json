@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "facts": [
       {
         "type": "merch_leak",
@@ -1097,6 +1097,20 @@
             "host": "kbc.co.ke",
             "url": "https://www.kbc.co.ke/dune-part-three-warns-of-messianism-in-sci-fi-trilogys-epic-end/",
             "quote": "Early screenings of 'Dune: Part Three' in Kenya begin on December 15 before country wide release on December 18."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2026-12-18",
+        "place": "",
+        "note": "Official Dune: Part Three collection and gift sets go on sale",
+        "sources": [
+          {
+            "host": "absolutegeeks.com",
+            "url": "https://www.absolutegeeks.com/tech-news/your-iphone-18-pro-can-now-wear-a-dune-sandworm/",
+            "quote": "The accessory maker’s official Dune: Part Three collection goes on sale on December 18"
           }
         ],
         "status": "reported"

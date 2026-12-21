@@ -327,8 +327,22 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-21",
     "facts": [
+      {
+        "type": "release_country",
+        "date": "2027-01-15",
+        "place": "Japan",
+        "note": "Theatrical release in Japan",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/new-mobile-suit-gundam-seed-movie-revival-confirms-u-s-release-with-original-dub-cast-watch-trailer/",
+            "quote": "Mobile Suit Gundam SEED Freedom Zero is currently scheduled to first hit theaters across Japan on January 15th"
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "world_premiere",
         "date": "",
@@ -339,6 +353,20 @@
             "host": "tidewaternews.com",
             "url": "https://www.tidewaternews.com/news/mobile-suit-gundam-seed-freedom-zero-drops-main-trailer-and-key-visual-ahead-of-february-2027-theatrical-release-with-takanori-nishikawa-and-tetsuya-komuro-on-the-theme-song/",
             "quote": "latest theatrical installment in the Gundam franchise, which opens in theaters in February 2027."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "",
+        "place": "North America",
+        "note": "Theatrical release in North America",
+        "sources": [
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/new-mobile-suit-gundam-seed-movie-revival-confirms-u-s-release-with-original-dub-cast-watch-trailer/",
+            "quote": "then will be making its way to theaters in North America sometime in February 2027"
           }
         ],
         "status": "reported"

@@ -327,32 +327,65 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-21",
     "facts": [
       {
-        "type": "early_screening",
-        "date": "2026-10-08",
-        "place": "New York Comic Con",
-        "note": "World-premiere advance screening at New York Comic Con",
+        "type": "merch_leak",
+        "date": "2026-09-11",
+        "place": "Cyprus",
+        "note": "Burger King menu and figurines collaboration",
         "sources": [
           {
-            "host": "outlookindia.com",
-            "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
-            "quote": "the first episode will also receive a world-premiere advance screening at New York Comic Con on October 8."
+            "host": "ua.news",
+            "url": "https://ua.news/en/world/burger-king-zapustiv-na-kipri-tematichne-meniu-dragon-ball-super",
+            "quote": "themed menu has been available since September 11, 2026, at selected chain restaurants"
           }
         ],
         "status": "reported"
       },
       {
+        "type": "platform_later",
+        "date": "",
+        "place": "Netflix",
+        "note": "Streaming on Netflix India in October 2026",
+        "sources": [
+          {
+            "host": "outlookindia.com",
+            "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
+            "quote": "Netflix India will stream the anime, with episode details still unconfirmed."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-10-08",
+        "place": "New York Comic Con",
+        "note": "First episode world-premiere advance screening",
+        "sources": [
+          {
+            "host": "outlookindia.com",
+            "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
+            "quote": "the first episode will also receive a world-premiere advance screening at New York Comic Con on October 8."
+          },
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/news/696782-dragon-ball-super-beerus-netflix-usa-october-17",
+            "quote": "A New York Comic Con 2026 panel will spotlight the project on Oct. 8"
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
         "type": "release_country",
         "date": "2026-10-11",
         "place": "Japan",
-        "note": "Japanese broadcast premiere on Fuji TV",
+        "note": "Japanese broadcast scheduled to begin",
         "sources": [
           {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/dragon-ball-super-beerus-release-105209000.html",
-            "quote": "Dragon Ball Super: Beerus premiered on October 11, 2026, with two episodes released so far."
+            "host": "outlookindia.com",
+            "url": "https://www.outlookindia.com/art-entertainment/animation/dragon-ball-super-beerus-ott-release-when-and-where-to-watch-the-three-arc-revival",
+            "quote": "Its Japanese broadcast is scheduled to begin on October 11"
           }
         ],
         "status": "reported"
@@ -361,7 +394,7 @@
         "type": "release_country",
         "date": "2026-10-17",
         "place": "United States",
-        "note": "Netflix release in the United States",
+        "note": "Arrives for American viewers on Netflix",
         "sources": [
           {
             "host": "superherohype.com",
@@ -372,23 +405,46 @@
         "status": "reported"
       },
       {
+        "type": "merch_leak",
+        "date": "2026-11-01",
+        "place": "United States",
+        "note": "LEGO Dragon Ball set release date",
+        "sources": [
+          {
+            "host": "gamerant.com",
+            "url": "https://gamerant.com/dragon-ball-goku-shenron-lego-set-release-date/",
+            "quote": "The first-ever Dragon Ball LEGO set is set to launch on November 1 for LEGO Insiders, with a wide release scheduled for November 4."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "platform_later",
         "date": "2026-11-12",
         "place": "Crunchyroll",
-        "note": "English dub release on Crunchyroll",
+        "note": "English dub premieres on Crunchyroll",
         "sources": [
-          {
-            "host": "superherohype.com",
-            "url": "https://www.superherohype.com/tv/704388-dragon-ball-super-beerus-english-dub-crunchyroll-release-date",
-            "quote": "Toei Animation and Crunchyroll have announced that the English, Spanish, and Portuguese dubs of Dragon Ball Super: Beerus will stream exclusively on Crunchyroll beginning Thursday, November 12, 2026."
-          },
           {
             "host": "gamerant.com",
             "url": "https://gamerant.com/dragon-ball-super-beerus-english-dub-release-date-announced/",
             "quote": "Crunchyroll confirmed earlier today via a press release that the English dub of Dragon Ball Super: Beerus will premiere on November 12, 2026"
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-06",
+        "place": "",
+        "note": "Episode 9 scheduled to release",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/dragon-ball-super-beerus-episode-9-release-date/",
+            "quote": "Dragon Ball Super: Beerus Episode 9 is scheduled to release on December 6, 2026"
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",

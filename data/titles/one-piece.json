@@ -327,40 +327,63 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-21",
     "facts": [
       {
-        "type": "platform_later",
-        "date": "2026-10-20",
-        "place": "Crunchyroll",
-        "note": "English dub for the Elbaph arc premieres on Crunchyroll",
+        "type": "leak",
+        "date": "2026-11-04",
+        "place": "",
+        "note": "Chapter 1198 plot leaks surfaced online",
         "sources": [
           {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/crunchyroll-announces-one-piece-elbaph-090000000.html",
-            "quote": "Crunchyroll announces One Piece Elbaph arc English dub premiere for October 2026"
+            "host": "gameblog.fr",
+            "url": "https://www.gameblog.fr/geek/ed/news/one-piece-1198-leak-726086",
+            "quote": "One Piece 1198 : le prochain chapitre a leaké avec une énorme surprise qui promet du très lourd"
           }
         ],
         "status": "reported"
       },
       {
         "type": "leak",
-        "date": "2026-11-18",
+        "date": "2026-11-25",
         "place": "",
-        "note": "Manga chapter 1198 plot details leaked online",
+        "note": "Chapter 1200 plot leaks available online",
         "sources": [
           {
-            "host": "gameblog.fr",
-            "url": "https://www.gameblog.fr/geek/ed/news/one-piece-1198-leak-726086",
-            "quote": "One Piece 1198 : le prochain chapitre a leaké avec une énorme surprise qui promet du très lourd"
-          },
-          {
-            "host": "dexerto.com",
-            "url": "https://www.dexerto.com/anime/one-piece-chapter-1199-release-date-major-spoilers-3429308/",
-            "quote": "One Piece Chapter 1199 will be released on Sunday, November 22, 2026, at 7 am PT ."
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/news/708916-one-piece-chapter-1200-spoilers-manga-plot-leaks",
+            "quote": "One Piece Chapter 1200 spoilers are now available online."
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-01",
+        "place": "",
+        "note": "Chapter 1201 plot leaks posted online",
+        "sources": [
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/guides/711165-one-piece-chapter-1201-spoilers-manga-plot-leaks",
+            "quote": "One Piece Chapter 1201 spoilers are now on Instagram."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-02-01",
+        "place": "Netflix",
+        "note": "The One Piece remake series to premiere on Netflix",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/one-piece-returns-netflix-with-levely-arc/",
+            "quote": "Netflix has confirmed a February 2027 premiere."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "platform_later",
@@ -380,20 +403,6 @@
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "platform_later",
-        "date": "2027-02-01",
-        "place": "Netflix",
-        "note": "The One Piece remake series to premiere on Netflix",
-        "sources": [
-          {
-            "host": "fandomwire.com",
-            "url": "https://fandomwire.com/one-piece-returns-netflix-with-levely-arc/",
-            "quote": "Netflix has confirmed a February 2027 premiere."
-          }
-        ],
-        "status": "reported"
       },
       {
         "type": "release_country",

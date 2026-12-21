@@ -327,18 +327,32 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-21",
     "facts": [
       {
-        "type": "world_premiere",
+        "type": "release_country",
         "date": "2026-11-11",
-        "place": "Prime Video",
-        "note": "Season 3 premiered on Prime Video with four episodes.",
+        "place": "United States",
+        "note": "First four episodes released on Prime Video in the US.",
         "sources": [
           {
             "host": "economictimes.indiatimes.com",
             "url": "https://economictimes.indiatimes.com/magazines/panache/the-rings-of-power-season-3-part-1-episodes-1-4-global-release-timings-complete-schedule-cast-and-where-to-watch/articleshow/135720073.cms",
-            "quote": "The first four episodes of The Rings of Power Season 3 will be released on Prime Video on November 11, 2026."
+            "quote": "The first four episodes of The Rings of Power Season 3 will be released on Prime Video on November 11, 2026. The episodes will be available to watch in the US, the UK and other regions."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-11",
+        "place": "United Kingdom",
+        "note": "First four episodes released on Prime Video in the UK.",
+        "sources": [
+          {
+            "host": "economictimes.indiatimes.com",
+            "url": "https://economictimes.indiatimes.com/magazines/panache/the-rings-of-power-season-3-part-1-episodes-1-4-global-release-timings-complete-schedule-cast-and-where-to-watch/articleshow/135720073.cms",
+            "quote": "The first four episodes of The Rings of Power Season 3 will be released on Prime Video on November 11, 2026. The episodes will be available to watch in the US, the UK and other regions."
           }
         ],
         "status": "reported"
