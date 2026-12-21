@@ -142,5 +142,21 @@
    "2026-12-21"
   ],
   "ready": false
+ },
+ "Anne Rice's Mayfair Witches": {
+  "kind": "series",
+  "source": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
+  "weeks": [
+   "2026-12-21"
+  ],
+  "ready": false
+ },
+ "The Secret Diary of Adrian Mole Aged 13¾": {
+  "kind": "series",
+  "source": "https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34",
+  "weeks": [
+   "2026-12-21"
+  ],
+  "ready": false
  }
 }
