@@ -169,6 +169,14 @@
    "kind": "question",
    "key": "question:2026-12-20",
    "mention": false
+  },
+  {
+   "date": "2026-12-21",
+   "threads_id": "18110082599389835",
+   "text": "harry potter (hbo series) виходить через 4 дні а я знову забув сховатись від інтернету на моїй сторінці готові слова вписуєш у налаштування threads х чи тт і пости зі спойлерами просто не показуються в тг каналі попереджаю https://mutespoilers.com/tv/harry-potter-hbo-series/",
+   "kind": "release_soon",
+   "key": "release:harry-potter-hbo-series",
+   "mention": true
   }
  ],
  "weights": {
