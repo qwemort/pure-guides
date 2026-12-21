@@ -124,7 +124,7 @@
    "kind": "manual",
    "key": "manual:bet-doomsday-youtube",
    "mention": true,
-   "views": 30
+   "views": 31
   },
   {
    "date": "2026-12-16",
@@ -142,7 +142,7 @@
    "kind": "manual",
    "key": "manual:friend-just-prepare",
    "mention": true,
-   "views": 300
+   "views": 301
   },
   {
    "date": "2026-12-18",
@@ -159,7 +159,8 @@
    "text": "в мене є друг, який подивився месників в перший день і тепер ходить по кімнаті з обличчям людини, яка знає я не питаю я просто готуюсь",
    "kind": "manual",
    "key": "manual:friend-room-face",
-   "mention": true
+   "mention": true,
+   "views": 283
   },
   {
    "date": "2026-12-20",
@@ -175,7 +176,7 @@
   "question": 0.278,
   "relatable": 0.029,
   "danger_now": -0.138,
-  "manual": 0.169,
+  "manual": 0.202,
   "release_soon": 0.026,
   "weekly_today": -0.153
  },
