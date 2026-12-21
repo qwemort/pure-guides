@@ -327,37 +327,65 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-21",
     "facts": [
       {
-        "type": "platform_later",
-        "date": "2026-10-20",
-        "place": "Crunchyroll",
-        "note": "English dub for the Elbaph arc premieres on Crunchyroll",
+        "type": "leak",
+        "date": "2026-11-04",
+        "place": "",
+        "note": "Chapter 1198 details leaked online",
         "sources": [
           {
-            "host": "aol.com",
-            "url": "https://www.aol.com/articles/crunchyroll-announces-one-piece-elbaph-090000000.html",
-            "quote": "Crunchyroll announces One Piece Elbaph arc English dub premiere for October 2026"
+            "host": "gameblog.fr",
+            "url": "https://www.gameblog.fr/geek/ed/news/one-piece-1198-leak-726086",
+            "quote": "Le chapitre One Piece 1198 sortira ce week-end. Toutefois, on en a déjà un avant-goût détaillé grâce aux leaks qui nous dévoilent son contenu avec un peu d'avance."
           }
         ],
         "status": "reported"
       },
       {
         "type": "leak",
-        "date": "2026-11-18",
+        "date": "2026-11-25",
         "place": "",
-        "note": "Manga chapter 1198 plot details leaked online",
+        "note": "Chapter 1201 plot details leaked online",
         "sources": [
           {
-            "host": "gameblog.fr",
-            "url": "https://www.gameblog.fr/geek/ed/news/one-piece-1198-leak-726086",
-            "quote": "One Piece 1198 : le prochain chapitre a leaké avec une énorme surprise qui promet du très lourd"
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/guides/711165-one-piece-chapter-1201-spoilers-manga-plot-leaks",
+            "quote": "One Piece Chapter 1201 spoilers are now on Instagram."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-02-01",
+        "place": "Netflix",
+        "note": "The One Piece remake series to premiere on Netflix",
+        "sources": [
+          {
+            "host": "fandomwire.com",
+            "url": "https://fandomwire.com/one-piece-returns-netflix-with-levely-arc/",
+            "quote": "Netflix has confirmed a February 2027 premiere."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-02-04",
+        "place": "Netflix",
+        "note": "The One Piece anime remake premieres globally",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/the-one-piece/278789/the-one-piece-remake-now-has-a-netflix-premiere-date-with-all-seven-episodes-releasing-together",
+            "quote": "Netflix's upcoming The One Piece anime has received an official release date, with Wit Studio's new adaptation set to premiere on February 4, 2027."
           },
           {
-            "host": "dexerto.com",
-            "url": "https://www.dexerto.com/anime/one-piece-chapter-1199-release-date-major-spoilers-3429308/",
-            "quote": "One Piece Chapter 1199 will be released on Sunday, November 22, 2026, at 7 am PT ."
+            "host": "thehindu.com",
+            "url": "https://www.thehindu.com/entertainment/movies/the-one-piece-trailer-netflix-sets-february-2027-premiere-for-anime-remake-of-eiichiro-odas-manga/article71772106.ece",
+            "quote": "The One Piece will premiere globally on Netflix on February 4, 2027."
           }
         ],
         "status": "confirmed"
@@ -382,20 +410,6 @@
         "status": "confirmed"
       },
       {
-        "type": "platform_later",
-        "date": "2027-02-01",
-        "place": "Netflix",
-        "note": "The One Piece remake series to premiere on Netflix",
-        "sources": [
-          {
-            "host": "fandomwire.com",
-            "url": "https://fandomwire.com/one-piece-returns-netflix-with-levely-arc/",
-            "quote": "Netflix has confirmed a February 2027 premiere."
-          }
-        ],
-        "status": "reported"
-      },
-      {
         "type": "release_country",
         "date": "",
         "place": "Japan",
@@ -405,9 +419,14 @@
             "host": "hypebeast.com",
             "url": "https://hypebeast.com/2026/9/toei-animation-one-piece-anime-hiatus-return-2027-confirmed",
             "quote": "the theatrical premiere of One Piece Film: God Valley in Japan next summer"
+          },
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/new-one-piece-movie-confirms-release-date-with-first-look-trailer-watch-now/",
+            "quote": "One Piece Film God Valley will be making its debut across theaters in Japan on August 6th next year but has yet to confirm any international release plans as of this time."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "merch_leak",
@@ -419,6 +438,20 @@
             "host": "notebookcheck.com",
             "url": "https://www.notebookcheck.com/Neue-Lego-Sets-fuer-Manga-Fans-sollen-im-August-2027-erscheinen.1445153.0.html",
             "quote": "Laut Angaben auf Instagram sollen im August 2027 neue Lego-Sets zu One Piece erscheinen."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "",
+        "place": "",
+        "note": "Nike x One Piece collection items leaked online",
+        "sources": [
+          {
+            "host": "ibtimes.co.uk",
+            "url": "https://www.ibtimes.co.uk/nike-one-piece-footwear-collection-launch-1815827",
+            "quote": "Nike's new One Piece collection features three Air Max Plus designs inspired by the manga's iconic Devil Fruits"
           }
         ],
         "status": "reported"
