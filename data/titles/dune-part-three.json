@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-22",
     "facts": [
       {
         "type": "merch_leak",
@@ -979,6 +979,20 @@
         "status": "reported"
       },
       {
+        "type": "early_screening",
+        "date": "2026-12-16",
+        "place": "China",
+        "note": "Preview screenings in China canceled",
+        "sources": [
+          {
+            "host": "consequence.net",
+            "url": "https://consequence.net/2026/12/dune-3-china-screening-canceled-dalai-lama/",
+            "quote": "According to The Hollywood Reporter , this weekend's preview screenings of Denis Villeneuve's sci-fi epic have been canceled"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-12-17",
         "place": "Hungary",
@@ -1111,9 +1125,14 @@
             "host": "tbreak.com",
             "url": "https://tbreak.com/dune-part-three-china-previews-cancelled/",
             "quote": "The China National Film Museum separately confirmed that its 19–20 December previews were cancelled."
+          },
+          {
+            "host": "ibtimes.sg",
+            "url": "https://www.ibtimes.sg/chinas-dune-part-three-screenings-canceled-after-costume-designers-dalai-lama-remarks-spark-97773",
+            "quote": "The China National Film Museum separately confirmed that advance screenings scheduled for Dec. 19 and 20 had been canceled."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",

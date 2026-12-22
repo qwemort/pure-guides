@@ -142,6 +142,34 @@
     "checked": "2026-12-22",
     "facts": [
       {
+        "type": "leak",
+        "date": "2026-11-09",
+        "place": "Netflix",
+        "note": "First photos, poster and release date were revealed by Netflix.",
+        "sources": [
+          {
+            "host": "readersfusion.com",
+            "url": "https://www.readersfusion.com/entertainment/the-take-netflix-2027-release-date-cast-trailer-plot/",
+            "quote": "Netflix revealed the first photos, the poster and the January 15 release date on November 9"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-01",
+        "place": "Netflix",
+        "note": "The first teaser trailer was released online.",
+        "sources": [
+          {
+            "host": "25yearslatersite.com",
+            "url": "https://25yearslatersite.com/film/news/the-take-trailer-sends-robert-pattinson-into-denzel-washingtons-heist/",
+            "quote": "Netflix released the first trailer for The Take on December 1, 2026, posting it to X that day."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2027-01-14",
         "place": "Los Angeles, United States",
@@ -176,8 +204,8 @@
       }
     ],
     "threat": {
-      "level": "quiet",
-      "whispers_from": "2027-01-01",
+      "level": "whispers",
+      "whispers_from": "2026-12-22",
       "leaking_from": "2027-01-12",
       "everyone_knows_from": "2027-01-23",
       "all_clear": "2027-02-05",
