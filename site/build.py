@@ -540,8 +540,9 @@ def main():
         for m in _re.finditer(r'<script(?![^>]*\bsrc=)([^>]*)>(.*?)</script>', f.read_text(encoding='utf-8'), _re.S):
             if 'json' in m.group(1): continue
             hashes.add("'sha256-" + base64.b64encode(hashlib.sha256(m.group(2).encode('utf-8')).digest()).decode() + "'")
-    csp = ("default-src 'self'; script-src 'self' https://challenges.cloudflare.com " + ' '.join(sorted(hashes)) +
-           "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; "
+    # 22.12.2026: cloudflareinsights = счётчик посещений (Cloudflare сам вставляет скрипт на лету). Без него CSP с 01.12 молча блокировала счётчик.
+    csp = ("default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://static.cloudflareinsights.com " + ' '.join(sorted(hashes)) +
+           "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; "
            "frame-src https://challenges.cloudflare.com; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'")
     (DIST / '_headers').write_text(
         'https://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\n'
