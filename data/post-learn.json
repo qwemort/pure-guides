@@ -178,6 +178,14 @@
    "kind": "release_soon",
    "key": "release:harry-potter-hbo-series",
    "mention": true
+  },
+  {
+   "date": "2026-12-22",
+   "threads_id": "18095060564274266",
+   "text": "гаррі поттер 25-го ставлю каву шо до обіду вже буде відео «ХТО ПОМЕР?!» хто бере?",
+   "kind": "manual",
+   "key": "manual:bet-hp-coffee",
+   "mention": true
   }
  ],
  "weights": {
