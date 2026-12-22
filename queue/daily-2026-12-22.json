@@ -1,0 +1,13 @@
+{
+ "threads": "гаррі поттер 25-го\nставлю каву шо до обіду вже буде відео «ХТО ПОМЕР?!»\nхто бере?",
+ "kind": "manual",
+ "key": "manual:bet-hp-coffee",
+ "mention": true,
+ "channel": true,
+ "channel_text": "бот у тг пише, з якого дня по фільму вже повно спойлерів і до якої дати краще не лізти в тікток: {link}",
+ "score": 10,
+ "release": null,
+ "auto": true,
+ "daily": true,
+ "created": "2026-12-22T09:00:08.093Z"
+}

@@ -160,7 +160,7 @@
    "kind": "manual",
    "key": "manual:friend-room-face",
    "mention": true,
-   "views": 283
+   "views": 284
   },
   {
    "date": "2026-12-20",
@@ -168,7 +168,8 @@
    "text": "від якого спойлера досі болить і де ви його зловили?",
    "kind": "question",
    "key": "question:2026-12-20",
-   "mention": false
+   "mention": false,
+   "views": 101
   },
   {
    "date": "2026-12-21",
@@ -180,14 +181,14 @@
   }
  ],
  "weights": {
-  "credits": 0.374,
-  "question": 0.278,
-  "relatable": 0.029,
-  "danger_now": -0.138,
-  "manual": 0.202,
-  "release_soon": 0.026,
-  "weekly_today": -0.153
+  "credits": 0.383,
+  "question": 0.249,
+  "relatable": 0.033,
+  "danger_now": -0.137,
+  "manual": 0.213,
+  "release_soon": 0.033,
+  "weekly_today": -0.152
  },
  "rejected": [],
- "median": 108
+ "median": 105
 }
