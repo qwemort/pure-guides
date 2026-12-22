@@ -145,18 +145,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-04",
         "place": "Telluride Film Festival",
-        "note": "World premiere at the 53rd Telluride Film Festival",
+        "note": "The film had its world premiere at the Telluride Film Festival.",
         "sources": [
           {
-            "host": "deadline.com",
-            "url": "https://deadline.com/2026/09/telluride-film-festival-lineup-elsinore-the-debut-premieres-1237062950/",
-            "quote": "Making its world premiere in the Rockies will be Focus' anticipated Elsinore starring Andrew Scott playing Scottish actor Ian Charleson"
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/190219/elsinore-release-date-when-andrew-scotts-ian-charleson-movie-expands-to-more-theaters/",
+            "quote": "The film had its world premiere at the Telluride Film Festival on September 4, 2026."
           }
         ],
         "status": "reported"
@@ -164,13 +164,13 @@
       {
         "type": "early_screening",
         "date": "2026-10-07",
-        "place": "United Kingdom",
-        "note": "European premiere at BFI London Film Festival",
+        "place": "BFI London Film Festival",
+        "note": "The film opened the 70th BFI London Film Festival.",
         "sources": [
           {
-            "host": "digitalspy.com",
-            "url": "https://www.digitalspy.com/movies/a73617879/olivia-colman-andrew-scott-elsinore-first-look/",
-            "quote": "Elsinore will make its European premiere as the opening film of the BFI London Film Festival ."
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/190219/elsinore-release-date-when-andrew-scotts-ian-charleson-movie-expands-to-more-theaters/",
+            "quote": "on October 7 it opened the 70th BFI London Film Festival at the Royal Festival Hall."
           }
         ],
         "status": "reported"
@@ -179,12 +179,12 @@
         "type": "release_country",
         "date": "2026-11-20",
         "place": "United States",
-        "note": "Limited theatrical release in select theaters",
+        "note": "The film opened in select U.S. theaters on November 20, 2026.",
         "sources": [
           {
-            "host": "broadwayworld.com",
-            "url": "https://www.broadwayworld.com/bwwtv/article/ELSINORE-to-Open-in-Select-Theaters-Official-Trailer-Released-20260928",
-            "quote": "Focus Features will release ELSINORE in select theaters on November 20th."
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/190219/elsinore-release-date-when-andrew-scotts-ian-charleson-movie-expands-to-more-theaters/",
+            "quote": "Elsinore opened in select U.S. theaters on November 20, 2026, and the Elsinore release date for everyone else is December 4, when Focus Features takes it nationwide."
           },
           {
             "host": "wikidata.org",
