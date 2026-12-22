@@ -677,7 +677,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "facts": [
       {
         "type": "leak",
@@ -933,6 +933,20 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "",
+        "place": "",
+        "note": "World premiere streamed live on Disney+",
+        "sources": [
+          {
+            "host": "marvel.com",
+            "url": "https://www.marvel.com/articles/movies/avengers-doomsday-world-premiere-live",
+            "quote": "Streaming live on Disney+, the Doomsday premiere assembled its own mighty roster of hosts to greet the star-studded cast"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
@@ -944,24 +958,16 @@
       "first_out": "2026-12-14"
     },
     "credits": {
-      "mid": 0,
+      "mid": null,
       "post": 1,
       "sources": [
         {
-          "host": "deadline.com",
-          "url": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/"
-        },
-        {
-          "host": "yahoo.com",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-post-credits-scene-144500981.html"
-        },
-        {
-          "host": "justjared.com",
-          "url": "https://www.justjared.com/2026/12/17/what-happens-in-avengers-doomsday-end-credits-scenes-spoilers-for-two-scenes-revealed/"
+          "host": "superherohype.com",
+          "url": "https://www.superherohype.com/movies/719309-avengers-doomsday-post-credit-scene-major-change-insider-claims"
         }
       ],
-      "status": "confirmed",
-      "checked": "2026-12-19"
+      "status": "reported",
+      "checked": "2026-12-22"
     }
   },
   "run": {
