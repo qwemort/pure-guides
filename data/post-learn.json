@@ -187,6 +187,14 @@
    "kind": "manual",
    "key": "manual:bet-hp-coffee",
    "mention": true
+  },
+  {
+   "date": "2026-12-23",
+   "threads_id": "18087381527356468",
+   "text": "найбільший спойлер серіалу «гаррі поттер» вийшов у 1997 році і все одно 25 грудня хтось напише в коментах «БЕЗ СПОЙЛЕРІВ!!!»",
+   "kind": "manual",
+   "key": "manual:hp-spoiler-1997",
+   "mention": true
   }
  ],
  "weights": {
