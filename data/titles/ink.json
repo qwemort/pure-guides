@@ -140,18 +140,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-02",
-        "place": "Venice International Film Festival",
+        "place": "Venice Film Festival",
         "note": "World premiere at the Venice Film Festival",
         "sources": [
           {
-            "host": "theweek.in",
-            "url": "https://www.theweek.in/news/entertainment/2026/11/12/ink-movie-danny-boyle-rupert-murdoch.html",
-            "quote": "Ink opened the 83rd Venice International Film Festival on September 2, 2026"
+            "host": "sg.news.yahoo.com",
+            "url": "https://sg.news.yahoo.com/danny-boyle-ink-earns-five-200357151.html",
+            "quote": "Danny Boyle’s ‘Ink’ Earns Five-Minute Ovation At Venice World Premiere"
           }
         ],
         "status": "reported"

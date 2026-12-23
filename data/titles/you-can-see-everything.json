@@ -131,7 +131,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "facts": [
       {
         "type": "world_premiere",
@@ -142,7 +142,7 @@
           {
             "host": "sundayguardianlive.com",
             "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
-            "quote": "Following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
+            "quote": "following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
           }
         ],
         "status": "reported"
@@ -151,12 +151,12 @@
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Released in US cinemas",
+        "note": "US theatrical release",
         "sources": [
           {
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "You Can See Everything hit US cinemas on October 16, 2026"
+            "quote": "You Can See Everything hit US cinemas on October 16, 2026 and VOD on November 24."
           }
         ],
         "status": "reported"
@@ -179,7 +179,7 @@
         "type": "release_country",
         "date": "2026-11-12",
         "place": "Australia",
-        "note": "Opened in Australian cinemas",
+        "note": "Australian theatrical release",
         "sources": [
           {
             "host": "yahoo.com",
@@ -198,7 +198,7 @@
         "type": "release_country",
         "date": "2026-11-20",
         "place": "United Kingdom",
-        "note": "Released in UK cinemas",
+        "note": "UK and Irish theatrical release",
         "sources": [
           {
             "host": "yahoo.com",
@@ -216,8 +216,8 @@
       {
         "type": "release_country",
         "date": "2026-11-20",
-        "place": "Republic of Ireland",
-        "note": "release in Republic of Ireland",
+        "place": "Ireland",
+        "note": "release in Ireland",
         "sources": [
           {
             "host": "wikidata.org",

@@ -130,18 +130,18 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-05-21",
         "place": "Cannes Film Festival",
-        "note": "World premiere at the Cannes Film Festival",
+        "note": "The film premiered at the Cannes Film Festival",
         "sources": [
           {
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/box-office-win-la-bola-150000134.html",
-            "quote": "Directed by Javier Calvo and Javier Ambrossi, the film premiered at the Cannes Film Festival on May 21, 2026."
+            "quote": "the film premiered at the Cannes Film Festival on May 21, 2026."
           }
         ],
         "status": "reported"
@@ -170,20 +170,6 @@
             "host": "digitalspy.com",
             "url": "https://www.digitalspy.com/movies/a74632373/la-bola-negra-uk-cinema/",
             "quote": "La Bola Negra was released in select cinemas on 6 November in the UK and you can still book tickets now."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-19",
-        "place": "Germany",
-        "note": "release in Germany",
-        "sources": [
-          {
-            "host": "wikidata.org",
-            "url": "https://www.wikidata.org/wiki/Q134548431",
-            "quote": ""
           }
         ],
         "status": "reported"
@@ -305,10 +291,10 @@
     "threat": {
       "level": "leaking",
       "whispers_from": "2026-12-02",
-      "leaking_from": "2026-11-19",
+      "leaking_from": "2026-12-02",
       "everyone_knows_from": "2026-12-24",
       "all_clear": "2027-01-06",
-      "first_out": "2026-11-19"
+      "first_out": "2026-12-02"
     }
   },
   "run": {
