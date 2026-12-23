@@ -136,12 +136,12 @@
         "type": "world_premiere",
         "date": "2026-05-21",
         "place": "Cannes Film Festival",
-        "note": "The film premiered at the Cannes Film Festival",
+        "note": "World premiere at Cannes Film Festival",
         "sources": [
           {
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/box-office-win-la-bola-150000134.html",
-            "quote": "the film premiered at the Cannes Film Festival on May 21, 2026."
+            "quote": "the film, which secured a place among Spain's highest-grossing domestic productions, now has a confirmed streaming date. Audiences will be able to watch the queer epic on the platform from next month. La Bola Negra hits Netflix in early Dec"
           }
         ],
         "status": "reported"
@@ -164,12 +164,26 @@
         "type": "release_country",
         "date": "2026-11-06",
         "place": "United Kingdom",
-        "note": "Released in select cinemas in the United Kingdom",
+        "note": "Released in select UK cinemas",
         "sources": [
           {
             "host": "digitalspy.com",
             "url": "https://www.digitalspy.com/movies/a74632373/la-bola-negra-uk-cinema/",
             "quote": "La Bola Negra was released in select cinemas on 6 November in the UK and you can still book tickets now."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "Germany",
+        "note": "release in Germany",
+        "sources": [
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q134548431",
+            "quote": ""
           }
         ],
         "status": "reported"
@@ -291,10 +305,10 @@
     "threat": {
       "level": "leaking",
       "whispers_from": "2026-12-02",
-      "leaking_from": "2026-12-02",
+      "leaking_from": "2026-11-19",
       "everyone_knows_from": "2026-12-24",
       "all_clear": "2027-01-06",
-      "first_out": "2026-12-02"
+      "first_out": "2026-11-19"
     }
   },
   "run": {

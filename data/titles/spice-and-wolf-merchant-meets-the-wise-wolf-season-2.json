@@ -137,7 +137,7 @@
     "checked": "2026-12-20"
   },
   "intel": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "facts": [
       {
         "type": "release_country",
@@ -149,6 +149,20 @@
             "host": "news.google.com",
             "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWkNTbzhDY0RQaUNSMElGa3dPNFFuRHREY1B3RjBOM2xfVUFiUGVITi1Ld0hPbm1mdVRCaEo0VlFwbWE0anp2aXlTVUh4Nm4tTC1BSFg5RVJsck9CYk54N0tkQUFmV2ZnYlNfMkNZaFc1VmtzTExMZ2JJemFsMjNxY1piMlJJYzAyM2E4M2F5Um1YQjViOWpBeUNfNVFDbl9MSWJ5bE5vLWlLNUlVbEYtMkZRVW1feGFE?oc=5",
             "quote": "Spice and Wolf: Merchant Meets the Wise Wolf Season 2 Begins on January 13, 2027"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2027-01-13",
+        "place": "Crunchyroll",
+        "note": "Season 2 premieres on Crunchyroll",
+        "sources": [
+          {
+            "host": "news.google.com",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbFdyZGl2bW1QcnhRbXhPZXdDcVRyYkRyRlZMM3RKV2xVVlBVWjV0aFVhRGF1Vy15aGZnZWFPNzAxa1IyQWc4RGVlZEJiMnRFRVVXR2ZrNkFldXFONG85XzVOanRJUjVIRnp2YmZ3V1pnNHhKTUVkZ3I3UU92V2NfX0E5N2FzLW1CUjY5RVlDWEszQ1NHd3BhZWdzUWI4U2llUlJOVVhHdmw1OU16ckhqdE9mWk1lZmEz?oc=5",
+            "quote": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 Premieres January 13, 2027 on Crunchyroll"
           }
         ],
         "status": "reported"

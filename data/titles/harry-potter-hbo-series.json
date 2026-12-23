@@ -721,13 +721,13 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "facts": [
       {
         "type": "merch_leak",
         "date": "2026-11-20",
-        "place": "Instagram",
-        "note": "LEGO set names and details for the series were leaked online.",
+        "place": "online",
+        "note": "LEGO set details for the series leaked online.",
         "sources": [
           {
             "host": "notebookcheck.net",
