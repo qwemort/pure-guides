@@ -43,7 +43,7 @@
    "kind": "manual",
    "key": "manual:hook-doomsday-dune",
    "mention": true,
-   "views": 483
+   "views": 485
   },
   {
    "date": "2026-12-04",
@@ -177,7 +177,8 @@
    "text": "harry potter (hbo series) виходить через 4 дні а я знову забув сховатись від інтернету на моїй сторінці готові слова вписуєш у налаштування threads х чи тт і пости зі спойлерами просто не показуються в тг каналі попереджаю https://mutespoilers.com/tv/harry-potter-hbo-series/",
    "kind": "release_soon",
    "key": "release:harry-potter-hbo-series",
-   "mention": true
+   "mention": true,
+   "views": 17
   },
   {
    "date": "2026-12-22",
@@ -189,14 +190,14 @@
   }
  ],
  "weights": {
-  "credits": 0.383,
-  "question": 0.249,
-  "relatable": 0.033,
-  "danger_now": -0.137,
-  "manual": 0.213,
-  "release_soon": 0.033,
-  "weekly_today": -0.152
+  "credits": 0.374,
+  "question": 0.24,
+  "relatable": 0.029,
+  "danger_now": -0.138,
+  "manual": 0.203,
+  "release_soon": -0.041,
+  "weekly_today": -0.153
  },
  "rejected": [],
- "median": 105
+ "median": 108
 }
