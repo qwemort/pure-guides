@@ -680,7 +680,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-24",
     "facts": [
       {
         "type": "merch_leak",
@@ -758,6 +758,20 @@
             "host": "cfjctoday.com",
             "url": "https://cfjctoday.com/2026/12/01/dune-part-three-world-premiere-postponed-due-to-l-a-flood-warnings/",
             "quote": "Warner Bros. has delayed the world premiere of Dune: Part Three by one day due to severe flood warnings in Los Angeles. The event, originally scheduled for Tuesday at TCL Chinese Theatre in Hollywood, will now take place Wednesday, December"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-12-02",
+        "place": "Hollywood",
+        "note": "World premiere delayed by one day to December 2 due to weather.",
+        "sources": [
+          {
+            "host": "superherohype.com",
+            "url": "https://www.superherohype.com/movies/710585-dune-part-three-world-premiere-delayed-severe-weather",
+            "quote": "The world premiere, originally scheduled for Tuesday, December 1, 2026, will now take place on Wednesday, December 2, at 7 p.m. at the TCL Chinese Theatre."
           }
         ],
         "status": "reported"
@@ -1144,9 +1158,14 @@
             "host": "consequence.net",
             "url": "https://consequence.net/2026/12/dune-3-china-screening-canceled-dalai-lama/",
             "quote": "The movie was previously scheduled to open there on December 31st"
+          },
+          {
+            "host": "outlookindia.com",
+            "url": "https://www.outlookindia.com/art-entertainment/hollywood/dune-part-three-screenings-in-china-in-trouble-after-costume-designer-cites-dalai-lama-as-inspiration",
+            "quote": "The science-fiction movie, which arrived in theatres globally on December 18, was set to release in China on New Year's Eve"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "merch_leak",
