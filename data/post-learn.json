@@ -7,7 +7,7 @@
    "kind": "credits",
    "key": "credits:hunger-games-sunrise-on-the-reaping",
    "mention": true,
-   "views": 551
+   "views": 552
   },
   {
    "date": "2026-12-01",
@@ -70,7 +70,7 @@
    "kind": "release_soon",
    "key": "release:professor-layton-new-world-of-steam",
    "mention": false,
-   "views": 151
+   "views": 152
   },
   {
    "date": "2026-12-10",
@@ -124,7 +124,7 @@
    "kind": "manual",
    "key": "manual:bet-doomsday-youtube",
    "mention": true,
-   "views": 31
+   "views": 32
   },
   {
    "date": "2026-12-16",
@@ -186,7 +186,8 @@
    "text": "гаррі поттер 25-го ставлю каву шо до обіду вже буде відео «ХТО ПОМЕР?!» хто бере?",
    "kind": "manual",
    "key": "manual:bet-hp-coffee",
-   "mention": true
+   "mention": true,
+   "views": 116
   },
   {
    "date": "2026-12-23",
@@ -198,12 +199,12 @@
   }
  ],
  "weights": {
-  "credits": 0.374,
+  "credits": 0.375,
   "question": 0.24,
   "relatable": 0.029,
   "danger_now": -0.138,
-  "manual": 0.203,
-  "release_soon": -0.041,
+  "manual": 0.19,
+  "release_soon": -0.04,
   "weekly_today": -0.153
  },
  "rejected": [],
