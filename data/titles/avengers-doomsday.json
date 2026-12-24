@@ -677,8 +677,22 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-24",
     "facts": [
+      {
+        "type": "leak",
+        "date": "2026-09-20",
+        "place": "",
+        "note": "Reports alleged full movie leaked online in 2160p",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/has-avengers-doomsday-leaked-online-in-4k-full-movie-claims-and-robert-downey-jrs-doctor-doom-image-emerge-as-avengers-endgame-encore-returns-to-theatres-291073/",
+            "quote": "Posts circulating on X (formerly Twitter) claim that a complete copy of Avengers: Doomsday is available in 2160p, with some accounts alleging that a leaker has obtained the entire movie."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "leak",
         "date": "2026-12-03",
@@ -850,6 +864,20 @@
         "status": "reported"
       },
       {
+        "type": "early_screening",
+        "date": "2026-12-17",
+        "place": "Lake Buena Vista, Florida and Los Angeles, California",
+        "note": "D23 Gold Member fan screenings held on December 17",
+        "sources": [
+          {
+            "host": "travel.yahoo.com",
+            "url": "https://travel.yahoo.com/news/articles/disney-locks-early-avengers-doomsday-230300857.html",
+            "quote": "D23: The Official Disney Fan Club announced Gold Member fan screenings of Marvel Studios' Avengers: Doomsday for Thursday, December 17, 2026, at 11 a.m. local time."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2026-12-18",
         "place": "United States",
@@ -944,7 +972,7 @@
       "first_out": "2026-12-14"
     },
     "credits": {
-      "mid": 0,
+      "mid": 1,
       "post": 1,
       "sources": [
         {
@@ -952,16 +980,12 @@
           "url": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/"
         },
         {
-          "host": "yahoo.com",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-post-credits-scene-144500981.html"
-        },
-        {
-          "host": "justjared.com",
-          "url": "https://www.justjared.com/2026/12/17/what-happens-in-avengers-doomsday-end-credits-scenes-spoilers-for-two-scenes-revealed/"
+          "host": "superherohype.com",
+          "url": "https://www.superherohype.com/movies/719309-avengers-doomsday-post-credit-scene-major-change-insider-claims"
         }
       ],
       "status": "confirmed",
-      "checked": "2026-12-19"
+      "checked": "2026-12-24"
     }
   },
   "run": {
