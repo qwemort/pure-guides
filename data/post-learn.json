@@ -196,6 +196,14 @@
    "kind": "manual",
    "key": "manual:hp-spoiler-1997",
    "mention": true
+  },
+  {
+   "date": "2026-12-24",
+   "threads_id": "17969044890248456",
+   "text": "від якого спойлера в інтернеті досі болить найбільше",
+   "kind": "question",
+   "key": "question:2026-12-24",
+   "mention": false
   }
  ],
  "weights": {
