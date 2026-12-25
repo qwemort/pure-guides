@@ -130,18 +130,32 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-25",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-05-21",
         "place": "Cannes Film Festival",
-        "note": "World premiere at Cannes Film Festival",
+        "note": "World premiere at the Cannes Film Festival",
         "sources": [
           {
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/box-office-win-la-bola-150000134.html",
-            "quote": "the film, which secured a place among Spain's highest-grossing domestic productions, now has a confirmed streaming date. Audiences will be able to watch the queer epic on the platform from next month. La Bola Negra hits Netflix in early Dec"
+            "quote": "the film premiered at the Cannes Film Festival on May 21, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-10-15",
+        "place": "New York City",
+        "note": "Opened the New York City LGBTQ+ film festival NewFest",
+        "sources": [
+          {
+            "host": "baltimoresun.com",
+            "url": "https://www.baltimoresun.com/2026/10/14/los-javis-storm-global-cinema-with-la-bola-negra-it-might-mean-oscar-glory-for-netflix/",
+            "quote": "“La Bola Negra,” the Cannes-winning film from Javier Calvo and Javier Ambrossi, will open the New York City LGBTQ+ film festival NewFest38 on Oct. 15."
           }
         ],
         "status": "reported"
@@ -164,7 +178,7 @@
         "type": "release_country",
         "date": "2026-11-06",
         "place": "United Kingdom",
-        "note": "Released in select UK cinemas",
+        "note": "Released in select cinemas in the United Kingdom",
         "sources": [
           {
             "host": "digitalspy.com",
@@ -303,7 +317,7 @@
       }
     ],
     "threat": {
-      "level": "leaking",
+      "level": "everyone_knows",
       "whispers_from": "2026-12-02",
       "leaking_from": "2026-11-19",
       "everyone_knows_from": "2026-12-24",

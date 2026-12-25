@@ -131,18 +131,18 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-06",
         "place": "Telluride Film Festival",
-        "note": "Surprise world premiere at the festival",
+        "note": "Surprise world premiere at the Telluride Film Festival.",
         "sources": [
           {
             "host": "sundayguardianlive.com",
             "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
-            "quote": "following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
+            "quote": "A24 released the full trailer following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
           }
         ],
         "status": "reported"
@@ -151,7 +151,7 @@
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Released theatrically in the US",
+        "note": "Hit US cinemas on October 16, 2026.",
         "sources": [
           {
             "host": "yahoo.com",
@@ -179,26 +179,31 @@
         "type": "release_country",
         "date": "2026-11-12",
         "place": "Australia",
-        "note": "release in Australia",
+        "note": "Opened in Australian cinemas on November 12, 2026.",
         "sources": [
+          {
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
+            "quote": "You Can See Everything opened in Australian cinemas on Thursday, November 12, 2026 – at cinemas including Event Cinemas and Dendy ."
+          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
         "date": "2026-11-20",
         "place": "United Kingdom",
-        "note": "Released in UK cinemas",
+        "note": "Hit UK and Irish cinemas on November 20, 2026.",
         "sources": [
           {
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "You Can See Everything hit UK and Irish cinemas on Friday, November 20, 2026"
+            "quote": "You Can See Everything hit UK and Irish cinemas on Friday, November 20, 2026 – but there is no confirmed VOD or streaming release date in the UK."
           },
           {
             "host": "wikidata.org",
@@ -212,12 +217,12 @@
         "type": "release_country",
         "date": "2026-11-20",
         "place": "Ireland",
-        "note": "Released in Irish cinemas",
+        "note": "Released in Irish cinemas on November 20, 2026.",
         "sources": [
           {
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "You Can See Everything hit UK and Irish cinemas on Friday, November 20, 2026"
+            "quote": "You Can See Everything hit UK and Irish cinemas on Friday, November 20, 2026 – but there is no confirmed VOD or streaming release date in the UK."
           }
         ],
         "status": "reported"
@@ -232,48 +237,6 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-24",
-        "place": "United States",
-        "note": "Digital VOD release in the US",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "You Can See Everything is now available to rent or buy in the US, following its digital release on November 24."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-25",
-        "place": "Mexico",
-        "note": "The documentary is scheduled for release in Mexico.",
-        "sources": [
-          {
-            "host": "techcrunch.com",
-            "url": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
-            "quote": "You Can See Everything will be opening in many more countries over the next few months — starting with Mexico, Brazil, and Argentina on November 25 and 26"
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-25",
-        "place": "Brazil",
-        "note": "The documentary is scheduled for release in Brazil.",
-        "sources": [
-          {
-            "host": "techcrunch.com",
-            "url": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
-            "quote": "You Can See Everything will be opening in many more countries over the next few months — starting with Mexico, Brazil, and Argentina on November 25 and 26"
           }
         ],
         "status": "reported"
