@@ -145,18 +145,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-25",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-04",
         "place": "Telluride Film Festival",
-        "note": "World premiere at Telluride Film Festival",
+        "note": "World premiered at the Telluride Film Festival on September 4, 2026",
         "sources": [
           {
-            "host": "deadline.com",
-            "url": "https://deadline.com/2026/09/telluride-film-festival-lineup-elsinore-the-debut-premieres-1237062950/",
-            "quote": "Making its world premiere in the Rockies will be Focus' anticipated Elsinore starring Andrew Scott"
+            "host": "fanbolt.com",
+            "url": "https://www.fanbolt.com/190219/elsinore-release-date-when-andrew-scotts-ian-charleson-movie-expands-to-more-theaters/",
+            "quote": "The film had its world premiere at the Telluride Film Festival on September 4, 2026."
           }
         ],
         "status": "reported"
@@ -165,7 +165,7 @@
         "type": "release_country",
         "date": "2026-11-20",
         "place": "United States",
-        "note": "US theatrical release date",
+        "note": "Released in select United States theaters on November 20, 2026",
         "sources": [
           {
             "host": "broadwayworld.com",
@@ -179,20 +179,6 @@
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-25",
-        "place": "United States",
-        "note": "Expanded US theatrical release",
-        "sources": [
-          {
-            "host": "fanbolt.com",
-            "url": "https://www.fanbolt.com/190219/elsinore-release-date-when-andrew-scotts-ian-charleson-movie-expands-to-more-theaters/",
-            "quote": "‘Elsinore’ opened November 20 in select theaters, expands November 25 and goes nationwide on December 4."
-          }
-        ],
-        "status": "reported"
       },
       {
         "type": "release_country",

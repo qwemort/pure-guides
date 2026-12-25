@@ -136,7 +136,7 @@
         "type": "world_premiere",
         "date": "2026-05-21",
         "place": "Cannes Film Festival",
-        "note": "World premiere at the Cannes Film Festival",
+        "note": "World premiere at Cannes Film Festival",
         "sources": [
           {
             "host": "yahoo.com",
@@ -148,14 +148,28 @@
       },
       {
         "type": "early_screening",
-        "date": "2026-10-15",
-        "place": "New York City",
-        "note": "Opened the New York City LGBTQ+ film festival NewFest",
+        "date": "2026-10-08",
+        "place": "London film festival",
+        "note": "Screened at the London film festival",
         "sources": [
           {
             "host": "baltimoresun.com",
             "url": "https://www.baltimoresun.com/2026/10/14/los-javis-storm-global-cinema-with-la-bola-negra-it-might-mean-oscar-glory-for-netflix/",
-            "quote": "“La Bola Negra,” the Cannes-winning film from Javier Calvo and Javier Ambrossi, will open the New York City LGBTQ+ film festival NewFest38 on Oct. 15."
+            "quote": "arrival at the premiere for the film \"La bola negra\" as part of the London film festival in London, Thursday, Oct. 8, 2026."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-10-15",
+        "place": "New York City",
+        "note": "Opened New York City LGBTQ+ film festival NewFest38",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/festivals/la-bola-negra-open-lgbtq-film-festival-newfest-1236855957/",
+            "quote": "will open the New York City LGBTQ+ film festival NewFest38 on Oct. 15."
           }
         ],
         "status": "reported"
@@ -169,7 +183,7 @@
           {
             "host": "variety.com",
             "url": "https://variety.com/2026/film/festivals/la-bola-negra-open-lgbtq-film-festival-newfest-1236855957/",
-            "quote": "Netflix will release the film theatrically on Oct. 16, followed by a streaming debut on Dec. 2, marking a record 47-day window for the streamer."
+            "quote": "Netflix will release the film theatrically on Oct. 16, followed by a streaming debut on Dec. 2"
           }
         ],
         "status": "reported"
