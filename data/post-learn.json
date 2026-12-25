@@ -7,7 +7,7 @@
    "kind": "credits",
    "key": "credits:hunger-games-sunrise-on-the-reaping",
    "mention": true,
-   "views": 552
+   "views": 554
   },
   {
    "date": "2026-12-01",
@@ -169,7 +169,7 @@
    "kind": "question",
    "key": "question:2026-12-20",
    "mention": false,
-   "views": 101
+   "views": 102
   },
   {
    "date": "2026-12-21",
@@ -195,7 +195,8 @@
    "text": "найбільший спойлер серіалу «гаррі поттер» вийшов у 1997 році і все одно 25 грудня хтось напише в коментах «БЕЗ СПОЙЛЕРІВ!!!»",
    "kind": "manual",
    "key": "manual:hp-spoiler-1997",
-   "mention": true
+   "mention": true,
+   "views": 1918
   },
   {
    "date": "2026-12-24",
@@ -207,11 +208,11 @@
   }
  ],
  "weights": {
-  "credits": 0.375,
+  "credits": 0.376,
   "question": 0.24,
   "relatable": 0.029,
   "danger_now": -0.138,
-  "manual": 0.19,
+  "manual": 0.462,
   "release_soon": -0.04,
   "weekly_today": -0.153
  },
