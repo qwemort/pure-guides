@@ -677,8 +677,36 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "facts": [
+      {
+        "type": "leak",
+        "date": "2026-09-23",
+        "place": "",
+        "note": "Reports alleged full movie leaked online",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/has-avengers-doomsday-leaked-online-in-4k-full-movie-claims-and-robert-downey-jrs-doctor-doom-image-emerge-as-avengers-endgame-encore-returns-to-theatres-291073/",
+            "quote": "Amid Avengers: Endgame Encore re-release, reports are circulating on social media which allege that the entire Avengers: Doomsday movie has leaked online, almost three months before its scheduled theatrical release."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-02",
+        "place": "",
+        "note": "Post-credits scene leaked online from France",
+        "sources": [
+          {
+            "host": "comicbookmovie.com",
+            "url": "https://comicbookmovie.com/avengers/avengers-doomsday/update-spider-man-brand-new-day-re-releases-avengers-doomsday-post-credits-scene-leaks-spoiler-returns-a231286",
+            "quote": "Spider-Man: (Brand) Brand New Day has been released in France today, and the movie's Avengers: Doomsday post-credits scene has leaked online."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "leak",
         "date": "2026-12-03",
@@ -936,7 +964,7 @@
       }
     ],
     "threat": {
-      "level": "leaking",
+      "level": "everyone_knows",
       "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",
@@ -944,24 +972,16 @@
       "first_out": "2026-12-14"
     },
     "credits": {
-      "mid": 0,
+      "mid": 1,
       "post": 1,
       "sources": [
         {
-          "host": "deadline.com",
-          "url": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/"
-        },
-        {
-          "host": "yahoo.com",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-post-credits-scene-144500981.html"
-        },
-        {
-          "host": "justjared.com",
-          "url": "https://www.justjared.com/2026/12/17/what-happens-in-avengers-doomsday-end-credits-scenes-spoilers-for-two-scenes-revealed/"
+          "host": "superherohype.com",
+          "url": "https://www.superherohype.com/movies/719309-avengers-doomsday-post-credit-scene-major-change-insider-claims"
         }
       ],
-      "status": "confirmed",
-      "checked": "2026-12-19"
+      "status": "reported",
+      "checked": "2026-12-26"
     }
   },
   "run": {
