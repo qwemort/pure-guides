@@ -185,15 +185,13 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     secs = u.get('sections', [])
     sec_html = ''.join(f'<section id="{x["id"]}"><h2>{esc(x["h"])}</h2>{tok(x["html"])}</section>' for x in secs)
     sec_nav = ''.join(f'<a href="#{x["id"]}">{esc(x["nav"])}</a>' for x in secs)
-    # 09.12 (Антон «1 гоу», Search Console: фильм вышел — его ищут «есть ли сцена после титров»): у вышедшего фильма с ответом,
-    # подтверждённым двумя сайтами, заголовок страницы — этот вопрос, а ответ — первой строкой под ним
-    cr_top = bool(cr_answer and cr_sure and d and today >= d)
-    h1_tpl = CS['cr_q'] if cr_top else S['h1']
+    # 26.12 (Антон «1 и 2 делай»): клики из поиска шли с «how to avoid … spoilers», поэтому заголовок всегда об этом;
+    # ответ про сцену после титров остаётся своим блоком ниже и в вопросах для Google (было с 09.12 в заголовке)
+    h1_tpl = S['h1']
     h1 = h1_tpl.format(name=name)
     # 02.12: одно очень длинное слово («Сверхэкипированный») рвалось на телефоне — такому заголовку шрифт меньше
     h1_cls = ' class="h1-long"' if max((len(w) for w in re.split(r'\s+', h1)), default=0) > 15 else ''
     h1_html = re.sub('([«„《]?)\x00([»”》]?)', lambda m: ('<span class="nowrap">' if len(name) <= 24 else '<span>') + m.group(1) + esc(name) + m.group(2) + '</span>', esc(h1_tpl.format(name='\x00')))
-    cr_top_html = f'<p class="ms-cr-ans">{esc(cr_answer)}</p>' if cr_top else ''
     cover = re.sub(r'\s?:\s', ':<br>', esc(name), count=1)
     kicker = u.get('kicker', S['kicker_film']).format(date=full.upper()).rstrip(' ·')
     cover_tag = u.get('cover_tag', S['cover_tag_film']).format(date=full.upper()).rstrip(' ·')
@@ -203,7 +201,6 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
  <div class="ms-top">
   <p class="t-kicker">{esc(kicker)}</p>
   <h1{h1_cls}>{h1_html}</h1>
-  {cr_top_html}
   <p class="t-lead ms-bluf">{u["lead"]} {esc(bluf_tail)}</p>
   <a class="ms-jump" href="#get-ext">{esc(M["jump_ext"])}</a>
   <p class="ms-checked muted">{checked}{src}</p>
@@ -248,9 +245,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     if th.get('leaking_from') and th.get('all_clear') and 'desc_fc_soon' in Ml and today.isoformat() < th['all_clear']:
         lf, ac = dt.date.fromisoformat(th['leaking_from']), dt.date.fromisoformat(th['all_clear'])
         page_desc = (Ml['desc_fc_soon'] if today < lf else Ml['desc_fc_now']).format(name=name, clear=fmt(S, ac, True), **{'from': fmt(S, lf, True)})
-    if cr_answer and cr_sure:   # ответ подтверждён двумя сайтами — он в заголовке, описании и вопросах для Google (так ищут: «есть ли сцена после титров»)
-        page_title = (S.get('cr_title') or EN_S['cr_title']).format(name=name)
-        page_desc = (S.get('cr_desc') or EN_S['cr_desc']).format(name=name, answer=cr_answer)
+    if cr_answer and cr_sure:   # ответ подтверждён двумя сайтами — в вопросы для Google
         faq_ld = list(faq_ld) + [((S.get('cr_q') or EN_S['cr_q']).format(name=name), cr_answer)]
     return main, dict(h1=h1, desc=page_desc, title=page_title, faq=faq_ld,
                       name=name, release=(rel.get('date') if conf else None))

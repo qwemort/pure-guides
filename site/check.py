@@ -134,8 +134,9 @@ def main():
             w = t['words'].get(lg, {})
             nwords = len(w.get('basic', [])) + len(w.get('balanced', [])) + len(vocab.get(lg, []))
             thin = not t['texts'].get('en', {}).get('lead')
-            if thin and 'noindex' not in d.meta_robots: B('R04', f'{u}: только шаблонный текст, а страница открыта для индекса')
-            if not thin and 'noindex' in d.meta_robots: B('R04', f'{u}: свой текст есть, но стоит noindex')
+            import indexing   # 26.12: в индексе только страницы из data/index-keep.json и новые английские
+            want = indexing.is_open(t, lg, u)
+            if want == ('noindex' in d.meta_robots): B('R04', f'{u}: ' + ('должна быть открыта, но стоит noindex' if want else 'должна быть закрыта от индекса, но открыта'))
             if thin: W('R04', f'{key}: закрыт от индекса, пока нет своего текста')
             if nwords < 12: B('R04', f'{u}: слов {nwords} (<12)')
             # R16 честность про расширение (28.11): у тайтла, которого нет во встроенных списках, не писать «готовый список есть»

@@ -13,6 +13,7 @@ from xml.sax.saxutils import escape
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import titlepage
+import indexing
 import exports
 import forecast
 import places as PL   # 03.12: места на языке страницы
@@ -469,13 +470,15 @@ def main():
             crumbs = {'home': prefix(hl) + '/', 'home_label': C['home'].get(hl, 'Home'),
                       'media': f"{prefix(hl)}/{t['media']}/", 'media_label': C['media'][t['media']].get(hl, C['media'][t['media']]['en'])}
             ctx = common(lang, langs, path_of); ctx['main_class'] = 't-wrap ms-title k-' + home22.KIND[t['media']]   # 04.12: цвет типа (дизайн 22)
-            ctx['noindex'] = thin(t)   # R04: только шаблонный текст -> страница живёт для людей, но не в индексе
+            opened = [l for l in langs if indexing.is_open(t, l, path_of(l))]   # 26.12: в индексе только сильные и новые страницы
+            ctx['noindex'] = lang not in opened
+            ctx['hreflang'] = [{'code': l, 'href': BASE + path_of(l)} for l in opened] if lang in opened and 'en' in opened and len(opened) > 1 else []
             ctx['jsonld'] = titlepage.jsonld(t, lang, info, BASE + path_of(lang),
                                              [(crumbs['home_label'], crumbs['home']), (crumbs['media_label'], crumbs['media']), (name, path_of(lang))], BASE)
             html = env.get_template('title.html').render(**ctx, title=info['title'], description=info['desc'], canonical=BASE + path_of(lang),
                                                          name=name, main_html=main_html, crumbs=crumbs)
             write(path_of(lang), html)
-            if not thin(t):
+            if lang in opened:
                 sitemap.setdefault(lang, []).append((BASE + path_of(lang), t.get('modified') or t.get('published')))
             count += 1
 
