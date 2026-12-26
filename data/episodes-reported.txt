@@ -6,9 +6,11 @@
 - demon-slayer: ничего не идёт и не анонсировано
 - dragon-ball: пропущен по решению (франшиза с десятком отдельных сериалов, не гадаем)
 - exiled-heavy-knight: ничего не идёт и не анонсировано
+- firefly-wedding: найден «Hotaru no Yomeiri 2nd Season» #221606, но название не равно нашему; НЕ показываю. Проверить и закрепить в data/episodes-map.json
 - golden-kamuy: ничего не идёт и не анонсировано
 - harry-potter-hbo-series: не найден; НЕ показываю
 - jojo-steel-ball-run: ничего не идёт и не анонсировано
 - overgeared: ничего не идёт и не анонсировано
 - pride-and-prejudice-netflix: не найден; НЕ показываю
+- tokyo-revengers: от #178083 нет идущего или будущего сезона
 Не показываем:
