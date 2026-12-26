@@ -674,7 +674,7 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-26",
     "facts": [
       {
         "type": "review_embargo",
@@ -708,6 +708,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-12-09",
+        "place": "Steam",
+        "note": "Steam version releases on December 9, 2026",
+        "sources": [
+          {
+            "host": "happygamer.com",
+            "url": "https://happygamer.com/professor-layton-new-world-of-steam-release-time-193724/",
+            "quote": "Steam lists the release date as December 9, 2026, so the game isn't out yet as of this writing."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
