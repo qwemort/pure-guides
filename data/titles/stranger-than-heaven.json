@@ -1,0 +1,198 @@
+{
+  "id": "stranger-than-heaven",
+  "slug": "stranger-than-heaven",
+  "media": "games",
+  "url": "/games/stranger-than-heaven/",
+  "names": {
+    "en": "Stranger Than Heaven",
+    "ru": "Страннее, чем рай",
+    "uk": "Stranger Than Heaven",
+    "pl": "Stranger Than Heaven",
+    "de": "Stranger Than Heaven",
+    "fr": "Stranger Than Heaven",
+    "es": "Stranger Than Heaven",
+    "it": "Stranger Than Heaven",
+    "pt-BR": "Stranger Than Heaven",
+    "tr": "Stranger Than Heaven",
+    "ja": "STRANGER THAN HEAVEN",
+    "ko": "Stranger Than Heaven",
+    "zh-CN": "异于天堂"
+  },
+  "release": {
+    "date": "2027-01-15",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q131436081",
+    "platforms": [
+      "Xbox Series X and Series S",
+      "Microsoft Windows"
+    ],
+    "wikidata_date": "2027-01-15"
+  },
+  "season": null,
+  "wikidata": "Q131436081",
+  "checked": "2026-12-20",
+  "published": "2026-12-20",
+  "modified": "2026-12-20",
+  "words": {
+    "en": {
+      "basic": [
+        "stranger than heaven",
+        "stranger than heaven spoilers",
+        "stranger than heaven ending",
+        "stranger than heaven leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "stranger than heaven",
+        "stranger than heaven spoilers",
+        "stranger than heaven final",
+        "stranger than heaven vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "stranger than heaven",
+        "stranger than heaven spoilery",
+        "stranger than heaven zakończenie",
+        "stranger than heaven przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "страннее чем рай",
+        "stranger than heaven",
+        "страннее чем рай спойлеры",
+        "страннее чем рай концовка",
+        "страннее чем рай слив"
+      ],
+      "balanced": []
+    },
+    "uk": {
+      "basic": [
+        "stranger than heaven",
+        "stranger than heaven спойлери",
+        "stranger than heaven кінцівка",
+        "stranger than heaven злив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "Stranger Than Heaven",
+      "desc": "Stranger Than Heaven comes out on {D} on Microsoft Windows and Xbox Series X and Series S. Spoilers leak through early streams and datamining.",
+      "lead": "Ryu ga Gotoku Studio's game launches in January 2027, and early access players, livestreams, and game files will put major plot points online before the official release.",
+      "why_h": "Streams and datamining leak details",
+      "why": "<p>Big story games face leaks from early review copies, streams, and files on the Microsoft Store and Steam. People post final boss fights and story outcomes on YouTube and Reddit right away.</p><p>Mute the full title together with words like spoilers, ending, and leak. Stranger Than Heaven uses common words, so do not mute the bare title to avoid hiding unrelated posts.</p>"
+    },
+    "pt-BR": {
+      "name": "Stranger Than Heaven",
+      "desc": "Stranger Than Heaven será lançado em {D} para Microsoft Windows e Xbox Series X e Series S. Spoilers vazam através de transmissões antecipadas e mineração de dados.",
+      "lead": "O jogo do Ryu ga Gotoku Studio chega em janeiro de 2027, e jogadores com acesso antecipado, transmissões ao vivo e arquivos do jogo colocarão pontos importantes da trama na internet antes do lançamento oficial.",
+      "why_h": "Transmissões e mineração de dados vazam detalhes",
+      "why": "<p>Jogos com grandes histórias enfrentam vazamentos de cópias antecipadas para análise, transmissões e arquivos na Microsoft Store e Steam. As pessoas publicam lutas contra chefes finais e desfechos da história no YouTube e Reddit imediatamente.</p><p>Silencie o título completo junto com palavras como spoilers, final e vazamento. Stranger Than Heaven usa palavras comuns, então não silencie apenas o título para evitar ocultar publicações não relacionadas.</p>"
+    },
+    "pl": {
+      "name": "Stranger Than Heaven",
+      "desc": "Stranger Than Heaven ukazuje się {D} na Microsoft Windows oraz Xbox Series X i Series S. Spoilery wyciekają poprzez wczesne transmisje i dataminning.",
+      "lead": "Gra od Ryu ga Gotoku Studio debiutuje w styczniu 2027 roku, a gracze z wczesnego dostępu, transmisje na żywo oraz pliki gry umieszczają główne wątki fabularne w sieci przed oficjalną premierą.",
+      "why_h": "Transmisje i dataminning ujawniają szczegóły",
+      "why": "<p>Gry o rozbudowanej fabule mierzą się z wyciekami z wczesnych kopii recenzenckich, transmisji oraz plików w sklepach Microsoft Store i Steam. Ludzie od razu publikują walki z ostatecznym bossem i zakończenia fabularne na YouTube i Reddit.</p><p>Wycisz pełny tytuł razem ze słowami takimi jak spoilery, zakończenie i wyciek. Tytuł Stranger Than Heaven składa się z powszechnych słów, dlatego nie wyciszaj samego tytułu, aby uniknąć ukrywania niepowiązanych postów.</p>"
+    },
+    "ru": {
+      "name": "Страннее, чем рай",
+      "desc": "Игра Страннее, чем рай выходит {D} на Microsoft Windows и Xbox Series X и Series S. Спойлеры утекают через ранние стримы и датамайнинг.",
+      "lead": "Игра от Ryu ga Gotoku Studio выходит в январе 2027 года, а игроки с ранним доступом, прямые трансляции и файлы игры выложат в сеть главные сюжетные повороты еще до официального релиза.",
+      "why_h": "Стримы и датамайнинг сливают детали",
+      "why": "<p>Крупные сюжетные игры сталкиваются с утечками из ранних копий для обзоров, стримов и файлов в Microsoft Store и Steam. Люди сразу публикуют битвы с финальными боссами и развязку сюжета на YouTube и Reddit.</p><p>Скрывай полное название вместе со словами вроде спойлеры, концовка и слив. Страннее, чем рай использует обычные слова, поэтому не глуши голое название, чтобы не скрыть несвязанные посты.</p>"
+    },
+    "uk": {
+      "name": "Stranger Than Heaven",
+      "desc": "Stranger Than Heaven виходить {D} на Microsoft Windows та Xbox Series X і Series S. Спойлери з’являються через ранні стріми та датамайнінг.",
+      "lead": "Гра від Ryu ga Gotoku Studio виходить у січні 2027 року, а гравці з раннім доступом, прямі трансляції та файли гри викладуть головні сюжетні моменти в мережу ще до офіційної прем’єри.",
+      "why_h": "Стріми та датамайнінг призводять до зливів",
+      "why": "<p>Великі сюжетні ігри стикаються зі зливами через ранні копії для оглядів, стріми та файли в Microsoft Store і Steam. Люди одразу публікують битви з фінальними босами та розв’язки сюжету на YouTube і Reddit.</p><p>Заглуши повну назву разом зі словами на кшталт спойлери, кінцівка та злив. Stranger Than Heaven використовує звичайні слова, тому не глуши саму назву, щоб не приховати пости, які не стосуються гри.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "game"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-20",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-20",
+    "facts": [
+      {
+        "type": "leak",
+        "date": "2026-12-08",
+        "place": "",
+        "note": "Demo marketing material reportedly leaked online ahead of official announcements",
+        "sources": [
+          {
+            "host": "xboxdynasty.de",
+            "url": "https://www.xboxdynasty.de/news/stranger-than-heaven/demo-leak-verpatzt-womoeglich-die-game-awards/",
+            "quote": "Eine offenbar verfrühte Werbeanzeige sorgt vor den Game Awards für Spekulationen. Hat RGG Studio eine spielbare Demo zu Stranger Than Heaven versehentlich zu früh beworben?"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-12-17",
+        "place": "",
+        "note": "Prologue demo released early on consoles, with PC version arriving at launch",
+        "sources": [
+          {
+            "host": "gosugamers.net",
+            "url": "https://www.gosugamers.net/entertainment/news/79622-stranger-than-heaven-prologue-demo-and-main-theme-released-demo-progress-will-carry-over",
+            "quote": "The game’s playable demo is currently available on consoles, with a PC version to follow on 15 January."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-15",
+        "place": "United States",
+        "note": "Main release date for PlayStation 5, Xbox Series X/S, and PC",
+        "sources": [
+          {
+            "host": "analyticsinsight.net",
+            "url": "https://www.analyticsinsight.net/gaming/stranger-than-heaven-release-date-gameplay-and-story",
+            "quote": "Stranger Than Heaven launches January 15, 2027, bringing RGG Studio's five-decade Japanese crime story, action combat, music performances and star-studded cast to PlayStation, Xbox and PC."
+          },
+          {
+            "host": "a90skid.com",
+            "url": "https://www.a90skid.com/sega-and-rgg-studio-launch-stranger-than-heaven-demo-on-ps5-xbox-series-x-s/",
+            "quote": "The demo is also available now on PlayStation 5, Insider Gaming reports , with a PC version arriving on January 15."
+          }
+        ],
+        "status": "confirmed"
+      }
+    ],
+    "threat": {
+      "level": "whispers",
+      "whispers_from": "2026-12-20",
+      "leaking_from": "2027-01-12",
+      "everyone_knows_from": "2027-01-23",
+      "all_clear": "2027-02-05",
+      "first_out": "2027-01-15"
+    }
+  }
+}
