@@ -272,5 +272,6 @@
  "cr_src": "Źródła: {hosts}",
  "cr_title": "{name}: czy jest scena po napisach? Odpowiedź bez spoilerów",
  "cr_desc": "{answer} Do tego: jak nie trafić na spoilery, zanim obejrzysz.",
+ "cr_only": "Tę scenę pokazują tylko na seansach {fmt}. W zwykłej sali po napisach nic nie ma.",
  "cr_one": "Na razie podaje to jedno źródło, czekamy na drugie."
 }

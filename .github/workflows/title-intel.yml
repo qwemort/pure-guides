@@ -25,7 +25,24 @@ permissions:
   actions: write
 concurrency: { group: title-intel, cancel-in-progress: false }
 jobs:
+  # 26.12 (Антон: одно и то же дважды в день): GitHub запускает расписание с опозданием на 6 часов, а догонялка catch-up к этому
+  # времени уже провела разведку. Запуск по расписанию пропускаем, если сегодня она уже успешно прошла.
+  once:
+    runs-on: ubuntu-latest
+    outputs: { go: '${{ steps.c.outputs.go }}' }
+    steps:
+      - id: c
+        env: { GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
+        run: |
+          go=1
+          if [ "${{ github.event_name }}" = schedule ]; then
+            n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/title-intel.yml/runs?branch=main&status=success&created=>=$(date -u +%F)&per_page=20" --jq "[.workflow_runs[]|select(.id!=${GITHUB_RUN_ID})]|length" || echo 0)
+            [ "${n:-0}" -gt 0 ] && { go=0; echo 'сегодня разведка уже прошла — второй раз не нужно'; }
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
   intel:
+    needs: once
+    if: needs.once.outputs.go == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 75
     env:
@@ -45,7 +62,7 @@ jobs:
       - name: Память робота (ветка intel-memory, не сайт)
         run: |
           git fetch -q origin intel-memory || { echo 'память пустая — начинаем с нуля'; exit 0; }
-          for f in intel-radar.json intel-allow.json intel-blocklist.json; do git show "origin/intel-memory:$f" > "data/$f" 2>/dev/null || rm -f "data/$f"; done
+          for f in intel-radar.json intel-allow.json intel-blocklist.json intel-held.json; do git show "origin/intel-memory:$f" > "data/$f" 2>/dev/null || rm -f "data/$f"; done
       - name: Разведка
         run: |
           if [ -n "${{ github.event.inputs.slugs }}" ]; then ARGS="${{ github.event.inputs.slugs }}"; elif [ "$DRY" = 1 ]; then ARGS="dune-part-three frieren"; else ARGS="--auto"; fi
@@ -138,3 +155,6 @@ jobs:
             fi
           fi
           gh workflow run tg-inbox.yml -f listen=30 || echo 'кнопки проверятся по расписанию (раз в 10 минут)'
+      - name: Память «что уже спрашивал» (раз в 7 дней об одном и том же)
+        if: steps.gate.outputs.any == '1' && env.DRY != '1'
+        run: "[ -f data/intel-held.json ] && bash tools/mem-save.sh data/intel-held.json 'Разведка: что уже спрашивал' || true"

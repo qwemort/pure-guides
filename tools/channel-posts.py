@@ -124,6 +124,8 @@ def posts_for(titles, today):
         ans = T['cr_none'] if not c.get('mid') and not c.get('post') else \
             (T['cr_mid'] if c.get('mid') and not c.get('post') else
              T['cr_post'] if c.get('post') and not c.get('mid') else T['cr_both'])
+        only = (t.get('credits_check') or {}).get('only_in')   # 26.12: сцена не во всех залах
+        if only and c.get('post'): ans = T['cr_only'].format(fmt=only)
         P.append((2, f"{t['slug']}|credits", post(T['cr_head'].format(n=name(t)), ans, T['cr_tail'], link(t))))
     # L. шум вокруг тайтла вырос (02.12, Антон: «когда что-то большое — по уровню шума можно больше постов»):
     #    в день перехода тихо → шепчутся → утекает → все знают — пост о том, что изменилось

@@ -8,7 +8,7 @@ import episodes
 
 E = lambda s: escape(str(s), quote=True)
 DEF = {'vd_rel': 'Release', 'vd_notset': 'Not set', 'vd_out': 'Out', 'tab_now': 'Now', 'tab_words': 'Words to mute', 'tab_streamers': 'Streamers and mods', 'tab_faq': 'Questions',
-       'vd_threat': 'Threat now', 'vd_clear': 'All clear', 'vd_credits': 'Post-credits scene', 'vd_yes': 'Yes', 'vd_no': 'No',
+       'vd_threat': 'Threat now', 'vd_clear': 'All clear', 'vd_credits': 'Post-credits scene', 'vd_yes': 'Yes', 'vd_cr_only': '{fmt} only', 'vd_no': 'No',
        'vd_details': 'Details', 'src_h': 'Sources and how we checked', 'vd_label': 'Quick answers', 'tabs_label': 'Page sections'}
 
 
@@ -78,8 +78,10 @@ def restructure(main_html, t, lang, M, S_fmt=None):
     if credits and c and c.get('mid') is not None and c.get('post') is not None:
         yes = (c['mid'] + c['post']) > 0
         sure = c.get('status') == 'confirmed'
+        only = (t.get('credits_check') or {}).get('only_in') if yes else None   # 26.12: не во всех залах
+        note = E(g('vd_cr_only').format(fmt=only)) + ' · ' if only else ''
         cells.append(f'<div><p class="ms-vk">{E(g("vd_credits"))}</p><p class="ms-vv">{E(g("vd_yes") if yes else g("vd_no"))}</p>'
-                     f'<p class="ms-vs"><a href="#credits">{E(g("vd_details"))}</a></p></div>')
+                     f'<p class="ms-vs">{note}<a href="#credits">{E(g("vd_details"))}</a></p></div>')
     if S_fmt:                                           # «следующая серия»: из data/episodes.json (робот tools/episodes.mjs)
         ep = episodes.cell(t['slug'], S_fmt, M, lang)
         if ep: cells.append(ep)
