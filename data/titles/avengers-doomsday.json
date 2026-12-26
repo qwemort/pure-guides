@@ -677,8 +677,22 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "facts": [
+      {
+        "type": "leak",
+        "date": "2026-09-20",
+        "place": "",
+        "note": "Unverified reports claimed full movie leaked online",
+        "sources": [
+          {
+            "host": "sundayguardianlive.com",
+            "url": "https://sundayguardianlive.com/entertainment-news/has-avengers-doomsday-leaked-online-in-4k-full-movie-claims-and-robert-downey-jrs-doctor-doom-image-emerge-as-avengers-endgame-encore-returns-to-theatres-291073/",
+            "quote": "Reports circulating on social media now allege that the entire Avengers: Doomsday movie has leaked online, almost three months before its scheduled theatrical release."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "leak",
         "date": "2026-12-03",
@@ -936,7 +950,7 @@
       }
     ],
     "threat": {
-      "level": "leaking",
+      "level": "everyone_knows",
       "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",
