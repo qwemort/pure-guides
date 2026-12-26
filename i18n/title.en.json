@@ -272,5 +272,6 @@
  "cr_src": "Sources: {hosts}",
  "cr_title": "{name}: is there a post-credits scene? Spoiler-free answer",
  "cr_desc": "{answer} Also here: how not to run into spoilers before you watch it.",
+ "cr_only": "This scene is only shown at {fmt} screenings. In a regular theater there is nothing after the credits.",
  "cr_one": "Only one source says so for now, we are waiting for a second one."
 }

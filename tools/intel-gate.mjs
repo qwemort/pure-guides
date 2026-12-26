@@ -40,6 +40,7 @@ const RU_T = { world_premiere: 'мировая премьера', review_embargo
 const RU_L = { quiet: 'Тихо', whispers: 'Шёпот', leaking: 'Утекает', everyone_knows: 'Все знают', archive: 'Архив' };
 const MON = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
 const ru = (iso) => (realDay(iso) ? `${+iso.slice(8)} ${MON[+iso.slice(5, 7) - 1]}` : 'без даты');
+const fid = (f) => `${f.type}|${f.date || ''}|${norm(f.place || '')}|${norm(f.note || '')}`;   // факт дословно
 const fk = (f) => `${f.type}|${f.date || ''}|${norm(f.place || '')}`;
 
 const git = (...a) => { try { return execFileSync('git', a, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch { return null; } };
@@ -71,7 +72,8 @@ async function judgeTitle(old, nu) {
   // что новое: факт с новым ключом, изменённой видимой заметкой или новыми источниками
   // 01.12: сравнение ПО СМЫСЛУ (tools/lib/intel-same.mjs): тот же факт другими словами — не новое
   const oldList = [...oldFacts.values()];
-  const twin = (f) => oldFacts.get(fk(f)) || oldList.find((o) => sameFact(o, f));
+  const allOld = (old?.intel?.facts) || [];   // 26.12: у двух утечек без даты ключ одинаковый — сначала ищем дословно тот же факт, иначе старое каждый день выглядело новым
+  const twin = (f) => allOld.find((o) => fk(o) === fk(f) && norm(o.note) === norm(f.note)) || oldFacts.get(fk(f)) || oldList.find((o) => sameFact(o, f));
   const hostsOf = (x) => new Set((x.sources || []).map((s) => s.host));
   const fresh = AUDIT ? facts : facts.filter((f) => {
     const o = twin(f);
@@ -146,6 +148,8 @@ async function judgeTitle(old, nu) {
     if (!realDay(f.date)) continue;
     const d = days(f.date, rel);
     const lim = f.type === 'platform_later' ? 900 : 400;
+    // 26.12: фильм или игра уже вышли — старый слух об утечке до выхода никому не нужен (и дату ИИ каждый раз пишет новую)
+    if (old && (t.media === 'movies' || t.media === 'games') && days(TODAY, rel) > 0 && (f.type === 'leak' || f.type === 'merch_leak') && d < 0 && !twin(f)) why(f, `${RU_T[f.type]} ${ru(f.date)}: слух до выхода, а тайтл уже вышел`);
     if (d < -180 || d > lim) why(f, `${RU_T[f.type]} ${ru(f.date)} слишком далеко от релиза ${ru(rel)}`);
   }
   const oldN = (old?.intel?.facts || []).length;
@@ -211,7 +215,7 @@ async function judgeTitle(old, nu) {
   const meaningful = AUDIT || !old || runChanged || fresh.length > 0 || gone.length > 0 || stripped.length > 0 || threatSig(th) !== threatSig(old?.intel?.threat) || wk(w) !== wk(ow)
     || (c ? `${c.mid}/${c.post}` : '') !== (oc ? `${oc.mid}/${oc.post}` : '');
   const weeklySig = w && (!ow || ow.official_day !== w.official_day || ow.platform !== w.platform) ? `${w.official_day}|${w.platform}` : '';
-  return { meaningful, slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], badKeys: [...bad].map(fk), onlyFacts: bad.size > 0 && reasons.every((x) => factMsgs.has(x)), notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai: aiType === 'не нужен' ? ai : `${ai}; тип: ${aiType}` };
+  return { meaningful, slug: t.slug, name: t.names?.en || t.slug, reasons: [...new Set(reasons)], badKeys: [...bad].map(fk), badFacts: [...bad].map(fid), onlyFacts: bad.size > 0 && reasons.every((x) => factMsgs.has(x)), notes: [...new Set(notes)], tokens: [...tokens], keys: added.map((f) => `${t.slug}|${fk(f)}`), weeklySig, lines, ai: aiType === 'не нужен' ? ai : `${ai}; тип: ${aiType}` };
 }
 
 // ---------- запуск
@@ -271,12 +275,16 @@ for (const rel of changed) {
   // Старые факты (уже на сайте) не трогаем: выбрасывается только новое. Не прошло и после этого — к Антону, как раньше.
   for (let round = 0; round < 3 && r.reasons.length && r.onlyFacts && !HOLD_ALL; round++) {   // ИИ-судья смотрит после правил — может найти ещё
     const old = headJson(rel);
-    const oldKeys = new Set(((old?.intel?.facts) || []).map(fk));
-    const drop = new Set(r.badKeys.filter((k) => !oldKeys.has(k)));
-    if (drop.size && drop.size === r.badKeys.length) {
+    const olds = old?.intel?.facts || [];
+    const oldIds = new Set(olds.map(fid));
+    const drop = new Set(r.badFacts.filter((k) => !oldIds.has(k)));   // 26.12: сравнение дословно; раньше новая заметка с тем же ключом, что у старой, всегда шла к Антону
+    if (drop.size && drop.size === new Set(r.badFacts).size) {
       const trimmed = JSON.parse(JSON.stringify(nu));
-      cut.push(...trimmed.intel.facts.filter((f) => drop.has(fk(f))));
-      trimmed.intel.facts = trimmed.intel.facts.filter((f) => !drop.has(fk(f)));
+      const out = trimmed.intel.facts.filter((f) => drop.has(fid(f)));
+      cut.push(...out);
+      trimmed.intel.facts = trimmed.intel.facts.filter((f) => !drop.has(fid(f)));
+      // выброшенная новая формулировка вытеснила старый факт — возвращаем старый как был
+      for (const f of out) for (const o of olds) if (fk(o) === fk(f) && !trimmed.intel.facts.some((x) => fk(x) === fk(o))) trimmed.intel.facts.push(o);
       nu = trimmed;
       r = await judgeTitle(old, nu);
       if (!r.reasons.length) {
@@ -294,10 +302,21 @@ if (results.length > MAX_TITLES) for (const r of results) r.reasons.push(`изм
 if (!hasDictionary()) console.log('внимание: нет словаря word-list — проверка имён строже обычного');
 
 if (HOLD_ALL) for (const r of results) r.reasons.push(HOLD_ALL);
-const pass = [], hold = [];
+// 26.12 (Антон: «не слать одно и то же дважды в день»): те же сомнения по тому же тайтлу — не чаще раза в 7 дней.
+// Память — intel-held.json в ветке intel-memory. На сайт при этом ничего не попадает: файл возвращается как был.
+const HELD_F = path.join(ROOT, 'data', 'intel-held.json');
+let HELD = {}; try { HELD = JSON.parse(fs.readFileSync(HELD_F, 'utf8')); } catch {}
+for (const [k, v] of Object.entries(HELD)) if (days(TODAY, v) >= 7) delete HELD[k];
+const pass = [], hold = [], muted = [];
 for (const r of results) {
   if (!r.reasons.length) { pass.push(r); continue; }
+  const ids = r.reasons.map((x) => `${r.slug}|${x}`);
+  const crash = HOLD_ALL || results.length > MAX_TITLES;
+  if (!crash && ids.every((k) => HELD[k])) { muted.push(r.slug); park(r); continue; }
+  if (!crash) for (const k of ids) HELD[k] ||= TODAY;
   hold.push(r);
   park(r);
 }
+if (muted.length) console.log(`уже спрашивал Антона на этой неделе, молчу: ${muted.join(', ')}`);
+fs.writeFileSync(HELD_F, JSON.stringify(HELD, null, 1) + '\n');
 writeOut(pass, hold);

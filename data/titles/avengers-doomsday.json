@@ -964,6 +964,18 @@
       "checked": "2026-12-19"
     }
   },
+  "credits_check": {
+    "mid": 0,
+    "post": 1,
+    "only_in": "Infinity Vision",
+    "by": "проверено вручную",
+    "checked": "2026-12-26",
+    "sources": [
+      "bgr.com",
+      "en.tempo.co",
+      "thewrap.com"
+    ]
+  },
   "run": {
     "state": "ongoing",
     "ended": null,

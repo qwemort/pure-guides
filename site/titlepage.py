@@ -115,13 +115,15 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     # Сцена после титров (29.11): только «да/нет и сколько», без содержания; источники — имена сайтов без ссылок
     credits_html, cr_answer, cr_sure = '', '', False
     if t['media'] == 'movies' or t['legacy'].get('tmpl') == 'film':
-        CS = {k: S.get(k) or EN_S.get(k) for k in ('cr_q', 'cr_yes', 'cr_none', 'cr_out', 'cr_soon', 'cr_src', 'cr_one')}
+        CS = {k: S.get(k) or EN_S.get(k) for k in ('cr_q', 'cr_yes', 'cr_none', 'cr_out', 'cr_soon', 'cr_src', 'cr_one', 'cr_only')}
         c = (t.get('intel') or {}).get('credits')
         if c and (first or d) and (today < (first or d) or (c.get('checked') or '') < (first or d).isoformat()): c = None   # 12.12: ответ про сцену после титров считается, только если проверен в день первого показа или позже (у Doomsday «да» до выхода оказалось про сцену Человека-паука)
         if c and (c.get('mid') or 0) + (c.get('post') or 0) > 0:
             cr_answer = CS['cr_yes'].format(mid=c.get('mid') if c.get('mid') is not None else '?', post=c.get('post') if c.get('post') is not None else '?')
         elif c and c.get('mid') == 0 and c.get('post') == 0:
             cr_answer = CS['cr_none']
+        only = (t.get('credits_check') or {}).get('only_in')   # 26.12: сцену показывают не во всех залах (Doomsday: только Infinity Vision)
+        if cr_answer and only and (c.get('post') or 0) > 0: cr_answer += ' ' + CS['cr_only'].format(fmt=only)
         cr_sure = bool(cr_answer) and c.get('status') == 'confirmed'   # два разных сайта; с одним — честно говорим и в заголовок не выносим
         if cr_answer and not cr_sure: cr_answer_shown = cr_answer + ' ' + CS['cr_one']
         else: cr_answer_shown = cr_answer

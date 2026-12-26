@@ -272,5 +272,6 @@
  "cr_src": "Fontes: {hosts}",
  "cr_title": "{name}: tem cena pós-créditos? Resposta sem spoilers",
  "cr_desc": "{answer} E mais: como não esbarrar em spoilers antes de assistir.",
+ "cr_only": "Essa cena só passa nas sessões {fmt}. Em uma sala comum, não há nada depois dos créditos.",
  "cr_one": "Por enquanto só uma fonte diz isso, estamos esperando uma segunda."
 }

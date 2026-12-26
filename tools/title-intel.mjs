@@ -250,7 +250,7 @@ async function intelFor(t) {
     if (weekly && ow && ['official_day', 'leak_day', 'scan_day', 'break_until'].every((k) => (ow[k] || '') === (weekly[k] || '')) && sameFact({ type: 'x', date: '1', place: ow.platform }, { type: 'x', date: '1', place: weekly.platform })) weekly = ow; }
   if (weekly) learn(t, [], weekly.sources.map((s) => s.url), true);
   if (weekly) say(`  неделя: выход ${weekly.official_day} (${weekly.platform}), утечки с ${weekly.leak_day || '—'}, сканы ${weekly.scan_day || '—'}${weekly.break_until ? ', перерыв до ' + weekly.break_until : ''} [${weekly.sources.map((s) => s.host).join(', ')}]`);
-  let credits = await creditsFor(t);
+  let credits = t.credits_check ? null : await creditsFor(t);   // 26.12: проверено вручную — робот не ищет и не меняет (Doomsday: каждый день приносил 1/1 вместо верных 0/1)
   const oc = t.intel?.credits;
   if (credits && oc && oc.mid === credits.mid && oc.post === credits.post) credits = new Set((oc.sources || []).map((x) => x.host)).size >= 2 ? oc : { ...credits, sources: [...new Map([...(oc.sources || []), ...credits.sources].map((x) => [x.host, x])).values()].slice(0, 2) };   // 01.12: два сайта уже есть — лишние ссылки не повод
   if (!credits && oc) credits = oc;   // не нашли сегодня — держим прошлое
