@@ -196,7 +196,7 @@
    "kind": "manual",
    "key": "manual:hp-spoiler-1997",
    "mention": true,
-   "views": 1918
+   "views": 1937
   },
   {
    "date": "2026-12-24",
@@ -204,7 +204,8 @@
    "text": "від якого спойлера в інтернеті досі болить найбільше",
    "kind": "question",
    "key": "question:2026-12-24",
-   "mention": false
+   "mention": false,
+   "views": 70
   },
   {
    "date": "2026-12-25",
@@ -216,14 +217,14 @@
   }
  ],
  "weights": {
-  "credits": 0.376,
-  "question": 0.24,
-  "relatable": 0.029,
-  "danger_now": -0.138,
-  "manual": 0.462,
-  "release_soon": -0.04,
-  "weekly_today": -0.153
+  "credits": 0.385,
+  "question": 0.209,
+  "relatable": 0.033,
+  "danger_now": -0.137,
+  "manual": 0.476,
+  "release_soon": -0.032,
+  "weekly_today": -0.152
  },
  "rejected": [],
- "median": 108
+ "median": 105
 }
