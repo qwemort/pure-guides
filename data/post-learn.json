@@ -214,6 +214,14 @@
    "kind": "relatable",
    "key": "relatable:2026-12-25",
    "mention": false
+  },
+  {
+   "date": "2026-12-26",
+   "threads_id": "18134317733302441",
+   "text": "не гугліть чи є сцена після титрів у avengers doomsday бо нарветесь на переказ сюжету https://mutespoilers.com/movies/avengers-doomsday/",
+   "kind": "credits",
+   "key": "credits:avengers-doomsday",
+   "mention": true
   }
  ],
  "weights": {
