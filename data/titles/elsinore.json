@@ -145,18 +145,18 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-04",
         "place": "Telluride Film Festival",
-        "note": "World premiered at the Telluride Film Festival on September 4, 2026",
+        "note": "World premiered at the 53rd Telluride Film Festival",
         "sources": [
           {
-            "host": "fanbolt.com",
-            "url": "https://www.fanbolt.com/190219/elsinore-release-date-when-andrew-scotts-ian-charleson-movie-expands-to-more-theaters/",
-            "quote": "The film had its world premiere at the Telluride Film Festival on September 4, 2026."
+            "host": "deadline.com",
+            "url": "https://deadline.com/2026/09/telluride-film-festival-lineup-elsinore-the-debut-premieres-1237062950/",
+            "quote": "Making its world premiere in the Rockies will be Focus' anticipated Elsinore starring Andrew Scott"
           }
         ],
         "status": "reported"
@@ -165,7 +165,7 @@
         "type": "release_country",
         "date": "2026-11-20",
         "place": "United States",
-        "note": "Released in select United States theaters on November 20, 2026",
+        "note": "Limited theatrical release in the United States",
         "sources": [
           {
             "host": "broadwayworld.com",
@@ -204,6 +204,20 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q137722359",
             "quote": ""
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2027-01-15",
+        "place": "Australia",
+        "note": "Advance screenings at Luna cinemas",
+        "sources": [
+          {
+            "host": "outinperth.com",
+            "url": "https://www.outinperth.com/luna-cinemas-announces-advance-screenings-of-four-anticipated-films/",
+            "quote": "There are additional screenings, without the prosecco, on Friday 15 January at Luna Leederville, Windsor and Luna on SX in Fremantle."
           }
         ],
         "status": "reported"
