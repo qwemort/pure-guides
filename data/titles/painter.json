@@ -1,0 +1,168 @@
+{
+  "id": "painter",
+  "slug": "painter",
+  "media": "movies",
+  "url": "/movies/painter/",
+  "names": {
+    "en": "Painter",
+    "ru": "Художник",
+    "uk": "Художник (фільм)",
+    "pl": "Painter",
+    "de": "Painter",
+    "fr": "Painter",
+    "es": "Painter",
+    "it": "Painter",
+    "pt-BR": "Painter",
+    "tr": "Painter",
+    "ja": "Painter",
+    "ko": "Painter",
+    "zh-CN": "Painter"
+  },
+  "release": {
+    "date": "2027-01-15",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q136656975",
+    "platforms": null,
+    "wikidata_date": "2027-01-15"
+  },
+  "season": null,
+  "wikidata": "Q136656975",
+  "checked": "2026-12-27",
+  "published": "2026-12-27",
+  "modified": "2026-12-27",
+  "words": {
+    "en": {
+      "basic": [
+        "painter",
+        "painter spoilers",
+        "painter ending",
+        "painter leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "painter",
+        "painter spoilers",
+        "painter final",
+        "painter vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "painter",
+        "painter spoilery",
+        "painter zakończenie",
+        "painter przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "художник",
+        "painter",
+        "художник спойлеры",
+        "художник концовка",
+        "художник слив"
+      ],
+      "balanced": []
+    },
+    "uk": {
+      "basic": [
+        "художник фільм",
+        "painter",
+        "художник фільм спойлери",
+        "художник фільм кінцівка",
+        "художник фільм злив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "Painter",
+      "desc": "Painter is out {D}. With movies the risk starts at premieres. Words to mute on X, Threads and TikTok, and what no filter catches.",
+      "lead": "With movies the risk is not only the ending, it is what early viewers post online. One clip in a thumbnail can be the surprise of the whole film.",
+      "why_h": "Press screenings and early reviews",
+      "why": "<p>For movies, spoilers start at press screenings and early premieres. Reviewers and people at early screenings often post hints or direct plot details on YouTube, Reddit and X. Clips and screenshots travel fast on TikTok and Instagram before opening night.</p><p>Film details arrive a few days before {D0} from early audience reactions, and breakdowns appear on opening night. Do not mute just \"Painter\": it is a common word that also hides unrelated art and search results, so mute the full title together with words like ending and spoilers.</p>"
+    },
+    "pt-BR": {
+      "name": "Painter",
+      "desc": "Painter foi lançado {D}. Com filmes, o risco começa nas estreias. Palavras para silenciar no X, Threads e TikTok, e o que nenhum filtro pega.",
+      "lead": "Com filmes, o risco não é apenas o final, mas o que os primeiros espectadores publicam online. Um clipe em uma miniatura pode estragar a surpresa de todo o filme.",
+      "why_h": "Exibições para a imprensa e primeiras críticas",
+      "why": "<p>No caso de filmes, os spoilers começam nas exibições para a imprensa e nas primeiras estreias. Críticos e pessoas presentes nessas sessões costumam publicar dicas ou detalhes diretos do enredo no YouTube, Reddit e X. Clipes e capturas de tela circulam rapidamente no TikTok e no Instagram antes da noite de estreia.</p><p>Os detalhes do filme chegam alguns dias antes de {D0} com as reações do público inicial, e análises detalhadas aparecem na noite de estreia. Não silencie apenas \"Painter\": é uma palavra comum que também oculta artes e resultados de pesquisa não relacionados, então silencie o título completo junto com palavras como final e spoilers.</p>"
+    },
+    "pl": {
+      "name": "Painter",
+      "desc": "Film Painter już we wszedł do kin {D}. W przypadku filmów ryzyko zaczyna się od premier. Słowa do wyciszenia na X, Threads i TikTok oraz to, czego żaden filtr nie wychwytuje.",
+      "lead": "W przypadku filmów ryzykiem nie jest tylko zakończenie, ale to, co pierwsi widzowie publikują w sieci. Jeden klip w miniaturce może zdradzić niespodziankę całego filmu.",
+      "why_h": "Seanse prasowe i pierwsze recenzje",
+      "why": "<p>W przypadku filmów spoilery zaczynają się na pokazach prasowych i wczesnych premierach. Recenzenci i osoby z wcześniejszych seansów często publikują wskazówki lub bezpośrednie szczegóły fabuły na YouTube, Reddit i X. Klipy i zrzuty ekranu szybko rozchodzą się na TikTok i Instagramie przed dniem otwarcia.</p><p>Szczegóły filmu pojawiają się kilka dni przed {D0} z pierwszych reakcji widowni, a analizy trafiają do sieci w noc premiery. Nie wyciszaj samego słowa \"Painter\": to powszechne słowo, które ukryje też niezwiązane z filmem sztuki i wyniki wyszukiwania, więc wycisz cały tytuł razem ze słowami takimi jak zakończenie i spoilery.</p>"
+    },
+    "ru": {
+      "name": "Художник",
+      "desc": "Фильм «Художник» выходит {D}. В кино риски начинаются с премьер. Слова для глушения в X, Threads и TikTok и то, что не ловит ни один фильтр.",
+      "lead": "В кино рискуешь не только финалом, но и тем, что первые зрители выкладывают в сеть. Один кадр на превью может испортить весь сюрприз от фильма.",
+      "why_h": "Пресс-показы и первые рецензии",
+      "why": "<p>У фильмов спойлеры начинаются с пресс-показов и ранних премьер. Критики и зрители с ранних показов часто публикуют намеки или прямые детали сюжета на YouTube, Reddit и X. Отрывки и скриншоты быстро расходятся в TikTok и Instagram перед началом проката.</p><p>Детали фильма появляются за пару дней до {D0} из отзывов первых зрителей, а разборы выходят в вечер премьеры. Не глуши просто слово «Художник»: это обычное слово, которое также скроет несвязанное искусство и результаты поиска, поэтому глуши полное название вместе со словами вроде финал и спойлеры.</p>"
+    },
+    "uk": {
+      "name": "Художник (фільм)",
+      "desc": "Художник (фільм) вийшов {D}. З фільмами ризик починається з прем’єр. Слова, які варто заглушити в X, Threads та TikTok, і те, чого не вловить жоден фільтр.",
+      "lead": "З фільмами ризик полягає не лише у фіналі, а й у тому, що ранні глядачі публікують в інтернеті. Один кліп на прев’ю може зіпсувати сюрприз усього фільму.",
+      "why_h": "Пресконференції та ранні рецензії",
+      "why": "<p>Для фільмів спойлери починаються з преспоказів та ранніх прем’єр. Рецензенти та люди на ранніх показах часто публікують натяки або прямі деталі сюжету на YouTube, Reddit та X. Кліпи та скриншоти швидко поширюються в TikTok та Instagram ще до прем’єрного вечора.</p><p>Деталі фільму з’являються за кілька днів до {D0} через реакції перших глядачів, а розбори виходять у вечір прем’єри. Не глуши лише слово «Художник»: це поширене слово, яке також приховає непов’язані результати про мистецтво, тому глуши повну назву разом зі словами на кшталт фінал та спойлери.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "film"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-27",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-27",
+    "facts": [
+      {
+        "type": "world_premiere",
+        "date": "2027-01-15",
+        "place": "Hulu",
+        "note": "Scheduled to premiere on Hulu",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/12/10/amber-midthunder-walton-goggins-painter-movie-hulu-2027.html",
+            "quote": "Presented by 20th Century Studios, the movie is scheduled to premiere on January 15, 2027"
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q136656975",
+            "quote": ""
+          }
+        ],
+        "status": "confirmed"
+      }
+    ],
+    "threat": {
+      "level": "quiet",
+      "whispers_from": "2027-01-01",
+      "leaking_from": "2027-01-12",
+      "everyone_knows_from": "2027-01-23",
+      "all_clear": "2027-02-05",
+      "first_out": "2027-01-15"
+    }
+  }
+}
