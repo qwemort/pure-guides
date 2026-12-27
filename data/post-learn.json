@@ -223,6 +223,14 @@
    "kind": "credits",
    "key": "credits:avengers-doomsday",
    "mention": true
+  },
+  {
+   "date": "2026-12-27",
+   "threads_id": "18115074137632356",
+   "text": "через 3 дні виходить you can see everything збираєтесь ховатись від інтернету чи як завжди надієтесь на удачу в тг каналі попереджаю",
+   "kind": "release_soon",
+   "key": "release:you-can-see-everything",
+   "mention": false
   }
  ],
  "weights": {
