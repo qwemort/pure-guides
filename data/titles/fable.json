@@ -1,0 +1,211 @@
+{
+  "id": "fable",
+  "slug": "fable",
+  "media": "games",
+  "url": "/games/fable/",
+  "names": {
+    "en": "Fable",
+    "ru": "Fable",
+    "uk": "Fable",
+    "pl": "Fable",
+    "de": "Fable",
+    "fr": "Fable",
+    "es": "Fable",
+    "it": "Fable",
+    "pt-BR": "Fable",
+    "tr": "Fable",
+    "ja": "Fable",
+    "ko": "페이블",
+    "zh-CN": "Fable"
+  },
+  "release": {
+    "date": "2027-02-23",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q97656849",
+    "platforms": [
+      "Xbox Series X and Series S",
+      "Microsoft Windows"
+    ],
+    "wikidata_date": "2027-02-23"
+  },
+  "season": null,
+  "wikidata": "Q97656849",
+  "checked": "2026-12-27",
+  "published": "2026-12-27",
+  "modified": "2026-12-27",
+  "words": {
+    "en": {
+      "basic": [
+        "fable",
+        "fable spoilers",
+        "fable ending",
+        "fable leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "fable",
+        "fable spoilers",
+        "fable final",
+        "fable vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "fable",
+        "fable spoilery",
+        "fable zakończenie",
+        "fable przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "fable",
+        "fable спойлеры",
+        "fable концовка",
+        "fable слив"
+      ],
+      "balanced": []
+    },
+    "uk": {
+      "basic": [
+        "fable",
+        "fable спойлери",
+        "fable кінцівка",
+        "fable злив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "Fable",
+      "desc": "Fable is coming to Xbox Series X and Series S and Microsoft Windows on {D}. Avoid spoilers from early streams and datamining on YouTube, Reddit, X, and Discord.",
+      "lead": "As a new entry in the series following Fable III, this title from Playground Games attracts attention from long-time fans. Early access and technical previews often lead to leaks appearing across social media platforms before the official launch date.",
+      "why_h": "Leaks and early footage risks",
+      "why": "<p>Major games often face leaks from datamining or early access periods. Clips and playthroughs appear on YouTube and Twitch as soon as copies reach players. These uploads frequently contain key moments in thumbnails or titles that bypass standard filters.</p><p>Mute the full title together with words like spoilers, leak, and ending to lower your risk. If the title shares a name with a franchise or a book, avoid muting the bare word to ensure you do not hide unrelated posts on Reddit or X.</p>"
+    },
+    "pt-BR": {
+      "name": "Fable",
+      "desc": "Fable chega para Xbox Series X, Xbox Series S e Microsoft Windows em {D}. Evite spoilers de transmissões antecipadas e mineração de dados no YouTube, Reddit, X e Discord.",
+      "lead": "Como um novo título na série após Fable III, este jogo da Playground Games atrai a atenção de fãs de longa data. Acesso antecipado e prévias técnicas frequentemente geram vazamentos em plataformas de mídia social antes da data oficial de lançamento.",
+      "why_h": "Riscos de vazamentos e gravações antecipadas",
+      "why": "<p>Grandes jogos frequentemente enfrentam vazamentos devido à mineração de dados ou períodos de acesso antecipado. Clipes e jogatinas aparecem no YouTube e na Twitch assim que as cópias chegam aos jogadores. Esses envios frequentemente contêm momentos-chave em miniaturas ou títulos que ignoram os filtros padrão.</p><p>Silencie o título completo junto com palavras como spoilers, vazamento e final para reduzir o risco. Se o título compartilhar o nome com uma franquia ou um livro, evite silenciar a palavra isolada para garantir que você não oculte publicações não relacionadas no Reddit ou no X.</p>"
+    },
+    "pl": {
+      "name": "Fable",
+      "desc": "Gra Fable ukaże się na konsolach Xbox Series X i Series S oraz systemie Microsoft Windows {D}. Unikaj spoilerów z wczesnych transmisji i dataminingu na YouTube, Reddit, X i Discord.",
+      "lead": "Jako nowa odsłona serii będąca kontynuacją Fable III, ten tytuł od Playground Games przyciąga uwagę wieloletnich fanów. Wczesny dostęp i poglądy techniczne często prowadzą do wycieków pojawiających się w mediach społecznościowych przed oficjalną datą premiery.",
+      "why_h": "Ryzyko wycieków i wczesnych materiałów",
+      "why": "<p>Główne gry często stają w obliczu wycieków wynikających z dataminingu lub okresów wczesnego dostępu. Klipy i zapisy rozgrywki pojawiają się na YouTube i Twitch, gdy tylko kopie dotrą do graczy. Materiały te często zawierają kluczowe momenty w miniaturach lub tytułach, które omijają standardowe filtry.</p><p>Wycisz pełny tytuł wraz ze słowami takimi jak spoilery, wyciek i zakończenie, aby zmniejszyć ryzyko. Jeśli tytuł dzieli nazwę z marką lub książką, unikaj wyciszania samego słowa, aby nie ukrywać powiązanych postów na Reddit lub X.</p>"
+    },
+    "ru": {
+      "name": "Fable",
+      "desc": "Fable выйдет на Xbox Series X, Series S и Microsoft Windows {D}. Избегай спойлеров из ранних стримов и датамайнинга на YouTube, Reddit, X и Discord.",
+      "lead": "Как новая часть серии после Fable III, этот проект от Playground Games привлекает внимание давних фанатов. Ранний доступ и технические превью часто приводят к тому, что утечки появляются в социальных сетях еще до официальной даты релиза.",
+      "why_h": "Риски утечек и ранних кадров",
+      "why": "<p>Крупные игры часто сталкиваются с утечками из-за датамайнинга или периодов раннего доступа. Фрагменты и прохождения появляются на YouTube и Twitch, как только копии попадают к игрокам. Эти загрузки часто содержат ключевые моменты на превью или в названиях, которые обходят стандартные фильтры.</p><p>Добавь в черный список полное название игры вместе со словами spoilers, leak и ending, чтобы снизить риск. Если название игры совпадает с названием франшизы или книги, не блокируй одно только это слово, чтобы не скрыть посты на Reddit или X, не относящиеся к игре.</p>"
+    },
+    "uk": {
+      "name": "Fable",
+      "desc": "Fable виходить на Xbox Series X і Series S та Microsoft Windows {D}. Уникай спойлерів із ранніх стрімів і датамайнінгу на YouTube, Reddit, X та Discord.",
+      "lead": "Як нова частина серії після Fable III, ця гра від Playground Games привертає увагу давніх фанатів. Ранній доступ і технічні прев’ю часто призводять до появи зливів у соцмережах ще до офіційного релізу.",
+      "why_h": "Ризики зливів і ранніх матеріалів",
+      "why": "<p>Великі ігри часто стикаються зі зливами через датамайнінг або періоди раннього доступу. Уривки й проходження з’являються на YouTube та Twitch щойно копії потрапляють до гравців. Ці завантаження часто містять ключові моменти на мініатюрах чи в назвах, які оминають стандартні фільтри.</p><p>Заглуши повну назву разом зі словами на кшталт спойлери, злив та кінцівка, щоб зменшити ризик. Якщо назва збігається з франшизою чи книгою, уникай заглушення самого лише слова, щоб не приховати сторонні дописи на Reddit чи X.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "game"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-27",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "run": {
+    "state": "upcoming",
+    "ended": null,
+    "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-27",
+    "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-02-18",
+        "place": "",
+        "note": "Early access opens on February 18 for pre-orders.",
+        "sources": [
+          {
+            "host": "wccftech.com",
+            "url": "https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox/",
+            "quote": "Early access opens on February 18."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "merch_leak",
+        "date": "2026-12-21",
+        "place": "",
+        "note": "Xbox Elite Series 3 leak shows custom Fable faceplates.",
+        "sources": [
+          {
+            "host": "mp1st.com",
+            "url": "https://mp1st.com/news/xbox-elite-series-3-feature-swappable-faceplates",
+            "quote": "The Xbox Elite Series 3 is already shaping up to be a major upgrade over its predecessor, with several new features and more ways to customize its appearance. According to a new report from Jez Corden at Windows Central, Microsoft is planni"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-02-23",
+        "place": "United States",
+        "note": "Fable will be released on February 23, 2027.",
+        "sources": [
+          {
+            "host": "videogameschronicle.com",
+            "url": "https://www.videogameschronicle.com/features/fable-2027/",
+            "quote": "meaning Fable will absolutely, definitely be released on February 23, 2027."
+          },
+          {
+            "host": "wikidata.org",
+            "url": "https://www.wikidata.org/wiki/Q97656849",
+            "quote": ""
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "platform_later",
+        "date": "",
+        "place": "PlayStation 5",
+        "note": "Fable release date for the PS5 remains February 2027.",
+        "sources": [
+          {
+            "host": "notebookcheck.net",
+            "url": "https://www.notebookcheck.net/Fable-reboot-praised-for-performance-combat-and-gameplay-at-Xbox-FanFest.1409437.0.html",
+            "quote": "The Fable release date for the PS5 remains February 2027."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "whispers",
+      "whispers_from": "2026-12-27",
+      "leaking_from": "2027-02-20",
+      "everyone_knows_from": "2027-03-03",
+      "all_clear": "2027-03-16",
+      "first_out": "2027-02-23"
+    }
+  }
+}
