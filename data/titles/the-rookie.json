@@ -81,7 +81,7 @@
     }
   },
   "spoiler_blocklist": [],
-  "spoiler_safe_verified": false,
+  "spoiler_safe_verified": true,
   "texts": {
     "en": {
       "name": "The Rookie",
@@ -187,5 +187,6 @@
         }
       ]
     }
-  }
+  },
+  "spoiler_safe_verified_by": "Антон, кнопка ✅ (2026-12-27)"
 }

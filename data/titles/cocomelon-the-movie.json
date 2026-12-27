@@ -87,7 +87,7 @@
     }
   },
   "spoiler_blocklist": [],
-  "spoiler_safe_verified": false,
+  "spoiler_safe_verified": true,
   "texts": {
     "en": {
       "name": "CoComelon: The Movie",
@@ -185,5 +185,6 @@
       "all_clear": "2027-03-05",
       "first_out": "2027-02-12"
     }
-  }
+  },
+  "spoiler_safe_verified_by": "Антон, кнопка ✅ (2026-12-20)"
 }
