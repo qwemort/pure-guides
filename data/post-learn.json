@@ -52,7 +52,7 @@
    "kind": "manual",
    "key": "manual:hook-hp-series",
    "mention": true,
-   "views": 108
+   "views": 109
   },
   {
    "date": "2026-12-05",
@@ -61,7 +61,7 @@
    "kind": "manual",
    "key": "manual:hook-title-vs-comments",
    "mention": true,
-   "views": 144
+   "views": 145
   },
   {
    "date": "2026-12-09",
@@ -196,7 +196,7 @@
    "kind": "manual",
    "key": "manual:hp-spoiler-1997",
    "mention": true,
-   "views": 1937
+   "views": 1938
   },
   {
    "date": "2026-12-24",
@@ -205,7 +205,7 @@
    "kind": "question",
    "key": "question:2026-12-24",
    "mention": false,
-   "views": 70
+   "views": 71
   },
   {
    "date": "2026-12-25",
@@ -213,7 +213,8 @@
    "text": "ютуб знає що ти чекаєш серіал тому старанно ставить на прев'ю головний сюрприз з найбільшими літерами",
    "kind": "relatable",
    "key": "relatable:2026-12-25",
-   "mention": false
+   "mention": false,
+   "views": 38
   },
   {
    "date": "2026-12-26",
@@ -225,14 +226,14 @@
   }
  ],
  "weights": {
-  "credits": 0.385,
-  "question": 0.209,
-  "relatable": 0.033,
-  "danger_now": -0.137,
-  "manual": 0.476,
-  "release_soon": -0.032,
-  "weekly_today": -0.152
+  "credits": 0.376,
+  "question": 0.2,
+  "relatable": -0.051,
+  "danger_now": -0.138,
+  "manual": 0.465,
+  "release_soon": -0.04,
+  "weekly_today": -0.153
  },
  "rejected": [],
- "median": 105
+ "median": 108
 }
