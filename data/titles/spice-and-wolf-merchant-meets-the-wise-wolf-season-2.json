@@ -137,8 +137,22 @@
     "checked": "2026-12-20"
   },
   "intel": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "facts": [
+      {
+        "type": "world_premiere",
+        "date": "",
+        "place": "",
+        "note": "Season 2 is set to premiere in 2027",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/spice-and-wolf-merchant-meets-the-wise-wolf/270640/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-release-details-revealed",
+            "quote": "Spice and Wolf: Merchant Meets the Wise Wolf has revealed a new visual for Season 2, which is set to premiere in 2027."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "release_country",
         "date": "2027-01-13",

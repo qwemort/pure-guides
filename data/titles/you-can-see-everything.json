@@ -131,18 +131,18 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-27",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-06",
         "place": "Telluride Film Festival",
-        "note": "Surprise world premiere at the Telluride Film Festival.",
+        "note": "Surprise world premiere at the festival",
         "sources": [
           {
             "host": "sundayguardianlive.com",
             "url": "https://sundayguardianlive.com/entertainment-news/you-can-see-everything-trailer-who-is-billy-evans-the-man-elizabeth-holmes-fell-in-love-with-as-theranos-scandal-unfolded-know-his-education-career-family-and-more-291168/",
-            "quote": "A24 released the full trailer following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
+            "quote": "following the documentary’s surprise world premiere at the Telluride Film Festival on September 6."
           }
         ],
         "status": "reported"
@@ -151,7 +151,7 @@
         "type": "release_country",
         "date": "2026-10-16",
         "place": "United States",
-        "note": "Hit US cinemas on October 16, 2026.",
+        "note": "Released in US cinemas",
         "sources": [
           {
             "host": "yahoo.com",
@@ -179,7 +179,7 @@
         "type": "release_country",
         "date": "2026-11-12",
         "place": "Australia",
-        "note": "Opened in Australian cinemas on November 12, 2026.",
+        "note": "Opened in Australian cinemas",
         "sources": [
           {
             "host": "yahoo.com",
@@ -198,7 +198,7 @@
         "type": "release_country",
         "date": "2026-11-20",
         "place": "United Kingdom",
-        "note": "Hit UK and Irish cinemas on November 20, 2026.",
+        "note": "Released in UK cinemas",
         "sources": [
           {
             "host": "yahoo.com",
@@ -212,20 +212,6 @@
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-20",
-        "place": "Ireland",
-        "note": "Released in Irish cinemas on November 20, 2026.",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "You Can See Everything hit UK and Irish cinemas on Friday, November 20, 2026 – but there is no confirmed VOD or streaming release date in the UK."
-          }
-        ],
-        "status": "reported"
       },
       {
         "type": "release_country",
@@ -243,28 +229,28 @@
       },
       {
         "type": "release_country",
-        "date": "2026-11-26",
-        "place": "Argentina",
-        "note": "The documentary is scheduled for release in Argentina.",
+        "date": "2026-11-24",
+        "place": "United States",
+        "note": "Digital and VOD release",
         "sources": [
           {
-            "host": "techcrunch.com",
-            "url": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
-            "quote": "You Can See Everything will be opening in many more countries over the next few months — starting with Mexico, Brazil, and Argentina on November 25 and 26"
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
+            "quote": "You Can See Everything is now available to rent or buy in the US, following its digital release on November 24."
           }
         ],
         "status": "reported"
       },
       {
         "type": "release_country",
-        "date": "2026-11-26",
-        "place": "Brazil",
-        "note": "Theatrical release in Brazil",
+        "date": "2026-11-27",
+        "place": "India",
+        "note": "Released in Indian cinemas",
         "sources": [
           {
-            "host": "techcrunch.com",
-            "url": "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
-            "quote": "starting with Mexico, Brazil, and Argentina on November 25 and 26"
+            "host": "bollywoodhungama.com",
+            "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-you-cannot-see-everything-in-you-can-see-everything-cbfc-censors-12-seconds-nudity-visual-despite-a-certificate/",
+            "quote": "Yesterday, November 27, saw the release of You Can See Everything in cinemas across India."
           }
         ],
         "status": "reported"
@@ -282,25 +268,6 @@
           }
         ],
         "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-27",
-        "place": "India",
-        "note": "Theatrical release in India",
-        "sources": [
-          {
-            "host": "bollywoodhungama.com",
-            "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-you-cannot-see-everything-in-you-can-see-everything-cbfc-censors-12-seconds-nudity-visual-despite-a-certificate/",
-            "quote": "Yesterday, November 27, saw the release of You Can See Everything in cinemas across India."
-          },
-          {
-            "host": "hindustantimes.com",
-            "url": "https://www.hindustantimes.com/entertainment/hollywood/elizabeth-holmes-documentary-you-can-see-everything-to-release-in-india-on-nov-27-101794652652654.html",
-            "quote": "is set to release in Indian theatres on November 27, Sony Pictures India announced on Saturday."
-          }
-        ],
-        "status": "confirmed"
       },
       {
         "type": "release_country",

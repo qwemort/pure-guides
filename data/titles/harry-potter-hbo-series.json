@@ -721,13 +721,13 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-27",
     "facts": [
       {
         "type": "merch_leak",
         "date": "2026-11-22",
         "place": "",
-        "note": "LEGO Harry Potter sets reportedly based on HBO series leaked.",
+        "note": "LEGO set details leaked online",
         "sources": [
           {
             "host": "notebookcheck.net",

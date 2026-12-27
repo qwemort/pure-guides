@@ -137,7 +137,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "facts": [
       {
         "type": "leak",
@@ -163,9 +163,14 @@
             "host": "gosugamers.net",
             "url": "https://www.gosugamers.net/entertainment/news/79622-stranger-than-heaven-prologue-demo-and-main-theme-released-demo-progress-will-carry-over",
             "quote": "The game’s playable demo is currently available on consoles, with a PC version to follow on 15 January."
+          },
+          {
+            "host": "a90skid.com",
+            "url": "https://www.a90skid.com/sega-and-rgg-studio-launch-stranger-than-heaven-demo-on-ps5-xbox-series-x-s/",
+            "quote": "SEGA and RGG Studio have launched Stranger Than Heaven’s Prologue Demo, letting players try the beginning of its story ahead of the full release."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -185,6 +190,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-01-15",
+        "place": "PC",
+        "note": "PC demo arrives later on launch day",
+        "sources": [
+          {
+            "host": "theouterhaven.net",
+            "url": "https://www.theouterhaven.net/playable-stranger-than-heaven-demo-ps5-xbox/",
+            "quote": "Unfortunately, those of us on PC will have to wait until the game's launch on January 15, 2027, to get our hands on the demo."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
