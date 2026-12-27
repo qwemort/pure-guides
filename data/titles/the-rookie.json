@@ -1,0 +1,191 @@
+{
+  "id": "the-rookie",
+  "slug": "the-rookie",
+  "media": "tv",
+  "url": "/tv/the-rookie/",
+  "names": {
+    "en": "The Rookie",
+    "ru": "Новобранец",
+    "uk": "Новобранець",
+    "pl": "Rekrut",
+    "de": "The Rookie",
+    "fr": "The Rookie : Le Flic de Los Angeles",
+    "es": "The Rookie",
+    "it": "The Rookie",
+    "pt-BR": "The Rookie",
+    "tr": "The Rookie (dizi)",
+    "ja": "ザ・ルーキー 40歳の新米ポリス!?",
+    "ko": "루키",
+    "zh-CN": "菜鸟老警"
+  },
+  "release": {
+    "date": "2027-01-06",
+    "status": "confirmed",
+    "source": "https://www.wikidata.org/wiki/Q48744320",
+    "platforms": null,
+    "wikidata_date": "2027-01-06"
+  },
+  "season": null,
+  "wikidata": "Q48744320",
+  "checked": "2026-12-27",
+  "published": "2026-12-27",
+  "modified": "2026-12-27",
+  "words": {
+    "en": {
+      "basic": [
+        "the rookie",
+        "the rookie spoilers",
+        "the rookie ending",
+        "the rookie leak"
+      ],
+      "balanced": []
+    },
+    "pt-BR": {
+      "basic": [
+        "the rookie",
+        "the rookie spoilers",
+        "the rookie final",
+        "the rookie vazamento"
+      ],
+      "balanced": []
+    },
+    "pl": {
+      "basic": [
+        "rekrut",
+        "the rookie",
+        "rekrut spoilery",
+        "rekrut zakończenie",
+        "rekrut przeciek"
+      ],
+      "balanced": []
+    },
+    "ru": {
+      "basic": [
+        "новобранец",
+        "the rookie",
+        "новобранец спойлеры",
+        "новобранец концовка",
+        "новобранец слив"
+      ],
+      "balanced": []
+    },
+    "uk": {
+      "basic": [
+        "новобранець",
+        "the rookie",
+        "новобранець спойлери",
+        "новобранець кінцівка",
+        "новобранець злив"
+      ],
+      "balanced": []
+    }
+  },
+  "spoiler_blocklist": [],
+  "spoiler_safe_verified": false,
+  "texts": {
+    "en": {
+      "name": "The Rookie",
+      "desc": "The Rookie returns on American Broadcasting Company {D}. Weekly episodes bring instant discussions on Reddit and X. Words to mute and what no filter catches.",
+      "lead": "Episodic television brings a steady stream of discussion. After each broadcast, summaries and clips appear on Reddit, X and TikTok before you have a chance to watch.",
+      "why_h": "New episodes air every week",
+      "why": "<p>When a show airs weekly, fans discuss each twist, cameo and case immediately after the broadcast. Clips and reaction threads spread on Reddit, TikTok and X within minutes of the credits.</p><p>Because the title uses everyday words, do not mute the bare words alone. Muting the full title together with words like ending, spoilers and leak lowers the risk without hiding unrelated posts.</p>"
+    },
+    "pt-BR": {
+      "name": "The Rookie",
+      "desc": "The Rookie retorna na American Broadcasting Company {D}. Os episódios semanais geram discussões instantâneas no Reddit e no X. Palavras para silenciar e o que nenhum filtro evita.",
+      "lead": "A televisão episódica traz um fluxo constante de discussão. Após cada transmissão, resumos e clipes aparecem no Reddit, no X e no TikTok antes que você tenha a chance de assistir.",
+      "why_h": "Novos episódios vão ao ar toda semana",
+      "why": "<p>Quando uma série é exibida semanalmente, os fãs discutem cada reviravolta, participação especial e caso logo após a transmissão. Clipes e tópicos de reação se espalham no Reddit, no TikTok e no X poucos minutos após os créditos.</p><p>Como o título usa palavras comuns, não silencie as palavras isoladas sozinhas. Silenciar o título completo junto com palavras como final, spoilers e vazamento reduz o risco sem ocultar postagens sem relação.</p>"
+    },
+    "pl": {
+      "name": "Rekrut",
+      "desc": "Rekrut powrócił na stacji American Broadcasting Company {D}. Cotygodniowe odcinki wywołują natychmiastowe dyskusje na Reddicie i X. Słowa do wyciszenia i to, czego nie wychwytuje żaden filtr.",
+      "lead": "Serial telewizyjny przynosi stały strumień dyskusji. Po każdej emisji podsumowania i klipy pojawiają się na Reddicie, X i TikToku, zanim zdążysz obejrzeć odcinek.",
+      "why_h": "Nowe odcinki emitowane są co tydzień",
+      "why": "<p>Gdy serial jest emitowany co tydzień, fani omawiają każdy zwrot akcji, występ gościnny i sprawę od razu po emisji. Klipy i wątki z reakcjami rozprzestrzeniają się na Reddicie, TikToku i X w ciągu kilku minut od napisów końcowych.</p><p>Ponieważ tytuł składa się ze zwykłych słów, nie wyciszaj samych pojedynczych słów. Wyciszenie całego tytułu wraz ze słowami takimi jak zakończenie, spojlery i wyciek zmniejsza ryzyko bez ukrywania niepowiązanych postów.</p>"
+    },
+    "ru": {
+      "name": "Новобранец",
+      "desc": "Новобранец возвращается на American Broadcasting Company {D}. Еженедельные серии вызывают бурные обсуждения на Reddit и X. Какие слова заглушить и что не ловит фильтр.",
+      "lead": "Сериалы на телевидении порождают непрерывный поток обсуждений. После каждого эфира краткие содержания и отрывки появляются на Reddit, X и TikTok раньше, чем ты успеваешь посмотреть серию.",
+      "why_h": "Новые серии выходят каждую неделю",
+      "why": "<p>Когда шоу выходит каждую неделю, фанаты обсуждают каждый поворот сюжета, камео и дело сразу после трансляции. Отрывки и ветки с реакциями расходятся на Reddit, TikTok и X спустя считанные минуты после титров.</p><p>Поскольку в названии используются обычные слова, не заглушай только сами слова по отдельности. Заглушение полного названия вместе со словами вроде концовка, спойлеры и слив снижает риск, не скрывая при этом посторонние публикации.</p>"
+    },
+    "uk": {
+      "name": "Новобранець",
+      "desc": "Серіал «Новобранець» повертається на American Broadcasting Company {D}. Щоденні епізоди викликають миттєві обговорення на Reddit та X. Слова для заглушування та те, чого не ловить жоден фільтр.",
+      "lead": "Серіали приносять потоки обговорень. Після кожного ефіру підсумки та уривки з'являються на Reddit, X та TikTok до того, як ти встигнеш подивитися.",
+      "why_h": "Нові епізоди виходять щотижня",
+      "why": "<p>Коли шоу виходить щотижня, фанати обговорюють кожен поворот, камео та справу одразу після ефіру. Уривки та гілки з реакціями поширюються на Reddit, TikTok та X за лічені хвилини після титрів.</p><p>Оскільки назва складається зі звичайних слів, не заглушуй самі лише слова окремо. Заглушування повної назви разом зі словами на кшталт кінцівка, спойлери та злив зменшує ризик, не приховуючи сторонніх дописів.</p>"
+    }
+  },
+  "old_urls": {},
+  "legacy": {
+    "kind": "show"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-27",
+      "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    }
+  ],
+  "run": {
+    "state": "ongoing",
+    "ended": null,
+    "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-27",
+    "facts": [
+      {
+        "type": "release_country",
+        "date": "2027-01-06",
+        "place": "United States",
+        "note": "Season 9 premieres on ABC",
+        "sources": [
+          {
+            "host": "economictimes.indiatimes.com",
+            "url": "https://economictimes.indiatimes.com/entertainment/ott/the-rookie-season-9-when-will-new-season-air-heres-release-date-time-cast-and-where-to-watch/articleshow/136710242.cms",
+            "quote": "The Rookie Season 9 starts on ABC on January 6, 2027."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-01-07",
+        "place": "Hulu",
+        "note": "Episodes stream on Hulu the next day",
+        "sources": [
+          {
+            "host": "economictimes.indiatimes.com",
+            "url": "https://economictimes.indiatimes.com/entertainment/ott/the-rookie-season-9-when-will-new-season-air-heres-release-date-time-cast-and-where-to-watch/articleshow/136710242.cms",
+            "quote": "The episode will be available on Hulu from the next day."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": {
+      "level": "whispers",
+      "whispers_from": "2026-12-23",
+      "leaking_from": "2027-01-03",
+      "everyone_knows_from": "2027-01-14",
+      "all_clear": "2027-01-27",
+      "first_out": "2027-01-06"
+    },
+    "weekly": {
+      "official_day": "wednesday",
+      "platform": "ABC",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "abc7.com",
+          "url": "https://abc7.com/post/will-trent-high-potential-rookie-when-favorite-abc-shows-are-coming-back/20019048/"
+        }
+      ]
+    }
+  }
+}
