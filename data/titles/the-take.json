@@ -139,22 +139,8 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-28",
     "facts": [
-      {
-        "type": "leak",
-        "date": "2026-11-09",
-        "place": "Netflix",
-        "note": "First photos, poster and release date were revealed by Netflix.",
-        "sources": [
-          {
-            "host": "readersfusion.com",
-            "url": "https://www.readersfusion.com/entertainment/the-take-netflix-2027-release-date-cast-trailer-plot/",
-            "quote": "Netflix revealed the first photos, the poster and the January 15 release date on November 9"
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "leak",
         "date": "2026-12-01",
@@ -201,6 +187,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "merch_leak",
+        "date": "",
+        "place": "",
+        "note": "First photos, poster, and release date revealed",
+        "sources": [
+          {
+            "host": "readersfusion.com",
+            "url": "https://www.readersfusion.com/entertainment/the-take-netflix-2027-release-date-cast-trailer-plot/",
+            "quote": "Netflix revealed the first photos, the poster and the January 15 release date on November 9"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {

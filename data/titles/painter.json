@@ -134,7 +134,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "facts": [
       {
         "type": "world_premiere",
@@ -154,6 +154,34 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2027-01-15",
+        "place": "United States",
+        "note": "Scheduled to premiere on Hulu in January 2027",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/12/10/amber-midthunder-walton-goggins-painter-movie-hulu-2027.html",
+            "quote": "set to premiere on Hulu in January 2027 with Garrett Warren making his directorial debut"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-01-15",
+        "place": "Disney+",
+        "note": "International release on Disney+ and JioHotstar",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/12/10/amber-midthunder-walton-goggins-painter-movie-hulu-2027.html",
+            "quote": "international audiences expected to watch it on Disney+ and JioHotstar (in India)."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {

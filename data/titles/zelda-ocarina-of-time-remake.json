@@ -287,13 +287,13 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "facts": [
       {
         "type": "leak",
         "date": "2026-10-31",
         "place": "",
-        "note": "Physical copies leaked online before release date",
+        "note": "Physical copy leaked before release date",
         "sources": [
           {
             "host": "notebookcheck.net",
@@ -307,7 +307,7 @@
         "type": "review_embargo",
         "date": "2026-11-04",
         "place": "",
-        "note": "Review embargoes lifted on November 4, 2026",
+        "note": "Review embargo lifted early in the morning",
         "sources": [
           {
             "host": "kotaku.com",

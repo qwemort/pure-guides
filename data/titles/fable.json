@@ -135,22 +135,8 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "facts": [
-      {
-        "type": "early_screening",
-        "date": "2026-02-18",
-        "place": "",
-        "note": "Early access opens on February 18 for pre-orders.",
-        "sources": [
-          {
-            "host": "wccftech.com",
-            "url": "https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox/",
-            "quote": "Early access opens on February 18."
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "merch_leak",
         "date": "2026-12-21",
@@ -202,10 +188,10 @@
     "threat": {
       "level": "whispers",
       "whispers_from": "2026-12-27",
-      "leaking_from": "2027-02-20",
+      "leaking_from": "2027-02-18",
       "everyone_knows_from": "2027-03-03",
       "all_clear": "2027-03-16",
-      "first_out": "2027-02-23"
+      "first_out": "2027-02-18"
     }
   },
   "spoiler_safe_verified_by": "Антон, кнопка ✅ (2026-12-27)"

@@ -327,7 +327,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "facts": [
       {
         "type": "release_country",
@@ -339,6 +339,20 @@
             "host": "comicbook.com",
             "url": "https://comicbook.com/anime/news/new-one-punch-man-season-3-trailer-confirms-release-date-for-2027-return-watch-now/",
             "quote": "One-Punch Man Season 3 Part 2 will be making its debut in Japan on January 9th"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-09",
+        "place": "United States",
+        "note": "Streaming on Hulu same day as Japan",
+        "sources": [
+          {
+            "host": "hypebeast.com",
+            "url": "https://hypebeast.com/2026/12/one-punch-man-season-3-part-2-global-streaming-crunchyroll-disney-plus-hulu-netflix-date-announcement",
+            "quote": "One-Punch Man Season 3 Part 2 premieres January 9, 2027, with Viz Media confirming that Hulu , Disney+ , Netflix and Crunchyroll will stream the anime internationally from the same day it debuts in Japan."
           }
         ],
         "status": "reported"
@@ -361,7 +375,7 @@
     "threat": null,
     "weekly": {
       "official_day": "saturday",
-      "platform": "TV Tokyo",
+      "platform": "Netflix, Hulu, Disney+, and Crunchyroll",
       "leak_day": "",
       "scan_day": "",
       "break_until": "",

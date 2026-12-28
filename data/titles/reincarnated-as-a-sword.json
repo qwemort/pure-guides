@@ -291,5 +291,25 @@
     "state": "ongoing",
     "ended": null,
     "source": "wikidata"
+  },
+  "intel": {
+    "checked": "2026-12-28",
+    "facts": [
+      {
+        "type": "early_screening",
+        "date": "2026-08-22",
+        "place": "Anime NYC",
+        "note": "North American premiere held at Anime NYC",
+        "sources": [
+          {
+            "host": "aol.com",
+            "url": "https://www.aol.com/articles/reincarnated-sword-season-3-confirmed-075231000.html",
+            "quote": "HIDIVE, which simulcast the season, had screened its North American premiere at Anime NYC on August 22."
+          }
+        ],
+        "status": "reported"
+      }
+    ],
+    "threat": null
   }
 }

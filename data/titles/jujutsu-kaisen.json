@@ -327,22 +327,8 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-28",
     "facts": [
-      {
-        "type": "merch_leak",
-        "date": "2026-11-13",
-        "place": "Japan",
-        "note": "S.H.Figuarts figure released in Japan.",
-        "sources": [
-          {
-            "host": "fandomwire.com",
-            "url": "https://fandomwire.com/jujutsu-kaisen-new-yuji-itadori-figure-release/",
-            "quote": "Titled “ YUJI ITADORI -120% of Potential- ,” the collectible was released in Japan on November 13, 2026."
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "merch_leak",
         "date": "2026-12-01",
@@ -367,6 +353,39 @@
             "host": "fandomwire.com",
             "url": "https://fandomwire.com/mahito-nanami-rejoin-jujutsu-kaisen-2027/",
             "quote": "TAMASHII NATIONS has announced S.H.Figuarts figures of Kento Nanami and Mahito, with the former Grade 1 sorcerer scheduled to arrive in May and the special-grade cursed spirit following in April"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "",
+        "place": "Japan",
+        "note": "Season 4 scheduled to premiere in Japan in October 2027",
+        "sources": [
+          {
+            "host": "english.mathrubhumi.com",
+            "url": "https://english.mathrubhumi.com/movies-music/news/jujutsu-kaisen-season-4-confirmed-for-oct-2027-what-to-expect-from-the-culling-game-part-2-watch-o658ydng",
+            "quote": "The new season is scheduled to premiere in Japan in October 2027."
+          },
+          {
+            "host": "comicbook.com",
+            "url": "https://comicbook.com/anime/news/jujutsu-kaisen-season-4-confirms-2027-release-with-new-trailer-watch-now/",
+            "quote": "Jujutsu Kaisen Season 4: The Culling Game Part 2 has now confirmed that it will be making its debut sometime in October next year in Japan"
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "platform_later",
+        "date": "",
+        "place": "Crunchyroll",
+        "note": "Season 4 will arrive on Crunchyroll in October 2027",
+        "sources": [
+          {
+            "host": "radiotimes.com",
+            "url": "https://www.radiotimes.com/tv/fantasy/anime/jujutsu-kaisen-season-4-release-window-confirmed-newsupdate/",
+            "quote": "Jujutsu Kaisen season 4 will arrive on Crunchyroll in October 2027."
           }
         ],
         "status": "reported"

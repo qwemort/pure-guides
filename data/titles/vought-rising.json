@@ -134,7 +134,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "facts": [
       {
         "type": "release_country",
@@ -154,6 +154,44 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2027-03-03",
+        "place": "Amazon Prime Video",
+        "note": "Official premiere date on Amazon Prime Video",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285/",
+            "quote": "\"The Boys\" prequel \" Vought Rising \" has set its official premiere date on Amazon Prime Video . The highly-anticipated series will debut its first season on March 3, 2027."
+          },
+          {
+            "host": "newsd.in",
+            "url": "https://newsd.in/vought-rising-ott-release-jensen-ackles-returns-as-soldier-boy-check-date/",
+            "quote": "As part of the continuing The Boys universe, it is anticipated that Vought Rising will also be accessible to Prime Video members from the day it is shown, which is March 3, 2027."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2027-03-03",
+        "place": "CCXP Brazil",
+        "note": "Announced premiere date at CCXP Brazil",
+        "sources": [
+          {
+            "host": "cinemaexpress.com",
+            "url": "https://www.cinemaexpress.com/english/news/2026/Dec/06/the-boys-spinoff-vought-risings-premiere-date-announced-trailer-unveiled",
+            "quote": "At the CCXP Brazil, Prime Video announced that Vought Rising , a spinoff to The Boys , will premiere on March 3."
+          },
+          {
+            "host": "adgully.com",
+            "url": "https://www.adgully.com/post/24762/vought-rising-releases-official-trailer-and-premiere-date-at-ccxp-brazil",
+            "quote": "Prime Video took fans back to where it all began with a twisted glimpse into Vought’s past, unveiling the explosive official trailer for Vought Rising at CCXP Brazil... will premiere exclusively on Prime Video on March 3, 2027, in more than"
+          }
+        ],
+        "status": "confirmed"
       }
     ],
     "threat": {
@@ -165,7 +203,7 @@
       "first_out": "2027-03-03"
     },
     "weekly": {
-      "official_day": "tuesday",
+      "official_day": "wednesday",
       "platform": "Prime Video",
       "leak_day": "",
       "scan_day": "",

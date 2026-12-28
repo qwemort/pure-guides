@@ -137,7 +137,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "facts": [
       {
         "type": "leak",
@@ -201,9 +201,14 @@
             "host": "theouterhaven.net",
             "url": "https://www.theouterhaven.net/playable-stranger-than-heaven-demo-ps5-xbox/",
             "quote": "Unfortunately, those of us on PC will have to wait until the game's launch on January 15, 2027, to get our hands on the demo."
+          },
+          {
+            "host": "analyticsinsight.net",
+            "url": "https://www.analyticsinsight.net/gaming/stranger-than-heaven-release-date-gameplay-and-story",
+            "quote": "Stranger Than Heaven launches January 15, 2027, bringing RGG Studio's five-decade Japanese crime story, action combat, music performances and star-studded cast to PlayStation, Xbox and PC."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": {

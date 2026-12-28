@@ -291,7 +291,7 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-28",
     "facts": [
       {
         "type": "release_country",
@@ -303,9 +303,14 @@
             "host": "decider.com",
             "url": "https://decider.com/2026/11/12/bad-monkey-season-2-release-date-cast-apple-tv/",
             "quote": "Bad Monkey Season 2 premieres on Apple TV with one episode on Wednesday, December 2, 2026"
+          },
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/07/bad-monkey-season-2-release-date-apple-tv.html",
+            "quote": "The hit crime-comedy series will return exclusively on Apple TV+ with a 10-episode run premiering weekly through February 2027"
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       },
       {
         "type": "release_country",
@@ -317,6 +322,20 @@
             "host": "aol.com",
             "url": "https://www.aol.com/articles/bad-monkey-lands-season-2-140000000.html",
             "quote": "Season 2 of the Vince Vaughn-led mystery \"Bad Monkey\" will premiere Wednesday, December 2 on Apple TV"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "platform_later",
+        "date": "2027-02-03",
+        "place": "Apple TV+",
+        "note": "Season 2 finale is scheduled for February 3, 2027.",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/11/07/bad-monkey-season-2-release-date-apple-tv.html",
+            "quote": "The season finale is scheduled for February 3, 2027."
           }
         ],
         "status": "reported"
@@ -340,7 +359,6 @@
   "run": {
     "state": "ongoing",
     "ended": null,
-    "source": "tvmaze",
-    "checked": "2026-12-03"
+    "source": "wikidata"
   }
 }

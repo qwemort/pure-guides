@@ -309,40 +309,40 @@
     }
   ],
   "intel": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-28",
     "facts": [
       {
         "type": "world_premiere",
-        "date": "2026-11-17",
-        "place": "New York City",
-        "note": "World premiere held at the Empire State Building",
-        "sources": [
-          {
-            "host": "bckonline.com",
-            "url": "https://bckonline.com/2026/11/21/leah-sava-jeffries-steps-out-for-percy-jackson-and-the-olympians-season-3-premiere/",
-            "quote": "Leah Sava Jeffries,17, stepped out in style for the world premiere of Percy Jackson and the Olympians Season 3 in New York City on Tuesday, November 17."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "platform_later",
         "date": "2026-11-20",
         "place": "Disney+",
-        "note": "Season 3 released on Disney+ and Hulu",
+        "note": "Season 3 premiered on Disney+ with two episodes.",
         "sources": [
           {
-            "host": "bckonline.com",
-            "url": "https://bckonline.com/2026/11/21/leah-sava-jeffries-steps-out-for-percy-jackson-and-the-olympians-season-3-premiere/",
-            "quote": "Season 3 premiered on Friday, November 20, with two episodes available to stream on both platforms."
+            "host": "yahoo.com",
+            "url": "https://www.yahoo.com/entertainment/tv/articles/percy-jackson-olympians-season-3-172729225.html",
+            "quote": "‘Percy Jackson and the Olympians’ season 3 premiered on Nov. 20"
           },
           {
-            "host": "fandomwire.com",
-            "url": "https://fandomwire.com/percy-jackson-and-the-olympians-season-3-release-date-cast-plot-trailer/",
-            "quote": "Disney has officially scheduled Season 3 for Friday, November 20, 2026, with a two-episode premiere on Disney+ and Hulu in the United States."
+            "host": "economictimes.indiatimes.com",
+            "url": "https://economictimes.indiatimes.com/magazines/panache/percy-jackson-and-the-olympians-season-3-heres-release-date-plot-episode-schedule-us-timings-and-where-to-watch/articleshow/136039123.cms",
+            "quote": "Percy Jackson and the Olympians Season 3 began on Disney+ on November 20, 2026."
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2026-11-20",
+        "place": "JioHotstar",
+        "note": "The first two episodes are now streaming on JioHotstar.",
+        "sources": [
+          {
+            "host": "timesnownews.com",
+            "url": "https://www.timesnownews.com/entertainment-news/reviews/percy-jackson-and-the-olympians-season-3-review-walker-scobell-disney-plus-series-grows-darker-emotional-in-new-dangerous-quest-review-156541376",
+            "quote": "The first two episodes of the Disney+ series are now streaming on JioHotstar."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": null,
