@@ -133,7 +133,7 @@
    "kind": "manual",
    "key": "manual:sapper-doomsday-dune",
    "mention": true,
-   "views": 128
+   "views": 129
   },
   {
    "date": "2026-12-17",
@@ -187,7 +187,7 @@
    "kind": "manual",
    "key": "manual:bet-hp-coffee",
    "mention": true,
-   "views": 116
+   "views": 117
   },
   {
    "date": "2026-12-23",
@@ -214,7 +214,7 @@
    "kind": "relatable",
    "key": "relatable:2026-12-25",
    "mention": false,
-   "views": 38
+   "views": 39
   },
   {
    "date": "2026-12-26",
@@ -222,7 +222,8 @@
    "text": "не гугліть чи є сцена після титрів у avengers doomsday бо нарветесь на переказ сюжету https://mutespoilers.com/movies/avengers-doomsday/",
    "kind": "credits",
    "key": "credits:avengers-doomsday",
-   "mention": true
+   "mention": true,
+   "views": 188
   },
   {
    "date": "2026-12-27",
@@ -234,9 +235,9 @@
   }
  ],
  "weights": {
-  "credits": 0.376,
+  "credits": 0.346,
   "question": 0.2,
-  "relatable": -0.051,
+  "relatable": -0.05,
   "danger_now": -0.138,
   "manual": 0.465,
   "release_soon": -0.04,
