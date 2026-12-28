@@ -1,131 +1,131 @@
 {
- "range": "21 Dec – 27 Dec 2026",
+ "range": "28 Dec – 3 Jan 2027",
  "items": [
   {
    "kind": "series",
    "title": "Only Murders in the Building",
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "day": "Tuesday",
-   "note": "season 6, episode 5",
+   "note": "season 6, episode 6",
    "mute": "mute-list/only-murders.html",
    "source": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building"
   },
   {
    "kind": "anime",
-   "title": "Black Clover Season 2",
-   "date": "2026-12-26",
-   "day": "Saturday",
-   "note": "episode 13",
-   "mute": "mute-list/black-clover.html",
-   "source": "https://anilist.co/anime/195604"
-  },
-  {
-   "kind": "series",
-   "title": "Bad Monkey",
-   "date": "2026-12-23",
-   "day": "Wednesday",
-   "note": "season 2, episode 4",
-   "mute": "mute-list/bad-monkey.html",
-   "source": "https://www.tvmaze.com/shows/56778/bad-monkey"
-  },
-  {
-   "kind": "anime",
-   "title": "The Exiled Heavy Knight Knows How to Game the System",
-   "date": "2026-12-24",
-   "day": "Thursday",
-   "note": "episode 26",
-   "mute": "mute-list/exiled-heavy-knight.html",
-   "source": "https://anilist.co/anime/180136"
-  },
-  {
-   "kind": "series",
-   "title": "Yellowjackets",
-   "date": "2026-12-25",
-   "day": "Friday",
-   "note": "season 4, episode 6",
-   "mute": "mute-list/yellowjackets.html",
-   "source": "https://www.tvmaze.com/shows/36672/yellowjackets"
-  },
-  {
-   "kind": "anime",
    "title": "Detective Conan",
-   "date": "2026-12-26",
+   "date": "2027-01-02",
    "day": "Saturday",
-   "note": "episode 1225",
+   "note": "episode 1226",
    "mute": "mute-list/detective-conan.html",
    "source": "https://anilist.co/anime/235"
   },
   {
    "kind": "series",
-   "title": "Anne Rice's Mayfair Witches",
-   "date": "2026-12-21",
-   "day": "Monday",
-   "note": "season 3 premiere",
-   "mute": null,
-   "source": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches"
+   "title": "Bad Monkey",
+   "date": "2026-12-30",
+   "day": "Wednesday",
+   "note": "season 2, episode 5",
+   "mute": "mute-list/bad-monkey.html",
+   "source": "https://www.tvmaze.com/shows/56778/bad-monkey"
   },
   {
    "kind": "anime",
-   "title": "Firefly Wedding",
-   "date": "2026-12-25",
+   "title": "The Detective Is Already Dead Season 2",
+   "date": "2026-12-30",
+   "day": "Wednesday",
+   "note": "episode 13",
+   "mute": null,
+   "source": "https://anilist.co/anime/152677"
+  },
+  {
+   "kind": "series",
+   "title": "Yellowjackets",
+   "date": "2027-01-01",
    "day": "Friday",
-   "note": "episode 12",
-   "mute": "mute-list/firefly-wedding.html",
-   "source": "https://anilist.co/anime/205909"
+   "note": "season 4, episode 7",
+   "mute": "mute-list/yellowjackets.html",
+   "source": "https://www.tvmaze.com/shows/36672/yellowjackets"
+  },
+  {
+   "kind": "anime",
+   "title": "PSYREN",
+   "date": "2026-12-28",
+   "day": "Monday",
+   "note": "episode 10",
+   "mute": null,
+   "source": "https://anilist.co/anime/204011"
   },
   {
    "kind": "series",
    "title": "Harry Potter",
-   "date": "2026-12-25",
-   "day": "Friday",
-   "note": "season 1 premiere",
+   "date": "2027-01-03",
+   "day": "Sunday",
+   "note": "season 1, episode 3",
    "mute": null,
    "source": "https://www.tvmaze.com/shows/68803/harry-potter"
   },
   {
    "kind": "anime",
-   "title": "Even the Student Council Has Its Holes!",
-   "date": "2026-12-26",
+   "title": "Shin Chan",
+   "date": "2027-01-02",
    "day": "Saturday",
-   "note": "episode 12",
+   "note": "episode 1368",
    "mute": null,
-   "source": "https://anilist.co/anime/191656"
+   "source": "https://anilist.co/anime/966"
   },
   {
    "kind": "series",
-   "title": "The Secret Diary of Adrian Mole Aged 13¾",
-   "date": "2026-12-22",
-   "day": "Tuesday",
-   "note": "season 1, full drop",
-   "mute": null,
-   "source": "https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34"
-  },
-  {
-   "kind": "anime",
-   "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-   "date": "2026-12-22",
-   "day": "Tuesday",
-   "note": "episode 12",
-   "mute": null,
-   "source": "https://anilist.co/anime/207329"
-  },
-  {
-   "kind": "anime",
-   "title": "Blue Box Season 2",
-   "date": "2026-12-27",
+   "title": "Baywatch",
+   "date": "2027-01-03",
    "day": "Sunday",
-   "note": "episode 12",
-   "mute": "mute-list/blue-box.html",
-   "source": "https://anilist.co/anime/189123"
+   "note": "season 1 premiere",
+   "mute": null,
+   "source": "https://www.tvmaze.com/shows/75144/baywatch"
   },
   {
    "kind": "anime",
-   "title": "The Ramparts of Ice Season 2",
-   "date": "2026-12-24",
-   "day": "Thursday",
-   "note": "episode 13",
+   "title": "Devils' Crest",
+   "date": "2027-01-01",
+   "day": "Friday",
+   "note": "episode 10",
    "mute": null,
-   "source": "https://anilist.co/anime/213805"
+   "source": "https://anilist.co/anime/203275"
+  },
+  {
+   "kind": "series",
+   "title": "When Calls the Heart",
+   "date": "2027-01-03",
+   "day": "Sunday",
+   "note": "season 14 premiere",
+   "mute": null,
+   "source": "https://www.tvmaze.com/shows/2091/when-calls-the-heart"
+  },
+  {
+   "kind": "anime",
+   "title": "Holo no Graffiti",
+   "date": "2027-01-03",
+   "day": "Sunday",
+   "note": "episode 399",
+   "mute": null,
+   "source": "https://anilist.co/anime/118123"
+  },
+  {
+   "kind": "anime",
+   "title": "The Kept Man of the Princess Knight",
+   "date": "2027-01-03",
+   "day": "Sunday",
+   "note": "episode 1",
+   "mute": null,
+   "source": "https://anilist.co/anime/186741"
+  },
+  {
+   "kind": "anime",
+   "title": "Doraemon (2005)",
+   "date": "2027-01-02",
+   "day": "Saturday",
+   "note": "episode 948",
+   "mute": null,
+   "source": "https://anilist.co/anime/8687"
   }
  ]
 }

@@ -103,6 +103,15 @@
   ],
   "ready": true
  },
+ "Harry Potter": {
+  "kind": "series",
+  "source": "https://www.tvmaze.com/shows/68803/harry-potter",
+  "weeks": [
+   "2026-12-21",
+   "2026-12-28"
+  ],
+  "ready": true
+ },
  "VisionQuest": {
   "kind": "series",
   "source": "https://www.tvmaze.com/shows/64950/visionquest",
@@ -116,14 +125,6 @@
   "source": "https://www.tvmaze.com/shows/89844/blue-skies",
   "weeks": [
    "2026-11-09"
-  ],
-  "ready": false
- },
- "Harry Potter": {
-  "kind": "series",
-  "source": "https://www.tvmaze.com/shows/68803/harry-potter",
-  "weeks": [
-   "2026-12-21"
   ],
   "ready": false
  },
@@ -156,6 +157,78 @@
   "source": "https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34",
   "weeks": [
    "2026-12-21"
+  ],
+  "ready": false
+ },
+ "The Detective Is Already Dead Season 2": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/152677",
+  "weeks": [
+   "2026-12-28"
+  ],
+  "ready": false
+ },
+ "PSYREN": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/204011",
+  "weeks": [
+   "2026-12-28"
+  ],
+  "ready": false
+ },
+ "Shin Chan": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/966",
+  "weeks": [
+   "2026-12-28"
+  ],
+  "ready": false
+ },
+ "Baywatch": {
+  "kind": "series",
+  "source": "https://www.tvmaze.com/shows/75144/baywatch",
+  "weeks": [
+   "2026-12-28"
+  ],
+  "ready": false
+ },
+ "Devils' Crest": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/203275",
+  "weeks": [
+   "2026-12-28"
+  ],
+  "ready": false
+ },
+ "When Calls the Heart": {
+  "kind": "series",
+  "source": "https://www.tvmaze.com/shows/2091/when-calls-the-heart",
+  "weeks": [
+   "2026-12-28"
+  ],
+  "ready": false
+ },
+ "Holo no Graffiti": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/118123",
+  "weeks": [
+   "2026-12-28"
+  ],
+  "ready": false
+ },
+ "The Kept Man of the Princess Knight": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/186741",
+  "weeks": [
+   "2026-12-28"
+  ],
+  "ready": false
+ },
+ "Doraemon (2005)": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/8687",
+  "weeks": [
+   "2026-12-28"
   ],
   "ready": false
  }
