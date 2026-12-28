@@ -232,6 +232,14 @@
    "kind": "release_soon",
    "key": "release:you-can-see-everything",
    "mention": false
+  },
+  {
+   "date": "2026-12-28",
+   "threads_id": "18095139626258640",
+   "text": "хто з ваших друзів вважає своїм обов'язком розповісти чим усе закінчиться",
+   "kind": "question",
+   "key": "question:2026-12-28",
+   "mention": false
   }
  ],
  "weights": {
