@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "ids": {
   "apothecary-diaries-movie": 200929,
   "attack-on-titan": 16498,
@@ -37,30 +37,8 @@
    "anilist": 235,
    "status": "RELEASING",
    "ep": {
-    "n": 1225,
-    "at": "2026-12-26T09:00:00.000Z"
-   },
-   "manga": null
-  },
-  {
-   "slug": "exiled-heavy-knight",
-   "name": "The Exiled Heavy Knight Knows How to Game the System",
-   "anilist": 180136,
-   "status": "RELEASING",
-   "ep": {
-    "n": 26,
-    "at": "2026-12-24T15:26:00.000Z"
-   },
-   "manga": null
-  },
-  {
-   "slug": "firefly-wedding",
-   "name": "Firefly Wedding",
-   "anilist": 205909,
-   "status": "RELEASING",
-   "ep": {
-    "n": 12,
-    "at": "2026-12-25T14:30:00.000Z"
+    "n": 1226,
+    "at": "2027-01-02T09:00:00.000Z"
    },
    "manga": null
   }
