@@ -85,6 +85,13 @@ for (const { file, job, last } of missed) {
   const due = Number.isFinite(own) ? new Date(own) : new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), ph, pm));
   const q = (f) => fs.existsSync(path.join(ROOT, 'queue', f));
   const approve = !PC.approve_until || T <= PC.approve_until;
+  // 29.12: пост пишется несколько минут, а Антон ждёт его ровно в 10:00 — готовим заранее, в 09:00–09:55 по Варшаве, без сообщения
+  const war = new Date().toLocaleTimeString('en-GB', { timeZone: 'Europe/Warsaw', hour: '2-digit', minute: '2-digit' });
+  if (war >= '09:00' && war < '09:55' && !q(`daily-${T}.json`) && !q(`daily-posted-${T}.txt`)) {
+    if (DRY) done.push('пост дня: подготовить [проба]');
+    else try { await api('actions/workflows/daily-post.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { step: 'prepare', regen: '0' } }) }); done.push('пост дня: готовлю заранее'); }
+    catch (e) { held.push(`пост дня — подготовка не запустилась: ${e.message}`); }
+  }
   if (now >= due && !approve && q(`daily-${T}.json`) && !q(`daily-posted-${T}.txt`) && !q(`daily-skip-${T}.txt`)) {
     const busy = ((await api(`actions/workflows/daily-post.yml/runs?per_page=10&created=>=${due.toISOString()}`)).workflow_runs || [])
       .some((r) => r.status !== 'completed');

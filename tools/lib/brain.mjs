@@ -88,15 +88,22 @@ export const FORECAST_SYS = (corpus) => {
 ${[...s.slice(0, 12), ...mid, ...s.slice(-8)].map((x) => `[${x.views}] ${x.text.replace(/\n/g, ' / ').slice(0, 200)}`).join('\n')}
 Поверни JSON {"scores":[{"i":0,"views":число}]} для КОЖНОГО поста зі списку.`;
 };
-export async function forecast(texts, corpus, ask, { runs = 3 } = {}) {
-  const sum = texts.map(() => []); const sys = FORECAST_SYS(corpus);
-  for (let r = 0; r < runs; r++) {
-    const order = texts.map((t, i) => ({ t, i })).sort(() => Math.random() - 0.5);   // порядок каждый раз другой: ИИ любит первые
+// ИИ завышает числа, поэтому рядом с новыми постами он оценивает и несколько старых с известными просмотрами (якоря):
+// по ним прогноз приводится к настоящему масштабу. Якоря в примеры не попадают, иначе это подсказка.
+export async function forecast(texts, corpus, ask, { runs = 3, anchors = 6 } = {}) {
+  const c = corpus.filter((x) => x.views > 0).sort((a, b) => b.views - a.views);
+  const A = c.length >= 30 ? Array.from({ length: anchors }, (_, i) => c[Math.round(8 + (c.length - 12) * (i / (anchors - 1)))]).filter(Boolean) : [];
+  const all = [...texts, ...A.map((x) => x.text)]; const sum = all.map(() => []); const sys = FORECAST_SYS(c.filter((x) => !A.includes(x)));
+  await Promise.all(Array.from({ length: runs }, async (_, r) => {
+    const order = all.map((t, i) => ({ t, i })).sort(() => Math.random() - 0.5);   // порядок каждый раз другой: ИИ любит первые
     let j = null;
     try { j = lenientJson(await ask(sys, `Пости:\n${order.map((x, k) => `${k}. ${x.t.replace(/\n/g, ' / ')}`).join('\n')}`, { temperature: 0.7 })); } catch (e) { console.log(`прогноз ${r + 1}: ${e.message.slice(0, 120)}`); }
     for (const s of j?.scores || []) if (order[s.i] && Number.isFinite(+s.views)) sum[order[s.i].i].push(Math.log10(1 + Math.max(0, +s.views)));
-  }
-  return sum.map((a) => (a.length ? Math.round(10 ** (a.reduce((x, y) => x + y, 0) / a.length) - 1) : null));
+  }));
+  const avg = sum.map((a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : null));
+  const pa = A.map((x, i) => [avg[texts.length + i], Math.log10(1 + x.views)]).filter(([x]) => x !== null);
+  const mid = pa.length >= 3 ? [median(pa.map((x) => x[0])), median(pa.map((x) => x[1]))] : null;
+  return avg.slice(0, texts.length).map((x) => (x === null ? null : Math.round(10 ** (mid ? mid[1] + (x - mid[0]) * 0.5 : x) - 1)));   // половина отклонения: прогноз скромный
 }
 
 // ---------- текст-спойлер Threads: в черновике прячем ||так||, публикуем отдельной разметкой

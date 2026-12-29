@@ -18,7 +18,7 @@
 //   node tools/daily-post.mjs week                       недельный отчёт для Telegram (out/daily-week.txt)
 import fs from 'node:fs';
 import path from 'node:path';
-import { checkText, forbiddenPhrases, aiJudge, gemini, loadJson, norm, PLOT_STRICT } from './lib/spoiler-guard.mjs';
+import { checkText, forbiddenPhrases, gemini, loadJson, norm, PLOT_STRICT } from './lib/spoiler-guard.mjs';
 import { median, viewsOf, oneLine, isOurTopic, lenientJson, tooSimilar, lenBucket, effects, rankCorr, warsawISO, warsawHM, pickSlot, forecast, hidden, pollOk } from './lib/brain.mjs';
 import { freshEvents, loudness } from './lib/events.mjs';
 
@@ -45,7 +45,7 @@ const say = (s) => { console.log(s); log.push(s); };
 const title = (slug) => loadJson(path.join(ROOT, 'data', 'titles', `${slug}.json`), null);
 const MEDIA = { games: 'гра', movies: 'фільм', tv: 'серіал', anime: 'аніме' };
 const WD = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
-const ask = (models) => (sys, user, o = {}) => gemini(sys, user, { ...o, models });
+const ask = (models) => async (sys, user, o = {}) => { const t0 = Date.now(); try { return await gemini(sys, user, { timeout: 45000, ...o, models }); } finally { console.log(`    ИИ: ${((Date.now() - t0) / 1000).toFixed(0)} с`); } };
 const writer = ask(B.models_write), judge = ask(B.models_judge), guess = ask(B.models_forecast);
 
 // ---------- формы поста. prio — стартовый вес по разбору 171 поста, дальше его правит обучение
@@ -114,7 +114,7 @@ async function events() {
   ok.sort((a, b) => b.loud - a.loud || b.ts - a.ts);
   const list = ok.slice(0, 120);
   const sys = `Ти редактор живого українського акаунта в Threads про кіно, серіали, ігри, аніме і спойлери. Аудиторія: звичайні українці 18-30, які не читають англомовні новини.
-З переліку новин обери до 4, на які людина в стрічці зупиниться і захоче відповісти одним рядком: абсурдна цифра, дивний вчинок, довгоочікувана дата або перенос, ціна, рекорд. Тайтл має бути відомий усім (гта, месники, гаррі поттер, марвел, нетфлікс, плейстейшн, великі аніме) або сама подія смішна без контексту.
+З переліку новин обери 3-4, на які людина в стрічці зупиниться і захоче відповісти одним рядком: абсурдна цифра, дивний вчинок, довгоочікувана дата або перенос, ціна, рекорд. Тайтл має бути відомий усім (гта, месники, гаррі поттер, марвел, нетфлікс, плейстейшн, великі аніме) або сама подія смішна без контексту.
 НЕ бери: сюжет, персонажів, хто кого грає в якій сцені, рецензії, гайди, чужу біду, політику, скандали навколо людей, чутки, вузькі новини для фанатів.
 Поверни JSON {"items":[{"i":номер,"fact":"факт українською одним коротким реченням, тільки те, що прямо є в новині","media":"games|movies|tv|anime","hook":"чому зупиняться, 5 слів"}]}. Якщо гідних немає, {"items":[]}.`;
   try {
@@ -145,7 +145,7 @@ async function ideas() {
         task: 'чи сидіти до кінця титрів: дай пряму відповідь у першій строці, без жодної підказки, що в сцені, і сухий жарт у другій. ти сам фільм НЕ дивився' });
     }
   }
-  I.sort((a, b) => b.s - a.s);
+  I.sort((a, b) => (b.form === 'event') - (a.form === 'event') || b.s - a.s);   // свежая новость пробуется всегда: реакция на событие у нас самая сильная форма
   const out = [], forms = {}, slugs = {};
   for (const x of I) {
     if ((forms[x.form] || 0) >= (x.form === 'event' ? 2 : 1) || (x.slug && (slugs[x.slug] || 0) >= 2)) continue;
@@ -177,7 +177,7 @@ function check(v, h, past) {
   if (h.form === 'ext' && !/розширен/.test(low)) return 'пост про розширення без розширення';
   if (h.form === 'credits' && !/титр/.test(low)) return 'не про титри';
   if (/(я (вже |вчора |сьогодні )?(подивив|дивив|сходив|пройшов|дограв)|був у кіно|перевірив за вас|мій (кіт|брат|батько)|моя (мама|дівчина|сестра))/.test(low)) return 'вигаданий факт про себе';
-  const src = new Set(nums(`${h.facts} ${h.source || ''}`)); const extra = nums(text).filter((n) => !src.has(n) && !src.has(n.replace(',', '.')) && +n > 3);
+  const src = new Set(nums(`${h.facts} ${h.source || ''}`).flatMap((n) => [n, ...n.split(/[.,]/), n.length === 4 ? n.slice(2) : n])); const extra = nums(text).filter((n) => !src.has(n) && !src.has(n.replace(',', '.')) && +n > 3);
   if (extra.length) return `числа немає у фактах: ${extra.join(', ')}`;
   if (h.form === 'hidden' && !/\|\|[^|]+\|\|/.test(v.text)) return 'немає схованої частини';
   if (h.form !== 'hidden' && /\|\|/.test(v.text)) return 'зайві риски';
@@ -225,6 +225,16 @@ alive 1-10 (жива людина в чаті = 10; ШІ, смм, гумор і�
 bad: "" або одна причина з цих: "вигадка" (є твердження, якого немає у фактах), "сюжет" (є будь-яка подробиця сюжету, персонаж чи доля героя, навіть вигадана), "мова" (русизм, калька або помилка), "образа" (жарт з конкретної людини чи групи), "незв'язно" (жарт не складається).
 Будь чесним: слабких більше, ніж сильних. Поверни JSON {"scores":[{"i":0,"alive":n,"clear":n,"bad":""}]} для кожного.`;
 
+// Судья спойлеров для шуток. Общий судья сайта резал «фінал дюни: будуть титри і в залі ввімкнуть світло», хотя о сюжете там ничего.
+// Сомневается или молчит = не публикуем (как и везде: ни одного спойлера важнее одного поста).
+const SPOIL = `Ти останній захист від спойлерів. Чи дізнається людина, яка ще НЕ дивилась чи не грала, хоч щось про події, персонажів, місця, конфлікт або фінал саме цього фільму, серіалу чи гри (навіть якщо це вигадка чи натяк)?
+НЕ спойлер: жарт про самих глядачів, коментарі, ютуб, похід у кіно, титри, світло в залі, попкорн, дату виходу, касові збори; загальновідоме з назви чи обкладинки (хлопець зі шрамом у гаррі поттері).
+Спойлер: будь-яке твердження, що відбувається в історії, хто там є, хто живий, чим закінчилось.
+Поверни JSON {"spoiler":true|false,"why":"коротко"}.`;
+async function spoils(v) {
+  try { const j = lenientJson(await judge(SPOIL, `${v.h.t ? `Тайтл: ${v.h.t.names?.en}` : `Новина: ${(v.h.source || '').slice(0, 200)}`}\nПост: ${v.text}\n${(v.poll || []).join(' | ')}`)); return j && j.spoiler === false ? '' : j?.why || 'не відповів'; } catch (e) { return `не відповів: ${e.message.slice(0, 80)}`; }
+}
+
 // ---------- готовые посты Антона (03.12: «по одному посту в тредс»): идут первыми, по одному в день, from/until — в какие дни можно
 function manualToday() {
   if (REGEN) return null;
@@ -266,13 +276,13 @@ async function draft() {
   const avoid = past.slice(-14).map((x) => x.slice(0, 120));
   const I = await ideas();
   const pool = [];
-  for (const h of I) {
-    let vars = [];
-    try { vars = await write(h, ex, avoid); } catch (e) { say(`${h.form}: ИИ не ответил (${e.message.slice(0, 120)})`); continue; }
+  const drafts = [];
+  for (let i = 0; i < I.length; i += 3) drafts.push(...await Promise.all(I.slice(i, i + 3).map((h) => write(h, ex, avoid).catch((e) => { say(`${h.form}: ИИ не ответил (${e.message.slice(0, 120)})`); return []; }))));
+  I.forEach((h, k) => {
     let ok = 0;
-    for (const v of vars) { const why = check(v, h, past); if (why) say(`  ✗ ${why}: ${oneLine(v.text)}`); else { pool.push({ ...v, h }); ok++; } }
-    say(`${h.form}${h.slug ? ` · ${h.slug}` : ''}: ${ok} из ${vars.length} прошли`);
-  }
+    for (const v of drafts[k]) { const why = check(v, h, past); if (why) say(`  ✗ ${why}: ${oneLine(v.text)}`); else { pool.push({ ...v, h }); ok++; } }
+    say(`${h.form}${h.slug ? ` · ${h.slug}` : ''}: ${ok} из ${drafts[k].length} прошли`);
+  });
   if (pool.length) {
     let ed = null;
     for (let i = 0; i < 2 && !ed; i++) try { ed = lenientJson(await judge(EDITOR, pool.map((v, k) => `${k}. ${v.text.replace(/\n/g, ' / ')}${v.poll ? ` [${v.poll.join(' | ')}]` : ''}\n   факти: ${v.h.facts}`).join('\n'))); } catch (e) { say(`редактор: ${e.message.slice(0, 120)}`); }
@@ -286,9 +296,8 @@ async function draft() {
       alive.sort((a, b) => b.total - a.total);
       for (const v of alive.slice(0, 8)) say(`  ${String(v.forecast ?? '?').padStart(5)} просм. · живость ${v.ed.alive} · ${v.h.form} · ${oneLine(v.text)}`);
       for (const v of alive.slice(0, 5)) {
-        const jt = v.h.t || { slug: 'news', names: { en: v.h.source ? v.h.source.slice(0, 120) : 'news' }, media: v.h.media };
-        const j = await aiJudge(jt, [oneLine(`${v.text} ${(v.poll || []).join(' ')}`)]);
-        if (!j || j.items[0].spoiler) { say(`  ИИ-судья: ${j ? j.items[0].why : 'не ответил'}, беру следующий`); continue; }
+        const why = await spoils(v);
+        if (why) { say(`  судья спойлеров: ${why}, беру следующий`); continue; }
         const fam = B.famous[v.h.slug] || {};
         return save({ text: v.text, poll: v.poll, kind: v.h.form, key: v.h.key, slug: v.h.slug, topic: v.h.topic, topic_en: fam.topic_en || B.topics[v.h.media]?.en || B.topics.any?.en, forecast: v.forecast, mention: v.h.form === 'ext', source: v.h.form === 'event' ? v.h.key.slice(6) : '' });
       }
@@ -308,11 +317,12 @@ function announce() {
   const p = loadJson(path.join(Q, `daily-${TODAY}.json`), null); if (!p) return;
   const shown = (p.marked || p.threads).replace(/\|\|([\s\S]+?)\|\|/, '▓ $1 ▓');
   const extra = [p.poll ? `Опрос: ${p.poll.join(' / ')}` : '', p.fmt === 'hidden' ? 'Текст между ▓ спрятан: в Threads его видно только по нажатию.' : '', p.image ? `Картинка: ${p.image}` : '', p.source ? `Новость: ${p.source}` : ''].filter(Boolean).join('\n');
-  const why = [FORM_RU[p.kind] || '', p.topic ? `тема «${p.topic}»` : '', p.forecast ? `прогноз ~${p.forecast} просмотров, обычно ${p.usual}` : ''].filter(Boolean).join(' · ');
+  const why = [FORM_RU[p.kind] || '', p.topic ? `тема «${p.topic}»` : '', p.forecast ? `прогноз: ${p.forecast >= p.usual * 1.6 ? 'сильнее обычного' : p.forecast <= p.usual * 0.7 ? 'слабее обычного' : 'обычный'}` : ''].filter(Boolean).join(' · ');
   const head = approveMode() ? '🧵 Пост на сегодня, выйдет только по кнопке «Выложить»:' : `🧵 Сегодня в ${warsawHM(p.publish_at)} выйдет в Threads:`;
   fs.writeFileSync(path.join(OUT, 'tg.txt'), `${head}\n\n${shown}${extra ? `\n\n${extra}` : ''}\n\n${why}`);
   const other = { text: '🔄 Другой', callback_data: `pr:${TODAY}` };
   fs.writeFileSync(path.join(OUT, 'tg-buttons.json'), JSON.stringify([approveMode() ? [{ text: '✅ Выложить', callback_data: `pp:${TODAY}` }, other, { text: '❌', callback_data: `px:${TODAY}` }] : [other, { text: '❌ Не публиковать', callback_data: `px:${TODAY}` }]]));
+  if (!DRY) fs.writeFileSync(path.join(Q, `daily-${TODAY}.json`), JSON.stringify({ ...p, announced: true }, null, 1) + '\n');
   console.log(fs.readFileSync(path.join(OUT, 'tg.txt'), 'utf8'));
 }
 
