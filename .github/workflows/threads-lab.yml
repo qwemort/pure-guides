@@ -5,6 +5,9 @@ on:
     branches: [threads-bot-2]
     paths: [tools/threads-lab.mjs]
 permissions: { contents: read }
+permissions:
+  contents: read
+  models: read
 jobs:
   lab:
     runs-on: ubuntu-latest
@@ -13,5 +16,5 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with: { node-version: '22' }
-      - env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}', THREADS_TOKEN: '${{ secrets.THREADS_TOKEN }}' }
+      - env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}', THREADS_TOKEN: '${{ secrets.THREADS_TOKEN }}', GITHUB_TOKEN: '${{ github.token }}' }
         run: node tools/threads-lab.mjs
