@@ -32,13 +32,15 @@ export function lenientJson(raw) {
 
 // ---------- похожесть: не повторять то, что уже было (вопрос «який спойлер болить» за месяц упал 567 → 211 → 102 → 71)
 const STOP = new Set('і й та а але що шо це як в у на з до не я ти ви ми він вона вони мені мене вам вас хто чи бо то ж же уже вже ще все по за для від про коли так там тут'.split(' '));
-export const stems = (t) => new Set(oneLine(t).toLowerCase().replace(/[^\p{L}\p{N} ]+/gu, ' ').split(' ').filter((w) => w.length > 2 && !STOP.has(w)).map((w) => w.slice(0, 5)));
+// названия и слово «спойлер» повторяются законно: сравниваем саму шутку, а не тему
+const COMMON = new Set('спойл заспо серіа фільм гаррі потте месни дюна дюну дюни дюною грудн вийшо вийшл виход вийде дивит подив розши аніме'.split(' '));
+export const stems = (t) => new Set(oneLine(t).toLowerCase().replace(/[^\p{L}\p{N} ]+/gu, ' ').split(' ').filter((w) => w.length > 2 && !STOP.has(w)).map((w) => w.slice(0, 5)).filter((w) => !COMMON.has(w)));
 export function similarity(a, b) {
   const x = stems(a), y = stems(b); if (!x.size || !y.size) return 0;
   let n = 0; for (const w of x) if (y.has(w)) n++;
   return n / Math.min(x.size, y.size);
 }
-// слово «спойлер» есть почти везде, поэтому общего одного-двух слов мало
+// одного-двух общих слов мало
 export const tooSimilar = (t, list, lim = 0.6) => { const st = stems(t); return list.find((o) => { const c = [...st].filter((w) => stems(o).has(w)).length; return c >= 3 && similarity(t, o) >= lim; }) || ''; };
 
 // ---------- обучение: насколько признак сдвигает просмотры (в разах), со сжатием, чтобы пара удач не решала

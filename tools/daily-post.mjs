@@ -121,6 +121,7 @@ async function events() {
     const j = lenientJson(await judge(sys, list.map((e, i) => `${i}. [${e.src}${e.loud > 1 ? `, ще ${e.loud - 1} видань` : ''}] ${e.title}. ${e.desc.slice(0, 180)}`).join('\n')));
     const out = (j?.items || []).filter((x) => list[x.i] && x.fact).slice(0, 4).map((x) => ({ ...list[x.i], fact: oneLine(x.fact), media: x.media, hook: x.hook }));
     for (const e of out) say(`новость: ${e.fact} [${e.src}, изданий ${e.loud}]`);
+    if (!out.length) say(j ? 'новостей, на которые хочется ответить, сегодня нет' : 'новости: ответ редактора не читается');
     return out;
   } catch (e) { say(`новости: редактор не ответил (${e.message.slice(0, 100)})`); return []; }
 }
@@ -179,6 +180,8 @@ function check(v, h, past) {
   if (/(я (вже |вчора |сьогодні )?(подивив|дивив|сходив|пройшов|дограв)|(вже |давно )?знаю (весь |увесь )?(сюжет|фінал)|знає весь сюжет|був у кіно|перевірив за вас|мій (кіт|брат|батько)|моя (мама|дівчина|сестра))/.test(low)) return 'вигаданий факт про себе';
   const src = new Set(nums(`${h.facts} ${h.source || ''}`).flatMap((n) => [n, ...n.split(/[.,]/), n.length === 4 ? n.slice(2) : n])); const extra = nums(text).filter((n) => !src.has(n) && !src.has(n.replace(',', '.')) && +n > 3);
   if (extra.length) return `числа немає у фактах: ${extra.join(', ')}`;
+  const yrs = low.match(/(?<!\p{L})(два|три|чотири|п['’ʼ]ять|шість|сім|вісім|дев['’ʼ]ять|десять|двадцять|тридцять)(?!\p{L})[^\n]{0,12}(?:рок|серпн|годин)/u);
+  if (yrs && !h.facts.toLowerCase().includes(yrs[1])) return `вигадана цифра словами: «${yrs[0]}»`;
   if (h.form === 'hidden' && !/\|\|[^|]+\|\|/.test(v.text)) return 'немає схованої частини';
   if (h.form !== 'hidden' && /\|\|/.test(v.text)) return 'зайві риски';
   if (h.form === 'poll' && !pollOk(v.poll)) return 'варіанти опитування не підходять';
@@ -253,7 +256,9 @@ function manualToday() {
 
 function save(p) {
   const h = hidden(p.text);
-  const slot = p.at || pickSlot(B.slots, L.brain?.slot || {}, { turn: L.posts.length });
+  // вышедшие, но ещё не посчитанные посты тоже занимают окно, иначе первые дни всё уйдёт в одно время
+  const seen = Object.fromEntries(B.slots.map((x) => [x, { w: L.brain?.slot?.[x]?.w || 0, n: L.posts.filter((q) => q.slot === x).length }]));
+  const slot = p.at || pickSlot(B.slots, seen, { turn: L.posts.length });
   const at = new Date(Math.max(Date.parse(warsawISO(TODAY, slot)), Date.now() + 45 * 6e4)).toISOString();   // поздний черновик: у Антона всё равно есть 45 минут, чтобы отменить
   const post = { threads: h.text, kind: p.kind, key: p.key, slug: p.slug || null, topic: p.topic || '', topic_en: p.topic_en || '', fmt: h.entities.length ? 'hidden' : p.poll ? 'poll' : p.image ? 'image' : 'text',
     ...(h.entities.length ? { entities: h.entities, marked: p.text } : {}), ...(p.poll ? { poll: p.poll } : {}), ...(p.image ? { image: p.image } : {}), slot, publish_at: at, forecast: p.forecast || null, usual: L.median || null,
@@ -340,11 +345,13 @@ function week() {
   const wk = L.posts.filter((p) => days(p.date) >= -7 && days(p.date) < 0).map((p) => ({ ...p, st: STATS.posts[p.threads_id] || {} })).map((p) => ({ ...p, v: viewsOf(p.st) }));
   if (!wk.length) { fs.writeFileSync(path.join(OUT, 'daily-week.txt'), ''); return; }
   const x = (v) => { const r = v / (L.median || 100); return r >= 1.3 ? `в ${r.toFixed(1)} раза больше обычного` : r <= 0.7 ? 'слабее обычного' : 'как обычно'; };
-  const best = [...wk].sort((a, b) => b.v - a.v); const old = wk.filter((p) => days(p.date) <= -2);
+  const old = wk.filter((p) => days(p.date) <= -2 && p.v > 0);   // вчерашний пост ещё набирает, его не судим
+  if (!old.length) { fs.writeFileSync(path.join(OUT, 'daily-week.txt'), ''); return; }
+  const best = [...old].sort((a, b) => b.v - a.v);
   const m = Math.round(median(old.map((p) => p.v))) || 0;
   const people = wk.reduce((n, p) => n + (p.st.people || 0), 0), un = wk.reduce((n, p) => n + Math.max(0, (p.st.people || 0) - (p.st.answered || 0)), 0);
   const fol = STATS.account || []; const f1 = fol[fol.length - 1]?.followers, f0 = fol.filter((a) => days(a.date) <= -7).pop()?.followers;
-  const top = (e, name) => Object.entries(e || {}).filter(([, z]) => z.n >= 3).sort((a, b) => b[1].w - a[1].w).slice(0, 1).map(([k, z]) => `${name}: ${FORM_RU[k] || k} (×${(10 ** z.w).toFixed(1)}, постов ${z.n})`)[0];
+  const top = (e, name) => Object.entries(e || {}).filter(([k, z]) => z.n >= 3 && z.w > 0.03 && k !== 'manual').sort((a, b) => b[1].w - a[1].w).slice(0, 1).map(([k, z]) => `${name}: ${FORM_RU[k] || k} (×${(10 ** z.w).toFixed(1)}, постов ${z.n})`)[0];
   const know = [top(L.brain.form, 'форма'), top(L.brain.slot, 'время'), top(L.brain.len, 'длина')].filter(Boolean);
   const slotLeft = B.slots.filter((s) => (L.brain.slot?.[s]?.n || 0) < 6);
   const fc = L.brain.forecast;
