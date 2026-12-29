@@ -30,7 +30,10 @@ try {
   });
   sw = ctx.serviceWorkers()[0] || await ctx.waitForEvent('serviceworker', { timeout: 20000 });
   extId = new URL(sw.url()).host;
-  version = await sw.evaluate(() => chrome.runtime.getManifest().version);
+  // 29.12: фон расширения иногда ещё не готов в первую секунду (chrome.runtime пустой), поэтому ждём до 10 с
+  for (let i = 0; !version; i++) {
+    try { version = await sw.evaluate(() => chrome.runtime.getManifest().version); } catch (e) { if (i >= 20) throw e; await sleep(500); }
+  }
 } catch (e) { console.log(`::warning::браузер с расширением не запустился: ${e.message}`); process.exit(0); }
 
 // 1) фоновый скрипт: всё, что уходит из service worker расширения
