@@ -1,31 +1,31 @@
-// Разовая разведка для бота Threads (29.12.2026): что умеет токен, до какого числа жив, какие данные доступны. Ничего не публикует.
-// В журнал пишутся только числа и тексты СВОИХ постов; чужие ответы — только длина и время.
-const G = 'https://graph.threads.net/v1.0';
-const get = async (T, p, q = {}) => { const r = await fetch(`${G}/${p}?${new URLSearchParams({ ...q, access_token: T })}`, { signal: AbortSignal.timeout(30000) }); const j = await r.json().catch(() => ({})); if (!r.ok || j.error) throw new Error(`${r.status} ${(j.error || {}).message || ''}`.slice(0, 160)); return j; };
-const post = async (T, p, q) => { const r = await fetch(`${G}/${p}`, { method: 'POST', body: new URLSearchParams({ ...q, access_token: T }), signal: AbortSignal.timeout(30000) }); const j = await r.json().catch(() => ({})); return j.error ? `ОШИБКА ${r.status} ${j.error.message} ${j.error.error_user_msg || ''}`.slice(0, 220) : `ок (${j.id ? 'заготовка создана, не опубликована' : JSON.stringify(j).slice(0, 80)})`; };
-const tryy = async (n, f) => { try { console.log(`${n}: ${await f()}`); } catch (e) { console.log(`${n}: НЕТ (${e.message})`); } };
-for (const [lang, T] of [['uk', process.env.THREADS_TOKEN], ['en', process.env.THREADS_TOKEN_EN]]) {
-  console.log(`\n===== ${lang}`); if (!T) { console.log('токена нет'); continue; }
-  await tryy('токен', async () => { const d = (await get(T, 'debug_token', { input_token: T })).data || {}; return `выдан ${d.issued_at ? new Date(d.issued_at * 1000).toISOString().slice(0, 10) : '?'}, истекает ${d.expires_at ? new Date(d.expires_at * 1000).toISOString().slice(0, 16) : '?'}, права: ${(d.scopes || []).join(' ')}`; });
-  await tryy('новый ли токен даёт продление', async () => { const j = await (await fetch(`https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=${encodeURIComponent(T)}`)).json(); if (j.error) return `ошибка ${j.error.message}`; let e = ''; try { const d = (await get(j.access_token, 'debug_token', { input_token: j.access_token })).data || {}; e = new Date(d.expires_at * 1000).toISOString().slice(0, 16); } catch (x) { e = x.message; } return `${j.access_token === T ? 'та же строка' : 'ДРУГАЯ строка'}, дней ${Math.round(j.expires_in / 86400)}, истекает ${e}`; });
-  const me = await get(T, 'me', { fields: 'id,username,threads_biography' }).catch((e) => (console.log(e.message), null)); if (!me) continue;
-  console.log('аккаунт', me.username, '| био:', (me.threads_biography || '').replace(/\n/g, ' / '));
-  await tryy('подписчики', async () => { const u = await get(T, `${me.id}/threads_insights`, { metric: 'followers_count' }); return u.data?.[0]?.total_value?.value; });
-  const since = Math.floor(Date.parse('2026-10-01') / 1000), until = Math.floor(Date.now() / 1000);
-  await tryy('просмотры профиля по дням', async () => { const o = []; for (let a = since; a < until; a += 80 * 86400) { const u = await get(T, `${me.id}/threads_insights`, { metric: 'views', since: a, until: Math.min(until, a + 80 * 86400) }); for (const v of u.data?.[0]?.values || []) o.push(`${String(v.end_time).slice(5, 10)}:${v.value}`); } return o.join(' '); });
-  await tryy('клики по ссылкам', async () => { const u = await get(T, `${me.id}/threads_insights`, { metric: 'clicks', since, until }); return JSON.stringify(u.data?.[0]?.link_total_values || u.data).slice(0, 700); });
-  await tryy('поиск по словам', async () => `${(await get(T, 'keyword_search', { q: 'спойлери', search_type: 'TOP', fields: 'id' })).data?.length} постов`);
-  await tryy('упоминания', async () => `${(await get(T, `${me.id}/mentions`, { fields: 'id' })).data?.length}`);
-  await tryy('свои ответы', async () => { let n = 0, u = await get(T, 'me/replies', { fields: 'id,timestamp,root_post,replied_to,is_reply_owned_by_me,text', limit: 100 }); const by = {}; for (const x of u.data || []) { n++; const k = x.timestamp.slice(0, 7); by[k] = (by[k] || 0) + 1; } return `${n} последних: ${JSON.stringify(by)}`; });
-  for (const [n, q] of [['тема (topic_tag)', { media_type: 'TEXT', text: 'проба', topic_tag: 'Кіно і серіали' }], ['спойлер в тексте', { media_type: 'TEXT', text: 'проба спойлер', text_entities: JSON.stringify([{ entity_type: 'SPOILER', offset: 6, length: 7 }]) }], ['опрос', { media_type: 'TEXT', text: 'проба', poll_attachment: JSON.stringify({ option_a: 'так', option_b: 'ні' }) }], ['картинка-спойлер', { media_type: 'IMAGE', image_url: 'https://qwemort.github.io/pure-guides/media/og.png', text: 'проба', is_spoiler_media: 'true' }]]) await tryy(`заготовка: ${n}`, () => post(T, `${me.id}/threads`, q));
-  // свои посты целиком
-  let url = { fields: 'id,text,timestamp,media_type,topic_tag,is_quote_post,has_replies,poll_attachment', limit: 100 }, all = [], after = '';
-  for (let i = 0; i < 5; i++) { const j = await get(T, `${me.id}/threads`, { ...url, ...(after ? { after } : {}) }).catch((e) => (console.log(e.message), {})); all.push(...(j.data || [])); after = j.paging?.cursors?.after; if (!after || !(j.data || []).length) break; }
-  console.log(`постов ${all.length}`);
-  for (const p of all) {
-    const o = { id: p.id, t: p.timestamp, m: p.media_type, tag: p.topic_tag || '', q: p.is_quote_post || undefined, text: (p.text || '').slice(0, 500) };
-    try { const s = await get(T, `${p.id}/insights`, { metric: 'views,likes,replies,reposts,quotes,shares' }); for (const x of s.data || []) o[x.name[0] === 'r' ? x.name.slice(0, 3) : x.name[0]] = x.values?.[0]?.value ?? x.total_value?.value ?? 0; } catch (e) { o.e = e.message.slice(0, 60); }
-    if (p.has_replies) try { const c = await get(T, `${p.id}/conversation`, { fields: 'id,timestamp,is_reply_owned_by_me,text,replied_to', reverse: 'false', limit: 100 }); const d = (x) => Math.round((Date.parse(x.timestamp) - Date.parse(p.timestamp)) / 60000); o.c = (c.data || []).slice(0, 60).map((x) => `${x.is_reply_owned_by_me ? 'Я' : 'л'}${d(x)}${/https?:/.test(x.text || '') ? 'L' : ''}`).join(' '); } catch (e) { o.c = 'ERR ' + e.message.slice(0, 60); }
-    console.log('POST ' + JSON.stringify(o));
+// Разовая проверка (29.12.2026): умеет ли ИИ-критик угадывать, какой пост наберёт больше. Старая рубрика против «угадай по просмотрам».
+import fs from 'node:fs';
+import { gemini } from './lib/spoiler-guard.mjs';
+const P = JSON.parse(fs.readFileSync('data/_lab-posts.json', 'utf8'));
+const rank = (a) => { const s = a.map((x, i) => [x, i]).sort((p, q) => p[0] - q[0]); const r = []; for (let i = 0; i < s.length;) { let j = i; while (j < s.length && s[j][0] === s[i][0]) j++; for (let k = i; k < j; k++) r[s[k][1]] = (i + j - 1) / 2; i = j; } return r; };
+const corr = (a, b) => { const x = rank(a), y = rank(b), n = x.length, mx = x.reduce((p, c) => p + c, 0) / n, my = y.reduce((p, c) => p + c, 0) / n; let u = 0, v = 0, w = 0; for (let i = 0; i < n; i++) { u += (x[i] - mx) * (y[i] - my); v += (x[i] - mx) ** 2; w += (y[i] - my) ** 2; } return u / Math.sqrt(v * w); };
+let seed = 11; const rnd = () => (seed = (seed * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff;
+const sh = [...P].sort(() => rnd() - .5); const K = 6; const folds = Array.from({ length: K }, (_, k) => sh.filter((_, i) => i % K === k));
+const OLD = `Ти суворий редактор Threads-акаунта українця Антона. Оціни кожен пост від 1 до 10: human (звучить як живий Антон), funny (смішно або чіпляє), clear (зрозуміло без контексту), noad (не схоже на рекламу). Поверни JSON {"scores":[{"i":0,"human":n,"funny":n,"clear":n,"noad":n}]}`;
+const FACTS = `Що показали 166 постів цього акаунта: короткі (до 60 знаків) набирають удвічі більше за довгі; про конкретний відомий фільм/гру, на яку всі чекають, краще, ніж «про спойлери взагалі»; жива реакція на подію, парадокс чи жарт краще за корисну пораду; згадка «на моїй сторінці», «в тг каналі» не злітала жодного разу; одне й те саме питання щоразу слабше; пости, на які хочеться відповісти одним рядком, краще.`;
+async function run(name, sys, score, { temp = 0, shots = false, times = 1 } = {}) {
+  const pred = new Map();
+  for (let t = 0; t < times; t++) for (let k = 0; k < K; k++) {
+    const test = folds[k]; const train = folds.filter((_, i) => i !== k).flat().sort((a, b) => b.v - a.v);
+    const ex = shots ? `\nРеальні пости цього акаунта і скільки вони набрали переглядів:\n${[...train.slice(0, 12), ...train.filter((_, i) => i % 6 === 3).slice(0, 8), ...train.slice(-8)].map((x) => `[${x.v}] ${x.text.replace(/\n/g, ' / ').slice(0, 200)}`).join('\n')}` : '';
+    const order = [...test].sort(() => rnd() - .5);
+    try { const r = JSON.parse(await gemini(sys + ex, `Пости:\n${order.map((x, i) => `${i}. ${x.text.replace(/\n/g, ' / ').slice(0, 260)}`).join('\n')}`, { temperature: temp })); for (const s of r.scores || []) if (order[s.i]) pred.set(order[s.i].id, (pred.get(order[s.i].id) || 0) + score(s)); } catch (e) { console.log(name, 'ошибка', e.message.slice(0, 120)); }
+    await new Promise((r) => setTimeout(r, 5000));
   }
+  const A = P.filter((x) => pred.has(x.id)); const p = A.map((x) => pred.get(x.id)), v = A.map((x) => x.v); const s = [...A].sort((a, b) => pred.get(b.id) - pred.get(a.id)); const m = (l) => { const z = l.map((x) => x.v).sort((a, b) => a - b); return z[z.length >> 1]; }; const q = Math.ceil(s.length / 4);
+  console.log(`${name}: n=${A.length} связь с просмотрами ${corr(p, v).toFixed(2)} | медиана: лучшая четверть ${m(s.slice(0, q))}, худшая ${m(s.slice(-q))}`);
 }
+console.log('постов', P.length);
+await run('старый критик', OLD, (s) => s.human * 1.5 + s.funny + s.clear + s.noad);
+await run('старый: только funny', OLD, (s) => s.funny);
+const NEW = `Ти прогнозуєш, скільки переглядів набере пост у Threads маленького українського акаунта (55 підписників, усі перегляди дають рекомендації незнайомим людям). ${FACTS}\nПоверни JSON {"scores":[{"i":0,"views":число}]} для кожного поста.`;
+await run('прогноз, без примеров', NEW, (s) => Math.log10(1 + (+s.views || 0)));
+await run('прогноз + 28 реальных примеров', NEW, (s) => Math.log10(1 + (+s.views || 0)), { shots: true });
+await run('прогноз + примеры, 3 прогона', NEW, (s) => Math.log10(1 + (+s.views || 0)), { shots: true, times: 3, temp: .7 });
+// простые числа для сравнения
+const L = (x) => x.text.length; console.log(`просто короче = лучше: ${corr(P.map((x) => -L(x)), P.map((x) => x.v)).toFixed(2)}`);
