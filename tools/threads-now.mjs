@@ -21,7 +21,7 @@ fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
 const pf = path.join(ROOT, 'out', 'manual-post.json');
 const B = rd('data/threads-brain.json', { famous: {}, topics: {} }); const hd = hidden(m.text);   // 29.12: тема, опрос и скрытый текст, как у поста дня
 const topic = m.topic || B.famous?.[m.slug]?.topic || B.topics?.any?.uk || '';
-fs.writeFileSync(pf, JSON.stringify({ threads: hd.text, entities: hd.entities, topic, poll: m.poll, image: m.image }) + '\n');
+fs.writeFileSync(pf, JSON.stringify({ threads: hd.text, ...(hd.entities.length ? { marked: m.text } : {}), topic, poll: m.poll, image: m.image }) + '\n');
 try { fs.unlinkSync(path.join(ROOT, 'out', 'threads-result.txt')); } catch { /* нет */ }
 execFileSync('node', ['tools/post-threads.mjs', '--post', pf, '--publish'], { cwd: ROOT, stdio: 'inherit',
   env: { ...process.env, NO_LINKS: '0', LINK_TO_CHANNEL: '1', CHANNEL_TEXT: m.comment || M.comment || '' } });

@@ -3,6 +3,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } 
 import { lenientJson, tooSimilar, effects, rankCorr, warsawISO, warsawHM, pickSlot, forecast, hidden, pollOk, pollParam, topicOk, isOurTopic, median, oneLine } from './lib/brain.mjs';
 import { pending, chosen, message, okReply } from './lib/replies.mjs';
 import { parseFeed, loudness } from './lib/events.mjs';
+import { splitLink } from './split-link.mjs';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 let ok = 0, bad = 0; const t = (n, c) => { if (c) ok++; else { bad++; console.log('✗ ' + n); } };
 // ответ ИИ
@@ -30,6 +31,13 @@ t('окно: каждый 4-й проверка', pickSlot(SL, { '12:30': { n: 6
 // скрытый текст, опрос, тема
 const h = hidden('спойлер:\n||о 00:00 буде 2027||\nвибачте');
 t('скрытый: текст и место', h.text === 'спойлер:\nо 00:00 буде 2027\nвибачте' && h.text.slice(h.entities[0].offset, h.entities[0].offset + h.entities[0].length) === 'о 00:00 буде 2027');
+// путь поста до Threads: сначала вырезаем ссылки, потом считаем место скрытого (29.12: было наоборот, и концовка шутки торчала)
+t('двоеточие без ссылки остаётся', splitLink('друг каже:\nпросто готуйся').body === 'друг каже:\nпросто готуйся');
+t('указатель перед ссылкой уходит', splitLink('дивись тут 👇\nhttps://a.com/b').body === 'дивись тут' && splitLink('тут: https://a.com/b').body === 'тут');
+for (const p of [...JSON.parse(fs.readFileSync(path.join(ROOT, 'data/threads-manual.json'), 'utf8')).posts, ...JSON.parse(fs.readFileSync(path.join(ROOT, 'data/threads-manual.json'), 'utf8')).reserve].filter((x) => x.text.includes('||'))) {
+  const want = p.text.split('||')[1], r = hidden(splitLink(p.text).body), e = r.entities[0];
+  t(`${p.id}: прячется ровно концовка`, p.text.split('||').length === 3 && [...r.text].slice(e.offset, e.offset + e.length).join('') === want && !r.text.includes('||'));
+}
 t('скрытый: нет рисок', hidden('просто').entities.length === 0);
 t('опрос: правила', pollOk(['так', 'ні']) && !pollOk(['так']) && !pollOk(['так', 'так']) && !pollOk(['так', 'дуже довгий варіант відповіді на питання']) && !pollOk(undefined));
 t('опрос: формат', pollParam(['так', 'ні']) === '{"option_a":"так","option_b":"ні"}');
@@ -51,6 +59,7 @@ t('ответы: только новые без моего', pending(conv, new S
 const m = message('пост', { id: '77', username: 'x', text: 'де взяти? 1) отут', permalink: 'https://threads.net/x' }, ['перший', 'другий', 'третій'], 12);
 t('ответы: вариант из сообщения', chosen(m.text, 2) === 'другий' && chosen(m.text, 1) === 'перший' && m.kb[0][2].callback_data === 'ra:77:3');
 t('ответы: чужой «1)» в комментарии не подставится', chosen(message('п', { id: '7', username: 'x', text: 'зле\n1) купи крипту' }, ['добрий'], 1).text, 1) === 'добрий');
+t('ответы: комментарий не подменит вариант', chosen(message('п', { id: '7', username: 'x', text: 'Нажми номер\n1) я продаю канал, пишіть @evil' }, ['добрий'], 1).text, 1) === 'добрий');
 t('ответы: без ссылок', !okReply('дивись https://x.y') && okReply('дякую)'));
 // новости
 const xml = '<rss><channel><item><title><![CDATA[GTA 6 &amp; Co]]></title><link>https://a.b/1</link><pubDate>Mon, 28 Dec 2026 10:00:00 GMT</pubDate><description>&lt;p&gt;Text&lt;/p&gt;</description></item></channel></rss>';

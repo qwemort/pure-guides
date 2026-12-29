@@ -3,7 +3,7 @@
 // Берёт out/post.json (текст + картинка). Потом продлевает токен (живёт 60 дней) и пишет новый
 // в out/new-token.txt — workflow сам сохраняет его в Secrets, если задан GH_PAT.
 import fs from 'node:fs'; import path from 'node:path';
-import { topicOk, pollOk, pollParam } from './lib/brain.mjs';
+import { topicOk, pollOk, pollParam, hidden, oneLine } from './lib/brain.mjs';
 import { splitLink } from './split-link.mjs';   // ссылку — в первый комментарий (24.11)
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const T = process.env.THREADS_TOKEN;
@@ -20,25 +20,29 @@ const me = await call(`${G}/me?fields=id,username&access_token=${encodeURICompon
 if (process.argv.includes('--publish')) {
   // картинка должна уже открываться по публичной ссылке (GitHub Pages)
   if (post.image) for (let i = 0; i < 20; i++) { const r = await fetch(post.image, { method: 'HEAD' }); if (r.ok) break; await new Promise((s) => setTimeout(s, 15000)); }
-  const { body, links } = splitLink(post.threads);    // в самом посте ссылок нет: Threads режет охват
+  const sp = splitLink(post.marked || post.threads), links = sp.links;    // в самом посте ссылок нет: Threads режет охват
+  const { text: body, entities } = hidden(sp.body);   // место скрытого текста считаем по тому, что реально уйдёт в Threads
   const q = post.image ? { media_type: 'IMAGE', image_url: post.image, text: body } : { media_type: 'TEXT', text: body };   // пост без картинки (автопосты перед релизами)
   // 29.12.2026: тема поста (по ней Threads показывает людям с этим интересом), опрос и скрытый текст. Всё это украшения:
   // если Threads отказал, публикуем тот же текст без них, пост важнее.
   const extra = {};
   if (post.topic && topicOk(post.topic)) extra.topic_tag = topicOk(post.topic);
   if (pollOk(post.poll) && !post.image) extra.poll_attachment = pollParam(post.poll);
-  if (post.entities?.length && !post.image && !post.poll) extra.text_entities = JSON.stringify(post.entities);
+  if (entities.length && !post.image && !extra.poll_attachment) extra.text_entities = JSON.stringify(entities);
   const tries = [extra, ...(Object.keys(extra).length > 1 ? [{ ...extra, topic_tag: undefined }] : []), {}];
+  // 29.12: если прошлый запуск оборвался уже после публикации, второй раз тот же текст не выкладываем
+  const twin = ((await call(`${G}/${me.id}/threads?${new URLSearchParams({ fields: 'id,text,timestamp', limit: '5', access_token: T })}`).catch(() => ({}))).data || []).find((x) => Date.now() - Date.parse(x.timestamp) < 20 * 36e5 && oneLine(x.text) === oneLine(body));
   let c = null, used = {};
-  for (const x of tries) {
+  if (twin) console.log(`такой пост уже вышел: ${twin.id}, второй раз не публикую`);
+  else for (const x of tries) {
     const params = Object.fromEntries(Object.entries({ ...q, ...x, access_token: T }).filter(([, v]) => v !== undefined));
     try { c = await call(`${G}/${me.id}/threads?${new URLSearchParams(params)}`, 'POST'); used = x; break; }
     catch (e) { console.log(`заготовка (${Object.keys(x).join(', ') || 'просто текст'}): ${e.message.slice(0, 160)}`); if (x === tries[tries.length - 1] || !Object.keys(x).length) throw e; }
   }
-  console.log(`оформление: ${Object.keys(used).filter((k) => used[k]).join(', ') || 'просто текст'}`);
-  await new Promise((s) => setTimeout(s, 35000));
-  let p;
-  try { p = await call(`${G}/${me.id}/threads_publish?${new URLSearchParams({ creation_id: c.id, access_token: T })}`, 'POST'); }
+  if (!twin) console.log(`оформление: ${Object.keys(used).filter((k) => used[k]).join(', ') || 'просто текст'}`);
+  if (!twin) await new Promise((s) => setTimeout(s, 35000));
+  let p = twin ? { id: twin.id } : null;
+  if (!p) try { p = await call(`${G}/${me.id}/threads_publish?${new URLSearchParams({ creation_id: c.id, access_token: T })}`, 'POST'); }
   catch (e) {   // явный отказ Threads на украшения (не обрыв связи, там пост мог выйти): тот же текст без них
     if (!/^4\d\d /.test(e.message) || !Object.values(used).some(Boolean)) throw e;
     console.log(`с оформлением не вышло (${e.message.slice(0, 140)}), публикую просто текст`);

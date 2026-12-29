@@ -211,7 +211,8 @@ async function postSkip(date) {
   if (fs.existsSync(path.join(ROOT, 'queue', `daily-posted-${date}.txt`))) return 'уже вышло — можно только удалить';
   fs.writeFileSync(path.join(ROOT, 'queue', `daily-skip-${date}.txt`), `отменил Антон ${new Date().toISOString()}\n`);
   trySh('node', ['tools/daily-post.mjs', 'reject']);
-  trySh('bash', ['tools/push-main.sh', `Пост дня ${date}: отменён`, 'queue', 'data/post-learn.json']);
+  const out = trySh('bash', ['tools/push-main.sh', `Пост дня ${date}: отменён`, 'queue', 'data/post-learn.json']) || '';
+  if (!/записано|нечего записывать/.test(out)) return 'не смог записать отмену — нажми ещё раз';   // 29.12: иначе пост вышел бы, хотя тут написано «без поста»
   return `❌ Сегодня без поста (${nowRu()}). Этот текст робот запомнил как неудачный.`;
 }
 async function postDelete(id) {
@@ -309,7 +310,8 @@ async function flushReplies() {
   lastReplies = Date.now();
   try {
     if (!seenReplies) seenReplies = new Set(memRead('threads-replies.json').seen || []);
-    const sent = await checkReplies({ token: process.env.THREADS_TOKEN, send, seen: seenReplies });
+    const { sent, more } = await checkReplies({ token: process.env.THREADS_TOKEN, send, seen: seenReplies });
+    if (more) lastReplies = 0;   // остальные — на следующих кругах, между ними обрабатываются кнопки
     if (sent.length) memUpdate('threads-replies.json', (d) => { d.seen = [...new Set([...(d.seen || []), ...sent])].slice(-600); });
     if (sent.length) console.log(`ответы людей: прислал ${sent.length}`);
   } catch (e) { console.log(`ответы людей: ${String(e.message).slice(0, 160)}`); }

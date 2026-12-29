@@ -182,7 +182,8 @@ function check(v, h, past) {
   if (extra.length) return `числа немає у фактах: ${extra.join(', ')}`;
   const yrs = low.match(/(?<!\p{L})(два|три|чотири|п['’ʼ]ять|шість|сім|вісім|дев['’ʼ]ять|десять|двадцять|тридцять)(?!\p{L})[^\n]{0,12}(?:рок|серпн|годин)/u);
   if (yrs && !h.facts.toLowerCase().includes(yrs[1])) return `вигадана цифра словами: «${yrs[0]}»`;
-  if (h.form === 'hidden' && !/\|\|[^|]+\|\|/.test(v.text)) return 'немає схованої частини';
+  if (h.form === 'hidden' && (!/\|\|[^|]+\|\|/.test(v.text) || v.text.split('||').length !== 3)) return 'схована частина має бути одна';
+  if (h.form === 'hidden' && /\p{Extended_Pictographic}/u.test(v.text)) return 'емодзі поруч зі схованим';   // Threads не пишет, как считает место: эмодзи может его сдвинуть
   if (h.form !== 'hidden' && /\|\|/.test(v.text)) return 'зайві риски';
   if (h.form === 'poll' && !pollOk(v.poll)) return 'варіанти опитування не підходять';
   const all = `${text}\n${(v.poll || []).join('\n')}`;
@@ -221,7 +222,7 @@ ${RULES}
 Поверни JSON {"variants":[{"text":"..."${h.form === 'poll' ? ',"poll":["...","...","..."]' : ''}}]} рівно 5 різних варіантів, різні заходи, а не перефразування одного.`;
   const user = `Форма: ${h.task}\nФакти (тільки ці): ${h.facts}${h.source ? `\nТекст новини (англійською, для розуміння): ${h.source.slice(0, 400)}` : ''}${avoid.length ? `\nНе повторюй, це вже було:\n${avoid.map((x) => `- ${x}`).join('\n')}` : ''}`;
   const j = lenientJson(await writer(sys, user, { temperature: 1.1 }));
-  return (j?.variants || []).map((v) => (typeof v === 'string' ? { text: v } : v)).filter((v) => v?.text).map((v) => ({ text: clean(v.text), ...(h.form === 'poll' && v.poll ? { poll: v.poll.map((x) => oneLine(x).toLowerCase()) } : {}) })).slice(0, 6);
+  return (j?.variants || []).map((v) => (typeof v === 'string' ? { text: v } : v)).filter((v) => v?.text).map((v) => ({ text: clean(v.text), ...(h.form === 'poll' && Array.isArray(v.poll) ? { poll: v.poll.map((x) => oneLine(x).toLowerCase()) } : {}) })).slice(0, 6);
 }
 const EDITOR = `Ти прискіпливий редактор українського акаунта в Threads. Для кожного варіанта поверни:
 alive 1-10 (жива людина в чаті = 10; ШІ, смм, гумор із рекламного щита = 1), clear 1-10 (зрозуміло тому, хто бачить автора вперше),
@@ -247,7 +248,7 @@ function manualToday() {
   const byDate = [...(M.posts || [])].sort((a, b) => (a.until || '9999').localeCompare(b.until || '9999'));   // сначала то, что раньше протухнет (новорічний жарт завтра вже не жарт)
   for (const m of byDate) {
     const key = `manual:${m.id}`;
-    if (!m.id || !m.text || used.has(key) || rej(hidden(m.text).text) || (m.until && TODAY > m.until) || (m.from && TODAY < m.from)) continue;
+    if (!m.id || !m.text || used.has(key) || rej(hidden(m.text).text) || (m.until && TODAY > m.until) || (m.from && TODAY < m.from) || (m.needs_image && !m.image)) continue;
     if (m.poll && !pollOk(m.poll)) { say(`очередь ${m.id}: опрос не по правилам Threads, выйдет без вариантов`); delete m.poll; }
     return { text: m.text, kind: 'manual', key, mention: true, channel: true, channel_text: m.comment || M.comment || '', slug: m.slug || null, topic: m.topic || B.famous[m.slug]?.topic || B.topics.any?.uk, topic_en: m.topic_en || B.famous[m.slug]?.topic_en || B.topics.any?.en, poll: m.poll, image: m.image, at: m.at };
   }
@@ -262,7 +263,7 @@ function save(p) {
   const at = new Date(Math.max(Date.parse(warsawISO(TODAY, slot)), Date.now() + 45 * 6e4)).toISOString();   // поздний черновик: у Антона всё равно есть 45 минут, чтобы отменить
   const post = { threads: h.text, kind: p.kind, key: p.key, slug: p.slug || null, topic: p.topic || '', topic_en: p.topic_en || '', fmt: h.entities.length ? 'hidden' : p.poll ? 'poll' : p.image ? 'image' : 'text',
     ...(h.entities.length ? { entities: h.entities, marked: p.text } : {}), ...(p.poll ? { poll: p.poll } : {}), ...(p.image ? { image: p.image } : {}), slot, publish_at: at, forecast: p.forecast || null, usual: L.median || null,
-    mention: Boolean(p.mention), ...(p.channel ? { channel: true, channel_text: p.channel_text } : {}), ...(p.source ? { source: p.source } : {}), release: null, auto: true, daily: true, created: new Date().toISOString() };
+    mention: Boolean(p.mention), ...(p.channel ? { channel: true, channel_text: p.channel_text } : {}), ...(p.source ? { source: p.source } : {}), release: null, auto: true, daily: true, announced: false, created: new Date().toISOString() };
   if (!DRY) fs.writeFileSync(path.join(Q, `daily-${TODAY}.json`), JSON.stringify(post, null, 1) + '\n');
   say(`готово: ${FORM_RU[p.kind] || p.kind}, окно ${slot}, тема «${post.topic}»${post.forecast ? `, прогноз ${post.forecast}` : ''}\n---\n${p.text}${p.poll ? `\n[${p.poll.join(' | ')}]` : ''}\n---`);
   fs.writeFileSync(path.join(OUT, 'daily-post.md'), log.join('\n') + '\n');
@@ -310,7 +311,7 @@ async function draft() {
   }
   // сегодня ничего достойного: запасной пост, написанный заранее (threads-manual.json → reserve)
   const M = loadJson(path.join(ROOT, 'data', 'threads-manual.json'), {}); const used = new Set(L.posts.map((p) => p.key));
-  const r = (M.reserve || []).find((m) => m.id && m.text && !(m.until && TODAY > m.until) && !used.has(`reserve:${m.id}`) && !L.rejected.some((x) => x.slice(0, 60) === oneLine(hidden(m.text).text).slice(0, 60)));
+  const r = (M.reserve || []).find((m) => m.id && m.text && `reserve:${m.id}` !== prev?.key && !(m.until && TODAY > m.until) && !used.has(`reserve:${m.id}`) && !L.rejected.some((x) => x.slice(0, 60) === oneLine(hidden(m.text).text).slice(0, 60)));
   if (r) { say('ИИ сегодня не справился, беру запасной'); return save({ text: r.text, poll: r.poll, kind: r.form || 'observation', key: `reserve:${r.id}`, slug: r.slug, topic: r.topic || B.famous[r.slug]?.topic || B.topics.any?.uk, topic_en: B.famous[r.slug]?.topic_en || B.topics.any?.en }); }
   fs.writeFileSync(path.join(OUT, 'daily-fail.txt'), '⚠️ Пост на сегодня не собрался: ни один вариант не прошёл проверку, запасные закончились. Напиши Claude «нужны посты».');
   fs.writeFileSync(path.join(OUT, 'daily-post.md'), log.join('\n') + '\n');
@@ -320,11 +321,13 @@ async function draft() {
 // ---------- сообщение Антону о черновике
 function announce() {
   const p = loadJson(path.join(Q, `daily-${TODAY}.json`), null); if (!p) return;
+  const kept = fs.existsSync(path.join(OUT, 'daily-fail.txt'));   // «🔄 Другой» не получился: показываем прежний снова, с кнопками
+  p.publish_at = new Date(Math.max(Date.parse(p.publish_at) || 0, Date.now() + 45 * 6e4)).toISOString();   // с момента, когда Антон увидел, у него всегда есть 45 минут
   const shown = (p.marked || p.threads).replace(/\|\|([\s\S]+?)\|\|/, '▓ $1 ▓');
   const extra = [p.poll ? `Опрос: ${p.poll.join(' / ')}` : '', p.fmt === 'hidden' ? 'Текст между ▓ спрятан: в Threads его видно только по нажатию.' : '', p.image ? `Картинка: ${p.image}` : '', p.source ? `Новость: ${p.source}` : ''].filter(Boolean).join('\n');
   const why = [FORM_RU[p.kind] || '', p.topic ? `тема «${p.topic}»` : '', p.forecast ? `прогноз: ${p.forecast >= p.usual * 1.6 ? 'сильнее обычного' : p.forecast <= p.usual * 0.7 ? 'слабее обычного' : 'обычный'}` : ''].filter(Boolean).join(' · ');
   const head = approveMode() ? '🧵 Пост на сегодня, выйдет только по кнопке «Выложить»:' : `🧵 Сегодня в ${warsawHM(p.publish_at)} выйдет в Threads:`;
-  fs.writeFileSync(path.join(OUT, 'tg.txt'), `${head}\n\n${shown}${extra ? `\n\n${extra}` : ''}\n\n${why}`);
+  fs.writeFileSync(path.join(OUT, 'tg.txt'), `${kept ? '⚠️ Другой вариант не собрался, остаётся прежний. Не нравится: «❌ Не публиковать».\n\n' : ''}${head}\n\n${shown}${extra ? `\n\n${extra}` : ''}\n\n${why}`);
   const other = { text: '🔄 Другой', callback_data: `pr:${TODAY}` };
   fs.writeFileSync(path.join(OUT, 'tg-buttons.json'), JSON.stringify([approveMode() ? [{ text: '✅ Выложить', callback_data: `pp:${TODAY}` }, other, { text: '❌', callback_data: `px:${TODAY}` }] : [other, { text: '❌ Не публиковать', callback_data: `px:${TODAY}` }]]));
   if (!DRY) fs.writeFileSync(path.join(Q, `daily-${TODAY}.json`), JSON.stringify({ ...p, announced: true }, null, 1) + '\n');

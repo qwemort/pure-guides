@@ -137,7 +137,7 @@ for (const m of queue) {
   if (bad) { say(`EN (отклонён: ${bad}): ${en}`); if (!LAST) state.done[m.id] = { skipped: bad }; continue; }
   const final = en + (CFG.suffix || '');
   say(`EN: ${final}`);
-  const extra = {}; const hid = hidden(final);
+  const extra = {}; const sp = splitLink(final); const hid = hidden(sp.body);   // в самом посте ссылок нет; место скрытого текста — по итоговому тексту
   if (hid.entities.length) extra.text_entities = JSON.stringify(hid.entities);
   if (topicOk(look.topic_en)) extra.topic_tag = topicOk(look.topic_en);
   if (pollOk(look.poll) && m.media_type !== 'IMAGE') try {
@@ -147,8 +147,7 @@ for (const m of queue) {
   if (PUBLISH) {
     try {
       me_en ||= await get(TE, 'me', { fields: 'id,username' });
-      const sp = splitLink(hid.text);                // в самом посте ссылок нет
-      const base = m.media_type === 'IMAGE' ? { media_type: 'IMAGE', image_url: m.media_url, text: sp.body } : { media_type: 'TEXT', text: sp.body };
+      const base = m.media_type === 'IMAGE' ? { media_type: 'IMAGE', image_url: m.media_url, text: hid.text } : { media_type: 'TEXT', text: hid.text };
       if (m.media_type === 'IMAGE') delete extra.text_entities;
       let c; try { c = await post(TE, `${me_en.id}/threads`, { ...base, ...extra }); }
       catch (e) { if (!Object.keys(extra).length) throw e; say(`оформление не принято (${e.message.slice(0, 120)}), публикую просто текст`); c = await post(TE, `${me_en.id}/threads`, base); }

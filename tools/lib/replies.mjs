@@ -25,7 +25,7 @@ const SYS = `Ти допомагаєш українцю Антону відпо�
 export const okReply = (s) => s && s.length <= 140 && !/https?:|www\.|#|[—–]/.test(s);
 export async function suggest(post, comment) {
   try {
-    const j = lenientJson(await gemini(SYS, `Пост Антона: ${oneLine(post).slice(0, 400)}\nКоментар: ${oneLine(comment).slice(0, 500)}`, { temperature: 0.9, models: ['gemini-3-flash-preview', 'gemini-flash-latest', 'gemini-3.5-flash-lite'] }));
+    const j = lenientJson(await gemini(SYS, `Пост Антона: ${oneLine(post).slice(0, 400)}\nКоментар: ${oneLine(comment).slice(0, 500)}`, { temperature: 0.9, timeout: 15000, patient: false, models: ['gemini-3-flash-preview', 'gemini-flash-latest', 'gemini-3.5-flash-lite'] }));
     return (j?.replies || []).map(oneLine).filter(okReply).slice(0, 3);
   } catch (e) { console.log(`варианты ответа: ${e.message.slice(0, 100)}`); return []; }
 }
@@ -36,10 +36,11 @@ export function message(post, c, vars, minutes) {
   return { text, kb };
 }
 // вариант берём прямо из сообщения Telegram: нигде больше он не хранится
-export const chosen = (text, n) => (String(text).split('Нажми номер')[1]?.match(new RegExp(`^${n}\\) (.+)$`, 'm')) || [])[1] || '';
+export const chosen = (text, n) => (String(text).split('Нажми номер').pop().match(new RegExp(`^${n}\\) (.+)$`, 'm')) || [])[1] || '';
 
 // state: { seen: [id...], last: {} }; возвращает, сколько прислали. send — tg.send
-export async function checkReplies({ token, send, seen, maxPosts = 8, limit = 5 }) {
+// За один проход одно сообщение: пока ИИ думает, кнопка «Не публиковать» не должна ждать. more = есть ещё, зайти снова скоро.
+export async function checkReplies({ token, send, seen, maxPosts = 8, flood = 10 }) {
   const me = await callThreads(token, 'me', { fields: 'id' });
   const posts = ((await callThreads(token, `${me.id}/threads`, { fields: 'id,text,timestamp', limit: String(maxPosts) })).data || []).filter((p) => Date.now() - Date.parse(p.timestamp) < 72 * 36e5);
   const fresh = [];
@@ -51,13 +52,18 @@ export async function checkReplies({ token, send, seen, maxPosts = 8, limit = 5 
   }
   fresh.sort((a, b) => Date.parse(b.c.timestamp) - Date.parse(a.c.timestamp));
   const sent = [];
-  for (const { p, c } of fresh.slice(0, limit)) {
+  const mark = (c) => { sent.push(String(c.id)); seen.add(String(c.id)); };
+  if (fresh.length > flood) {   // пост залетел: не сыпем десятками сообщений
+    if (await send(`💬 В Threads ${fresh.length} новых ответов. Открой приложение и ответь хотя бы на несколько, это сейчас важнее нового поста.`, [])) fresh.forEach(({ c }) => mark(c));
+    return { sent, more: false };
+  }
+  if (fresh.length) {
+    const { p, c } = fresh[0];
     const vars = c.text ? await suggest(p.text || '', c.text) : [];
     const m = message(p.text || '', c, vars, Math.round((Date.now() - Date.parse(c.timestamp)) / 6e4));
-    if (await send(m.text, m.kb)) { sent.push(String(c.id)); seen.add(String(c.id)); }
+    if (await send(m.text, m.kb)) mark(c);
   }
-  if (fresh.length > limit && sent.length) { for (const { c } of fresh.slice(limit)) { seen.add(String(c.id)); sent.push(String(c.id)); } await send(`💬 И ещё ответов: ${fresh.length - limit}. Открой Threads, там все.`, []); }
-  return sent;
+  return { sent, more: fresh.length > 1 && sent.length > 0 };
 }
 export async function sendReply(token, id, text) {
   // повторное нажатие или повтор от Telegram не должны отправить второй такой же ответ
