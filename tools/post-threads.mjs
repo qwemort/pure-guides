@@ -3,6 +3,7 @@
 // Берёт out/post.json (текст + картинка). Потом продлевает токен (живёт 60 дней) и пишет новый
 // в out/new-token.txt — workflow сам сохраняет его в Secrets, если задан GH_PAT.
 import fs from 'node:fs'; import path from 'node:path';
+import { topicOk, pollOk, pollParam } from './lib/brain.mjs';
 import { splitLink } from './split-link.mjs';   // ссылку — в первый комментарий (24.11)
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const T = process.env.THREADS_TOKEN;
@@ -20,11 +21,31 @@ if (process.argv.includes('--publish')) {
   // картинка должна уже открываться по публичной ссылке (GitHub Pages)
   if (post.image) for (let i = 0; i < 20; i++) { const r = await fetch(post.image, { method: 'HEAD' }); if (r.ok) break; await new Promise((s) => setTimeout(s, 15000)); }
   const { body, links } = splitLink(post.threads);    // в самом посте ссылок нет: Threads режет охват
-  const q = post.image ? new URLSearchParams({ media_type: 'IMAGE', image_url: post.image, text: body, access_token: T })
-    : new URLSearchParams({ media_type: 'TEXT', text: body, access_token: T });   // пост без картинки (автопосты перед релизами)
-  const c = await call(`${G}/${me.id}/threads?${q}`, 'POST');
+  const q = post.image ? { media_type: 'IMAGE', image_url: post.image, text: body } : { media_type: 'TEXT', text: body };   // пост без картинки (автопосты перед релизами)
+  // 29.12.2026: тема поста (по ней Threads показывает людям с этим интересом), опрос и скрытый текст. Всё это украшения:
+  // если Threads отказал, публикуем тот же текст без них, пост важнее.
+  const extra = {};
+  if (post.topic && topicOk(post.topic)) extra.topic_tag = topicOk(post.topic);
+  if (pollOk(post.poll) && !post.image) extra.poll_attachment = pollParam(post.poll);
+  if (post.entities?.length && !post.image && !post.poll) extra.text_entities = JSON.stringify(post.entities);
+  const tries = [extra, ...(Object.keys(extra).length > 1 ? [{ ...extra, topic_tag: undefined }] : []), {}];
+  let c = null, used = {};
+  for (const x of tries) {
+    const params = Object.fromEntries(Object.entries({ ...q, ...x, access_token: T }).filter(([, v]) => v !== undefined));
+    try { c = await call(`${G}/${me.id}/threads?${new URLSearchParams(params)}`, 'POST'); used = x; break; }
+    catch (e) { console.log(`заготовка (${Object.keys(x).join(', ') || 'просто текст'}): ${e.message.slice(0, 160)}`); if (x === tries[tries.length - 1] || !Object.keys(x).length) throw e; }
+  }
+  console.log(`оформление: ${Object.keys(used).filter((k) => used[k]).join(', ') || 'просто текст'}`);
   await new Promise((s) => setTimeout(s, 35000));
-  const p = await call(`${G}/${me.id}/threads_publish?${new URLSearchParams({ creation_id: c.id, access_token: T })}`, 'POST');
+  let p;
+  try { p = await call(`${G}/${me.id}/threads_publish?${new URLSearchParams({ creation_id: c.id, access_token: T })}`, 'POST'); }
+  catch (e) {   // явный отказ Threads на украшения (не обрыв связи, там пост мог выйти): тот же текст без них
+    if (!/^4\d\d /.test(e.message) || !Object.values(used).some(Boolean)) throw e;
+    console.log(`с оформлением не вышло (${e.message.slice(0, 140)}), публикую просто текст`);
+    c = await call(`${G}/${me.id}/threads?${new URLSearchParams({ ...q, access_token: T })}`, 'POST');
+    await new Promise((s) => setTimeout(s, 35000));
+    p = await call(`${G}/${me.id}/threads_publish?${new URLSearchParams({ creation_id: c.id, access_token: T })}`, 'POST');
+  }
   console.log(`опубликовано в Threads @${me.username}: ${p.id}`);
   // 02.12.2026, Антон: «раз в 2-3 поста канал упоминать». Только пост дня (uk), env CHANNEL_EVERY=3:
   // каждый 3-й пост в комментарий добавляется ссылка на Telegram-канал (своя ссылка «threads» — считаем, сколько пришло).

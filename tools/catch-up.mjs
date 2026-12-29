@@ -73,14 +73,16 @@ for (const { file, job, last } of missed) {
 }
 // 09.12 (Антон: «уже 3 дня посты в Threads не идут»): с 07.12 пост дня выходит сам в publish_utc, но шаг «выложить»
 // никто не запускал (будильник ставит только черновик, у daily-post нет расписания). Догонялка идёт каждые 30 минут:
-// после publish_utc, если сегодняшний черновик есть, не вышел, Антон не нажал «❌» и неделя с кнопкой прошла — запускаем
+// после времени выхода поста, если сегодняшний черновик есть, не вышел, Антон не нажал «❌» и неделя с кнопкой прошла — запускаем
 // daily-post step=publish. Только сегодняшний пост, старые не добираем. Двойного выхода нет: daily-post идёт по очереди
 // (concurrency), а шаг publish сам проверяет daily-posted-<дата>.txt.
 {
   const PC = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'post-config.json'), 'utf8')); } catch { return {}; } })();
   const T = now.toISOString().slice(0, 10);
   const [ph, pm] = String(PC.publish_utc || '16:07').split(':').map(Number);
-  const due = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), ph, pm));
+  // 29.12: у каждого поста своё время выхода (publish_at в черновике); publish_utc остался запасным для старых черновиков
+  const own = (() => { try { return Date.parse(JSON.parse(fs.readFileSync(path.join(ROOT, 'queue', `daily-${T}.json`), 'utf8')).publish_at); } catch { return NaN; } })();
+  const due = Number.isFinite(own) ? new Date(own) : new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), ph, pm));
   const q = (f) => fs.existsSync(path.join(ROOT, 'queue', f));
   const approve = !PC.approve_until || T <= PC.approve_until;
   if (now >= due && !approve && q(`daily-${T}.json`) && !q(`daily-posted-${T}.txt`) && !q(`daily-skip-${T}.txt`)) {

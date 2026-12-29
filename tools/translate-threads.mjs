@@ -7,6 +7,7 @@
 // Состояние: data/threads-en-done.json. Первый запуск запоминает время и ничего не переводит из старого.
 // Посты с одной картинкой переводятся и публикуются с той же картинкой. Пропускает: видео и карусели, ответы (их API не отдаёт в списке), посты по правилам skip_regex, уже обработанные.
 import fs from 'node:fs'; import path from 'node:path';
+import { hidden, pollOk, pollParam, topicOk } from './lib/brain.mjs';   // 29.12: тема, опрос и скрытый текст, как у украинского
 import { splitLink } from './split-link.mjs';   // ссылки — в первый комментарий (24.11)
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'threads-en.json'), 'utf8'));
@@ -117,6 +118,8 @@ queue.sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp));
 if (!queue.length) { say('Новых постов нет.'); done(); process.exit(0); }
 
 let me_en = null;
+// оформление украинского поста (опрос, скрытый текст, тема) лежит в data/post-learn.json: переносим его и в английский
+const LEARN = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'post-learn.json'), 'utf8')).posts || []; } catch { return []; } })();
 for (const m of queue) {
   const head = `\n## ${m.timestamp} (${m.id})`;
   const reason = m.media_type && !['TEXT_POST', 'IMAGE'].includes(m.media_type) ? `пропуск: пост с медиа (${m.media_type}), поддерживаются текст и одна картинка`
@@ -126,16 +129,29 @@ for (const m of queue) {
   if (reason) { say(reason); if (!LAST) state.done[m.id] = { skipped: reason }; continue; }
   say(`UA${m.media_type === 'IMAGE' ? ' (+картинка)' : ''}: ${m.text}`);
   let en;
-  try { en = await translate(m.text); } catch (e) { say(`ошибка перевода: ${e.message}`); continue; }
-  const bad = check(m.text, en);
+  const look = LEARN.find((x) => x.threads_id === m.id) || {};
+  const src = look.marked || m.text;   // ||скрытое|| переводим вместе с рисками, чтобы знать, что прятать
+  try { en = await translate(src); } catch (e) { say(`ошибка перевода: ${e.message}`); continue; }
+  if (look.marked && !/\|\|[^|]+\|\|/.test(en)) en = en.replaceAll('||', '');   // перевод потерял риски: выйдет обычным текстом
+  const bad = check(src, en);
   if (bad) { say(`EN (отклонён: ${bad}): ${en}`); if (!LAST) state.done[m.id] = { skipped: bad }; continue; }
   const final = en + (CFG.suffix || '');
   say(`EN: ${final}`);
+  const extra = {}; const hid = hidden(final);
+  if (hid.entities.length) extra.text_entities = JSON.stringify(hid.entities);
+  if (topicOk(look.topic_en)) extra.topic_tag = topicOk(look.topic_en);
+  if (pollOk(look.poll) && m.media_type !== 'IMAGE') try {
+    const o = (await translate(look.poll.join('\n'))).split('\n').map((x) => x.trim()).filter(Boolean);
+    if (o.length === look.poll.length && pollOk(o)) { extra.poll_attachment = pollParam(o); delete extra.text_entities; say(`опрос: ${o.join(' | ')}`); } else say('варианты опроса не перевелись как надо, выйдет без опроса');
+  } catch (e) { say(`опрос: ${e.message.slice(0, 120)}`); }
   if (PUBLISH) {
     try {
       me_en ||= await get(TE, 'me', { fields: 'id,username' });
-      const sp = splitLink(final);                // в самом посте ссылок нет
-      const c = await post(TE, `${me_en.id}/threads`, m.media_type === 'IMAGE' ? { media_type: 'IMAGE', image_url: m.media_url, text: sp.body } : { media_type: 'TEXT', text: sp.body });
+      const sp = splitLink(hid.text);                // в самом посте ссылок нет
+      const base = m.media_type === 'IMAGE' ? { media_type: 'IMAGE', image_url: m.media_url, text: sp.body } : { media_type: 'TEXT', text: sp.body };
+      if (m.media_type === 'IMAGE') delete extra.text_entities;
+      let c; try { c = await post(TE, `${me_en.id}/threads`, { ...base, ...extra }); }
+      catch (e) { if (!Object.keys(extra).length) throw e; say(`оформление не принято (${e.message.slice(0, 120)}), публикую просто текст`); c = await post(TE, `${me_en.id}/threads`, base); }
       await new Promise((s) => setTimeout(s, 30000));
       const p = await post(TE, `${me_en.id}/threads_publish`, { creation_id: c.id });
       // ссылки: из перевода и из своего комментария под украинским постом → первым комментарием под английским
@@ -144,7 +160,7 @@ for (const m of queue) {
         const rep = (await get(TU, `${m.id}/replies`, { fields: 'id,text,username' })).data || [];
         for (const r of rep) if (r.username === me.username) links = links.concat(splitLink(r.text || '').links);
       } catch { /* нет доступа к ответам — только ссылки из перевода */ }
-      links = [...new Set(links)];
+      links = [...new Set(links)].filter((l) => !/\bt\.me\//i.test(l));   // 29.12: украинский тг-канал англоязычным не нужен
       if (links.length) try {
         await new Promise((s) => setTimeout(s, 10000));
         const rc = await post(TE, `${me_en.id}/threads`, { media_type: 'TEXT', text: links.join('\n'), reply_to_id: p.id });

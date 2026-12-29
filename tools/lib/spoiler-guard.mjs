@@ -140,18 +140,18 @@ export function checkText(text, t, kind, allow = new Set()) {
 
 // ---------- ИИ-судья: только запрещает. Нет ответа → null (решает вызывающий: для утечек это «не выкладывать»).
 const CFG = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'release-posts.json'), 'utf8')); } catch { return {}; } })();
-export async function gemini(system, user, { json = true, temperature = 0 } = {}) {
+export async function gemini(system, user, { json = true, temperature = 0, models = null } = {}) {   // models: свой порядок моделей (бот Threads пишет более сильной)
   const GK = process.env.GEMINI_API_KEY;
   if (!GK) throw new Error('нет GEMINI_API_KEY');
   const errs = [];
-  for (const m of CFG.gemini_models || ['gemini-flash-lite-latest']) {
+  for (const m of models?.length ? models : CFG.gemini_models || ['gemini-flash-lite-latest']) {
     for (let attempt = 0; attempt < 2; attempt++) try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
         method: 'POST', signal: AbortSignal.timeout(90000), headers: { 'x-goog-api-key': GK, 'content-type': 'application/json' },
         body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }],
           generationConfig: { temperature, ...(json ? { responseMimeType: 'application/json' } : {}) } }) });
       const j = await r.json();
-      const out = (j.candidates?.[0]?.content?.parts || []).map((x) => x.text || '').join('').trim();
+      const out = (j.candidates?.[0]?.content?.parts || []).filter((x) => !x.thought).map((x) => x.text || '').join('').trim();   // без «мыслей» модели
       if (out) return out;
       errs.push(`${m}: ${j.error?.message || 'пусто'}`);
       if (!/overload|unavailable|rate|quota|resource|internal|deadline/i.test(j.error?.message || '')) break;

@@ -1,0 +1,33 @@
+{
+ "_note": "Настройки «мозга» бота Threads (29.12.2026). slots — окна выхода по Варшаве: робот пробует их по кругу и потом чаще берёт лучшее. famous — тайтлы, которые знают все: только про них робот пишет сам (премьеры малоизвестных тайтлов набирали 17–152). say — как люди называют в ленте, forever — правда о тайтле, которая не устареет. topics — тема поста (topic_tag). rare — не чаще чем раз в N дней. Разбор: pure-extensions research/threads-2026-12-29.md.",
+ "slots": ["12:30", "15:00", "19:30"],
+ "models_write": ["gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash", "gemini-3.5-flash-lite"],
+ "models_judge": ["gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash-lite"],
+ "models_forecast": ["gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"],
+ "rare": { "poll": 7, "hidden": 7, "ext": 7, "credits": 6 },
+ "famous": {
+  "gta-6": { "say": "гта 6", "topic": "GTA 6", "topic_en": "GTA 6", "forever": "вийшла 19 листопада на ps5 і xbox, на пк її ще немає, тож пк гравці чекають і ловлять спойлери" },
+  "avengers-doomsday": { "say": "месники", "topic": "Месники", "topic_en": "Marvel" },
+  "dune-part-three": { "say": "дюна 3", "topic": "Дюна", "topic_en": "Dune" },
+  "harry-potter-hbo-series": { "say": "серіал гаррі поттер", "topic": "Гаррі Поттер", "topic_en": "Harry Potter", "forever": "перша книжка вийшла у 1997 році, тому сюжет знають майже всі" },
+  "spider-man-brand-new-day": { "say": "людина-павук", "topic": "Людина-павук", "topic_en": "Spider-Man" },
+  "hunger-games-sunrise-on-the-reaping": { "say": "голодні ігри", "topic": "Голодні ігри", "topic_en": "The Hunger Games" },
+  "marvels-wolverine": { "say": "гра про росомаху", "topic": "Ігри", "topic_en": "Gaming Threads" },
+  "one-piece": { "say": "ван піс", "topic": "Ван Піс", "topic_en": "One Piece", "forever": "понад тисяча серій, і читачі манги знають більше за тих, хто дивиться аніме" },
+  "jujutsu-kaisen": { "say": "магічна битва", "topic": "Аніме", "topic_en": "Anime Threads", "forever": "манга вже закінчилась, аніме ще ні" },
+  "attack-on-titan": { "say": "атака титанів", "topic": "Аніме", "topic_en": "Anime Threads", "forever": "аніме давно закінчилось, а хтось тільки збирається почати" },
+  "solo-leveling": { "say": "соло левелінг", "topic": "Аніме", "topic_en": "Anime Threads" },
+  "chainsaw-man": { "say": "людина-бензопила", "topic": "Аніме", "topic_en": "Anime Threads" },
+  "the-last-of-us": { "say": "the last of us", "topic": "Серіали", "topic_en": "TV Threads", "forever": "хто грав у гру, той знає сюжет серіалу наперед" },
+  "house-of-the-dragon": { "say": "дім дракона", "topic": "Серіали", "topic_en": "TV Threads", "forever": "серіал знятий за книжкою, тож ті, хто читав, вже все знають" },
+  "the-boys": { "say": "хлопаки", "topic": "Серіали", "topic_en": "TV Threads" },
+  "rings-of-power": { "say": "персні влади", "topic": "Серіали", "topic_en": "TV Threads" }
+ },
+ "topics": {
+  "games": { "uk": "Ігри", "en": "Gaming Threads" },
+  "movies": { "uk": "Кіно", "en": "Movie Threads" },
+  "tv": { "uk": "Серіали", "en": "TV Threads" },
+  "anime": { "uk": "Аніме", "en": "Anime Threads" },
+  "any": { "uk": "Кіно", "en": "Movie Threads" }
+ }
+}

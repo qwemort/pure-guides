@@ -1,7 +1,7 @@
 # Ежедневный пост в укр. Threads (Антон 30.11.2026). Как устроен — шапка tools/daily-post.mjs.
 # 10:00 по Варшаве (02.12, Антон: «увед ровно в 10»): черновик запускает будильник pure-cron (Cloudflare) в 09:59, не GitHub. Неделю (до approve_until в data/post-config.json) —
-#   кнопки «✅ Выложить / 🔄 Другой / ❌»; потом пост выходит сам в 17:07, а до выхода можно «❌ Не публиковать» или «🔄 Другой».
-# 17:07: публикация (если режим «сам» и Антон не отменил), сообщение со ссылкой и «🗑 Удалить».
+#   кнопки «✅ Выложить / 🔄 Другой / ❌»; потом пост выходит сам в своё время (publish_at в черновике, окна в data/threads-brain.json, запускает catch-up), а до выхода можно «❌ Не публиковать» или «🔄 Другой».
+# Выход: публикация (если режим «сам» и Антон не отменил), сообщение со ссылкой и «🗑 Удалить».
 # Воскресенье: отчёт, какие посты зашли. Английский аккаунт переводит threads-en.yml.
 name: daily-post
 on:
@@ -39,18 +39,12 @@ jobs:
           node tools/daily-post.mjs draft $([ "${{ github.event.inputs.regen }}" = 1 ] && echo --regen)
           cat out/daily-post.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
           bash tools/push-main.sh "Пост дня $T (черновик)" queue data/post-learn.json
-          if [ -f "queue/daily-$T.json" ]; then
-            TXT=$(node -e "process.stdout.write(JSON.parse(require('fs').readFileSync('queue/daily-$T.json','utf8')).threads)")
-            SC=$(node -e "process.stdout.write(String(JSON.parse(require('fs').readFileSync('queue/daily-$T.json','utf8')).score))")
-            if node -e "const c=require('./data/post-config.json');process.exit(!c.approve_until||'$T'<=c.approve_until?0:1)"; then
-              printf '🧵 Пост на сегодня (оценка критика %s/10):\n\n%s\n\nПервая неделя: выйдет, только если нажмёшь «Выложить».' "$SC" "$TXT" > out/tg.txt
-              node tools/tg.mjs send out/tg.txt "[[{\"text\":\"✅ Выложить\",\"callback_data\":\"pp:$T\"},{\"text\":\"🔄 Другой\",\"callback_data\":\"pr:$T\"},{\"text\":\"❌\",\"callback_data\":\"px:$T\"}]]"
-            else
-              printf '🧵 Сегодня в 17:07 выйдет (оценка %s/10):\n\n%s' "$SC" "$TXT" > out/tg.txt
-              node tools/tg.mjs send out/tg.txt "[[{\"text\":\"🔄 Другой\",\"callback_data\":\"pr:$T\"},{\"text\":\"❌ Не публиковать\",\"callback_data\":\"px:$T\"}]]"
-            fi
+          if [ -f out/daily-fail.txt ]; then node tools/tg.mjs send out/daily-fail.txt '[]'   # при «🔄 Другой» прежний черновик остаётся
+          elif [ -f "queue/daily-$T.json" ]; then
+            node tools/daily-post.mjs announce
+            node tools/tg.mjs send out/tg.txt "$(cat out/tg-buttons.json)"
             gh workflow run tg-inbox.yml -f listen=30 || true
-          elif [ -f out/daily-fail.txt ]; then node tools/tg.mjs send out/daily-fail.txt '[]'; fi
+          fi
           if [ "$(date -u +%u)" = 7 ]; then node tools/daily-post.mjs week && [ -s out/daily-week.txt ] && node tools/tg.mjs send out/daily-week.txt '[]'; bash tools/push-main.sh "Пост дня: обучение $T" data/post-learn.json; fi
       - name: Выложить (режим «сам»)
         if: env.STEP == 'publish'

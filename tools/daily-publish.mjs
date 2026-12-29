@@ -1,5 +1,5 @@
 // Выложить пост дня (queue/daily-<дата>.json) в Threads, записать результат и прислать Антону ссылку с «🗑 Удалить».
-// Вызывают daily-post.yml (режим «сам», 17:07) и tg-inbox (кнопка «✅ Выложить»).
+// Вызывают daily-post.yml (режим «сам», время поста лежит в publish_at) и tg-inbox (кнопка «✅ Выложить»).
 //   node tools/daily-publish.mjs 2026-12-01
 import fs from 'node:fs';
 import path from 'node:path';
@@ -35,7 +35,7 @@ fs.writeFileSync(done, res);
 try { execFileSync('bash', ['tools/push-main.sh', `Пост дня ${date}: вышел`, 'queue']); execFileSync('gh', ['workflow', 'run', 'post-links.yml', '-R', process.env.GITHUB_REPOSITORY || 'qwemort/pure-guides'], { stdio: 'inherit' }); } catch (e) { console.log(`таймер ссылки: ${e.message} (подстрахует запуск раз в час)`); }
 execFileSync('node', ['tools/daily-post.mjs', 'record', date, id], { cwd: ROOT, stdio: 'inherit' });
 const p = JSON.parse(fs.readFileSync(qf, 'utf8'));
-await send(`🧵 Вышло в Threads:\n\n${p.threads.split('\n').filter((l) => !/https?:\/\//.test(l)).join('\n')}${link ? `\n\n${link}` : ''}`,
+await send(`🧵 Вышло в Threads:\n\n${p.threads.split('\n').filter((l) => !/https?:\/\//.test(l)).join('\n')}${link ? `\n\n${link}` : ''}\n\nЕсли кто-то ответит, пришлю сюда с готовыми вариантами. Чем быстрее ответишь, тем лучше для поста.`,
   [[{ text: '🗑 Удалить', callback_data: `pd:${id}` }, ...(link ? [{ text: '👀 Открыть', url: link }] : [])]]);
 // токен Threads живёт 60 дней; post-threads его продлевает — предупреждаем заранее, если продлить не вышло
 const tok = path.join(ROOT, 'out', 'new-token.txt');

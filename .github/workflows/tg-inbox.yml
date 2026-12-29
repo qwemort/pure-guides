@@ -25,6 +25,7 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # варианты ответов людям в Threads (29.12)
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
