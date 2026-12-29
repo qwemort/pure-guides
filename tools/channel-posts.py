@@ -62,6 +62,7 @@ def load():
         t = json.loads(p.read_text(encoding='utf-8'))
         if (t.get('run') or {}).get('state') == 'ended' or LANG not in (t.get('texts') or {}):
             continue
+        forecast.clear_after_last(t)   # 29.12: «безопасно с …» у сериалов считается от последней серии, как на сайте
         out.append(t)
     return out
 

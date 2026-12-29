@@ -275,6 +275,9 @@ def compare(lang, emit, E):
          jsonld=json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'))
 
 
+HOME_FF = {l: json.loads((SITE.parent / f'i18n/home.{l}.json').read_text(encoding='utf-8')).get('btn_add_firefox_free', '') for l in C['gta_only']}
+
+
 def common(lang, page_langs, path_of):
     hl = hub_lang(lang)
     return dict(
@@ -289,6 +292,7 @@ def common(lang, page_langs, path_of):
         noindex=False,
         mn=home22.menu(hl), cmp_href=f'{prefix(hl)}/extension/compare/', cal_href=f'{prefix(hl)}/calendar/',
         chrome_href=FACTS['links']['chrome'] + '?utm_source=mutespoilers&utm_medium=header', firefox_href=FACTS['links']['firefox'] + '?utm_source=mutespoilers&utm_medium=header',
+        get_chrome=S(lang)['cta'] if hl != lang else '', get_firefox=HOME_FF.get(lang, '') if hl != lang else '',   # 29.12: на fr/es… шапка английская, а кнопка на своём языке
         copied=S(lang).get('copied', 'Copied'), og_image=BASE + '/img/og.png', nav_label='Sections', main_class='', jsonld='',
     )
 
@@ -303,6 +307,7 @@ def title_langs(t):
     langs = [l for l in C['wave0'] if l in have]
     if t['slug'] == C['gta_slug']:
         langs += [l for l in C['gta_only'] if l in have]
+    langs += [l for l in C.get('extra_langs', {}).get(t['slug'], []) if l in have]   # 29.12 (Антон: «б в да»): один тайтл, а не язык целиком
     return langs if 'en' in langs else []
 
 

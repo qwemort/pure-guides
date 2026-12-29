@@ -16,6 +16,12 @@
   "de",
   "ja"
  ],
+ "extra_langs": {
+  "harry-potter-hbo-series": [
+   "fr",
+   "es"
+  ]
+ },
  "gta_slug": "gta-6",
  "media": {
   "games": {

@@ -55,10 +55,14 @@ P = {
 'PC':('ПК','ПК','PC','PC'),'Windows':('ПК','ПК','PC','PC'),
 'Anime Expo':('Anime Expo','Anime Expo','Anime Expo','Anime Expo'),'Theaters':('кінотеатри','кинотеатры','kina','cinemas'),'Online':('онлайн','онлайн','online','online'),
 }
+# fr/es: только места тайтлов из extra_langs (site/config.json); нет перевода = на fr/es место не показывается
+X = {'India': {'fr': 'Inde', 'es': 'India'}, 'London': {'fr': 'Londres', 'es': 'Londres'}, 'United Kingdom': {'fr': 'Royaume-Uni', 'es': 'Reino Unido'},
+     'United States': {'fr': 'États-Unis', 'es': 'Estados Unidos'}, 'France': {'fr': 'France', 'es': 'Francia'}, 'Germany': {'fr': 'Allemagne', 'es': 'Alemania'},
+     'Spain': {'fr': 'Espagne', 'es': 'España'}, 'Brazil': {'fr': 'Brésil', 'es': 'Brasil'}, 'Europe': {'fr': 'Europe', 'es': 'Europa'}}
 BRANDS = ['Netflix','Prime Video','Amazon Prime Video','Crunchyroll','Disney+','Max','HBO','HBO Max','Hulu','Apple TV','Apple TV+','Paramount+','Paramount+ Premium','Peacock',
  'IMAX','Steam','PlayStation 5','PS5','Xbox Series X/S','Nintendo Switch 2','Nintendo Switch','PlayStation 5 and Xbox Series X/S','YouTube','Anime Expo','New York Comic Con','Comic-Con','San Diego Comic-Con','Cineworld','FOX','Fox','AMC','Regal','Cinemark','Tokyo Game Show','Gamescom','The Game Awards','Summer Game Fest']
 GLOBAL = ['worldwide','Worldwide','global','Global','world','World']
 out = {'_note': 'Места из фактов разведки → 4 языка (сайт и канал). Единый источник с 03.12.2026; R23 в site/check.py блокирует место без перевода на uk/ru/pl/pt-BR страницах. Бренды и платформы не переводятся. Добавляя страну — все 4 языка.',
-       'places': {k: dict(zip(['uk', 'ru', 'pl', 'pt-BR'], v)) for k, v in sorted(P.items())}, 'brands': sorted(set(BRANDS)), 'global': GLOBAL}
+       'places': {k: {**dict(zip(['uk', 'ru', 'pl', 'pt-BR'], v)), **X.get(k, {})} for k, v in sorted(P.items())}, 'brands': sorted(set(BRANDS)), 'global': GLOBAL}
 json.dump(out, open(__import__('pathlib').Path(__file__).resolve().parent.parent / 'data/places.json', 'w'), ensure_ascii=False, indent=1)
 print(len(P))

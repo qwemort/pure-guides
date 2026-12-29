@@ -152,7 +152,7 @@ for (const f of files) {
     } else {
       let id = pin.tvmaze, how = id ? `закреплён #${id}` : '';
       if (!id) { const r = await tvSearch(name); if (r.id) { id = r.id; how = 'поиск по названию, точное совпадение'; } else report.push(`- ${t.slug}: ${r.ambiguous ? 'несколько подходящих (' + r.ambiguous.join('; ') + ')' : 'не найден'}; НЕ показываю`); }
-      if (id) { const e = await tvEpisodes(id); if (e) entry = { src, id, how, ...e }; else report.push(`- ${t.slug}: TVmaze #${id} не вернул серий`); }
+      if (id) { const e = await tvEpisodes(id); if (e && pin.shift_h) e.eps = e.eps.map(([n, at]) => [n, at + pin.shift_h * 3600]); if (e) entry = { src, id, how, ...e }; else report.push(`- ${t.slug}: TVmaze #${id} не вернул серий`); }
     }
     if (entry) { entry.fetched = new Date().toISOString(); titles[t.slug] = entry; okN++; }
   } catch (e) { srcFail[src]++; errors.push(`${t.slug}: ${e.message}`); if (prev.titles[t.slug]) titles[t.slug] = prev.titles[t.slug]; }

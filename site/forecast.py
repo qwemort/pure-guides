@@ -12,7 +12,7 @@ _FC = json.loads((Path(__file__).resolve().parent.parent / 'i18n' / 'ms-forecast
 
 def L(lang):
     """Строки блока прогноза для языка (нет перевода → английский)."""
-    return _FC.get(lang) or _FC['en']
+    return {**_FC['en'], **_FC.get(lang, {})}   # 29.12: у fr/es переведены только строки страницы тайтла
 
 LEVELS = [('quiet', 'Quiet'), ('whispers', 'Whispers'), ('leaking', 'Leaking'), ('everyone_knows', 'Everyone knows')]
 import places as PL   # 03.12: места на языке страницы (data/places.json)
@@ -133,11 +133,14 @@ def render(t, chips, cta_href, lang='en', today=None, cta_text=None):
         why = l['why_days'].format(n=_dn(left, l))
     else:
         why = l['why_out']
+    last = th.get('last_ep')
+    if last and left is not None and left <= 0 and _d(last) >= today and (intel.get('weekly') or {}).get('official_day') in WD:
+        why = l['why_out'] + ' ' + l['why_week'].format(kind=l['kind_ep'], every=l['every'][_off(t, lang)])   # 29.12: сериал идёт, главное тут новые серии
     items = _items(t, facts, today, lang)
     lis = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for _, a, b in items) or f"<li><b>{l['nothing']}</b><span>{l['nothing_s']}</span></li>"
     rows = []
     for f in sorted([f for f in facts if f['type'] == 'release_country' and f.get('date') and not PL.junk(f.get('place'))], key=lambda f: f['date']):
-        if len(rows) < 3 and f['place'] not in [r[2] for r in rows]:
+        if len(rows) < 3 and PL.loc(f['place'], lang) and f['place'] not in [r[2] for r in rows]:
             rows.append((PL.loc(f['place'], lang), f_(f['date']), f['place']))
     # 03.12 (Гемини): страна раньше главного выхода — с подписью «Раньше всех», иначе «Czech Republic» выглядит как ошибка
     if len(rows) > 1 and rel:
@@ -154,7 +157,7 @@ def render(t, chips, cta_href, lang='en', today=None, cta_text=None):
 <ol class="fc-scale" aria-label="{l['aria_scale']}">{scale}</ol><p class="fc-why">{why}</p></div>
 <div class="fc-from"><p class="fc-label">{l['l_from_date']}</p><ul>{lis}</ul></div>
 <div class="fc-clear"><p class="fc-label">{l['l_clear']}</p><p class="fc-date">{f_(th["all_clear"])}</p>
-<p class="fc-note">{l['clear_note']}</p><dl class="fc-facts">{dl}</dl></div>
+<p class="fc-note">{l['clear_note_ep'].format(d=f_(last)) if last else l['clear_note']}</p><dl class="fc-facts">{dl}</dl></div>
 </section>
 <p class="fc-src muted">{l['src_pre'].format(src=src)}</p>
 ''' + _plan(t, chips, cta_href, l, cta_text)
@@ -198,12 +201,55 @@ def nodate_html(t, facts, chips, cta_href, intel, today, lang='en', cta_text=Non
 ''' + _plan(t, chips, cta_href, l, cta_text)
 
 
+def _us_day(at):
+    """День выхода по Нью-Йорку: вечер в США — это уже следующий день по UTC."""
+    from datetime import datetime, timezone, timedelta
+    return (datetime.fromtimestamp(at, timezone.utc) - timedelta(hours=5)).date()
+
+
+def last_ep(t, base):
+    """Дата последней объявленной серии сезона, который вышел в `base`; None, если серий нет или они не про этот выход.
+    29.12.2026: «всё чисто» считалось от первой серии (Гарри Поттер: 15 января при финале 7 февраля)."""
+    if t['media'] not in ('tv', 'anime') or not base:
+        return None
+    import episodes
+    from datetime import datetime, timezone
+    e = episodes.load()['titles'].get(t['slug'])
+    if not e or not e.get('eps'):
+        return None
+    day = _us_day if e.get('src') == 'tvmaze' else (lambda at: datetime.fromtimestamp(at, timezone.utc).date())
+    n0, first, last = e['eps'][0][0], day(e['eps'][0][1]), day(e['eps'][-1][1])
+    if n0 == 1 and abs((first - base).days) > 10:
+        return None
+    return last if 0 < (last - base).days <= 200 else None
+
+
+def clear_after_last(t):
+    """Пока выходят серии, «всё чисто» не раньше чем через 3 недели после последней объявленной. Меняет t в памяти, повторный вызов ничего не портит.
+    Зовут сайт (level_now) и посты канала (tools/channel-posts.py load), чтобы дата везде была одна."""
+    from datetime import timedelta
+    th = (t.get('intel') or {}).get('threat')
+    if not th or th.get('last_ep') or not _d(th.get('all_clear') or ''):
+        return
+    base = _d((t.get('release') or {}).get('date') or '') or _d(th['all_clear']) - timedelta(days=21)
+    le = last_ep(t, base)
+    if le and (le + timedelta(days=21)).isoformat() > th['all_clear']:
+        th['last_ep'], th['all_clear'] = le.isoformat(), (le + timedelta(days=21)).isoformat()
+
+
+def _off(t, lang):
+    """День выхода серий на языке страницы: воскресный вечер в США — это понедельник в Европе (поле air_day тайтла)."""
+    d = (t.get('air_day') or {}).get(lang) or t['intel']['weekly']['official_day']
+    return WD.index(d)
+
+
 def level_now(t, today=None):
     """Уровень угрозы на сегодня по датам прогноза (28.11): сайт пересобирается каждый день, уровень растёт сам, без мержа."""
     th = (t.get('intel') or {}).get('threat')
     if not th:
         return
     today = (today or date.today()).isoformat()
+    clear_after_last(t)
     # 03.12 (R22): ступени идут по порядку. Ранняя утечка двигает «утекает» вперёд — тогда и «шепчутся» не позже неё.
     ks = [k for k in ('whispers_from', 'leaking_from', 'everyone_knows_from', 'all_clear') if th.get(k)]
     for i in range(len(ks) - 2, -1, -1):
@@ -238,25 +284,33 @@ def weekly_html(t, lang='en', today=None):
     w = (t.get('intel') or {}).get('weekly')
     if not w or w.get('official_day') not in WD:
         return ''
-    today = today or date.today()
+    today, air = today or date.today(), None
     # Сериал ещё не вышел: «эта неделя» с «сегодня выход» — неправда (Гарри Поттер, 06.12). Блок появится с первого дня выхода.
     i = t.get('intel') or {}
     first = _d((i.get('threat') or {}).get('first_out') or '') or _d((t.get('release') or {}).get('date') or '')
     if first and first > today:
         return ''
+    if t['media'] == 'tv':   # 29.12: сезон кончился — «новая серия в воскресенье» уже неправда
+        import episodes
+        eps = (episodes.load()['titles'].get(t['slug']) or {}).get('eps')
+        if eps:   # дни выхода: вечер в США, на языках из air_day уже следующий день
+            shift = 1 if (t.get('air_day') or {}).get(lang) else 0
+            air = {date.fromordinal(d.toordinal() + shift) for d in (_us_day(at) for _, at in eps)}
+            if max(air) < today:
+                return ''
     mon = today - timedelta(days=today.weekday())
     kind = l['kind_ch'] if 'manga' in (w.get('platform') or '').lower() else l['kind_ep']
     if w.get('break_until') and _d(w['break_until']) and _d(w['break_until']) > today:
         return (f'<section class="wk1" aria-label="{l["aria_wk"]}"><p class="fc-label">{l["l_wk"].format(p=escape(w.get("platform", "")))}</p>'
                 f'<h2>{l["break_h"].format(d=_fmt(w["break_until"], lang))}</h2><p class="muted">{l["break_p"].format(kind=kind)}</p></section>')
-    off = WD.index(w['official_day'])
+    off = _off(t, lang)
     leak = WD.index(w['leak_day']) if w.get('leak_day') in WD else None
     scan = WD.index(w['scan_day']) if w.get('scan_day') in WD else None
     cells = []
     for i in range(7):
         d = mon + timedelta(days=i)
         # опасные дни: от дня утечек до дня официального выхода (по кругу недели)
-        if i == off:
+        if i == off and (air is None or d in air):   # 29.12: у Поттера 27 декабря серии не было, а клетка говорила «выходит»
             st, ev = 'official', l['wk_official'].format(p=escape(w.get('platform') or l['wk_release']))
         elif leak is not None and ((leak <= i < off) if leak < off else (i >= leak or i < off)):
             st = 'leaking'

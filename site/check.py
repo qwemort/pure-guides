@@ -13,7 +13,7 @@ DIST = R / 'dist'
 STATE = R / 'site/state/manifest.json'
 C = json.loads((R / 'site/config.json').read_text(encoding='utf-8'))
 BASE = C['base']
-LANGP = re.compile(r'^/(' + '|'.join(sorted({l.lower() for l in C['wave0'] + C['gta_only']} - {'en'})) + r')/')
+LANGP = re.compile(r'^/(' + '|'.join(sorted({l.lower() for l in C['wave0'] + C['gta_only'] + sum(C.get('extra_langs', {}).values(), [])} - {'en'})) + r')/')
 BAD_TEXT = ['{{', '}}', 'undefined', 'NaN', 'Lorem ipsum', 'Certainly!', 'As an AI', 'None</', '>None<']
 blocks, warns = [], []
 B = lambda r, m: blocks.append(f'{r} {m}')
