@@ -22,6 +22,26 @@
   ],
   "ready": true
  },
+ "Fire Country": {
+  "kind": "series",
+  "source": "https://www.tvmaze.com/shows/60339/fire-country",
+  "weeks": [
+   "2026-11-09",
+   "2026-12-14",
+   "2027-01-04"
+  ],
+  "ready": true
+ },
+ "Harry Potter": {
+  "kind": "series",
+  "source": "https://www.tvmaze.com/shows/68803/harry-potter",
+  "weeks": [
+   "2026-12-21",
+   "2026-12-28",
+   "2027-01-04"
+  ],
+  "ready": true
+ },
  "Detective Conan": {
   "kind": "anime",
   "source": "https://anilist.co/anime/235",
@@ -94,21 +114,21 @@
   ],
   "ready": true
  },
- "Fire Country": {
+ "Anne Rice's Mayfair Witches": {
   "kind": "series",
-  "source": "https://www.tvmaze.com/shows/60339/fire-country",
+  "source": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
   "weeks": [
-   "2026-11-09",
-   "2026-12-14"
+   "2026-12-21",
+   "2027-01-04"
   ],
   "ready": true
  },
- "Harry Potter": {
-  "kind": "series",
-  "source": "https://www.tvmaze.com/shows/68803/harry-potter",
+ "Shin Chan": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/966",
   "weeks": [
-   "2026-12-21",
-   "2026-12-28"
+   "2026-12-28",
+   "2027-01-04"
   ],
   "ready": true
  },
@@ -144,14 +164,6 @@
   ],
   "ready": false
  },
- "Anne Rice's Mayfair Witches": {
-  "kind": "series",
-  "source": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
-  "weeks": [
-   "2026-12-21"
-  ],
-  "ready": false
- },
  "The Secret Diary of Adrian Mole Aged 13¾": {
   "kind": "series",
   "source": "https://www.tvmaze.com/shows/91404/the-secret-diary-of-adrian-mole-aged-13-34",
@@ -171,14 +183,6 @@
  "PSYREN": {
   "kind": "anime",
   "source": "https://anilist.co/anime/204011",
-  "weeks": [
-   "2026-12-28"
-  ],
-  "ready": false
- },
- "Shin Chan": {
-  "kind": "anime",
-  "source": "https://anilist.co/anime/966",
   "weeks": [
    "2026-12-28"
   ],
@@ -229,6 +233,22 @@
   "source": "https://anilist.co/anime/8687",
   "weeks": [
    "2026-12-28"
+  ],
+  "ready": false
+ },
+ "The Guy She Was Interested In Wasn't a Guy At All": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/186822",
+  "weeks": [
+   "2027-01-04"
+  ],
+  "ready": false
+ },
+ "Nia Liston: The Merciless Maiden": {
+  "kind": "anime",
+  "source": "https://anilist.co/anime/206949",
+  "weeks": [
+   "2027-01-04"
   ],
   "ready": false
  }
