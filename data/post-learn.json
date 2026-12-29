@@ -241,6 +241,25 @@
    "kind": "question",
    "key": "question:2026-12-28",
    "mention": false
+  },
+  {
+   "date": "2026-12-29",
+   "threads_id": "17992139448107734",
+   "text": "месники чи дюна 3 шо з цього вам уже встигли заспойлерити?",
+   "kind": "manual",
+   "key": "manual:avengers-or-dune-spoiled",
+   "mention": true,
+   "slug": "avengers-doomsday",
+   "slot": "12:30",
+   "topic": "Месники",
+   "topic_en": "Marvel",
+   "fmt": "poll",
+   "poll": [
+    "месники",
+    "дюна 3",
+    "обидва",
+    "ще тримаюсь"
+   ]
   }
  ],
  "rejected": [],
