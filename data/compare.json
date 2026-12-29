@@ -1,6 +1,6 @@
 {
  "_note": "План Е.2 (03.12.2026): честное сравнение блокеров спойлеров. Факты сверены руками по страницам магазинов и сайтам авторов (checked). Цифры пользователей и даты обновления подставляет сборка из data/store-stats.csv (робот store-stats, каждый день). Ячейки — коды, слова на 5 языках — site/content/compare.json. Нет факта на странице магазина — код 'unknown', не догадка. Новый конкурент: добавить сюда + в data/store-ids.json (competitor: true).",
- "checked": "2026-12-03",
+ "checked": "2026-12-29",
  "tools": [
   {
    "id": "pure",
@@ -53,7 +53,7 @@
    ],
    "cells": {
     "where": "any",
-    "what": "own",
+    "what": "own_share",
     "net": "analytics",
     "price": "free_donate",
     "code": "closed"
@@ -69,11 +69,6 @@
    "id": "slayer",
    "name": "Spoiler Slayer",
    "stores": [
-    {
-     "store": "chrome",
-     "id": "mploapfinhlhbgddjadjnhgiockogjlc",
-     "url": "https://chromewebstore.google.com/detail/mploapfinhlhbgddjadjnhgiockogjlc"
-    },
     {
      "store": "firefox",
      "id": "spoiler-slayer",
@@ -95,6 +90,25 @@
    ]
   },
   {
+   "id": "proof",
+   "name": "Spoilerproof",
+   "stores": [
+    {
+     "store": "chrome",
+     "id": "hmijoeophhplodchameaogmgdcphnode",
+     "url": "https://chromewebstore.google.com/detail/hmijoeophhplodchameaogmgdcphnode"
+    }
+   ],
+   "cells": {
+    "where": "social",
+    "what": "ready_many",
+    "net": "pii",
+    "price": "unknown",
+    "code": "unknown"
+   },
+   "sources": []
+  },
+  {
    "id": "hide",
    "name": "Hide Spoilers: Block & Blur Spoilers",
    "stores": [
@@ -107,7 +121,7 @@
    "cells": {
     "where": "not_named",
     "what": "own_img",
-    "net": "unknown",
+    "net": "no_collect",
     "price": "unknown",
     "code": "unknown"
    },

@@ -269,7 +269,7 @@ def compare(lang, emit, E):
                                        'url': (BASE + r['href']) if r['href'].startswith('/') else r['href']}}
                              for i, r in enumerate(rows)]}]}
     emit('extension/compare', 'compare.html', T['h1'], T['title'], T['desc'].format(checked=fd(checked)),
-         parent={'href': f'{P}/extension/', 'label': E['h1']}, T=T, rows=rows, more=more, lead=T['lead'],
+         parent={'href': f'{P}/extension/', 'label': E['h1']}, T=T, rows=rows, more=more, lead=T['lead'], qa=[(q, a.format(**var)) for q, a in T['qa']],   # 29.12 (Антон: «в да»): прямые вопросы, как их задают ИИ
          checked=fd(checked), fix_p=T['fix_p'].format(email=FACTS['email']), ext_href=f'{P}/extension/',
          robot_href='https://github.com/qwemort/pure-guides/blob/main/data/store-stats.csv',
          jsonld=json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'))

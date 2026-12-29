@@ -34,6 +34,10 @@
 
 <div class="ms-page">
 <article class="ms-page-main hw">
+ <section id="qa"><h2>{{ T.qa_h }}</h2>
+  {% for q, a in qa %}<h3>{{ q }}</h3><p>{{ a }}</p>
+  {% endfor %}</section>
+
  <section id="more"><h2>{{ T.more_h }}</h2>
   <ul class="ms-notes">{% for s in more %}<li>{{ s }}</li>{% endfor %}</ul>
  </section>
@@ -53,7 +57,7 @@
 </article>
 <aside class="ms-page-side">
  <nav class="t-rel ms-rel" aria-label="{{ T.toc_h }}"><p class="t-kicker">{{ T.toc_h }}</p>
-  <a href="#table">{{ T.table_h }}</a><a href="#more">{{ T.more_h }}</a><a href="#how">{{ T.how_h }}</a><a href="#sources">{{ T.src_h }}</a><a href="#fix">{{ T.fix_h }}</a>
+  <a href="#table">{{ T.table_h }}</a><a href="#qa">{{ T.qa_h }}</a><a href="#more">{{ T.more_h }}</a><a href="#how">{{ T.how_h }}</a><a href="#sources">{{ T.src_h }}</a><a href="#fix">{{ T.fix_h }}</a>
  </nav>
  <div class="ms-side-note"><p>{{ T.side_p }}</p><a class="ms-btn" href="{{ ext_href }}">{{ T.side_btn }}</a></div>
 </aside>
