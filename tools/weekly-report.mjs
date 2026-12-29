@@ -13,7 +13,7 @@ if (a1) md += `Подписчиков: **${a1.followers}**${a0 && a0 !== a1 ? ` 
 const fresh = Object.values(th.posts).filter((p) => String(p.ts).slice(0, 10) >= day(7)).sort((x, y) => (last(y).views || 0) - (last(x).views || 0));
 if (fresh.length) {
   md += `Посты за 7 дней (${fresh.length}), по просмотрам:\n\n| Просмотры | Лайки | Ответы | Пост |\n|---|---|---|---|\n`;
-  for (const p of fresh.slice(0, 8)) { const l = last(p); md += `| ${l.views ?? '—'} | ${l.likes ?? '—'} | ${l.replies ?? '—'} | [${p.text.slice(0, 55).replace(/\|/g, '/')}](${p.url}) |\n`; }
+  for (const p of fresh.slice(0, 8)) { const l = last(p); md += `| ${l.views ?? '—'} | ${l.likes ?? '—'} | ${l.replies ?? '—'} | [${p.text.replace(/\s+/g, " ").slice(0, 55).replace(/\|/g, '/')}](${p.url}) |\n`; }
   const avg = Math.round(fresh.reduce((s, p) => s + (last(p).views || 0), 0) / fresh.length); md += `\nВ среднем **${avg}** просмотров на пост.\n`;
 } else md += 'Новых постов за неделю нет.\n';
 // индекс спойлеров выключен 24.11.2026 — из отчёта убран

@@ -1,0 +1,19 @@
+name: threads-brain-test
+# Проверка бота Threads без сети и без секретов: на каждую правку его файлов.
+on:
+  push:
+    branches: [main, 'threads-*']
+    paths: [tools/daily-post.mjs, tools/post-threads.mjs, 'tools/lib/brain.mjs', 'tools/lib/events.mjs', 'tools/lib/replies.mjs', tools/test-brain.mjs, data/threads-manual.json, data/threads-brain.json, .github/workflows/threads-brain-test.yml]
+  pull_request:
+    paths: [tools/daily-post.mjs, 'tools/lib/*.mjs', data/threads-manual.json, data/threads-brain.json]
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - run: node tools/test-brain.mjs
+      - run: for f in tools/daily-post.mjs tools/daily-publish.mjs tools/post-threads.mjs tools/threads-now.mjs tools/threads-stats.mjs tools/translate-threads.mjs tools/tg-inbox.mjs tools/catch-up.mjs; do node --check "$f"; done

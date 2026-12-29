@@ -20,7 +20,8 @@ const JOBS = {
   'dom-canary.yml': {}, 'pain-radar.yml': {}, 'store-rank.yml': {}, 'store-stats.yml': {}, 'threads-stats.yml': {}, 'watchdog.yml': {},
   'anime-radar.yml': {}, 'mutelists.yml': {}, 'news.yml': {}, 'spoiler-danger.yml': {}, 'title-dates.yml': {}, 'weekly-report.yml': {},
   'fp-fuzzer.yml': {}, 'privacy-proof.yml': {}, 'discord.yml': {},   // 11.12: Discord-бот, синк раз в день
-  'daily-post.yml': { inputs: { step: 'draft', regen: '0' }, crons: ['59 8 * * *'] },   // 02.12: черновик в 09:59 Варшавы ставит будильник pure-cron, здесь — запасной; 01.12: утренний черновик поста дня GitHub пропустил; только черновик (в режиме одобрения не публикует, вечерний выход — отдельный cron)
+  // daily-post: свой блок ниже (подготовить, показать, выложить)
+  // было до 29.12: 'daily-post.yml': { inputs: { step: 'draft', regen: '0' }, crons: ['59 8 * * *'] },   // 02.12: черновик в 09:59 Варшавы ставит будильник pure-cron, здесь — запасной; 01.12: утренний черновик поста дня GitHub пропустил; только черновик (в режиме одобрения не публикует, вечерний выход — отдельный cron)
   'episodes.yml': { crons: ['11 4 * * *'] },   // 01.12: расписание серий раз в день
   'title-intel.yml': {}, 'new-titles.yml': { inputs: { max: '3', dry: '0' } },   // 29.11: разведка опоздала на 9 ч, воскресные тайтлы GitHub пропустил
 };
@@ -73,23 +74,36 @@ for (const { file, job, last } of missed) {
 }
 // 09.12 (Антон: «уже 3 дня посты в Threads не идут»): с 07.12 пост дня выходит сам в publish_utc, но шаг «выложить»
 // никто не запускал (будильник ставит только черновик, у daily-post нет расписания). Догонялка идёт каждые 30 минут:
-// после publish_utc, если сегодняшний черновик есть, не вышел, Антон не нажал «❌» и неделя с кнопкой прошла — запускаем
+// после времени выхода поста, если сегодняшний черновик есть, не вышел, Антон не нажал «❌» и неделя с кнопкой прошла — запускаем
 // daily-post step=publish. Только сегодняшний пост, старые не добираем. Двойного выхода нет: daily-post идёт по очереди
 // (concurrency), а шаг publish сам проверяет daily-posted-<дата>.txt.
 {
   const PC = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'post-config.json'), 'utf8')); } catch { return {}; } })();
   const T = now.toISOString().slice(0, 10);
   const [ph, pm] = String(PC.publish_utc || '16:07').split(':').map(Number);
-  const due = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), ph, pm));
+  // 29.12: у каждого поста своё время выхода (publish_at в черновике); publish_utc остался запасным для старых черновиков
+  const own = (() => { try { return Date.parse(JSON.parse(fs.readFileSync(path.join(ROOT, 'queue', `daily-${T}.json`), 'utf8')).publish_at); } catch { return NaN; } })();
+  const due = Number.isFinite(own) ? new Date(own) : new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), ph, pm));
   const q = (f) => fs.existsSync(path.join(ROOT, 'queue', f));
   const approve = !PC.approve_until || T <= PC.approve_until;
-  if (now >= due && !approve && q(`daily-${T}.json`) && !q(`daily-posted-${T}.txt`) && !q(`daily-skip-${T}.txt`)) {
-    const busy = ((await api(`actions/workflows/daily-post.yml/runs?per_page=10&created=>=${due.toISOString()}`)).workflow_runs || [])
-      .some((r) => r.status !== 'completed');
-    if (busy) held.push('пост дня — выкладка уже идёт');
-    else if (DRY) done.push('пост дня: выложить [проба]');
+  // 29.12. Три шага одного поста; пока любой запуск daily-post не закончился, ничего не добавляем (иначе «🔄 Другой» мог бы
+  // разминуться с выкладкой и вышел бы отклонённый текст):
+  //   09:20–09:50 — написать молча: сочинение идёт несколько минут, а Антон ждёт сообщение ровно в 10:00 (лимит Gemini обнуляется в 09:00);
+  //   с 10:05 — черновика нет или Антон его ещё не видел (будильник не сработал) → написать и прислать;
+  //   после publish_at — выложить, но только то, что Антон видел.
+  const war = new Date().toLocaleTimeString('en-GB', { timeZone: 'Europe/Warsaw', hour: '2-digit', minute: '2-digit' });
+  const draft = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'queue', `daily-${T}.json`), 'utf8')); } catch { return null; } })();
+  const over = q(`daily-posted-${T}.txt`) || q(`daily-skip-${T}.txt`);
+  const step = over ? '' : !draft && war >= '09:20' && war < '09:50' ? 'prepare'
+    : (!draft || draft.announced === false) && war >= '10:05' && war < '21:00' && !q(`daily-fail-${T}.txt`) ? 'draft'
+    : draft && draft.announced !== false && now >= due && !approve ? 'publish' : '';
+  const RU = { prepare: 'написать заранее', draft: 'написать и прислать', publish: `выложить ${T}` };
+  if (step) {
+    const busy = ((await api('actions/workflows/daily-post.yml/runs?per_page=10')).workflow_runs || []).some((r) => r.status !== 'completed');
+    if (busy) held.push('пост дня — предыдущий шаг ещё идёт');
+    else if (DRY) done.push(`пост дня: ${RU[step]} [проба]`);
     else {
-      try { await api('actions/workflows/daily-post.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { step: 'publish', regen: '0', auto: '1' } }) }); done.push('пост дня: выложить ' + T); }
+      try { await api('actions/workflows/daily-post.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { step, regen: '0', auto: '1' } }) }); done.push(`пост дня: ${RU[step]}`); }
       catch (e) { held.push(`пост дня — не запустился: ${e.message}`); }
     }
   }

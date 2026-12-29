@@ -19,18 +19,19 @@ jobs:
         with: { node-version: '22' }
       - name: Fetch stats
         id: s
-        env: { THREADS_TOKEN: '${{ secrets.THREADS_TOKEN }}' }
+        env: { THREADS_TOKEN: '${{ secrets.THREADS_TOKEN }}', THREADS_TOKEN_EN: '${{ secrets.THREADS_TOKEN_EN }}' }
         run: |
           set +e
           node tools/threads-stats.mjs
           c=$?
-          cat out/threads-stats.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null
+          node tools/threads-stats.mjs --en || echo 'англ. аккаунт: статистика не взята'
+          cat out/threads-stats.md out/threads-stats-en.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null
           [ $c -eq 3 ] && echo "noperm=1" >> "$GITHUB_OUTPUT"
           [ $c -eq 0 ] || [ $c -eq 3 ] || exit $c
       - name: Commit
         run: |
           git config user.name "threads-stats bot"; git config user.email "actions@users.noreply.github.com"
-          git add data/threads-stats.json
+          git add data/threads-stats.json; [ -f data/threads-stats-en.json ] && git add data/threads-stats-en.json
           git diff --cached --quiet || { git commit -qm "threads stats: $(date -u +%F)"; git pull --rebase --autostash -q origin "$GITHUB_REF_NAME"; git push origin "HEAD:$GITHUB_REF_NAME"; }
       - name: Issue (Mondays or on manual run)
         env: { GH_TOKEN: '${{ github.token }}', EV: '${{ github.event_name }}' }

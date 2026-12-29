@@ -1,13 +1,13 @@
 # Ежедневный пост в укр. Threads (Антон 30.11.2026). Как устроен — шапка tools/daily-post.mjs.
 # 10:00 по Варшаве (02.12, Антон: «увед ровно в 10»): черновик запускает будильник pure-cron (Cloudflare) в 09:59, не GitHub. Неделю (до approve_until в data/post-config.json) —
-#   кнопки «✅ Выложить / 🔄 Другой / ❌»; потом пост выходит сам в 17:07, а до выхода можно «❌ Не публиковать» или «🔄 Другой».
-# 17:07: публикация (если режим «сам» и Антон не отменил), сообщение со ссылкой и «🗑 Удалить».
+#   кнопки «✅ Выложить / 🔄 Другой / ❌»; потом пост выходит сам в своё время (publish_at в черновике, окна в data/threads-brain.json, запускает catch-up), а до выхода можно «❌ Не публиковать» или «🔄 Другой».
+# Выход: публикация (если режим «сам» и Антон не отменил), сообщение со ссылкой и «🗑 Удалить».
 # Воскресенье: отчёт, какие посты зашли. Английский аккаунт переводит threads-en.yml.
 name: daily-post
 on:
   workflow_dispatch:
     inputs:
-      step: { description: 'draft = написать, publish = выложить сегодняшний, week = отчёт', default: 'draft' }
+      step: { description: 'prepare = написать молча, draft = написать и прислать Антону, publish = выложить сегодняшний, week = отчёт', default: 'draft' }
       regen: { description: 'написать другой вариант (1 = да)', default: '0' }
       auto: { description: '1 = запуск будильника pure-cron (как по расписанию: в неделю одобрения без кнопки не публикуем)', default: '0' }
 permissions:
@@ -27,31 +27,42 @@ jobs:
       STEP: ${{ github.event.inputs.step || (github.event.schedule == '7 16 * * *' && 'publish' || 'draft') }}
     steps:
       - uses: actions/checkout@v5
+        with: { ref: main }   # свежий main, а не коммит на момент запуска: пока запуск ждал очереди, Антон мог нажать «Другой» или «❌»
       - uses: actions/setup-node@v5
         with: { node-version: '22' }
       - name: Словарь (проверка имён)
         run: npm i -q --no-save --no-package-lock word-list@4 >/dev/null 2>&1 || true
+      # prepare (29.12): catch-up запускает его в 09:30 по Варшаве, пост пишется заранее и молча, поэтому сообщение приходит ровно в 10:00
       - name: Написать пост
-        if: env.STEP == 'draft'
+        if: env.STEP == 'draft' || env.STEP == 'prepare'
+        env: { REGEN: "${{ github.event.inputs.regen || '0' }}" }
         run: |
           T=$(date -u +%F)
-          if [ -f "queue/daily-posted-$T.txt" ] || { [ -f "queue/daily-$T.json" ] && [ "${{ github.event.inputs.regen }}" != "1" ]; }; then echo "на сегодня уже есть"; exit 0; fi
-          node tools/daily-post.mjs draft $([ "${{ github.event.inputs.regen }}" = 1 ] && echo --regen)
-          cat out/daily-post.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
-          bash tools/push-main.sh "Пост дня $T (черновик)" queue data/post-learn.json
+          [ -f "queue/daily-posted-$T.txt" ] && { echo "сегодня уже вышло"; exit 0; }
+          [ -f "queue/daily-skip-$T.txt" ] && [ "$REGEN" != 1 ] && { echo "сегодня Антон отменил"; exit 0; }
+          if [ ! -f "queue/daily-$T.json" ] || [ "$REGEN" = 1 ]; then
+            rm -f "queue/daily-skip-$T.txt"   # «Другой» после «❌» = пост снова нужен
+            node tools/daily-post.mjs draft $([ "$REGEN" = 1 ] && echo --regen)
+            cat out/daily-post.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          elif grep -q '"announced": true' "queue/daily-$T.json"; then echo "черновик уже у Антона"; exit 0
+          fi
+          if [ "$STEP" = prepare ]; then bash tools/push-main.sh "Пост дня $T (черновик)" queue data/post-learn.json; exit 0; fi
+          # Сначала сохранить, потом показать: иначе Антон увидел бы один текст, а в очереди остался другой.
           if [ -f "queue/daily-$T.json" ]; then
-            TXT=$(node -e "process.stdout.write(JSON.parse(require('fs').readFileSync('queue/daily-$T.json','utf8')).threads)")
-            SC=$(node -e "process.stdout.write(String(JSON.parse(require('fs').readFileSync('queue/daily-$T.json','utf8')).score))")
-            if node -e "const c=require('./data/post-config.json');process.exit(!c.approve_until||'$T'<=c.approve_until?0:1)"; then
-              printf '🧵 Пост на сегодня (оценка критика %s/10):\n\n%s\n\nПервая неделя: выйдет, только если нажмёшь «Выложить».' "$SC" "$TXT" > out/tg.txt
-              node tools/tg.mjs send out/tg.txt "[[{\"text\":\"✅ Выложить\",\"callback_data\":\"pp:$T\"},{\"text\":\"🔄 Другой\",\"callback_data\":\"pr:$T\"},{\"text\":\"❌\",\"callback_data\":\"px:$T\"}]]"
+            node tools/daily-post.mjs announce
+            if bash tools/push-main.sh "Пост дня $T (черновик)" queue data/post-learn.json | grep -Eq "записано|нечего записывать"; then
+              GEMINI_API_KEY= node tools/tg.mjs send out/tg.txt "$(cat out/tg-buttons.json)"   # без перевода: Антон видит ровно тот текст, что выйдет
+              gh workflow run tg-inbox.yml -f listen=30 || true
             else
-              printf '🧵 Сегодня в 17:07 выйдет (оценка %s/10):\n\n%s' "$SC" "$TXT" > out/tg.txt
-              node tools/tg.mjs send out/tg.txt "[[{\"text\":\"🔄 Другой\",\"callback_data\":\"pr:$T\"},{\"text\":\"❌ Не публиковать\",\"callback_data\":\"px:$T\"}]]"
+              echo "⚠️ Новый вариант поста не сохранился. Нажми «🔄 Другой» ещё раз. Если был прежний и он не нужен: «❌ Не публиковать»." > out/tg-err.txt
+              node tools/tg.mjs send out/tg-err.txt "[[{\"text\":\"🔄 Другой\",\"callback_data\":\"pr:$T\"},{\"text\":\"❌ Не публиковать\",\"callback_data\":\"px:$T\"}]]"
+              exit 1
             fi
-            gh workflow run tg-inbox.yml -f listen=30 || true
-          elif [ -f out/daily-fail.txt ]; then node tools/tg.mjs send out/daily-fail.txt '[]'; fi
-          if [ "$(date -u +%u)" = 7 ]; then node tools/daily-post.mjs week && [ -s out/daily-week.txt ] && node tools/tg.mjs send out/daily-week.txt '[]'; bash tools/push-main.sh "Пост дня: обучение $T" data/post-learn.json; fi
+          elif [ -f out/daily-fail.txt ]; then
+            cp out/daily-fail.txt "queue/daily-fail-$T.txt"; bash tools/push-main.sh "Пост дня $T: не собрался" queue data/post-learn.json
+            node tools/tg.mjs send out/daily-fail.txt '[]'
+          fi
+          if [ "$(date -u +%u)" = 7 ] && [ "$REGEN" != 1 ]; then node tools/daily-post.mjs week && [ -s out/daily-week.txt ] && GEMINI_API_KEY= node tools/tg.mjs send out/daily-week.txt '[]'; bash tools/push-main.sh "Пост дня: обучение $T" data/post-learn.json; fi
       - name: Выложить (режим «сам»)
         if: env.STEP == 'publish'
         run: |
@@ -60,5 +71,7 @@ jobs:
           [ -f "queue/daily-posted-$T.txt" ] && { echo "уже вышло"; exit 0; }
           [ -f "queue/daily-skip-$T.txt" ] && { echo "Антон отменил"; exit 0; }
           if node -e "const c=require('./data/post-config.json');process.exit(!c.approve_until||'$T'<=c.approve_until?0:1)" && { [ "${{ github.event_name }}" != "workflow_dispatch" ] || [ "${{ github.event.inputs.auto }}" = "1" ]; }; then echo "неделя с одобрением: без «Выложить» не публикуем"; exit 0; fi
+          # 29.12: сам (auto=1) выкладываю только то, что Антон видел, и только когда пришло время этого черновика (после «Другой» оно новое)
+          if [ "${{ github.event.inputs.auto }}" = "1" ] && ! node -e "const p=require('./queue/daily-$T.json');process.exit(p.announced!==false&&Date.parse(p.publish_at||0)<=Date.now()+60000?0:1)"; then echo "ещё рано или Антон не видел черновик"; exit 0; fi
           node tools/daily-publish.mjs "$T"
           bash tools/push-main.sh "Пост дня $T: вышел" queue data/post-learn.json

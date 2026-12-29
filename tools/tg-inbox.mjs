@@ -3,6 +3,7 @@
 //   mg:<номер>   ✅ Замержить  — слить Pull Request (разведка, которую ворота придержали, или новые тайтлы недели);
 //   rj:<номер>   ❌ Отклонить  — закрыть Pull Request; робот запоминает и больше это не предлагает.
 //   pp/pr/px:<дата> — пост дня в Threads: выложить / другой вариант / не публиковать; pd:<id> — удалить вышедший пост.
+//   ra:<id ответа>:<номер> — отправить человеку в Threads выбранный вариант ответа (сам робот людям не отвечает).
 //   dx/dk:<id> — доктор данных: убрать сомнительный факт / оставить; ds:<id>:o|e|u|q — статус тайтла: идёт / закончился / не вышел / не знаю.
 //   mb:<ветка> / rb:<ветка> — то же без Pull Request (если GitHub не разрешает роботу открывать PR): слить ветку / удалить ветку.
 // Слушает только хозяина бота (TELEGRAM_CHAT_ID). Чужие нажатия игнорируются.
@@ -11,7 +12,8 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { updates, answer, edit, owner, ready } from './tg.mjs';
+import { updates, answer, edit, owner, ready, send } from './tg.mjs';
+import { checkReplies, sendReply, chosen, okReply } from './lib/replies.mjs';   // 29.12: ответы людей в Threads
 import { threat } from './lib/threat.mjs';   // 03.12: доктор данных пересчитывает прогноз после «убрать»
 import { factKey } from './data-doctor.mjs';   // тот же ключ факта, что у доктора (один источник правды)
 
@@ -209,7 +211,8 @@ async function postSkip(date) {
   if (fs.existsSync(path.join(ROOT, 'queue', `daily-posted-${date}.txt`))) return 'уже вышло — можно только удалить';
   fs.writeFileSync(path.join(ROOT, 'queue', `daily-skip-${date}.txt`), `отменил Антон ${new Date().toISOString()}\n`);
   trySh('node', ['tools/daily-post.mjs', 'reject']);
-  trySh('bash', ['tools/push-main.sh', `Пост дня ${date}: отменён`, 'queue', 'data/post-learn.json']);
+  const out = trySh('bash', ['tools/push-main.sh', `Пост дня ${date}: отменён`, 'queue', 'data/post-learn.json']) || '';
+  if (!/записано|нечего записывать/.test(out)) return 'не смог записать отмену — нажми ещё раз';   // 29.12: иначе пост вышел бы, хотя тут написано «без поста»
   return `❌ Сегодня без поста (${nowRu()}). Этот текст робот запомнил как неудачный.`;
 }
 async function postDelete(id) {
@@ -299,12 +302,37 @@ function flushLinks() {
   finally { trySh('git', ['checkout', '-q', '--detach']); }
 }
 
+// ---------- ответы людей в Threads (29.12.2026): каждые 5 минут смотрим свежие посты, новое — Антону с вариантами.
+// Память (только номера ответов, без текстов и ников) — в ветке intel-memory, сайт из-за неё не пересобирается.
+let lastReplies = 0, seenReplies = null;
+async function flushReplies() {
+  if (!process.env.THREADS_TOKEN || Date.now() - lastReplies < 5 * 60e3) return;
+  lastReplies = Date.now();
+  try {
+    if (!seenReplies) seenReplies = new Set(memRead('threads-replies.json').seen || []);
+    const { sent, more } = await checkReplies({ token: process.env.THREADS_TOKEN, send, seen: seenReplies });
+    if (more) lastReplies = 0;   // остальные — на следующих кругах, между ними обрабатываются кнопки
+    if (sent.length) memUpdate('threads-replies.json', (d) => { d.seen = [...new Set([...(d.seen || []), ...sent])].slice(-600); });
+    if (sent.length) console.log(`ответы людей: прислал ${sent.length}`);
+  } catch (e) { console.log(`ответы людей: ${String(e.message).slice(0, 160)}`); }
+}
+async function replyAs(arg, text) {
+  const [id, n] = arg.split(':');
+  if (!/^\d{5,25}$/.test(id) || !/^[123]$/.test(n || '')) return 'не понял кнопку';
+  if (!process.env.THREADS_TOKEN) return 'нет токена Threads у бота';
+  const t = chosen(text, n);
+  if (!okReply(t)) return 'не нашёл текст варианта — ответь сам кнопкой ниже';
+  try { const r = await sendReply(process.env.THREADS_TOKEN, id, t); return r.already ? 'уже отвечено' : `✅ Ответил: «${t}» (${nowRu()})`; }
+  catch (e) { return `не отправилось (${String(e.message).slice(0, 90)}) — ответь сам кнопкой ниже`; }
+}
+
 const deadline = Date.now() + MINUTES * 60e3;
 let offset;
 let handled = 0;
 flushLinks();
 while (Date.now() < deadline) {
   flushLinks();
+  await flushReplies();
   let ups;
   try { ups = await updates(offset, Math.max(1, Math.min(50, Math.round((deadline - Date.now()) / 1000) - 5))); }
   catch (e) { console.log(`tg-inbox: ${e.message}`); if (/conflict|webhook/i.test(e.message)) break; await new Promise((s) => setTimeout(s, 5000)); continue; }
@@ -314,7 +342,7 @@ while (Date.now() < deadline) {
     if (!q) continue;
     if (String(q.from?.id) !== owner() && String(q.message?.chat?.id) !== owner()) { await answer(q.id, 'нет доступа'); continue; }
     const data = String(q.data || ''); const act = data.slice(0, 2); const arg = data.slice(3);
-    await answer(q.id, { dx: 'Убираю…', dk: 'Запоминаю…', ds: 'Записываю…', rv: 'Откатываю…', mg: 'Сливаю…', rj: 'Закрываю…', mb: 'Сливаю…', rb: 'Удаляю…', pp: 'Выкладываю…', pr: 'Пишу другой…', px: 'Отменяю…', pd: 'Удаляю…' }[act] || 'не понял кнопку');
+    await answer(q.id, { dx: 'Убираю…', dk: 'Запоминаю…', ds: 'Записываю…', rv: 'Откатываю…', mg: 'Сливаю…', rj: 'Закрываю…', mb: 'Сливаю…', rb: 'Удаляю…', pp: 'Выкладываю…', pr: 'Пишу другой…', px: 'Отменяю…', pd: 'Удаляю…', ra: 'Отвечаю…' }[act] || 'не понял кнопку');
     let res;
     try {
       if (act === 'rv' && /^[0-9a-f]{7,40}$/.test(arg)) res = await revert(arg);
@@ -325,6 +353,7 @@ while (Date.now() < deadline) {
       else if (act === 'pr') res = await postRegen(arg);
       else if (act === 'px') res = await postSkip(arg);
       else if (act === 'pd') res = await postDelete(arg);
+      else if (act === 'ra') res = await replyAs(arg, q.message?.text);
       else if (act === 'rb') res = await rejectBranch(arg);
       else if (act === 'dx') res = await docDrop(arg);
       else if (act === 'dk') res = await docKeep(arg);
@@ -332,13 +361,13 @@ while (Date.now() < deadline) {
       else res = 'не понял кнопку';
     } catch (e) { res = `сбой: ${String(e.message || e).slice(0, 200)}`; }
     finally { trySh('git', ['checkout', '-q', '--detach']); }
-    console.log(`кнопка ${q.data}: ${res}`);
+    console.log(`кнопка ${q.data}: ${act === 'ra' ? res.slice(0, 12) : res}`);   // журнал публичный: тексты ответов не печатаем
     handled++;
     const finalOk = /^(↩️|✅|❌|🗑)/.test(res) || /^уже/.test(res);
     const kb = q.message?.reply_markup?.inline_keyboard || [];
     // готово — убираем только кнопки этого тайтла/PR (в недельном сообщении остальные остаются); не вышло — оставляем всё
     const idOf = (cd) => (['dx', 'dk', 'ds'].includes(String(cd).slice(0, 2)) ? String(cd).slice(3).split(':')[0] : String(cd).slice(3));   // доктор: строка пункта = все кнопки с этим id
-    const keep = finalOk && ['pp', 'pr', 'px', 'pd'].includes(act) ? [] : finalOk ? kb.filter((row) => !row.some((b) => b.callback_data && idOf(b.callback_data) === idOf(data))).filter((row) => row.some((b) => b.callback_data)) : kb;
+    const keep = finalOk && ['pp', 'pr', 'px', 'pd', 'ra'].includes(act) ? [] : finalOk ? kb.filter((row) => !row.some((b) => b.callback_data && idOf(b.callback_data) === idOf(data))).filter((row) => row.some((b) => b.callback_data)) : kb;
     await edit(q.message?.message_id, `${q.message?.text || ''}\n\n${res}${data.startsWith('mb') || data.startsWith('rb') ? ` (${arg.replace(/^(nt|intel)\//, '')})` : ''}`, keep);
   }
 }
