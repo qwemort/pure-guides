@@ -160,7 +160,7 @@
    "kind": "manual",
    "key": "manual:friend-room-face",
    "mention": true,
-   "views": 284
+   "views": 285
   },
   {
    "date": "2026-12-20",
@@ -169,7 +169,7 @@
    "kind": "question",
    "key": "question:2026-12-20",
    "mention": false,
-   "views": 102
+   "views": 104
   },
   {
    "date": "2026-12-21",
@@ -196,7 +196,7 @@
    "kind": "manual",
    "key": "manual:hp-spoiler-1997",
    "mention": true,
-   "views": 1938
+   "views": 1941
   },
   {
    "date": "2026-12-24",
@@ -214,7 +214,7 @@
    "kind": "relatable",
    "key": "relatable:2026-12-25",
    "mention": false,
-   "views": 39
+   "views": 41
   },
   {
    "date": "2026-12-26",
@@ -231,7 +231,8 @@
    "text": "через 3 дні виходить you can see everything збираєтесь ховатись від інтернету чи як завжди надієтесь на удачу в тг каналі попереджаю",
    "kind": "release_soon",
    "key": "release:you-can-see-everything",
-   "mention": false
+   "mention": false,
+   "views": 123
   },
   {
    "date": "2026-12-28",
@@ -242,15 +243,62 @@
    "mention": false
   }
  ],
- "weights": {
-  "credits": 0.346,
-  "question": 0.2,
-  "relatable": -0.05,
-  "danger_now": -0.138,
-  "manual": 0.465,
-  "release_soon": -0.04,
-  "weekly_today": -0.153
- },
  "rejected": [],
- "median": 108
+ "median": 123,
+ "brain": {
+  "updated": "2026-12-29",
+  "n": 72,
+  "median": 123,
+  "form": {
+   "credits": {
+    "n": 2,
+    "w": 0.133
+   },
+   "question": {
+    "n": 4,
+    "w": 0.072
+   },
+   "relatable": {
+    "n": 2,
+    "w": -0.066
+   },
+   "manual": {
+    "n": 10,
+    "w": 0.099
+   },
+   "release_soon": {
+    "n": 4,
+    "w": -0.094
+   },
+   "weekly_today": {
+    "n": 1,
+    "w": -0.156
+   }
+  },
+  "slot": {},
+  "slug": {},
+  "fmt": {},
+  "len": {
+   "61–140": {
+    "n": 27,
+    "w": 0.055
+   },
+   "141–250": {
+    "n": 23,
+    "w": -0.071
+   },
+   "до 60": {
+    "n": 12,
+    "w": 0.235
+   },
+   "250+": {
+    "n": 10,
+    "w": -0.237
+   }
+  },
+  "forecast": {
+   "n": 0,
+   "corr": null
+  }
+ }
 }

@@ -1,0 +1,27 @@
+{
+ "threads": "месники чи дюна 3\nшо з цього вам уже встигли заспойлерити?",
+ "kind": "manual",
+ "key": "manual:avengers-or-dune-spoiled",
+ "slug": "avengers-doomsday",
+ "topic": "Месники",
+ "topic_en": "Marvel",
+ "fmt": "poll",
+ "poll": [
+  "месники",
+  "дюна 3",
+  "обидва",
+  "ще тримаюсь"
+ ],
+ "slot": "12:30",
+ "publish_at": "2026-12-29T11:30:00.000Z",
+ "forecast": null,
+ "usual": 123,
+ "mention": true,
+ "channel": true,
+ "channel_text": "бот у тг пише, з якого дня по фільму вже повно спойлерів і до якої дати краще не лізти в тікток: {link}",
+ "release": null,
+ "auto": true,
+ "daily": true,
+ "announced": false,
+ "created": "2026-12-29T08:32:22.278Z"
+}
