@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block head %}<link rel="stylesheet" href="/ms-ext.css">
+<script>(function(u,d){d.dev=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'ios':/Android/.test(u)?'android':/Firefox\//.test(u)?'ff':'pc'})(navigator.userAgent,document.documentElement.dataset)</script>
+{% endblock %}
+{% block main %}
+<section class="x-hero">
+ <div class="x-say">
+  <h1>{{ h1 }}</h1>
+  <p class="x-big">{{ T.big[0] }}<br>{{ T.big[1] }}</p>
+  <p class="x-lead">{{ T.lead }}</p>
+  {% macro cta() %}<div class="x-cta">
+   <p class="d-pc"><a class="x-go" href="{{ chr }}">{{ T.chrome }}</a><a class="x-or" href="{{ ffx }}">{{ T.firefox }}</a></p>
+   <p class="d-ff"><a class="x-go" href="{{ ffx }}">{{ T.firefox1 }}</a><a class="x-or" href="{{ chr }}">{{ T.chrome2 }}</a></p>
+   <p class="d-android"><a class="x-go" href="{{ ffx }}">{{ T.android }}</a><a class="x-or x-send" href="{{ mail }}" data-url="{{ page_url }}" data-t="{{ T.mail }}">{{ T.send }}</a></p>
+   <p class="d-ios"><a class="x-go x-send" href="{{ mail }}" data-url="{{ page_url }}" data-t="{{ T.mail }}">{{ T.send }}</a><a class="x-or" href="{{ guides }}">{{ T.apps }}</a></p>
+   <p class="x-fine d-pc">{{ T.fine }}</p><p class="x-fine d-ff">{{ T.fine }}</p><p class="x-fine d-android">{{ T.n_android }}</p><p class="x-fine d-ios">{{ T.n_ios }}</p>
+  </div>{% endmacro %}{{ cta() }}
+ </div>
+ <div class="x-demo">
+  <div class="x-win">
+   <div class="x-bar" aria-hidden="true"><b>▶ {{ T.bar }}</b><span>{{ T.search }}</span></div>
+   <div class="x-feed" data-plate="{{ plate }}">
+    {% for v in T.vids %}<div class="x-card{% if loop.index is odd %} x-on{% endif %}"{% if loop.index is odd %} role="button" tabindex="0" data-title="{{ 'Avengers: Doomsday' if loop.first else 'Harry Potter (HBO series)' }}"{% if not loop.first %} data-ep="1"{% endif %} data-label="{{ 'Avengers: Doomsday' if loop.first else 'Harry Potter (HBO series)' }}"{% endif %}>
+     <span class="x-th x-th{{ loop.index }}"><i>{{ ['18:42', '9:15', '24:03', '12:30'][loop.index0] }}</i></span><span class="x-t">{{ v[0] }}</span><span class="x-m">{{ v[1] }}</span></div>
+    {% endfor %}</div>
+  </div>
+  <div class="x-mute" data-mood="look" aria-hidden="true"></div>
+  <p class="x-try">{{ T.try_ }}</p>
+ </div>
+</section>
+
+<section class="x-ep">
+ <div><h2>{{ T.ep_h }}</h2><p>{{ T.ep_p }}</p></div>
+ <img src="/img/ext/popup-{{ lang_attr }}.webp" width="400" height="500" alt="{{ T.ep_alt }}" loading="lazy" decoding="async">
+</section>
+
+<section class="x-any">
+ <h2>{{ T.any_h }}</h2><p>{{ any_p }}</p>
+ <p class="x-list">{% for t in lists %}<a class="k-{{ t.k }}" href="{{ t.href }}">{{ t.label }}</a>{% endfor %}<a class="x-all" href="{{ home_href }}#all">{{ T.any_all }}</a></p>
+</section>
+
+<section class="x-own">
+ <div class="x-mute" data-mood="cover" aria-hidden="true"></div>
+ <div><h2>{{ T.own_h }}</h2>
+ <dl>{% for o in T.own %}<div><dt>{{ o[0] }}</dt><dd>{{ o[1] }}</dd></div>{% endfor %}</dl></div>
+</section>
+
+<section class="x-more">
+ <div>{% for m in T.more %}<h2>{{ m[0] }}</h2><p>{{ m[1] }}</p>{% endfor %}
+  <p class="x-links"><a href="{{ how }}">{{ T.how }}</a><a href="{{ cmp }}">{{ T.cmp }}</a><a href="{{ guides }}">{{ guides_l }}</a><a href="{{ src }}">{{ T.src }}</a></p>
+  <p class="x-legal">{{ T.legal }}</p></div>
+ <div><h2>{{ T.faq_h }}</h2>
+ <div class="ms-faq">{% for q in T.faq %}<details><summary>{{ q[0] }}</summary><p>{{ q[1] }}</p></details>{% endfor %}</div>
+ {{ cta() }}</div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/ms-plate.js" defer></script>
+<script src="/ms-ext.js" defer></script>{% endblock %}

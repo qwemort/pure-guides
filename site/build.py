@@ -118,22 +118,20 @@ def service_pages(titles, sitemap):
              buttons=[{'cls': 'ms-ghost', 'href': l['href'], 'label': l['label']} for l in glinks], small='',
              side_h=U['lists'], side_links=lists, side_note=U['ext'], side_btn=side_btn)
         E = PAGES['extension'][lang]
-        # 11.12 (Gemini/Антон): «63 списка» рядом с «65 тайтлами» путало — если в расширении меньше, чем на сайте, говорим об этом прямо
-        _ext_n = len(titlepage.EXT) if titlepage.EXT is not None else None
-        _site_n = len(list((R / 'data/titles').glob('*.json')))
-        def ext_count(x, a=_ext_n, b=_site_n):
-            x = x.replace('{ext_n}', str(a if a is not None else b)).replace('{site_n}', str(b))
-            return re.sub(r'\[\[(.*?)\]\]', (lambda m: m.group(1)) if a is not None and a < b else '', x)
-        emit('extension', 'page.html', E['h1'], E['title'], E['lead'], lead=E['lead'], steps=[], notes=[], blocks=[[ext_count(str(x)) for x in b] for b in E['blocks']],
-             buttons=[{'cls': 'ms-btn', 'href': CHR, 'label': E['chrome']}, {'cls': 'ms-ghost', 'href': FFX, 'label': E['firefox']},
-                      {'cls': 'ms-ghost', 'href': f'{P}/extension/how-it-works/', 'label': HOW[lang]['h1']},
-                      {'cls': 'ms-ghost', 'href': f'{P}/extension/compare/', 'label': CMP[lang]['h1']},
-                      {'cls': 'ms-ghost', 'href': FACTS['links']['source'], 'label': E['source']}],
-             small=E['phone'], side_h=U['all_guides'], side_links=glinks, side_note='', side_btn=None,
-             **depth_kw('extension', lang),
-             jsonld=json.dumps({'@context': 'https://schema.org', '@type': 'SoftwareApplication', 'name': 'Pure Spoiler Blocker',
-                                'applicationCategory': 'BrowserApplication', 'operatingSystem': 'Chrome, Firefox',
-                                'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'url': BASE + f'{P}/extension/'}, ensure_ascii=False))
+        # 29.12.2026 (Антон: «1 да делай»): страница с 1.6.0 — живая проба на первом экране, кнопка по устройству, окно расширения. Тексты: site/content/extension22.json
+        X22 = EXT22[lang]
+        loud = sorted(live, key=lambda t: (t['slug'] not in home22.BIG, near(t)))[:12]   # сначала громкие тайтлы, среди них ближайшие по дате
+        near_k = [{**l, 'k': home22.KIND[t['media']]} for l, t in zip([{'href': f"{P}/{t['media']}/{t['slug']}/", 'label': t['names'].get(lang) or t['names']['en']} for t in loud], loud)]
+        page_url = BASE + f'{P}/extension/'
+        from urllib.parse import quote
+        emit('extension', 'extension.html', E['h1'], E['title'], X22['lead'], T=X22, main_class='ms-pg x-pg', chr=CHR, ffx=FFX, page_url=page_url,
+             mail=f"mailto:?subject={quote(X22['mail'])}&body={quote(page_url)}", plate=json.dumps(X22['plate'], ensure_ascii=False),
+             any_p=X22['any_p'].format(n=len(titlepage.EXT)), lists=near_k, how=f'{P}/extension/how-it-works/', cmp=f'{P}/extension/compare/', guides=f'{P}/guides/', guides_l=U['all_guides'],
+             src=FACTS['links']['source'],
+             jsonld=json.dumps({'@context': 'https://schema.org', '@graph': [
+                 {'@type': 'SoftwareApplication', 'name': 'Pure Spoiler Blocker', 'applicationCategory': 'BrowserApplication', 'operatingSystem': 'Chrome, Firefox',
+                  'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'url': page_url},
+                 {'@type': 'FAQPage', 'inLanguage': lang, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in X22['faq']]}]}, ensure_ascii=False))
         howitworks(lang, emit, E)
         compare(lang, emit, E)
         for slug in ('about', 'methodology', 'privacy', 'collab'):
@@ -202,6 +200,7 @@ def howitworks(lang, emit, E):
 
 
 CMP = json.loads((SITE / 'content/compare.json').read_text(encoding='utf-8'))
+EXT22 = json.loads((SITE / 'content/extension22.json').read_text(encoding='utf-8'))
 NUM_SEP = {'en': ',', 'pt-BR': '.'}   # uk/ru/pl: узкий неразрывный пробел
 
 
@@ -455,6 +454,7 @@ def main():
     shutil.copy(R / 'img/spoiler-link.png', DIST / 'img/spoiler-link.png')
     # 11.12: картинки для карточек бота в каталогах (top.gg): на них ссылается описание бота, поэтому должны лежать на сайте
     shutil.copytree(R / 'img/discord', DIST / 'img/discord')
+    shutil.copytree(R / 'img/ext', DIST / 'img/ext')   # окно расширения на 5 языках: pure-extensions spoilershield/tests/site-popups.mjs
     titles = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((R / 'data/titles').glob('*.json'))]
     print(f'списков для модераторов и uBlock: {exports.build(titles, DIST, BASE)}')
     # 11.12: данные для Discord-бота MuteSpoilers (functions/discord/interactions.js и tools/discord-sync.mjs)
@@ -540,7 +540,7 @@ def main():
                                    'https://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n', encoding='utf-8')
     # 28.11: у Антона браузер держал старый ms.css — страницы выглядели «голыми». Каждой выкладке свой ?v= по содержимому файлов.
     import hashlib
-    assets = ['site.css', 'style.css', 'title.css', 'ms.css', 'title.js', 'ms.js', 'ms22.js', 'ms-home.js', 'ms-streamers.js']
+    assets = ['site.css', 'style.css', 'title.css', 'ms.css', 'title.js', 'ms.js', 'ms22.js', 'ms-home.js', 'ms-streamers.js', 'ms-ext.css', 'ms-ext.js', 'ms-plate.js']
     ver = {a: hashlib.sha1((DIST / a).read_bytes()).hexdigest()[:8] for a in assets if (DIST / a).exists()}
     # 05.12.2026: Cloudflare прячет почту и ссылки mailto: (кнопка «отправить ссылку себе» на страницах тайтлов, адрес в «О нас»)
     # в ссылку /cdn-cgi/l/email-protection, а она отдаёт 404 (Ahrefs: 341 страница «со ссылкой на битую страницу»), и расшифровщик

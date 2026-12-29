@@ -24,7 +24,7 @@
 <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {% if jsonld %}<script type="application/ld+json">{{ jsonld | safe }}</script>
-{% endif %}</head>
+{% endif %}{% block head %}{% endblock %}</head>
 <body>
 {% include '_header22.html' %}
 <main{% if main_class %} class="{{ main_class }}"{% endif %}>
