@@ -124,7 +124,7 @@ def service_pages(titles, sitemap):
         near_k = [{**l, 'k': home22.KIND[t['media']]} for l, t in zip([{'href': f"{P}/{t['media']}/{t['slug']}/", 'label': t['names'].get(lang) or t['names']['en']} for t in loud], loud)]
         page_url = BASE + f'{P}/extension/'
         from urllib.parse import quote
-        emit('extension', 'extension.html', E['h1'], E['title'], X22['lead'], T=X22, main_class='ms-pg x-pg', chr=CHR, ffx=FFX, page_url=page_url,
+        emit('extension', 'extension.html', E['h1'], E['title'], X22['lead'], T=X22, main_class='ms-pg x-pg', chr=CHR, ffx=FFX, lag=chrome_lag(X22), page_url=page_url,
              mail=f"mailto:?subject={quote(X22['mail'])}&body={quote(page_url)}", plate=json.dumps(X22['plate'], ensure_ascii=False),
              any_p=X22['any_p'].format(n=len(titlepage.EXT)), lists=near_k, how=f'{P}/extension/how-it-works/', cmp=f'{P}/extension/compare/', guides=f'{P}/guides/', guides_l=U['all_guides'],
              src=FACTS['links']['source'],
@@ -201,6 +201,16 @@ def howitworks(lang, emit, E):
 
 CMP = json.loads((SITE / 'content/compare.json').read_text(encoding='utf-8'))
 EXT22 = json.loads((SITE / 'content/extension22.json').read_text(encoding='utf-8'))
+
+
+def chrome_lag(T):
+    """29.12.2026: страница показывает версию из extension-lists.json. Если в Chrome живая версия старше (проверка идёт дни), честная строка у кнопки.
+    Живую версию пишет робот cws-stats из официального API; версии сравнялись или данных нет: строки нет."""
+    f = R / 'data/cws-public.json'
+    live = (json.loads(f.read_text(encoding='utf-8')).get('items', {}).get('Pure Spoiler Shield', {}).get('version') or '') if f.exists() else ''
+    new = json.loads((R / 'data/extension-lists.json').read_text(encoding='utf-8'))['version']
+    num = lambda v: tuple(int(x) for x in v.split('.'))
+    return T['lag'].format(new=new, live=live) if live and num(live) < num(new) else ''
 NUM_SEP = {'en': ',', 'pt-BR': '.'}   # uk/ru/pl: узкий неразрывный пробел
 
 

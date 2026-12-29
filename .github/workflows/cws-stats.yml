@@ -9,6 +9,7 @@ on:
       week: { description: 'Прислать недельную сводку сейчас (true/false)', default: 'true' }
 permissions:
   contents: write
+  actions: write
 concurrency: { group: cws-stats, cancel-in-progress: false }
 jobs:
   run:
@@ -19,6 +20,7 @@ jobs:
       CWS_PUBLISHER_ID: ${{ secrets.CWS_PUBLISHER_ID }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -33,3 +35,5 @@ jobs:
           git config user.name "cws-stats bot"; git config user.email "actions@users.noreply.github.com"
           [ -f data/cws-public.json ] && git add data/cws-public.json
           git diff --cached --quiet || { git commit -qm "cws-stats: $(date -u +%F)"; git pull --rebase --autostash -q origin main; git push origin HEAD:main; }
+          # вышла новая версия в Chrome: строка «в Chrome пока старая» на /extension/ должна исчезнуть сразу
+          [ -f out/rebuild ] && gh workflow run ms-build.yml --ref main || true
