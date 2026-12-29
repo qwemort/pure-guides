@@ -117,6 +117,25 @@ def rows(lang):
     return forecast.home_rows(TITLES, lambda t: HREF(t, lang), TODAY, lang)
 
 
+# 29.12.2026: с 26.12 «Месники» и «Дюна 3» пропали с главной и из меню. Уровень «все знают» стоял последним, а в группе
+# «уже вышло» показывались три САМЫХ СТАРЫХ релиза. Теперь сначала громкие тайтлы (их ищут), внутри — самые свежие.
+def _json(p):
+    try:
+        return json.loads(p.read_text(encoding='utf-8'))
+    except Exception:
+        return {}
+
+
+_DATA = Path(__file__).resolve().parent.parent / 'data'
+BIG = set(_json(_DATA / 'channel-big.json').get('slugs') or []) | set((_json(_DATA / 'threads-brain.json').get('famous') or {}))
+HOT = {'everyone_knows': 0, 'leaking': 0, 'whispers': 1, 'quiet': 2}
+
+
+def by_danger(rs):
+    """Топ недели: громкие с открытым окном спойлеров, потом остальные открытые, потом те, что скоро. Внутри — ближе к сегодня."""
+    return sorted(rs, key=lambda r: (HOT.get(r['lv'], 9), r['slug'] not in BIG, abs((r['rel'] - TODAY).days)))
+
+
 def by_slug():
     return {t['slug']: t for t in TITLES}
 
@@ -140,11 +159,11 @@ def menu(lang):
     KI = [k for k, _ in forecast.LEVELS]
     rs = rows(lang)
     top = []
-    for i, r in enumerate(rs[:5]):
+    for i, r in enumerate(by_danger(rs)[:5]):
         top.append({**r, 'i': i + 1, 'k': KIND[r['mk']], 'tag': u['tag'][r['mk']], 'lvn': LVN[r['lv']], 'lvi': KI.index(r['lv']) + 1,
                     'nd': f(r['nxt'][0]) if r['nxt'] else '', 'nl': r['nxt'][1] if r['nxt'] else '', 'clr': f(r['clear'])})
     bs = by_slug()
-    near = sorted(rs, key=lambda r: (not (-7 <= (r['rel'] - TODAY).days <= 14), abs((r['rel'] - TODAY).days)))
+    near = sorted(rs, key=lambda r: (not (-21 <= (r['rel'] - TODAY).days <= 14), r['slug'] not in BIG, abs((r['rel'] - TODAY).days)))
     lists = []
     for r in near[:4]:
         show, full = words(bs[r['slug']], lang)
@@ -188,7 +207,7 @@ def home(lang, live, ext_lists, ext_req):
     KI = [k for k, _ in forecast.LEVELS]
     rs = rows(lang)
     act = [r for r in rs if r['lv'] != 'everyone_knows'][:8]
-    out = [r for r in rs if r['lv'] == 'everyone_knows'][:3]
+    out = sorted((r for r in rs if r['lv'] == 'everyone_knows'), key=lambda r: (r['slug'] not in BIG, -r['rel'].toordinal()))[:4]
     def row(r):
         return {**r, 'k': KIND[r['mk']], 'lvn': LVN[r['lv']], 'lvi': KI.index(r['lv']) + 1, 'out': l['out_d'].format(d=f(r['rel'])),
                 'nd': f"{f(r['nxt'][0])} · {r['nxt'][1]}" if r['nxt'] else '', 'clr': f(r['clear'])}

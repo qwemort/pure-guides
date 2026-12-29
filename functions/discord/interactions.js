@@ -11,6 +11,7 @@ async function verify(request, body) {
   const sig = request.headers.get('X-Signature-Ed25519');
   const ts = request.headers.get('X-Signature-Timestamp');
   if (!sig || !ts || !/^[0-9a-f]{128}$/i.test(sig)) return false;
+  if (!/^\d{9,12}$/.test(ts) || Math.abs(Date.now() / 1000 - Number(ts)) > 300) return false;   // 29.12: старый перехваченный запрос повторить нельзя
   const data = new TextEncoder().encode(ts + body);
   for (const alg of [{ name: 'Ed25519' }, { name: 'NODE-ED25519', namedCurve: 'NODE-ED25519' }]) {
     try {
@@ -100,10 +101,12 @@ function suggest(i, list) {
   return json({ type: 8, data: { choices } });
 }
 
+const RUN = { protect, unprotect, status };
 export async function onRequestPost(context) {
   const { request, env } = context;
   if (Number(request.headers.get('Content-Length') || 0) > 50000) return new Response('too big', { status: 413 });
   const body = await request.text();
+  if (body.length > 50000) return new Response('too big', { status: 413 });
   if (!(await verify(request, body))) return new Response('bad signature', { status: 401 });
   let i; try { i = JSON.parse(body); } catch { return new Response('bad json', { status: 400 }); }
   if (i.type === 1) return json({ type: 1 });                                     // PING от Discord
@@ -114,7 +117,7 @@ export async function onRequestPost(context) {
   if (!i.guild_id) return json({ type: 4, data: { content: 'Add me to a server first: ' + INVITE, flags: EPHEMERAL } });
   if (!env.DISCORD_BOT_TOKEN) return json({ type: 4, data: { content: 'The bot is being set up. Try again later.', flags: EPHEMERAL } });
   const name = i.data?.name;
-  const run = { protect, unprotect, status }[name];
+  const run = Object.hasOwn(RUN, name || '') ? RUN[name] : null;
   if (!run) return json({ type: 4, data: { content: 'Unknown command.', flags: EPHEMERAL } });
   const flags = name === 'status' ? EPHEMERAL : 0;
   // 11.12: сначала пробуем сделать всё и ответить в этом же запросе (у Discord 3 секунды) — без отдельного запроса
@@ -126,15 +129,8 @@ export async function onRequestPost(context) {
   return json({ type: 5, data: flags ? { flags } : {} });
 }
 
-// GET ?check=1 — проверка, пускает ли Discord запросы с Cloudflare (статус и время, без токена и данных)
-export async function onRequestGet({ request, env }) {
-  if (new URL(request.url).searchParams.get('check') !== '1') return Response.redirect(SITE + '/discord/', 302);
-  const t0 = Date.now();
-  let out;
-  try {
-    const r = await fetch('https://discord.com/api/v10/users/@me', { headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, 'User-Agent': 'MuteSpoilers (https://mutespoilers.com, 1.0)' }, signal: AbortSignal.timeout(8000) });
-    const body = await r.text();
-    out = { status: r.status, ms: Date.now() - t0, ok: r.ok, blocked: /1015|cloudflare/i.test(body) && !r.ok, retry_after: r.headers.get('retry-after') };
-  } catch (e) { out = { error: String(e?.name || e), ms: Date.now() - t0 }; }
-  return json({ token: !!env.DISCORD_BOT_TOKEN, discord: out });
+// Открыли адрес в браузере: ведём на страницу бота. 29.12.2026: проверка ?check=1 убрана — её мог дёргать кто угодно,
+// и каждый раз сайт шёл в Discord с токеном бота (так чужой человек мог довести бота до блокировки за частоту запросов).
+export function onRequestGet() {
+  return Response.redirect(SITE + '/discord/', 302);
 }

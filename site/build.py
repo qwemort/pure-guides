@@ -154,6 +154,20 @@ def service_pages(titles, sitemap):
              side_links=[l for l in footer(lang)[2]['links'] if not l['href'].endswith('/request/')], side_note='', side_btn=None)
 
 
+def not_found():
+    """404.html (29.12.2026). Без него Cloudflare Pages считает сайт одностраничным приложением и на ЛЮБОЙ несуществующий адрес
+    отдаёт главную с кодом 200: для Google это бесконечные копии главной, для человека обман. Файл ищется вверх по папкам,
+    поэтому у каждого языка свой. Закрыт от поиска, в sitemap не попадает (проверка R26 в site/check.py)."""
+    X = json.loads((SITE / 'content/extra.json').read_text(encoding='utf-8'))['e404']
+    for lang in C['wave0']:
+        P, T = prefix(lang), X[lang]
+        ctx = {**common(lang, C['wave0'], lambda l: prefix(l) + '/'), 'main_class': 'ms-pg', 'home_label': C['home'].get(lang, 'Home'), 'noindex': True, 'hreflang': []}
+        html = env.get_template('page.html').render(**ctx, title=T['h1'], description=T['lead'], canonical=BASE + P + '/404.html', h1=T['h1'], parent=None, lead=T['lead'],
+            steps=[], notes=[], blocks=[], small='', side_h='', side_links=[], side_note='', side_btn=None,
+            buttons=[{'cls': 'ms-btn', 'href': f'{P}/#all', 'label': T['home']}, {'cls': 'ms-ghost', 'href': f'{P}/extension/', 'label': T['ext']}, {'cls': 'ms-ghost', 'href': f'{P}/request/', 'label': T['req']}])
+        write(f'{P}/404.html', html)
+
+
 HOW = json.loads((SITE / 'content/howitworks.json').read_text(encoding='utf-8'))
 
 
@@ -430,6 +444,8 @@ def main():
     for d in ('s', 'bye'):
         (DIST / d).mkdir()
         html = (R / d / 'index.html').read_text(encoding='utf-8').replace('https://qwemort.github.io/pure-guides/', BASE + '/')
+        # 29.12.2026: эти два скрипта остались на старом сайте, здесь их нет (браузер ругался на каждом заходе)
+        html = re.sub(r'<script src="\.\./(?:lang-hint|design/groups)\.js" defer></script>\n?', '', html).replace('content="Pure guides"', 'content="mutespoilers"')
         (DIST / d / 'index.html').write_text(html, encoding='utf-8')
     shutil.copy(R / 'img/spoiler-link.png', DIST / 'img/spoiler-link.png')
     # 11.12: картинки для карточек бота в каталогах (top.gg): на них ссылается описание бота, поэтому должны лежать на сайте
@@ -484,6 +500,7 @@ def main():
 
     hubs(titles, sitemap)
     service_pages(titles, sitemap)
+    not_found()
     streamers_page(st_items, sitemap)
 
     # sitemap: индекс + файл на язык
