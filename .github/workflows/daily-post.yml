@@ -31,7 +31,7 @@ jobs:
         with: { node-version: '22' }
       - name: Словарь (проверка имён)
         run: npm i -q --no-save --no-package-lock word-list@4 >/dev/null 2>&1 || true
-      # prepare (29.12): catch-up запускает его в 09:00–09:55 по Варшаве, пост пишется заранее и молча, поэтому сообщение приходит ровно в 10:00
+      # prepare (29.12): catch-up запускает его в 09:30 по Варшаве, пост пишется заранее и молча, поэтому сообщение приходит ровно в 10:00
       - name: Написать пост
         if: env.STEP == 'draft' || env.STEP == 'prepare'
         env: { REGEN: "${{ github.event.inputs.regen || '0' }}" }

@@ -1,9 +1,9 @@
 {
- "_note": "Настройки «мозга» бота Threads (29.12.2026). slots — окна выхода по Варшаве: робот пробует их по кругу и потом чаще берёт лучшее. famous — тайтлы, которые знают все: только про них робот пишет сам (премьеры малоизвестных тайтлов набирали 17–152). say — как люди называют в ленте, forever — правда о тайтле, которая не устареет. topics — тема поста (topic_tag). rare — не чаще чем раз в N дней. Разбор: pure-extensions research/threads-2026-12-29.md.",
+ "_note": "Настройки «мозга» бота Threads (29.12.2026). slots — окна выхода по Варшаве: робот пробует их по кругу и потом чаще берёт лучшее. famous — тайтлы, которые знают все: только про них робот пишет сам (премьеры малоизвестных тайтлов набирали 17–152). say — как люди называют в ленте, forever — правда о тайтле, которая не устареет. topics — тема поста (topic_tag). rare — не чаще чем раз в N дней. models — порядок моделей Gemini: у бесплатной «3-flash» около 20 запросов в день, боту хватает (≈10), прогноз считает «лайт» (на проверке 29.12 угадал лучше всех). Разбор: pure-extensions research/threads-2026-12-29.md.",
  "slots": ["12:30", "15:00", "19:30"],
- "models_write": ["gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash", "gemini-3.5-flash-lite"],
- "models_judge": ["gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash-lite"],
- "models_forecast": ["gemini-3-flash-preview", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"],
+ "models_write": ["gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+ "models_judge": ["gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+ "models_forecast": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"],
  "rare": { "poll": 7, "hidden": 7, "ext": 7, "credits": 6 },
  "famous": {
   "gta-6": { "say": "гта 6", "topic": "GTA 6", "topic_en": "GTA 6", "forever": "вийшла 19 листопада на ps5 і xbox, на пк її ще немає, тож пк гравці чекають і ловлять спойлери" },
