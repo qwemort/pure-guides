@@ -31,14 +31,25 @@ def num(s):
     return int(re.sub(r'[^\d]', '', s)) if s and re.search(r'\d', s) else ''
 
 
+def users_of(html):
+    """Число пользователей Chrome. 29.12.2026: с 10 декабря магазин пишет «1K users», «20K users» и разбивает строку тегами,
+    старое правило молча отдавало пусто, а страница сравнения показывала цифры трёхнедельной давности."""
+    txt = re.sub(r'<(script|style)\b[\s\S]*?</\1>', ' ', html)
+    txt = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', txt).replace('&nbsp;', ' ').replace('\xa0', ' '))
+    m = re.search(r'(?<![\w.,])(\d[\d,]*(?:\.\d+)?)\s?([KkMm]?)\+? users?\b', txt) or re.search(r'\bUsers:? (\d[\d,]*(?:\.\d+)?)\s?([KkMm]?)\b', txt)
+    if not m:
+        i = txt.lower().find('user'); print('    не нашёл пользователей, рядом:', txt[max(0, i - 80):i + 80] if i >= 0 else txt[:160])
+        return ''
+    return int(round(float(m.group(1).replace(',', '')) * {'k': 1e3, 'm': 1e6}.get(m.group(2).lower(), 1)))
+
+
 def chrome(cid):
     html = get(f'https://chromewebstore.google.com/detail/{cid}?hl=en')
-    users = re.search(r'([\d,]+)\+?\s+users?\b', html)
     rating = re.search(r'([\d.]+) out of 5', html)
     ratings = re.search(r'([\d,.]+[KkMm]?)\s+ratings?\b', html)
     version = re.search(r'Version</div>\s*<div[^>]*>([\d.]+)<', html) or re.search(r'"version"\s*:\s*"([\d.]+)"', html)
     i = html.find('Updated'); upd = re.search(MONTHS, html[i:i + 400]) if i >= 0 else None
-    return dict(users=num(users.group(1)) if users else '', rating=rating.group(1) if rating else '',
+    return dict(users=users_of(html), rating=rating.group(1) if rating else '',
                 ratings=(0 if 'No ratings' in html else (ratings.group(1) if ratings else '')),
                 version=version.group(1) if version else '', updated=upd.group(0) if upd else '')
 
@@ -86,6 +97,9 @@ def main():
     for r in old:
         last[(r['name'], r['store'])] = r
     msgs = []
+    ch = [r for r in rows if r['store'] == 'chrome']   # магазин снова поменял страницу → сказать один раз, а не молчать три недели
+    if ch and not any(r['users'] != '' for r in ch) and any((last.get((r['name'], 'chrome')) or {}).get('users', '') != '' for r in ch):
+        msgs.append('- робот перестал видеть число пользователей Chrome: магазин поменял страницу. Это чинит Claude.')
     rival = {(t['name'], t['store']) for t in reg['targets'] if t.get('competitor')}   # 03.12: конкуренты — только в таблицу (страница /extension/compare/), без сообщений
     for r in rows:
         p = last.get((r['name'], r['store']))
