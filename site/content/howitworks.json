@@ -21,7 +21,7 @@
   "perm_k": "Permission",
   "perm_v": "What it is used for",
   "perms": [
-   ["Storage", "Keeps your settings and your own titles on your device. Nothing goes to a server."],
+   ["Storage", "Keeps your settings and your own titles on your device. Nothing goes to a server. Also your episode marks and, for posts you marked “Not a spoiler”, a short code without the text."],
    ["YouTube, Reddit, X", "Reads the visible text of video titles, posts and comments on these three sites to find matches and blur them."],
    ["Scripting", "Adds protection to Google, TikTok, Instagram or every site, only after you press the button and your browser asks you to allow it."],
    ["Right-click menu", "Two items: hide the selected words as a spoiler, and report a blur that was not a spoiler."]
@@ -55,6 +55,7 @@
   "limits_p": "It reads text, not pictures: a spoiler that exists only in an image or a video frame is not caught. Sites change their layout, so some items can slip through until the next version fixes it.",
   "ver_h": "Version history",
   "versions": [
+   ["1.6.0", "29 December 2026", "MUTE, a new face, guards every covered post: the first press asks if you are sure, the second one opens it. Mark your season and episode, and later ones stay covered; +1 moves the mark. “Not a spoiler” opens a post for good. Trailers, news or your own words can stay visible. New window, first page and icon. 75 ready lists, faster word check."],
    ["1.5.2", "9 December 2026", "Fixes: spaced-out titles with a stray letter are caught; labels fit on low blocks; the pictures option on YouTube no longer covers previews of unrelated videos; on TikTok, a slow page no longer ends up under one cover."],
    ["1.5.1", "3 December 2026", "The extension window no longer jumps when you click. The Firefox review link points to the new address. 63 ready lists: La bola negra, Neuromancer and You Can See Everything added. A Support link at the bottom of the window (just a link, nothing is sent)."],
    ["1.5.0", "29 November 2026", "New name Spoiler Blocker, Pure Mute. Firefox on Android. Links moved to mutespoilers.com. The video grid at the end of a YouTube video is now blurred too."],
@@ -88,7 +89,7 @@
   "perm_k": "Дозвіл",
   "perm_v": "Для чого",
   "perms": [
-   ["Сховище", "Зберігає твої налаштування і власні назви на твоєму пристрої. На сервер нічого не йде."],
+   ["Сховище", "Зберігає твої налаштування і власні назви на твоєму пристрої. На сервер нічого не йде. А ще позначки серій і короткий код без тексту для постів, які ти позначив «Не спойлер»."],
    ["YouTube, Reddit, X", "Читає видимий текст назв відео, постів і коментарів на цих трьох сайтах, щоб знайти збіги і розмити їх."],
    ["Скрипти", "Додає захист на Google, TikTok, Instagram або на всі сайти, тільки коли ти натиснеш кнопку і браузер попросить дозволу."],
    ["Меню правої кнопки", "Два пункти: сховати виділені слова як спойлер і повідомити про розмиття, яке не було спойлером."]
@@ -122,6 +123,7 @@
   "limits_p": "Воно читає текст, а не картинки: спойлер, який є тільки на зображенні чи в кадрі відео, не зловиться. Сайти змінюють верстку, тож щось може проскочити, доки це не виправить наступна версія.",
   "ver_h": "Історія версій",
   "versions": [
+   ["1.6.0", "29 грудня 2026", "Закриті пости тепер стереже MUTE: перше натискання питає, чи ти впевнений, друге відкриває. Познач свій сезон і серію, і новіші будуть закриті; +1 пересуває позначку. «Не спойлер» відкриває пост назавжди. Трейлери, новини або свої слова можна залишити видимими. Нове вікно, перша сторінка й іконка. 75 готових списків, перевірка слів швидша."],
    ["1.5.2", "9 грудня 2026", "Виправлення: ловиться назва, написана через пробіли з зайвою літерою; підписи вміщаються на низьких плашках; опція «картинки» на YouTube більше не закриває превʼю непов'язаних відео; на TikTok сторінка, що повільно вантажиться, більше не опиняється під однією плашкою."],
    ["1.5.1", "3 грудня 2026", "Вікно розширення більше не стрибає від кліків. Посилання на відгук у Firefox веде на нову адресу. 63 готові списки: додано La bola negra, Neuromancer і You Can See Everything. Посилання «Підтримати» внизу вікна (просто посилання, нічого не надсилається)."],
    ["1.5.0", "29 листопада 2026", "Нова назва Spoiler Blocker, Pure Mute. Firefox на Android. Посилання переїхали на mutespoilers.com. Сітка відео в кінці ролика на YouTube тепер теж розмивається."],
@@ -155,7 +157,7 @@
   "perm_k": "Разрешение",
   "perm_v": "Для чего",
   "perms": [
-   ["Хранилище", "Хранит твои настройки и свои названия на твоём устройстве. На сервер ничего не уходит."],
+   ["Хранилище", "Хранит твои настройки и свои названия на твоём устройстве. На сервер ничего не уходит. А ещё отметки серий и короткий код без текста для постов, которые ты отметил «Не спойлер»."],
    ["YouTube, Reddit, X", "Читает видимый текст названий видео, постов и комментариев на этих трёх сайтах, чтобы найти совпадения и размыть их."],
    ["Скрипты", "Добавляет защиту на Google, TikTok, Instagram или на все сайты, только когда ты нажмёшь кнопку и браузер спросит разрешения."],
    ["Меню правой кнопки", "Два пункта: скрыть выделенные слова как спойлер и сообщить о размытии, которое не было спойлером."]
@@ -189,6 +191,7 @@
   "limits_p": "Оно читает текст, а не картинки: спойлер, который есть только на изображении или в кадре видео, не поймается. Сайты меняют вёрстку, поэтому что-то может проскочить, пока это не исправит следующая версия.",
   "ver_h": "История версий",
   "versions": [
+   ["1.6.0", "29 декабря 2026", "Закрытые посты теперь сторожит MUTE: первое нажатие спрашивает, уверен ли ты, второе открывает. Отметь свой сезон и серию, и новые будут закрыты; +1 двигает отметку. «Не спойлер» открывает пост навсегда. Трейлеры, новости или свои слова можно оставить видимыми. Новое окно, первая страница и иконка. 75 готовых списков, проверка слов быстрее."],
    ["1.5.2", "9 декабря 2026", "Исправления: ловится название, написанное через пробелы с лишней буквой; подписи помещаются на низких плашках; опция «картинки» на YouTube больше не закрывает превью несвязанных роликов; на TikTok медленно загружающаяся страница больше не уходит под одну плашку."],
    ["1.5.1", "3 декабря 2026", "Окно расширения больше не прыгает от кликов. Ссылка на отзыв в Firefox ведёт на новый адрес. 63 готовых списка: добавлены La bola negra, Neuromancer и You Can See Everything. Ссылка «Поддержать» внизу окна (просто ссылка, ничего не отправляется)."],
    ["1.5.0", "29 ноября 2026", "Новое имя Spoiler Blocker, Pure Mute. Firefox на Android. Ссылки переехали на mutespoilers.com. Сетка видео в конце ролика на YouTube теперь тоже размывается."],
@@ -222,7 +225,7 @@
   "perm_k": "Uprawnienie",
   "perm_v": "Do czego służy",
   "perms": [
-   ["Pamięć", "Trzyma twoje ustawienia i własne tytuły na twoim urządzeniu. Nic nie trafia na serwer."],
+   ["Pamięć", "Trzyma twoje ustawienia i własne tytuły na twoim urządzeniu. Nic nie trafia na serwer. Także zaznaczone odcinki i krótki kod bez tekstu dla postów oznaczonych „To nie spoiler”."],
    ["YouTube, Reddit, X", "Czyta widoczny tekst tytułów filmów, postów i komentarzy na tych trzech stronach, żeby znaleźć dopasowania i je rozmyć."],
    ["Skrypty", "Dodaje ochronę na Google, TikToku, Instagramie albo na wszystkich stronach, dopiero gdy naciśniesz przycisk, a przeglądarka zapyta o zgodę."],
    ["Menu prawego przycisku", "Dwie pozycje: ukryj zaznaczone słowa jako spoiler i zgłoś rozmycie, które nie było spoilerem."]
@@ -256,6 +259,7 @@
   "limits_p": "Czyta tekst, nie obrazy: spoiler, który jest tylko na obrazku albo w klatce filmu, nie zostanie złapany. Strony zmieniają układ, więc coś może się prześlizgnąć, dopóki nie naprawi tego następna wersja.",
   "ver_h": "Historia wersji",
   "versions": [
+   ["1.6.0", "29 grudnia 2026", "Zakrytych postów pilnuje teraz MUTE: pierwsze kliknięcie pyta, czy na pewno, drugie odkrywa. Zaznacz swój sezon i odcinek, a nowsze będą zakryte; +1 przesuwa znacznik. „To nie spoiler” odkrywa post na stałe. Zwiastuny, wieści albo własne słowa mogą zostać widoczne. Nowe okno, pierwsza strona i ikona. 75 gotowych list, szybsze sprawdzanie słów."],
    ["1.5.2", "9 grudnia 2026", "Poprawki: wyłapuje tytuł pisany ze spacjami i zbędną literą; napisy mieszczą się na niskich zasłonach; opcja „obrazki” na YouTube nie zasłania już miniatur niezwiązanych filmów; na TikToku wolno ładująca się strona nie trafia już pod jedną zasłonę."],
    ["1.5.1", "3 grudnia 2026", "Okno rozszerzenia nie skacze już przy klikaniu. Link do opinii w Firefoksie prowadzi pod nowy adres. 63 gotowe listy: dodano La bola negra, Neuromancer i You Can See Everything. Link „Wesprzyj” na dole okna (zwykły link, nic nie jest wysyłane)."],
    ["1.5.0", "29 listopada 2026", "Nowa nazwa Spoiler Blocker, Pure Mute. Firefox na Androidzie. Linki przeniesione na mutespoilers.com. Siatka filmów na końcu nagrania na YouTube też jest teraz rozmyta."],
@@ -289,7 +293,7 @@
   "perm_k": "Permissão",
   "perm_v": "Para que serve",
   "perms": [
-   ["Armazenamento", "Guarda suas configurações e seus próprios títulos no seu aparelho. Nada vai para um servidor."],
+   ["Armazenamento", "Guarda suas configurações e seus próprios títulos no seu aparelho. Nada vai para um servidor. Também guarda seus episódios marcados e um código curto, sem o texto, dos posts marcados como “Não é spoiler”."],
    ["YouTube, Reddit, X", "Lê o texto visível de títulos de vídeos, posts e comentários nesses três sites para achar correspondências e desfocar."],
    ["Scripts", "Adiciona proteção no Google, TikTok, Instagram ou em todos os sites, só depois que você aperta o botão e o navegador pede permissão."],
    ["Menu do botão direito", "Dois itens: esconder as palavras selecionadas como spoiler e avisar de um desfoque que não era spoiler."]
@@ -323,6 +327,7 @@
   "limits_p": "Ela lê texto, não imagens: um spoiler que só existe numa imagem ou num quadro de vídeo não é pego. Os sites mudam o layout, então algo pode escapar até a próxima versão corrigir.",
   "ver_h": "Histórico de versões",
   "versions": [
+   ["1.6.0", "29 de dezembro de 2026", "Agora o MUTE vigia os posts cobertos: o primeiro toque pergunta se você tem certeza, o segundo abre. Marque sua temporada e seu episódio, e os próximos ficam ocultos; +1 move a marca. “Não é spoiler” abre o post de vez. Trailers, notícias ou suas palavras podem ficar visíveis. Nova janela, primeira página e ícone. 75 listas prontas, verificação de palavras mais rápida."],
    ["1.5.2", "9 de dezembro de 2026", "Correções: títulos escritos com espaços e uma letra sobrando são pegos; os textos cabem em coberturas baixas; a opção imagens no YouTube não cobre mais miniaturas de vídeos não relacionados; no TikTok, uma página que carrega devagar não fica mais sob uma única cobertura."],
    ["1.5.1", "3 de dezembro de 2026", "A janela da extensão não pula mais ao clicar. O link de avaliação no Firefox aponta para o novo endereço. 63 listas prontas: entraram La bola negra, Neuromancer e You Can See Everything. Um link Apoiar no fim da janela (só um link, nada é enviado)."],
    ["1.5.0", "29 de novembro de 2026", "Novo nome Spoiler Blocker, Pure Mute. Firefox no Android. Links passaram para mutespoilers.com. A grade de vídeos no fim de um vídeo do YouTube agora também é desfocada."],
