@@ -32,3 +32,4 @@ for (const model of ['openai/gpt-4.1', 'openai/gpt-5', 'openai/gpt-5-mini', 'ope
     console.log(`\n### ${model} HTTP ${r.status}\n${o.replace(/\\n/g, ' / ').slice(0, 1100)}`);
   } catch (e) { console.log(`\n### ${model}`, e.message); }
 }
+// v2

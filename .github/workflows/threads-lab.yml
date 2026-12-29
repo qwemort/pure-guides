@@ -4,7 +4,6 @@ on:
   push:
     branches: [threads-bot-2]
     paths: [tools/threads-lab.mjs]
-permissions: { contents: read }
 permissions:
   contents: read
   models: read
