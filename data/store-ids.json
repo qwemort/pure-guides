@@ -99,12 +99,6 @@
   },
   {
    "name": "Spoiler Slayer",
-   "store": "chrome",
-   "id": "mploapfinhlhbgddjadjnhgiockogjlc",
-   "competitor": true
-  },
-  {
-   "name": "Spoiler Slayer",
    "store": "firefox",
    "id": "spoiler-slayer",
    "competitor": true
@@ -125,6 +119,12 @@
    "name": "SpoilFree",
    "store": "chrome",
    "id": "engnnicbnpddglmkndeaopiokibakdhg",
+   "competitor": true
+  },
+  {
+   "name": "Spoilerproof",
+   "store": "chrome",
+   "id": "hmijoeophhplodchameaogmgdcphnode",
    "competitor": true
   }
  ]
