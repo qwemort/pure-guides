@@ -27,5 +27,5 @@ jobs:
           git add news
           git diff --cached --quiet && exit 0
           git commit -m "news: $(date -u +%F)"
-          git pull --rebase --autostash -q origin main
-          git push
+          # 29.12: другой робот успел записать между pull и push (28.12 список слов не сохранился) → ещё до 4 попыток
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin main && git push && exit 0; sleep $((i * 7)); done; exit 1
