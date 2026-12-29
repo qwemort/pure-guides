@@ -13,7 +13,7 @@
    <p class="d-ff"><a class="x-go" href="{{ ffx }}">{{ T.firefox1 }}</a><a class="x-or" href="{{ chr }}">{{ T.chrome2 }}</a></p>
    <p class="d-android"><a class="x-go" href="{{ ffx }}">{{ T.android }}</a><a class="x-or x-send" href="{{ mail }}" data-url="{{ page_url }}" data-t="{{ T.mail }}">{{ T.send }}</a></p>
    <p class="d-ios"><a class="x-go x-send" href="{{ mail }}" data-url="{{ page_url }}" data-t="{{ T.mail }}">{{ T.send }}</a><a class="x-or" href="{{ guides }}">{{ T.apps }}</a></p>
-   <p class="x-fine d-pc">{{ T.fine }}</p><p class="x-fine d-ff">{{ T.fine }}</p><p class="x-fine d-android">{{ T.n_android }}</p><p class="x-fine d-ios">{{ T.n_ios }}</p>
+   <p class="x-fine d-pc">{{ T.fine }}{% if lag %}<br>{{ lag }}{% endif %}</p><p class="x-fine d-ff">{{ T.fine }}</p><p class="x-fine d-android">{{ T.n_android }}</p><p class="x-fine d-ios">{{ T.n_ios }}</p>
   </div>{% endmacro %}{{ cta() }}
  </div>
  <div class="x-demo">

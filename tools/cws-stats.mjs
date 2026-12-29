@@ -32,7 +32,7 @@ let token;
 try { token = await googleToken(['https://www.googleapis.com/auth/chromewebstore.readonly', 'https://www.googleapis.com/auth/webmasters.readonly']); }
 catch (e) { fs.writeFileSync(OUT, `⚠️ Статистика магазина: Google не пустил служебный аккаунт (${e.message.slice(0, 150)}). Напиши Claude «глянь статистику магазина».`); console.log(e.message); process.exit(0); }
 
-const alerts = [], week = [];
+const alerts = [], week = [], versions = {};
 for (const it of items) {
   const name = `publishers/${PUB}/items/${it.id}`;
   // статус: предупреждение или снятие
@@ -40,6 +40,15 @@ for (const it of items) {
     const s = await gget(`${API}/${name}:fetchStatus`, token);
     const flags = JSON.stringify(s);
     if (/"warned"\s*:\s*true|"takenDown"\s*:\s*true/i.test(flags)) alerts.push(`🚨 ${it.name}: магазин пометил расширение (${/takenDown"\s*:\s*true/i.test(flags) ? 'СНЯТО' : 'предупреждение'}). Срочно глянь почту и кабинет.`);
+    // 29.12.2026: какая версия на самом деле живая и что с отправленной (раньше записывали со слов и ошиблись на 1.6.0)
+    const ver = (x) => x?.distributionChannels?.[0]?.crxVersion || '';
+    const live = ver(s.publishedItemRevisionStatus), sub = s.submittedItemRevisionStatus || {}, was = state.items[it.name]?.version;
+    if (live) {
+      if (was && was !== live) { alerts.push(`✅ ${it.name}: в Chrome вышла версия ${live} (была ${was}).`); fs.writeFileSync(path.join(ROOT, 'out', 'rebuild'), live); }
+      versions[it.name] = live;
+    }
+    if (sub.state === 'REJECTED') alerts.push(`🚨 ${it.name}: Chrome отклонил версию ${ver(sub)}. Причина в письме от магазина, пришли её Claude.`);
+    if (sub.state === 'STAGED') alerts.push(`👉 ${it.name}: Chrome одобрил ${ver(sub)}, но ждёт твоей кнопки «Опубликовать» в кабинете.`);
   } catch (e) { console.log(`${it.name} статус: ${e.message}`); }
   // новые отзывы
   try {
@@ -65,7 +74,7 @@ for (const it of items) {
     const last = rows[rows.length - 1], wk = rows.slice(-7);
     const sum = (k) => wk.reduce((a, x) => a + (x.v[k] || 0), 0);
     const u = last.v['users-7d'] || 0;
-    state.items[it.name] = { date: ds(last.date), users_7d: u };
+    state.items[it.name] = { ...state.items[it.name], date: ds(last.date), users_7d: u };
     const inst = sum('installs'), un = sum('uninstalls');
     const prevU = rows.length > 7 ? rows[rows.length - 8].v['users-7d'] || 0 : 0;
     const churn = prevU ? Math.max(0, Math.round(((prevU + inst - u) / prevU) * 100)) : null;
@@ -89,6 +98,7 @@ if (WEEK) for (const site of GSC_SITES) {
 }
 
 state.seenReviews = [...seen].slice(-2000);
+for (const [n, v] of Object.entries(versions)) state.items[n] = { ...state.items[n], version: v };   // живая версия видна и на странице магазина
 fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n');
 let txt = alerts.join('\n');
 if (WEEK && week.length) txt += `${txt ? '\n\n' : ''}📊 Chrome за неделю:\n${week.join('\n')}${gsc ? `\n\n${gsc}` : ''}`;
