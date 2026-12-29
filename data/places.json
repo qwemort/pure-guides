@@ -89,7 +89,9 @@
    "uk": "Бразилія",
    "ru": "Бразилия",
    "pl": "Brazylia",
-   "pt-BR": "Brasil"
+   "pt-BR": "Brasil",
+   "fr": "Brésil",
+   "es": "Brasil"
   },
   "Bulgaria": {
    "uk": "Болгарія",
@@ -203,7 +205,9 @@
    "uk": "Європа",
    "ru": "Европа",
    "pl": "Europa",
-   "pt-BR": "Europa"
+   "pt-BR": "Europa",
+   "fr": "Europe",
+   "es": "Europa"
   },
   "Finland": {
    "uk": "Фінляндія",
@@ -215,7 +219,9 @@
    "uk": "Франція",
    "ru": "Франция",
    "pl": "Francja",
-   "pt-BR": "França"
+   "pt-BR": "França",
+   "fr": "France",
+   "es": "Francia"
   },
   "Georgia": {
    "uk": "Грузія",
@@ -227,7 +233,9 @@
    "uk": "Німеччина",
    "ru": "Германия",
    "pl": "Niemcy",
-   "pt-BR": "Alemanha"
+   "pt-BR": "Alemanha",
+   "fr": "Allemagne",
+   "es": "Alemania"
   },
   "Greece": {
    "uk": "Греція",
@@ -269,7 +277,9 @@
    "uk": "Індія",
    "ru": "Индия",
    "pl": "Indie",
-   "pt-BR": "Índia"
+   "pt-BR": "Índia",
+   "fr": "Inde",
+   "es": "India"
   },
   "Indonesia": {
    "uk": "Індонезія",
@@ -347,7 +357,9 @@
    "uk": "Лондон",
    "ru": "Лондон",
    "pl": "Londyn",
-   "pt-BR": "Londres"
+   "pt-BR": "Londres",
+   "fr": "Londres",
+   "es": "Londres"
   },
   "Los Angeles": {
    "uk": "Лос-Анджелес",
@@ -623,7 +635,9 @@
    "uk": "Іспанія",
    "ru": "Испания",
    "pl": "Hiszpania",
-   "pt-BR": "Espanha"
+   "pt-BR": "Espanha",
+   "fr": "Espagne",
+   "es": "España"
   },
   "Sri Lanka": {
    "uk": "Шрі-Ланка",
@@ -743,13 +757,17 @@
    "uk": "Британія",
    "ru": "Великобритания",
    "pl": "Wielka Brytania",
-   "pt-BR": "Reino Unido"
+   "pt-BR": "Reino Unido",
+   "fr": "Royaume-Uni",
+   "es": "Reino Unido"
   },
   "United States": {
    "uk": "США",
    "ru": "США",
    "pl": "USA",
-   "pt-BR": "EUA"
+   "pt-BR": "EUA",
+   "fr": "États-Unis",
+   "es": "Estados Unidos"
   },
   "United States and United Kingdom": {
    "uk": "США й Британія",

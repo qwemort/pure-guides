@@ -284,6 +284,7 @@ main.ms-pg{max-width:1320px;padding:24px 32px 64px}
 .ms-title>.ms-top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:4px 40px;align-items:end}
 .ms-title>.ms-top .t-kicker{grid-column:1/-1}
 .ms-title>.ms-top h1{grid-column:1;grid-row:2/4;max-width:none;margin:0}
+:lang(es) .ms-title>.ms-top h1,:lang(fr) .ms-title>.ms-top h1,:lang(pt) .ms-title>.ms-top h1,:lang(pl) .ms-title>.ms-top h1{padding-top:.14em}   /* 29.12: знак над Ó, É наезжал на надзаголовок */
 .ms-title>.ms-top .t-lead{grid-column:2;margin:0;max-width:none}
 .ms-title>.ms-top .ms-checked{grid-column:2;margin:0}
 .ms-title>.ms-top .ms-cr-ans{grid-column:2}

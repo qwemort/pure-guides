@@ -19,7 +19,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { checkText, forbiddenPhrases, gemini, loadJson, norm, PLOT_STRICT } from './lib/spoiler-guard.mjs';
-import { median, viewsOf, oneLine, isOurTopic, lenientJson, tooSimilar, lenBucket, effects, rankCorr, warsawISO, warsawHM, pickSlot, forecast, hidden, pollOk } from './lib/brain.mjs';
+import { median, viewsOf, oneLine, isOurTopic, lenientJson, tooSimilar, lenBucket, effects, rankCorr, warsawISO, warsawHM, pickSlot, forecast, hidden, pollOk, episodeFact } from './lib/brain.mjs';
 import { freshEvents, loudness } from './lib/events.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -85,16 +85,18 @@ function learn() {
 
 // ---------- темы: известные тайтлы и правда о них на сегодня
 function subjects() {
-  const S = [];
+  const S = [], EPS = loadJson(path.join(ROOT, 'data', 'episodes.json'), {}).titles || {};
   for (const [slug, f] of Object.entries(B.famous)) {
     const t = title(slug); if (!t) continue;
     const d = t.release?.date && t.release.status === 'confirmed' ? days(t.release.date) : null;
     const w = t.intel?.weekly;
-    const ep = w && w.official_day === WD[new Date(TODAY).getUTCDay()] && !(w.break_until && days(w.break_until) > 0) && (d === null || d <= 0) && t.media !== 'games';
+    const run = ['tv', 'anime'].includes(t.media) ? episodeFact(EPS[slug], TODAY) : null;   // 29.12: точное расписание главнее «каждое воскресенье»
+    const ep = !run && !(EPS[slug]?.eps?.length) && w && w.official_day === WD[new Date(TODAY).getUTCDay()] && !(w.break_until && days(w.break_until) > 0) && (d === null || d <= 0) && t.media !== 'games';
     const facts = [`«${f.say}» (${MEDIA[t.media]})`]; let heat = 0;
     if (d !== null && d > 0 && d <= 30) { facts.push(d === 1 ? 'виходить завтра' : `виходить через ${d} дн., ${t.release.date.slice(8)}.${t.release.date.slice(5, 7)}`); heat = d <= 7 ? 1 : 0.6; }
     else if (d === 0) { facts.push('виходить сьогодні'); heat = 1.1; }
     else if (d !== null && d < 0 && d >= -45) { facts.push(`вже вийшов ${-d} дн. тому (${t.release.date.slice(8)}.${t.release.date.slice(5, 7)}), багато хто ще не дивився, спойлери всюди`); heat = d >= -21 ? 0.9 : 0.6; }
+    if (run) { facts.push(run.text); heat = Math.max(heat, 0.6) + (run.fresh ? 0.3 : 0); }
     if (ep) { facts.push(`${t.media === 'anime' ? 'сьогодні новий випуск' : 'сьогодні нова серія'}`); heat += 0.2; }
     if (f.forever) { facts.push(f.forever); heat = Math.max(heat, 0.35); }
     if (heat) S.push({ slug, t, say: f.say, topic: f.topic || B.topics[t.media]?.uk, facts: facts.join('; '), heat, d });

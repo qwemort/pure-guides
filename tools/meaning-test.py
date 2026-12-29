@@ -89,6 +89,33 @@ if not any(x.startswith('R23w') and 'Atlantis' in x for x in w) or PLm.loc('Atla
 b, _, _ = run({**CLEAN, '/': pg('<section class="hm-a"><div>новая разметка без таблицы</div></section>')}, CLEAN_T)
 if not any(x.startswith('R24') for x in b):
     fail += 1; print('✗ R24 не заметил, что проверка ослепла (главная без строк)')
-total = len(BAD) + len(BAD_T) + 3
+# 29.12.2026: «всё чисто» у сериала считается от последней объявленной серии, а не от первой (Гарри Поттер показывал 15 января при финале 7 февраля)
+import forecast as FC, episodes as EPS, copy  # noqa: E402
+from datetime import datetime as _dt, timezone as _tz, date as _date
+ts = lambda s: int(_dt.fromisoformat(s + '+00:00').timestamp())
+WEEK = [[i + 1, ts(d + 'T01:00:00')] for i, d in enumerate(['2026-12-26', '2026-12-26', '2027-01-04', '2027-01-11', '2027-01-18', '2027-01-25', '2027-02-01', '2027-02-08'])]
+keep = EPS._cache.get('d')
+def clear_of(eps, media='tv', rel='2026-12-25', src='tvmaze', clear='2027-01-15'):
+    EPS._cache['d'] = {'titles': {'x': {'src': src, 'eps': eps}} if eps else {}}
+    t = {'slug': 'x', 'media': media, 'release': {'date': rel}, 'intel': {'threat': {**TH, 'all_clear': clear}, 'facts': []}}
+    FC.clear_after_last(t); FC.clear_after_last(t)
+    return t['intel']['threat']['all_clear']
+SER = [('сериал раз в неделю: 3 недели после финала', clear_of(WEEK), '2027-02-28'),
+       ('все серии сразу: дата не меняется', clear_of([[i, ts('2026-12-25T12:00:00')] for i in range(1, 9)]), '2027-01-15'),
+       ('серии прошлого сезона не двигают дату', clear_of([[i, ts(f'2025-03-0{i}T12:00:00')] for i in range(1, 9)]), '2027-01-15'),
+       ('фильм не трогаем', clear_of(WEEK, media='movies'), '2027-01-15'), ('нет расписания', clear_of(None), '2027-01-15'),
+       ('даты выхода нет, серии от прогноза', clear_of(WEEK, rel=None), '2027-02-28')]
+hp = {'slug': 'x', 'media': 'tv', 'air_day': {'fr': 'monday'}, 'release': {'date': '2026-12-25'},
+      'intel': {'threat': {'first_out': '2026-12-16'}, 'weekly': {'official_day': 'sunday', 'platform': 'HBO Max', 'sources': []}}}
+EPS._cache['d'] = {'titles': {'x': {'src': 'tvmaze', 'eps': WEEK}}}
+off = lambda lang, d: FC.weekly_html(hp, lang, _date.fromisoformat(d))
+SER += [('США: воскресенье 3 января', 'd-official' in off('en', '2026-12-29'), True), ('США: неделя 21-27 декабря, в воскресенье серии нет', 'd-official' in off('en', '2026-12-26'), False), ('Франция: 28 декабря серии нет', 'd-official' in off('fr', '2026-12-29'), False),
+        ('Франция: понедельник 4 января', 'd-official' in off('fr', '2027-01-05'), True), ('после финала блока недели нет', off('en', '2027-02-09'), '')]
+if keep is None: EPS._cache.pop('d', None)
+else: EPS._cache['d'] = keep
+for what, got, want in SER:
+    if got != want:
+        fail += 1; print(f'✗ {what}: вышло {got}, надо {want}')
+total = len(BAD) + len(BAD_T) + 3 + len(SER)
 print(f'проверки смысла: {total - fail}/{total} случаев как надо')
 sys.exit(1 if fail else 0)

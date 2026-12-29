@@ -28,7 +28,7 @@
   "wikidata": null,
   "checked": null,
   "published": "2026-11-18",
-  "modified": "2026-11-18",
+  "modified": "2026-12-29",
   "words": {
     "en": {
       "basic": [
@@ -273,17 +273,21 @@
       "kicker": "SERIES · HBO · {date}",
       "cover_tag": "SERIES · {date}",
       "keep_val": "Whole season",
-      "desc": "The Harry Potter series starts on HBO {D}. You may know the book, but not what the show changes. Words to mute on X, Threads and TikTok, and what no filter catches.",
-      "lead": "Season 1 adapts Philosopher's Stone. The book is old news, so the real spoilers are what the show changes, cuts and adds, and they will follow every episode.",
+      "desc": "The Harry Potter series is on HBO, with a new episode every Sunday until February 7. Words to mute on X, Threads and TikTok, and what no filter catches.",
+      "lead": "Season 1 adapts Philosopher's Stone. The book is old news, so the real spoilers are what the show changes, cuts and adds, and they come back after every Sunday episode until the finale on February 7, 2027.",
       "why_h": "Everyone knows the book, not the show",
-      "why": "<p>The story is from 1997, so spoilers here are different: new scenes, changed endings of episodes, cut characters and casting surprises. Those show up in reaction videos, memes and \"book vs show\" threads within hours of each episode.</p><p>Leaks from screenings can appear a few days before {D0}. Do not mute plain \"Harry Potter\": it also hides the films, games and everything else in the franchise.</p>",
+      "why": "<p>The story is from 1997, so spoilers here are different: new scenes, changed endings of episodes, cut characters and casting surprises. Those show up in reaction videos, memes and \"book vs show\" threads within hours of each episode.</p><p>The first two episodes came out on {D}, and the rest follow one a week. Clips and recaps peak on Sunday night and on Monday. Do not mute plain \"Harry Potter\": it also hides the films, games and everything else in the franchise.</p>",
       "unknown": "What the show changes cannot be predicted from the book.",
       "demo": "Harry Potter episode 1: the big change from the book",
       "cover_line": "Episode 1",
       "faq": [
         [
-          "When does the Harry Potter series start?",
-          "The first season premieres on HBO and HBO Max on {D}."
+          "When do new Harry Potter episodes come out?",
+          "Episodes 1 and 2 came out on December 25, 2026. The rest come out one a week, on Sundays at 8 pm ET on HBO and HBO Max: January 3, 10, 17, 24 and 31. The finale, episode 8, is on February 7, 2027. In the UK that is 1 am on Monday."
+        ],
+        [
+          "When is it safe to unmute Harry Potter?",
+          "As soon as you have seen the latest episode, until the next Sunday. For the whole season, about three weeks after the finale: around February 28, 2027."
         ],
         [
           "What can be spoiled if I read the book?",
@@ -304,17 +308,21 @@
       "kicker": "СЕРИАЛ · HBO · {date}",
       "cover_tag": "СЕРИАЛ · {date}",
       "keep_val": "Весь сезон",
-      "desc": "Сериал «Гарри Поттер» стартует на HBO {D}. Книгу ты, может, и знаешь, а вот что поменяет сериал, нет. Какие слова скрыть в X, Threads и TikTok и что не ловит ни один фильтр.",
-      "lead": "Первый сезон снят по «Философскому камню». Книга давно известна, поэтому настоящие спойлеры тут в том, что сериал меняет, вырезает и добавляет, и они будут после каждой серии.",
+      "desc": "Сериал «Гарри Поттер» уже идёт на HBO, новая серия каждое воскресенье до 7 февраля. Какие слова скрыть в X, Threads и TikTok и что не ловит ни один фильтр.",
+      "lead": "Первый сезон снят по «Философскому камню». Книга давно известна, поэтому настоящие спойлеры тут в том, что сериал меняет, вырезает и добавляет. Они приходят после каждой воскресной серии, до финала 7 февраля 2027.",
       "why_h": "Книгу знают все, сериал никто",
-      "why": "<p>Истории почти тридцать лет, так что спойлеры тут другие: новые сцены, иначе закончившиеся серии, вырезанные персонажи и сюрпризы в касте. Всё это появляется в реакциях, мемах и разборах «книга против сериала» через несколько часов после каждой серии.</p><p>Утечки с показов могут появиться за несколько дней до {D0}. Не скрывай просто «Гарри Поттер»: пропадут и фильмы, и игры, и всё остальное во франшизе.</p>",
+      "why": "<p>Истории почти тридцать лет, так что спойлеры тут другие: новые сцены, иначе закончившиеся серии, вырезанные персонажи и сюрпризы в касте. Всё это появляется в реакциях, мемах и разборах «книга против сериала» через несколько часов после каждой серии.</p><p>Первые две серии вышли {D}, остальные идут по одной в неделю. Больше всего отрывков и пересказов в ночь на понедельник и в понедельник. Не скрывай просто «Гарри Поттер»: пропадут и фильмы, и игры, и всё остальное во франшизе.</p>",
       "unknown": "Что поменяет сериал, по книге не угадать.",
       "demo": "Гарри Поттер, 1 серия: главное отличие от книги",
       "cover_line": "1 серия",
       "faq": [
         [
-          "Когда выходит сериал «Гарри Поттер»?",
-          "Премьера первого сезона на HBO и HBO Max {D}."
+          "Когда выходят новые серии «Гарри Поттера»?",
+          "Первые две серии вышли 25 декабря 2026. Дальше по одной в неделю, по воскресеньям вечером по времени США, на HBO и HBO Max: 3, 10, 17, 24 и 31 января, финал (8 серия) 7 февраля 2027. В Европе это уже ночь на понедельник."
+        ],
+        [
+          "Когда можно снова не бояться спойлеров?",
+          "До следующего воскресенья можно, как только посмотришь свежую серию. За весь сезон: примерно через три недели после финала, около 28 февраля 2027."
         ],
         [
           "Что можно проспойлерить, если я читал книгу?",
@@ -335,17 +343,21 @@
       "kicker": "СЕРІАЛ · HBO · {date}",
       "cover_tag": "СЕРІАЛ · {date}",
       "keep_val": "Увесь сезон",
-      "desc": "Серіал «Гаррі Поттер» стартує на HBO {D}. Книжку ти, можливо, знаєш, а от що змінить серіал, ні. Які слова приховати в X, Threads і TikTok і чого не ловить жоден фільтр.",
-      "lead": "Перший сезон знято за «Філософським каменем». Книжка давно відома, тож справжні спойлери тут у тому, що серіал змінює, вирізає й додає, і вони будуть після кожної серії.",
+      "desc": "Серіал «Гаррі Поттер» уже йде на HBO, нова серія щонеділі до 7 лютого. Які слова приховати в X, Threads і TikTok і чого не ловить жоден фільтр.",
+      "lead": "Перший сезон знято за «Філософським каменем». Книжка давно відома, тож справжні спойлери тут у тому, що серіал змінює, вирізає й додає. Вони приходять після кожної недільної серії, до фіналу 7 лютого 2027.",
       "why_h": "Книжку знають усі, серіал ніхто",
-      "why": "<p>Історії майже тридцять років, тож спойлери тут інші: нові сцени, інакше завершені серії, вирізані персонажі й сюрпризи в акторському складі. Усе це з'являється в реакціях, мемах і розборах «книжка проти серіалу» за кілька годин після кожної серії.</p><p>Витоки з показів можуть з'явитися за кілька днів до {D0}. Не приховуй просто «Гаррі Поттер»: зникнуть і фільми, і ігри, і все інше у франшизі.</p>",
+      "why": "<p>Історії майже тридцять років, тож спойлери тут інші: нові сцени, інакше завершені серії, вирізані персонажі й сюрпризи в акторському складі. Усе це з'являється в реакціях, мемах і розборах «книжка проти серіалу» за кілька годин після кожної серії.</p><p>Перші дві серії вийшли {D}, решта йде по одній на тиждень. Найбільше уривків і переказів у ніч на понеділок і в понеділок. Не приховуй просто «Гаррі Поттер»: зникнуть і фільми, і ігри, і все інше у франшизі.</p>",
       "unknown": "Що змінить серіал, за книжкою не вгадати.",
       "demo": "Гаррі Поттер, 1 серія: головна відмінність від книжки",
       "cover_line": "1 серія",
       "faq": [
         [
-          "Коли виходить серіал «Гаррі Поттер»?",
-          "Прем'єра першого сезону на HBO і HBO Max {D}."
+          "Коли виходять нові серії «Гаррі Поттера»?",
+          "Перші дві серії вийшли 25 грудня 2026. Далі по одній на тиждень, у неділю ввечері за часом США, на HBO і HBO Max: 3, 10, 17, 24 і 31 січня, фінал (8 серія) 7 лютого 2027. За Києвом це вже ніч на понеділок."
+        ],
+        [
+          "Коли можна знову не боятися спойлерів?",
+          "До наступної неділі можна, щойно подивишся свіжу серію. За весь сезон: приблизно через три тижні після фіналу, близько 28 лютого 2027."
         ],
         [
           "Що можна проспойлерити, якщо я читав книжку?",
@@ -366,17 +378,21 @@
       "kicker": "SERIAL · HBO · {date}",
       "cover_tag": "SERIAL · {date}",
       "keep_val": "Cały sezon",
-      "desc": "Serial „Harry Potter” startuje w HBO {D}. Książkę możesz znać, ale nie to, co zmieni serial. Jakie słowa wyciszyć na X, Threads i TikToku i czego nie złapie żaden filtr.",
-      "lead": "Pierwszy sezon to „Kamień filozoficzny”. Książka to stara historia, więc prawdziwe spoilery to zmiany, cięcia i dodatki serialu, a pojawią się po każdym odcinku.",
+      "desc": "Serial „Harry Potter” jest już w HBO, nowy odcinek co tydzień do 8 lutego. Jakie słowa wyciszyć na X, Threads i TikToku i czego nie złapie żaden filtr.",
+      "lead": "Pierwszy sezon to „Kamień filozoficzny”. Książka to stara historia, więc prawdziwe spoilery to zmiany, cięcia i dodatki serialu. Wracają po każdym nowym odcinku, aż do finału 8 lutego 2027 (w USA 7 lutego wieczorem).",
       "why_h": "Książkę zna każdy, serialu nikt",
-      "why": "<p>Historia ma prawie trzydzieści lat, więc spoilery są tu inne: nowe sceny, inaczej zakończone odcinki, wycięte postacie i niespodzianki w obsadzie. Trafiają do reakcji, memów i porównań „książka kontra serial” kilka godzin po każdym odcinku.</p><p>Przecieki z pokazów mogą się pojawić kilka dni przed {D0}. Nie wyciszaj samego „Harry Potter”: znikną też filmy, gry i cała reszta serii.</p>",
+      "why": "<p>Historia ma prawie trzydzieści lat, więc spoilery są tu inne: nowe sceny, inaczej zakończone odcinki, wycięte postacie i niespodzianki w obsadzie. Trafiają do reakcji, memów i porównań „książka kontra serial” kilka godzin po każdym odcinku.</p><p>Dwa pierwsze odcinki wyszły {D}, reszta pojawia się po jednym na tydzień. Najwięcej klipów i streszczeń jest w nocy z niedzieli na poniedziałek i w poniedziałek. Nie wyciszaj samego „Harry Potter”: znikną też filmy, gry i cała reszta serii.</p>",
       "unknown": "Tego, co zmieni serial, nie da się odgadnąć z książki.",
       "demo": "Harry Potter, odcinek 1: największa zmiana względem książki",
       "cover_line": "Odcinek 1",
       "faq": [
         [
-          "Kiedy startuje serial „Harry Potter”?",
-          "Premiera pierwszego sezonu w HBO i HBO Max {D}."
+          "Kiedy wychodzą nowe odcinki serialu „Harry Potter”?",
+          "Odcinki 1 i 2 wyszły 25 grudnia 2026. Kolejne są co tydzień w HBO Max, w Polsce w nocy z niedzieli na poniedziałek o 2:00: 4, 11, 18 i 25 stycznia oraz 1 lutego. Finał, odcinek 8, jest 8 lutego 2027."
+        ],
+        [
+          "Kiedy znowu będzie bezpiecznie?",
+          "Do następnej niedzieli: gdy tylko obejrzysz najnowszy odcinek. Dla całego sezonu: około trzy tygodnie po finale, czyli mniej więcej 28 lutego 2027."
         ],
         [
           "Co można zaspoilerować, jeśli czytałem książkę?",
@@ -428,17 +444,21 @@
       "kicker": "SÉRIE · HBO · {date}",
       "cover_tag": "SÉRIE · {date}",
       "keep_val": "Toute la saison",
-      "desc": "La série Harry Potter démarre sur HBO le {D}. Vous connaissez peut-être le livre, pas ce que la série change. Les mots à masquer sur X, Threads et TikTok, et ce qu'aucun filtre n'attrape.",
-      "lead": "La saison 1 adapte L'École des sorciers. Le livre est connu, donc les vrais spoilers sont ce que la série change, coupe et ajoute, et ils suivront chaque épisode.",
+      "desc": "La série Harry Potter est sur HBO Max, avec un nouvel épisode chaque semaine jusqu'au 8 février. Les mots à masquer sur X, Threads et TikTok, et ce qu'aucun filtre n'attrape.",
+      "lead": "La saison 1 adapte L'École des sorciers. Le livre est connu, donc les vrais spoilers sont ce que la série change, coupe et ajoute. Ils reviennent après chaque épisode, jusqu'au final du 8 février 2027 (le 7 au soir aux États-Unis).",
       "why_h": "Tout le monde connaît le livre, pas la série",
-      "why": "<p>L'histoire a presque trente ans, donc les spoilers sont d'un autre genre : nouvelles scènes, fins d'épisode modifiées, personnages coupés et surprises de casting. On les retrouve dans les réactions, les mèmes et les fils « livre contre série » quelques heures après chaque épisode.</p><p>Des fuites de projections peuvent sortir quelques jours avant le {D0}. Ne masquez pas simplement « Harry Potter » : cela cache aussi les films, les jeux et tout le reste de la saga.</p>",
+      "why": "<p>L'histoire a presque trente ans, donc les spoilers sont d'un autre genre : nouvelles scènes, fins d'épisode modifiées, personnages coupés et surprises de casting. On les retrouve dans les réactions, les mèmes et les fils « livre contre série » quelques heures après chaque épisode.</p><p>Les deux premiers épisodes sont sortis le {D}, la suite arrive au rythme d'un par semaine. Les extraits et les résumés se multiplient dans la nuit de dimanche à lundi et le lundi. Ne masquez pas simplement « Harry Potter » : cela cache aussi les films, les jeux et tout le reste de la saga.</p>",
       "unknown": "Ce que la série change ne se devine pas avec le livre.",
       "demo": "Harry Potter épisode 1 : le grand changement par rapport au livre",
       "cover_line": "Épisode 1",
       "faq": [
         [
-          "Quand démarre la série Harry Potter ?",
-          "La première saison démarre sur HBO et HBO Max le {D}."
+          "Quand sortent les nouveaux épisodes de la série Harry Potter ?",
+          "Les épisodes 1 et 2 sont sortis le 25 décembre 2026. Les suivants arrivent chaque semaine sur HBO Max, en France dans la nuit de dimanche à lundi à 2 h : les 4, 11, 18 et 25 janvier et le 1er février. Le final, l'épisode 8, est prévu le 8 février 2027."
+        ],
+        [
+          "Quand peut-on enlever les filtres ?",
+          "Jusqu'au dimanche suivant, dès que vous avez vu le dernier épisode sorti. Pour toute la saison, environ trois semaines après le final : vers le 28 février 2027."
         ],
         [
           "Qu'est-ce qui peut être spoilé si j'ai lu le livre ?",
@@ -459,17 +479,21 @@
       "kicker": "SERIE · HBO · {date}",
       "cover_tag": "SERIE · {date}",
       "keep_val": "Toda la temporada",
-      "desc": "La serie de Harry Potter empieza en HBO el {D}. Quizá conozcas el libro, pero no lo que cambia la serie. Qué palabras silenciar en X, Threads y TikTok, y qué no atrapa ningún filtro.",
-      "lead": "La temporada 1 adapta La piedra filosofal. El libro es conocido, así que los spoilers de verdad son lo que la serie cambia, quita y añade, y llegarán tras cada episodio.",
+      "desc": "La serie de Harry Potter ya está en HBO Max, con un episodio nuevo cada semana hasta el 7 de febrero. Qué palabras silenciar en X, Threads y TikTok, y qué no atrapa ningún filtro.",
+      "lead": "La temporada 1 adapta La piedra filosofal. El libro es conocido, así que los spoilers de verdad son lo que la serie cambia, quita y añade. Vuelven tras cada episodio del domingo, hasta el final del 7 de febrero de 2027.",
       "why_h": "Todos conocen el libro, nadie la serie",
-      "why": "<p>La historia tiene casi treinta años, así que aquí los spoilers son otros: escenas nuevas, finales de episodio distintos, personajes recortados y sorpresas del reparto. Aparecen en reacciones, memes e hilos de «libro contra serie» horas después de cada episodio.</p><p>Las filtraciones de pases pueden salir unos días antes del {D0}. No silencies solo «Harry Potter»: también ocultas las películas, los juegos y todo lo demás de la saga.</p>",
+      "why": "<p>La historia tiene casi treinta años, así que aquí los spoilers son otros: escenas nuevas, finales de episodio distintos, personajes recortados y sorpresas del reparto. Aparecen en reacciones, memes e hilos de «libro contra serie» horas después de cada episodio.</p><p>Los dos primeros episodios salieron el {D} y el resto llega a uno por semana. Los clips y resúmenes se disparan el domingo por la noche y el lunes. No silencies solo «Harry Potter»: también ocultas las películas, los juegos y todo lo demás de la saga.</p>",
       "unknown": "Lo que cambie la serie no se puede adivinar desde el libro.",
       "demo": "Harry Potter episodio 1: el gran cambio respecto al libro",
       "cover_line": "Episodio 1",
       "faq": [
         [
-          "¿Cuándo empieza la serie de Harry Potter?",
-          "La primera temporada se estrena en HBO y HBO Max el {D}."
+          "¿Cuándo salen los nuevos episodios de Harry Potter?",
+          "Los episodios 1 y 2 salieron el 25 de diciembre de 2026. El resto sale uno por semana en HBO Max, los domingos por la noche en América: 3, 10, 17, 24 y 31 de enero. El final, el episodio 8, es el 7 de febrero de 2027. En España es ya la madrugada del lunes, a las 2:00."
+        ],
+        [
+          "¿Cuándo puedo quitar los filtros de Harry Potter?",
+          "Hasta el domingo siguiente, en cuanto veas el último episodio. Para toda la temporada, unas tres semanas después del final: hacia el 28 de febrero de 2027."
         ],
         [
           "¿Qué me pueden destripar si leí el libro?",
@@ -521,17 +545,21 @@
       "kicker": "SÉRIE · HBO · {date}",
       "cover_tag": "SÉRIE · {date}",
       "keep_val": "A temporada toda",
-      "desc": "A série de Harry Potter estreia na HBO em {D}. Você pode conhecer o livro, mas não o que a série muda. Que palavras silenciar no X, Threads e TikTok e o que nenhum filtro pega.",
-      "lead": "A temporada 1 adapta A Pedra Filosofal. O livro todo mundo conhece, então os spoilers de verdade são o que a série muda, corta e acrescenta, e vão vir depois de cada episódio.",
+      "desc": "A série de Harry Potter já está na HBO, com um episódio novo todo domingo até 7 de fevereiro. Que palavras silenciar no X, Threads e TikTok e o que nenhum filtro pega.",
+      "lead": "A temporada 1 adapta A Pedra Filosofal. O livro todo mundo conhece, então os spoilers de verdade são o que a série muda, corta e acrescenta. Eles voltam depois de cada episódio de domingo, até o final em 7 de fevereiro de 2027.",
       "why_h": "Todo mundo conhece o livro, ninguém a série",
-      "why": "<p>A história tem quase trinta anos, então aqui os spoilers são outros: cenas novas, episódios que terminam diferente, personagens cortados e surpresas no elenco. Isso aparece em reacts, memes e threads de «livro vs série» poucas horas depois de cada episódio.</p><p>Vazamentos de exibições podem sair alguns dias antes de {D0}. Não silencie só «Harry Potter»: isso esconde os filmes, os jogos e todo o resto da franquia.</p>",
+      "why": "<p>A história tem quase trinta anos, então aqui os spoilers são outros: cenas novas, episódios que terminam diferente, personagens cortados e surpresas no elenco. Isso aparece em reacts, memes e threads de «livro vs série» poucas horas depois de cada episódio.</p><p>Os dois primeiros episódios saíram em {D}, e o resto sai um por semana. Cortes e resumos aparecem mais no domingo à noite e na segunda. Não silencie só «Harry Potter»: isso esconde os filmes, os jogos e todo o resto da franquia.</p>",
       "unknown": "O que a série vai mudar não dá para adivinhar pelo livro.",
       "demo": "Harry Potter episódio 1: a grande mudança em relação ao livro",
       "cover_line": "Episódio 1",
       "faq": [
         [
-          "Quando estreia a série de Harry Potter?",
-          "A primeira temporada estreia na HBO e na HBO Max em {D}."
+          "Quando saem os novos episódios de Harry Potter?",
+          "Os episódios 1 e 2 saíram em 25 de dezembro de 2026. Os outros saem um por semana, aos domingos às 22h (horário de Brasília), na HBO e na HBO Max: 3, 10, 17, 24 e 31 de janeiro. O final, episódio 8, é em 7 de fevereiro de 2027."
+        ],
+        [
+          "Quando dá para tirar os filtros de Harry Potter?",
+          "Até o próximo domingo, assim que você assistir ao episódio mais recente. Para a temporada toda, umas três semanas depois do final: por volta de 28 de fevereiro de 2027."
         ],
         [
           "O que podem me dar spoiler se eu li o livro?",
@@ -850,9 +878,15 @@
     }
   },
   "run": {
-    "state": "upcoming",
+    "state": "ongoing",
     "ended": null,
-    "source": "дата выхода на сайте",
-    "checked": "2026-12-03"
+    "source": "tvmaze.com",
+    "checked": "2026-12-29"
+  },
+  "air_day": {
+    "fr": "monday",
+    "pl": "monday",
+    "ru": "monday",
+    "uk": "monday"
   }
 }

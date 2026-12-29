@@ -8,6 +8,25 @@ export const lastOf = (p) => (p.history || [])[p.history?.length - 1] || {};
 export const viewsOf = (p) => lastOf(p).views || 0;
 export const oneLine = (s) => String(s || '').replace(/\s+/g, ' ').trim();
 
+// ---------- серии недели (29.12.2026, Антон: «б в да», волна Поттера). Только номер и день, без названий: они бывают спойлерами.
+// entry = data/episodes.json titles[slug]; today = 'ГГГГ-ММ-ДД'. → { text, fresh } или null, если сезон не идёт. День считаем по Киеву:
+// воскресный вечер в США у нас уже ночь на понедельник. Полдень UTC у TVmaze условный (часа нет) — тогда говорим просто «сьогодні».
+export function episodeFact(entry, today) {
+  const eps = entry?.eps; if (!eps?.length) return null;
+  const at = (s) => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Kiev', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(s * 1000)).map((x) => [x.type, x.value]));
+    return { day: `${p.year}-${p.month}-${p.day}`, night: s % 86400 !== 43200 && +p.hour < 7 }; };
+  const L = eps.map(([n, s]) => ({ n, ...at(s) })), next = new Date(Date.parse(today) + 864e5).toISOString().slice(0, 10), dm = (d) => `${d.slice(8)}.${d.slice(5, 7)}`;
+  const out = L.filter((e) => e.day <= today), wait = L.filter((e) => e.day > today);
+  const now = L.filter((e) => e.day === today).pop(), tonight = wait.find((e) => e.day === next && e.night);
+  if (!wait.length && !now) return null;
+  const f = [];
+  if (out.length && wait.length) f.push(`сезон зараз іде: вийшло серій ${out[out.length - 1].n}${entry.total ? ` з ${entry.total}, остання ${dm(L[L.length - 1].day)}` : ''}`);
+  if (now) f.push(now.night ? `цієї ночі вийшла серія ${now.n}` : `сьогодні виходить серія ${now.n}`);
+  if (tonight) f.push(`наступної ночі виходить серія ${tonight.n}`);
+  if (now && !wait.length && entry.total && now.n >= entry.total) f.push('це фінал сезону');
+  return f.length ? { text: f.join('; '), fresh: Boolean(now || tonight) } : null;
+}
+
 // ---------- какие посты считать «нашей темой» (монтаж и личное в примеры и среднее не идут)
 const OUR = /спойл|спойд|заспойл|(?<!\p{L})гта(?!\p{L})|gta|месник|avengers|гаррі|harry|дюн|серіал|фільм|розшир|аніме|кіно|титр|прем'єр|прем’єр/iu;
 const NOT_OUR = /монтаж|монту|(?<!\p{L})смм(?!\p{L})|smm|reels|вихідник|ugc|клієнт|індекс спойлер/iu;

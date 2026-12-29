@@ -1,6 +1,6 @@
 // Проверка «мозга» бота Threads без сети: node tools/test-brain.mjs
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
-import { lenientJson, tooSimilar, effects, rankCorr, warsawISO, warsawHM, pickSlot, forecast, hidden, pollOk, pollParam, topicOk, isOurTopic, median, oneLine } from './lib/brain.mjs';
+import { lenientJson, tooSimilar, effects, rankCorr, warsawISO, warsawHM, pickSlot, forecast, hidden, pollOk, pollParam, topicOk, isOurTopic, median, oneLine, episodeFact } from './lib/brain.mjs';
 import { pending, chosen, message, okReply } from './lib/replies.mjs';
 import { parseFeed, loudness } from './lib/events.mjs';
 import { splitLink } from './split-link.mjs';
@@ -14,6 +14,14 @@ t('json: мусор → null', lenientJson('вибач, не можу') === null
 const old = ['від якого фільму чи гри спойлер досі болить найбільше', 'друг, який вже подивився месників: я нічого не скажу'];
 t('повтор вопроса ловится', !!tooSimilar('від якого спойлера в інтернеті досі болить найбільше', old));
 t('новое не повтор', !tooSimilar('атака титанів закінчилась у 2023, а в коментах досі без спойлерів', old));
+// серии недели: Гарри Поттер, вечер воскресенья в США = ночь на понедельник в Киеве
+const HP = { total: 8, eps: ['2026-12-26', '2026-12-26', '2027-01-04', '2027-01-11', '2027-01-18', '2027-01-25', '2027-02-01', '2027-02-08'].map((d, i) => [i + 1, Date.parse(d + 'T01:00:00Z') / 1000]) };
+t('серии: между сериями', episodeFact(HP, '2026-12-29')?.text === 'сезон зараз іде: вийшло серій 2 з 8, остання 08.02' && !episodeFact(HP, '2026-12-29').fresh);
+t('серии: воскресенье', /наступної ночі виходить серія 3/.test(episodeFact(HP, '2027-01-03').text) && episodeFact(HP, '2027-01-03').fresh);
+t('серии: понедельник', /цієї ночі вийшла серія 3/.test(episodeFact(HP, '2027-01-04').text) && /вийшло серій 3 з 8/.test(episodeFact(HP, '2027-01-04').text));
+t('серии: финал', /це фінал сезону/.test(episodeFact(HP, '2027-02-08').text) && episodeFact(HP, '2027-02-09') === null);
+t('серии: условный полдень без «ночи»', episodeFact({ eps: [[1, Date.parse('2027-01-22T12:00:00Z') / 1000]] }, '2027-01-22').text === 'сьогодні виходить серія 1');
+t('серии: нет данных', episodeFact(undefined, '2027-01-04') === null && episodeFact({ eps: [] }, '2027-01-04') === null);
 // обучение
 const E = effects([{ f: 'a', views: 1000 }, { f: 'a', views: 900 }, { f: 'b', views: 20 }, { views: 5 }], 'f', 100);
 t('вес: сильное выше слабого', E.a.w > 0 && E.b.w < 0 && E.a.n === 2 && Object.keys(E).length === 2);

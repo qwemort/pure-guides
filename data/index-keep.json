@@ -1,5 +1,5 @@
 {
- "_": "26.12.2026: страницы тайтлов, открытые для Google (Search Console 27.11-24.12: был клик или 20+ показов). Остальные noindex,follow: для людей живут. Новые релизы на английском открываются сами (new_from). Правило: site/indexing.py",
+ "_": "26.12.2026: страницы тайтлов, открытые для Google (Search Console 27.11-24.12: был клик или 20+ показов). Остальные noindex,follow: для людей живут. Новые релизы на английском открываются сами (new_from). Правило: site/indexing.py 29.12.2026 (Антон: «б в да»): Гарри Поттер на pt-BR, fr, es.",
  "new_from": "2026-11-26",
  "keep": [
   "/anime/apothecary-diaries-movie/",
@@ -22,6 +22,8 @@
   "/anime/sakamoto-days/",
   "/anime/tokyo-revengers/",
   "/es/games/gta-6/",
+  "/es/tv/harry-potter-hbo-series/",
+  "/fr/tv/harry-potter-hbo-series/",
   "/games/gta-6/",
   "/games/professor-layton-new-world-of-steam/",
   "/it/games/gta-6/",
@@ -58,6 +60,7 @@
   "/pt-br/movies/dune-part-three/",
   "/pt-br/movies/hunger-games-sunrise-on-the-reaping/",
   "/pt-br/movies/you-can-see-everything/",
+  "/pt-br/tv/harry-potter-hbo-series/",
   "/pt-br/tv/percy-jackson/",
   "/pt-br/tv/the-chosen/",
   "/ru/anime/apothecary-diaries-movie/",
