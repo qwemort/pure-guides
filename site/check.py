@@ -68,6 +68,17 @@ def main():
     tmap = {f"/{t['media']}/{t['slug']}/": t for t in titles}
     vocab = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']
 
+    # R26 (29.12.2026): страница 404 есть и закрыта от поиска. Без неё Cloudflare на любой адрес отдаёт главную с кодом 200
+    for l in C['wave0']:
+        p404 = ('' if l == 'en' else '/' + l.lower()) + '/404.html'
+        if p404 not in pages or 'noindex' not in pages[p404][2].meta_robots: B('R26', f'{p404}: нет страницы 404 или она открыта для поиска')
+    # R27 (29.12.2026): громкие тайтлы с открытым окном спойлеров обязаны быть на главной («Месники» пропали на 8-й день после выхода)
+    import home22
+    for t in titles:
+        th = (t.get('intel') or {}).get('threat') or {}
+        if t['slug'] in home22.BIG and th.get('level') in ('leaking', 'everyone_knows') and '/' in pages:
+            main_part = pages['/'][1].split('<main', 1)[-1]
+            if f"/{t['media']}/{t['slug']}/" not in main_part.split('id="all"', 1)[0]: B('R27', f"{t['slug']}: спойлеры на пике, а на главной его нет")
     # R02 размер
     for f in DIST.rglob('*'):
         if f.is_file() and f.suffix == '.html' and f.stat().st_size > 1_500_000: B('R02', f'{f} больше 1,5 МБ')
@@ -83,7 +94,7 @@ def main():
             if bad in main_txt or bad in d.title or bad in d.h1: B('R03', f'{u}: «{bad}» в тексте')
         # R14 случайный noindex
         key0 = LANGP.sub('/', u)
-        if 'noindex' in d.meta_robots and key0 not in tmap and u not in ('/bye/', '/badge/'): B('R14', f'{u}: noindex в HTML')   # /bye/ (после удаления расширения) и /badge/ (плашка для OBS) закрыты нарочно
+        if 'noindex' in d.meta_robots and key0 not in tmap and u not in ('/bye/', '/badge/') and not u.endswith('/404.html'): B('R14', f'{u}: noindex в HTML')   # /bye/ (после удаления расширения) и /badge/ (плашка для OBS) закрыты нарочно
         # R11 canonical
         if d.canon != BASE + u: B('R11', f'{u}: canonical {d.canon}')
         # R11 hreflang в обе стороны

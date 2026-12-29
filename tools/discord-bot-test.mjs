@@ -47,7 +47,7 @@ const realVerify = crypto.subtle.verify.bind(crypto.subtle), realImport = crypto
 crypto.subtle.importKey = async () => ({}); crypto.subtle.verify = async () => true;
 const { onRequestPost } = await import('../functions/discord/interactions.js');
 const env = { DISCORD_BOT_TOKEN: 'x', ASSETS: { fetch: async () => ({ ok: true, json: async () => titles }) } };
-const send = async (i) => { const w = []; const r = await onRequestPost({ request: new Request('https://mutespoilers.com/discord/interactions', { method: 'POST', headers: { 'X-Signature-Ed25519': 'a'.repeat(128), 'X-Signature-Timestamp': '1' }, body: JSON.stringify(i) }), env, waitUntil: (p) => w.push(p) }); await Promise.all(w); return r.json(); };
+const send = async (i) => { const w = []; const r = await onRequestPost({ request: new Request('https://mutespoilers.com/discord/interactions', { method: 'POST', headers: { 'X-Signature-Ed25519': 'a'.repeat(128), 'X-Signature-Timestamp': String(Math.floor(Date.now() / 1000)) }, body: JSON.stringify(i) }), env, waitUntil: (p) => w.push(p) }); await Promise.all(w); return r.json(); };
 ok((await send({ type: 1 })).type === 1, 'PING');
 // правило модератора с тем же именем — не наше, не трогаем
 rules = [{ id: 'mod', name: 'MuteSpoilers', trigger_type: 1, creator_id: '42', trigger_metadata: { keyword_filter: ['badword'], allow_list: [] }, exempt_channels: [] }];
@@ -71,13 +71,13 @@ ok(!calls.some((c) => c[0] === 'TOUCHED-MOD'), 'правило модерато�
 const envEmpty = { ...env };
 open: {
   const w = []; const { onRequestPost: h } = await import('../functions/discord/interactions.js?empty');
-  const r = await h({ request: new Request('https://mutespoilers.com/discord/interactions', { method: 'POST', headers: { 'X-Signature-Ed25519': 'a'.repeat(128), 'X-Signature-Timestamp': '1' }, body: JSON.stringify({ type: 2, guild_id: 'g1', token: 't', data: { name: 'unprotect', options: [{ name: 'title', value: 'x' }] } }) }), env: { DISCORD_BOT_TOKEN: 'x', ASSETS: { fetch: async () => ({ ok: false }) } }, waitUntil: (p) => w.push(p) });
+  const r = await h({ request: new Request('https://mutespoilers.com/discord/interactions', { method: 'POST', headers: { 'X-Signature-Ed25519': 'a'.repeat(128), 'X-Signature-Timestamp': String(Math.floor(Date.now() / 1000)) }, body: JSON.stringify({ type: 2, guild_id: 'g1', token: 't', data: { name: 'unprotect', options: [{ name: 'title', value: 'x' }] } }) }), env: { DISCORD_BOT_TOKEN: 'x', ASSETS: { fetch: async () => ({ ok: false }) } }, waitUntil: (p) => w.push(p) });
   const j = await r.json(); ok(j.type === 4 && /updating/.test(j.data.content), 'список не загрузился — «попробуйте позже», правило не трогаем', j);
 }
 const dm = await send({ type: 2, token: 't', data: { name: 'protect', options: [] } });
 ok(dm.type === 4 && dm.data.flags === 64, 'в личке — подсказка добавить на сервер');
 crypto.subtle.verify = realVerify; crypto.subtle.importKey = realImport;
-const bad = await onRequestPost({ request: new Request('https://x/discord/interactions', { method: 'POST', headers: { 'X-Signature-Ed25519': 'a'.repeat(128), 'X-Signature-Timestamp': '1' }, body: '{"type":1}' }), env, waitUntil() {} });
+const bad = await onRequestPost({ request: new Request('https://x/discord/interactions', { method: 'POST', headers: { 'X-Signature-Ed25519': 'a'.repeat(128), 'X-Signature-Timestamp': String(Math.floor(Date.now() / 1000)) }, body: '{"type":1}' }), env, waitUntil() {} });
 ok(bad.status === 401, 'чужая подпись — отказ');
 console.log(fail ? `\nПРОВАЛ: ${fail}` : '\nDiscord-бот: все проверки прошли');
 process.exit(fail ? 1 : 0);

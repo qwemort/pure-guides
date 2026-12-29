@@ -78,7 +78,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: 46c19d640541b2912a55b2acacf1a94e
         run: |
           [ -n "$(cat out/new-titles-slugs.txt | tr -d ' ')" ] && [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -d dist ] || { echo "url=" >> "$GITHUB_OUTPUT"; exit 0; }
-          if npx -y wrangler@4 pages deploy dist --project-name mutespoilers --branch new-titles --commit-dirty=true > out/preview.txt 2>&1; then
+          if npx -y wrangler@4.177.0 pages deploy dist --project-name mutespoilers --branch new-titles --commit-dirty=true > out/preview.txt 2>&1; then
             echo "url=https://new-titles.mutespoilers.pages.dev" >> "$GITHUB_OUTPUT"
           else tail -5 out/preview.txt; echo "url=" >> "$GITHUB_OUTPUT"; fi
       - name: Вернуть рабочую копию как на сайте

@@ -1,0 +1,34 @@
+// Проверка формы /request/ и страницы /bye/ без сети: node tools/request-test.mjs (29.12.2026)
+import { onRequestPost } from '../functions/api/request.js';
+import * as D from '../functions/discord/interactions.js';
+let ok = 0, bad = 0; const t = (n, c) => { if (c) ok++; else { bad++; console.log('✗ ' + n); } };
+const store = new Map(); globalThis.caches = { default: { match: async (k) => (store.has(k.url) ? new Response(store.get(k.url)) : undefined), put: async (k, r) => { store.set(k.url, await r.text()); } } };
+let sent = [], turn = true, tg = true;
+globalThis.fetch = async (u, o) => { if (String(u).includes('siteverify')) return new Response(JSON.stringify({ success: turn })); sent.push(JSON.parse(o.body)); return new Response('{}', { status: tg ? 200 : 500 }); };
+const env = { TELEGRAM_BOT_TOKEN: 'x', TELEGRAM_CHAT_ID: '1', TURNSTILE_SECRET: 's' };
+const go = async (fields, { origin = 'https://mutespoilers.com', ip = '1.1.1.1', e = env, json = true, body, type } = {}) => { sent = []; const f = new FormData(); for (const [k, v] of Object.entries(fields)) f.append(k, v);
+  const h = { 'CF-Connecting-IP': ip }; if (origin) h.Origin = origin; if (json) h.Accept = 'application/json'; if (type) h['Content-Type'] = type;
+  return onRequestPost({ request: new Request('https://mutespoilers.com/api/request', { method: 'POST', headers: h, body: body ?? f }), env: e }); };
+const add = { kind: 'add', title: 'Fallout', message: 'please', lang: 'en', 'cf-turnstile-response': 'z' };
+t('заявка доходит', (await go(add)).status === 200 && sent[0].text.includes('Fallout'));
+t('без Origin нельзя', (await go(add, { origin: '' })).status === 403 && !sent.length);
+t('с чужого сайта нельзя', (await go(add, { origin: 'https://evil.com' })).status === 403 && !sent.length);
+t('похожий адрес нельзя', (await go(add, { origin: 'https://mutespoilers.com.evil.com' })).status === 403);
+turn = false; t('капча не пройдена', (await go(add, { ip: '2' })).status === 400 && !sent.length); turn = true;
+t('нет ключа капчи: не принимаем', (await go(add, { e: { ...env, TURNSTILE_SECRET: '' }, ip: '3' })).status === 503 && !sent.length);
+t('ловушка для ботов', (await go({ ...add, website: 'x' }, { ip: '4' })).status === 200 && !sent.length);
+t('без названия', (await go({ kind: 'add' }, { ip: '5' })).status === 400);
+t('огромное тело', (await go({ ...add, message: 'a'.repeat(30000) }, { ip: '6' })).status === 413 && !sent.length);
+t('мусор вместо формы', (await go({}, { ip: '7', body: 'zzz', type: 'text/plain' })).status === 400);
+t('длина режется', (await go({ ...add, title: 'б'.repeat(500) }, { ip: '8' })).status === 200 && sent[0].text.length < 1300);
+let last; for (let i = 0; i < 8; i++) last = await go(add, { ip: '9' }); t('частота заявок', last.status === 429 && !sent.length);
+t('причина удаления доходит', (await go({ kind: 'bye', reason: 'miss', lang: 'fr' }, { ip: '10' })).status === 200 && sent[0].text.includes('пропускал спойлеры') && sent[0].text.includes('fr'));
+t('чужой текст в причине нельзя', (await go({ kind: 'bye', reason: 'http://spam' }, { ip: '11' })).status === 400 && !sent.length);
+t('__proto__ в причине нельзя', (await go({ kind: 'bye', reason: 'constructor' }, { ip: '12' })).status === 400 && !sent.length);
+for (let i = 0; i < 4; i++) last = await go({ kind: 'bye', reason: 'much' }, { ip: '13' }); t('четвёртое нажатие не шлём', last.status === 200 && !sent.length);
+const r = await go({ kind: 'bye', reason: 'done', lang: 'xx' }, { ip: '14', json: false }); t('без скриптов: назад на /bye/', r.status === 303 && r.headers.get('location').endsWith('/bye/?ok=1') && sent[0].text.includes('язык: ?'));
+tg = false; t('Telegram молчит = честная ошибка', (await go({ kind: 'bye', reason: 'done' }, { ip: '15' })).status === 502); tg = true;
+// Discord: открытый адрес больше не ходит в Discord, старый запрос отклоняется
+sent = []; const g = await D.onRequestGet({ request: new Request('https://mutespoilers.com/discord/interactions?check=1'), env: { DISCORD_BOT_TOKEN: 'x' } }); t('?check=1 закрыт', g.status === 302 && !sent.length);
+const old = await D.onRequestPost({ request: new Request('https://x/', { method: 'POST', headers: { 'X-Signature-Ed25519': 'a'.repeat(128), 'X-Signature-Timestamp': '1700000000' }, body: '{"type":1}' }), env: {}, waitUntil() {} }); t('старая подпись отклонена', old.status === 401);
+console.log(`форма и Discord: ${ok} ок, ${bad} плохо`); process.exit(bad ? 1 : 0);
