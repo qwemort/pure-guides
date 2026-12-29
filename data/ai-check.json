@@ -1,0 +1,84 @@
+{
+ "_note": "Раз в месяц: называет ли ИИ нас в ответах на обычные вопросы (tools/ai-check.mjs). Ответы ИИ, а не факты.",
+ "runs": [
+  {
+   "date": "2026-12-29",
+   "answers": [
+    {
+     "lang": "en",
+     "q": "What is the best browser extension to block spoilers on YouTube and Reddit?",
+     "search": false,
+     "us": false,
+     "cited": false,
+     "rivals": [
+      "Spoiler Protection",
+      "Unhook / BlockTube"
+     ],
+     "about": "",
+     "sites": []
+    },
+    {
+     "lang": "en",
+     "q": "Is there a free spoiler blocker for Chrome with ready lists for new movies, shows and games?",
+     "search": false,
+     "us": false,
+     "cited": false,
+     "rivals": [
+      "Spoiler Protection",
+      "Unspoiler"
+     ],
+     "about": "",
+     "sites": []
+    },
+    {
+     "lang": "en",
+     "q": "Which words should I mute to avoid Harry Potter HBO series spoilers?",
+     "search": false,
+     "us": false,
+     "cited": false,
+     "rivals": [],
+     "about": "",
+     "sites": []
+    },
+    {
+     "lang": "en",
+     "q": "Spoiler blocker extension that does not collect data",
+     "search": false,
+     "us": false,
+     "cited": false,
+     "rivals": [
+      "Spoiler Protection",
+      "Hide Spoilers"
+     ],
+     "about": "",
+     "sites": []
+    },
+    {
+     "lang": "ru",
+     "q": "Какое расширение для браузера скрывает спойлеры на YouTube?",
+     "search": false,
+     "us": false,
+     "cited": false,
+     "rivals": [
+      "Unhook / BlockTube"
+     ],
+     "about": "",
+     "sites": []
+    },
+    {
+     "lang": "pt-BR",
+     "q": "Qual extensão bloqueia spoilers no YouTube e no Reddit?",
+     "search": false,
+     "us": false,
+     "cited": false,
+     "rivals": [
+      "Spoiler Protection",
+      "Unspoiler"
+     ],
+     "about": "",
+     "sites": []
+    }
+   ]
+  }
+ ]
+}
