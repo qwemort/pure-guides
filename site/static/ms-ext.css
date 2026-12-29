@@ -1,0 +1,82 @@
+/* Страница /extension/ с 1.6.0 (29.12.2026, Антон: «1 да делай»). Цвета как в магазине: красный MUTE, жёлтый, тёмный. Проба работает на настоящем коде плашки (ms-plate.js). */
+.x-pg{--red:#FF3B1F;--red-ink:#1C0502;--sig-ink:#0D1117;display:grid;gap:24px;overflow-x:clip}
+/* какая кнопка кому: pc по умолчанию, остальное ставит скрипт в <head> */
+.x-cta .d-ff,.x-cta .d-android,.x-cta .d-ios{display:none}
+[data-dev=ff] .x-cta .d-pc,[data-dev=android] .x-cta .d-pc,[data-dev=ios] .x-cta .d-pc{display:none}
+[data-dev=ff] .x-cta .d-ff,[data-dev=android] .x-cta .d-android,[data-dev=ios] .x-cta .d-ios{display:flex}
+.x-cta p{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:0}
+.x-go{background:var(--signal);color:var(--on-signal);font-weight:700;font-size:18px;line-height:1.2;padding:16px 24px;border-radius:4px;text-decoration:none;transition:transform 120ms var(--ease)}
+.x-go:hover{transform:translateY(-2px)}
+.x-or{color:var(--text);font-weight:600;padding:12px 0;text-underline-offset:4px}
+.x-go:focus-visible,.x-or:focus-visible,.x-card:focus-visible,.x-list a:focus-visible,.x-links a:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.x-cta .x-fine{color:var(--muted);font-size:15px;line-height:1.5;margin-top:16px}
+
+.x-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:center;padding:16px 0 24px}
+.x-hero h1{font:700 14px/1.4 var(--f-mono);text-transform:none;letter-spacing:0;color:var(--muted);margin:0 0 16px}
+.x-big{font:68px/1.04 var(--f-head);text-transform:uppercase;margin:0 0 20px}
+.x-lead{font-size:19px;line-height:1.55;margin:0 0 28px;max-width:46ch}
+
+.x-demo{position:relative;background:var(--red);border-radius:8px;padding:32px 88px 72px 32px;isolation:isolate}
+.x-win{background:#0F0F12;color:#F1F1F1;border-radius:8px;overflow:hidden;box-shadow:0 16px 40px rgba(28,5,2,.45)}
+.x-bar{display:flex;align-items:center;gap:16px;padding:10px 16px;border-bottom:1px solid #26262C;font-size:13px}
+.x-bar b{color:#FF5577}.x-bar span{flex:1;max-width:220px;border:1px solid #333;border-radius:16px;background:#1C1C22;color:#AAA;padding:4px 14px}
+.x-feed{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:16px}
+.x-card{display:flex;flex-direction:column;position:relative;isolation:isolate;border-radius:8px;min-width:0;min-height:186px;--pss-live:block}
+.x-card.x-on{cursor:pointer}
+.x-th{display:flex;align-items:flex-end;justify-content:flex-end;height:118px;border-radius:8px;padding:6px}
+.x-th i{font:12px/1.4 var(--f-text);background:rgba(0,0,0,.75);color:#fff;border-radius:4px;padding:1px 5px}
+.x-th1{background:#D9573F}.x-th2{background:#2F7FD6}.x-th3{background:#B0701E}.x-th4{background:#1F9E78}
+.x-t{font-weight:600;font-size:14px;line-height:1.35;margin:8px 2px 2px}.x-m{font-size:13px;color:#AAA;margin:0 2px}
+/* пока скрипт не приехал (или его нет), карточка уже закрыта */
+.x-card.x-on::after{content:attr(data-label);position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:#151A21;color:#fff;border-radius:8px;box-shadow:inset 0 0 0 1px #323A46;font-weight:700}
+.x-demo .x-mute{position:absolute;right:-20px;bottom:-24px;width:200px;height:200px;transform:rotate(-6deg);z-index:2;pointer-events:none}
+.x-try{position:absolute;left:32px;right:190px;bottom:18px;margin:0;color:var(--red-ink);font-size:15px;font-weight:600;line-height:1.35}
+
+.x-ep{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:48px;background:var(--signal);color:var(--sig-ink);border-radius:8px;padding:0 64px;overflow:hidden}
+.x-ep>div{align-self:center;padding:48px 0}
+.x-pg .x-ep h2,.x-pg .x-own h2,.x-pg .x-any h2{font:52px/1.04 var(--f-head);text-transform:uppercase;margin:0 0 16px;max-width:18ch}
+.x-ep p,.x-any p,.x-own dd{font-size:18px;line-height:1.55;margin:0;max-width:44ch}
+.x-ep img{display:block;width:400px;height:auto;margin-top:40px;border-radius:12px 12px 0 0;box-shadow:0 0 0 1px rgba(13,17,23,.12),0 16px 40px rgba(13,17,23,.28)}
+
+.x-any{padding:48px 0 32px}
+.x-pg .x-any h2{max-width:none}
+.x-any>p{max-width:62ch}
+.x-any .x-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;max-width:none}
+.x-list a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--text);text-decoration:none;font-size:16px;font-weight:600}
+.x-list a::before{content:"";width:10px;height:10px;background:var(--kc)}
+.x-list a:hover{border-color:var(--kc,var(--signal))}
+.x-list .x-all{background:none;border-color:transparent;color:var(--signal);text-decoration:underline;text-underline-offset:4px}.x-list .x-all::before{display:none}
+
+.x-own{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:center;background:var(--red);color:var(--red-ink);border-radius:8px;padding:48px 64px}
+.x-own .x-mute{width:300px;height:300px;transform:rotate(-5deg)}
+.x-pg .x-own h2{max-width:none}
+.x-own dl{margin:0}.x-own dl div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;border-top:2px solid var(--red-ink);padding:12px 0}
+.x-own dt{font:48px/1 var(--f-head)}.x-own dd{font-weight:600}
+
+.x-more{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding:40px 0 48px}
+.x-pg .x-more h2{font:30px/1.1 var(--f-head);text-transform:uppercase;margin:0 0 12px}.x-more h2:not(:first-child){margin-top:32px}
+.x-more p{font-size:17px;line-height:1.6;margin:0;max-width:60ch}
+.x-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px!important}.x-links a{color:var(--text);padding:10px 0;text-underline-offset:4px}.x-links a:hover{color:var(--signal)}
+.x-more .x-cta{margin-top:32px}
+.x-more .x-legal{color:var(--muted);font-size:14px;margin-top:16px}
+
+@media (max-width:1100px){.x-big{font-size:52px}.x-hero{gap:32px}.x-demo{padding-right:48px}.x-ep,.x-own{padding-left:40px;padding-right:40px}}
+@media (max-width:900px){
+ .x-hero,.x-ep,.x-own,.x-more{grid-template-columns:minmax(0,1fr)}
+ .x-hero{padding-top:0;gap:28px}.x-ep{gap:0}.x-ep img{margin:0 auto;max-width:100%}
+ .x-ep>div{padding:32px 0 24px}.x-more{gap:40px}.x-own{gap:16px}.x-own .x-mute{width:180px;height:180px}
+}
+@media (max-width:600px){
+ .x-pg{gap:16px}.x-hero h1{margin-bottom:8px}
+ .x-big{font-size:clamp(40px,13.4vw,56px);margin-bottom:12px}.x-lead{font-size:17px;line-height:1.5;margin-bottom:20px}
+ .x-go{display:block;width:100%;text-align:center}.x-cta p{gap:4px 24px}.x-cta .x-fine{margin-top:8px}
+ .x-demo{margin:0 -16px;border-radius:0;padding:20px 16px 88px}.x-feed{gap:12px;padding:12px}.x-card{min-height:186px}.x-th{height:104px}
+ /* на телефоне первая карточка во всю ширину: в узкой название рвалось посередине слова */
+ .x-card:first-child{grid-column:1/-1;min-height:196px}.x-card:first-child .x-th{height:136px}.x-card:nth-child(4){display:none}
+ .x-demo .x-mute{width:128px;height:128px;right:-14px;bottom:-22px}.x-try{left:16px;right:128px;bottom:16px}
+ .x-pg .x-ep h2,.x-pg .x-own h2,.x-pg .x-any h2{font-size:36px}
+ .x-ep,.x-own{margin:0 -16px;border-radius:0;padding-left:16px;padding-right:16px}.x-own{padding-top:32px;padding-bottom:24px}
+ .x-list a:nth-child(n+9):not(.x-all){display:none}
+ .x-any{padding:24px 0 16px}.x-own dl div{grid-template-columns:84px minmax(0,1fr)}.x-own dt{font-size:36px}
+}
+@media (prefers-reduced-motion:reduce){.x-go{transition:none}.x-go:hover{transform:none}}

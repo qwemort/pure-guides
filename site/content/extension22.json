@@ -1,0 +1,503 @@
+{
+ "_note": "Страница /extension/ с версии 1.6.0 (29.12.2026, Антон: «1 да делай»). Слова плашки (plate) взяты из _locales расширения: меняется там → менять здесь. {n} = число списков из data/extension-lists.json.",
+ "en": {
+  "legal": "Not affiliated with any studio or publisher.",
+  "big": [
+   "Spoilers?",
+   "Not on my watch."
+  ],
+  "lead": "MUTE covers videos, posts and comments that could spoil your movie, show, game or anime. You decide what to open.",
+  "chrome": "Add to Chrome, free",
+  "chrome2": "Add to Chrome",
+  "firefox": "Add to Firefox",
+  "firefox1": "Add to Firefox, free",
+  "android": "Add to Firefox for Android, free",
+  "send": "Send the link to my computer",
+  "apps": "Mute words in phone apps",
+  "fine": "Free. No account. Nothing leaves your browser.",
+  "n_android": "On Android it works in Firefox. Chrome on a phone cannot run extensions.",
+  "n_ios": "There is no iPhone version. Send yourself the link and add it on a computer in one click.",
+  "mail": "Spoiler blocker for the computer",
+  "bar": "videos",
+  "search": "Search",
+  "try_": "Try it: open a covered video. It is a demo, no real spoilers inside.",
+  "vids": [
+   [
+    "Avengers: Doomsday ending explained",
+    "Movie Talk"
+   ],
+   [
+    "Lo-fi beats to study and relax",
+    "Chill Corner"
+   ],
+   [
+    "Harry Potter HBO series, episode 4 review",
+    "Series Club"
+   ],
+   [
+    "Easy pasta in 10 minutes",
+    "Kitchen Daily"
+   ]
+  ],
+  "ep_h": "On episode 3? Later ones stay hidden.",
+  "ep_p": "Set the episode you are on. Watched one more? Press +1, and the covers follow you.",
+  "ep_alt": "The extension window: Harry Potter, season 1, episode 3, with a +1 button",
+  "any_h": "Any movie, show, game or anime",
+  "any_p": "{n} ready lists inside. Not there? Type any title. Trailers and news stay visible.",
+  "any_all": "All titles",
+  "own_h": "What I see stays with you.",
+  "own": [
+   [
+    "0",
+    "network requests. A robot checks it every week."
+   ],
+   [
+    "$0",
+    "for everything. No account, no ads."
+   ],
+   [
+    "2",
+    "clicks to look. Never by accident."
+   ]
+  ],
+  "more_h": "Good to know",
+  "more": [
+   [
+    "Where it works",
+    "YouTube, Reddit and X right away. Any other site, like Google or TikTok, after you allow it. Chrome and Firefox on a computer, Firefox on Android."
+   ],
+   [
+    "What it cannot catch",
+    "It reads text: titles, posts and comments. A spoiler that is only inside a picture or a video frame gets through. Phone apps are out of reach too: for them, use the muted words guides."
+   ]
+  ],
+  "faq_h": "Questions",
+  "faq": [
+   [
+    "Why does it ask to read the sites I visit?",
+    "To find spoiler text on the page it has to read that page. The check happens inside your browser and the extension makes no network requests, so nothing about what you read is sent anywhere."
+   ],
+   [
+    "Can I still open something it covered?",
+    "Yes, with two clicks. The first click asks if you are sure, so you do not open a spoiler by accident."
+   ],
+   [
+    "Do I need to turn it off after I watch?",
+    "No. Press “Finished” next to the title, and leave the rest on for the next release."
+   ]
+  ],
+  "how": "How it works and proof",
+  "cmp": "Compared with other blockers",
+  "src": "Source code",
+  "plate": {
+   "show": "Click to show",
+   "short": "show",
+   "again": "click again",
+   "sure": "You sure?",
+   "sureS": "There may be a spoiler. Click again.",
+   "ep": "Episode 4. You are on 3",
+   "seen": "Already watched",
+   "back": "Hide again"
+  }
+ },
+ "ru": {
+  "legal": "Мы не связаны со студиями и издателями.",
+  "big": [
+   "Спойлеры?",
+   "Не в мою смену."
+  ],
+  "lead": "MUTE закрывает ролики, посты и комментарии, которые могут испортить твой фильм, сериал, игру или аниме. Что открыть, решаешь ты.",
+  "chrome": "Добавить в Chrome бесплатно",
+  "chrome2": "Добавить в Chrome",
+  "firefox": "Добавить в Firefox",
+  "firefox1": "Добавить в Firefox бесплатно",
+  "android": "Добавить в Firefox на Android",
+  "send": "Отправить ссылку на компьютер",
+  "apps": "Скрыть слова в приложениях",
+  "fine": "Бесплатно. Без аккаунта. Всё остаётся в браузере.",
+  "n_android": "На Android работает в Firefox. Chrome на телефоне расширения не запускает.",
+  "n_ios": "Для айфона версии нет. Отправь ссылку себе и поставь на компьютере одним нажатием.",
+  "mail": "Блокировщик спойлеров для компьютера",
+  "bar": "видео",
+  "search": "Поиск",
+  "try_": "Попробуй: открой закрытое видео. Это проба, настоящих спойлеров внутри нет.",
+  "vids": [
+   [
+    "Мстители: Судный день, объяснение концовки",
+    "Кинотолк"
+   ],
+   [
+    "Лоу-фай для учёбы и отдыха",
+    "Тихий угол"
+   ],
+   [
+    "Гарри Поттер от HBO, обзор 4 серии",
+    "Сериальный клуб"
+   ],
+   [
+    "Паста за 10 минут",
+    "Кухня каждый день"
+   ]
+  ],
+  "ep_h": "Ты на третьей серии? Новые будут закрыты.",
+  "ep_p": "Отметь, до какой серии досмотрел. Посмотрел ещё одну? Нажми +1, и плашки подвинутся за тобой.",
+  "ep_alt": "Окно расширения: Гарри Поттер, сезон 1, серия 3, и кнопка +1",
+  "any_h": "Любой фильм, сериал, игра или аниме",
+  "any_p": "Внутри {n} готовых списков. Нет нужного? Впиши любое название. Трейлеры и новости остаются видны.",
+  "any_all": "Все тайтлы",
+  "own_h": "Что я вижу, остаётся у тебя.",
+  "own": [
+   [
+    "0",
+    "запросов в сеть. Робот проверяет это каждую неделю."
+   ],
+   [
+    "$0",
+    "за всё. Без аккаунта и рекламы."
+   ],
+   [
+    "2",
+    "нажатия, чтобы посмотреть. Случайно не выйдет."
+   ]
+  ],
+  "more_h": "Полезно знать",
+  "more": [
+   [
+    "Где работает",
+    "YouTube, Reddit и X сразу. Любой другой сайт, например Google или TikTok, после твоего разрешения. Chrome и Firefox на компьютере, Firefox на Android."
+   ],
+   [
+    "Что оно не поймает",
+    "Расширение читает текст: названия, посты и комментарии. Спойлер, который есть только на картинке или в кадре видео, пройдёт. В приложениях на телефоне оно тоже не работает: для них есть гайды по скрытым словам."
+   ]
+  ],
+  "faq_h": "Вопросы",
+  "faq": [
+   [
+    "Зачем ему доступ к сайтам, которые я открываю?",
+    "Чтобы найти спойлер на странице, её нужно прочитать. Проверка идёт внутри твоего браузера, расширение не делает сетевых запросов, поэтому ничего о том, что ты читаешь, никуда не уходит."
+   ],
+   [
+    "Можно открыть то, что оно закрыло?",
+    "Да, в два нажатия. Первое спрашивает, уверен ли ты, чтобы не открыть спойлер случайно."
+   ],
+   [
+    "Нужно выключать после просмотра?",
+    "Нет. Нажми «Досмотрено» рядом с названием, а остальное оставь до следующего релиза."
+   ]
+  ],
+  "how": "Как работает и доказательства",
+  "cmp": "Сравнение с другими",
+  "src": "Исходный код",
+  "plate": {
+   "show": "Нажми, чтобы показать",
+   "short": "показать",
+   "again": "нажми ещё раз",
+   "sure": "Точно?",
+   "sureS": "Там может быть спойлер. Нажми ещё раз.",
+   "ep": "Серия 4. Ты на серии 3",
+   "seen": "Просмотрено",
+   "back": "Спрятать обратно"
+  }
+ },
+ "uk": {
+  "legal": "Ми не пов’язані зі студіями та видавцями.",
+  "big": [
+   "Спойлери?",
+   "Не в мою зміну."
+  ],
+  "lead": "MUTE закриває відео, пости й коментарі, які можуть зіпсувати твій фільм, серіал, гру чи аніме. Що відкрити, вирішуєш ти.",
+  "chrome": "Додати в Chrome безкоштовно",
+  "chrome2": "Додати в Chrome",
+  "firefox": "Додати у Firefox",
+  "firefox1": "Додати у Firefox безкоштовно",
+  "android": "Додати у Firefox на Android",
+  "send": "Надіслати посилання на комп’ютер",
+  "apps": "Приховати слова в застосунках",
+  "fine": "Безкоштовно. Без акаунта. Усе лишається в браузері.",
+  "n_android": "На Android працює у Firefox. Chrome на телефоні розширення не запускає.",
+  "n_ios": "Для айфона версії немає. Надішли посилання собі й постав на комп’ютері одним натисканням.",
+  "mail": "Блокувальник спойлерів для комп’ютера",
+  "bar": "відео",
+  "search": "Пошук",
+  "try_": "Спробуй: відкрий закрите відео. Це проба, справжніх спойлерів усередині немає.",
+  "vids": [
+   [
+    "Месники: Судний день, пояснення кінцівки",
+    "Кінотолк"
+   ],
+   [
+    "Лоу-фай для навчання й відпочинку",
+    "Тихий куток"
+   ],
+   [
+    "Гаррі Поттер від HBO, огляд 4 серії",
+    "Серіальний клуб"
+   ],
+   [
+    "Паста за 10 хвилин",
+    "Кухня щодня"
+   ]
+  ],
+  "ep_h": "Ти на третій серії? Нові будуть закриті.",
+  "ep_p": "Познач, до якої серії додивився. Подивився ще одну? Натисни +1, і плашки посунуться за тобою.",
+  "ep_alt": "Вікно розширення: Гаррі Поттер, сезон 1, серія 3, і кнопка +1",
+  "any_h": "Будь-який фільм, серіал, гра чи аніме",
+  "any_p": "Усередині {n} готових списків. Немає потрібного? Впиши будь-яку назву. Трейлери й новини лишаються видимі.",
+  "any_all": "Усі тайтли",
+  "own_h": "Що я бачу, лишається в тебе.",
+  "own": [
+   [
+    "0",
+    "запитів у мережу. Робот перевіряє це щотижня."
+   ],
+   [
+    "0 ₴",
+    "за все. Без акаунта й реклами."
+   ],
+   [
+    "2",
+    "натискання, щоб подивитися. Випадково не вийде."
+   ]
+  ],
+  "more_h": "Корисно знати",
+  "more": [
+   [
+    "Де працює",
+    "YouTube, Reddit і X одразу. Будь-який інший сайт, наприклад Google чи TikTok, після твого дозволу. Chrome і Firefox на комп’ютері, Firefox на Android."
+   ],
+   [
+    "Чого воно не впіймає",
+    "Розширення читає текст: назви, пости й коментарі. Спойлер, який є тільки на картинці чи в кадрі відео, пройде. У застосунках на телефоні воно теж не працює: для них є гайди з прихованих слів."
+   ]
+  ],
+  "faq_h": "Питання",
+  "faq": [
+   [
+    "Навіщо йому доступ до сайтів, які я відкриваю?",
+    "Щоб знайти спойлер на сторінці, її треба прочитати. Перевірка йде всередині твого браузера, розширення не робить мережевих запитів, тому нічого про те, що ти читаєш, нікуди не йде."
+   ],
+   [
+    "Чи можна відкрити те, що воно закрило?",
+    "Так, у два натискання. Перше питає, чи ти впевнений, щоб не відкрити спойлер випадково."
+   ],
+   [
+    "Чи треба вимикати після перегляду?",
+    "Ні. Натисни «Додивлено» поруч із назвою, а решту залиш до наступного релізу."
+   ]
+  ],
+  "how": "Як працює і докази",
+  "cmp": "Порівняння з іншими",
+  "src": "Вихідний код",
+  "plate": {
+   "show": "Натисни, щоб показати",
+   "short": "показати",
+   "again": "натисни ще раз",
+   "sure": "Точно?",
+   "sureS": "Там може бути спойлер. Натисни ще раз.",
+   "ep": "Серія 4. Ти на серії 3",
+   "seen": "Переглянуто",
+   "back": "Сховати назад"
+  }
+ },
+ "pl": {
+  "legal": "Nie jesteśmy powiązani z żadnym studiem ani wydawcą.",
+  "big": [
+   "Spoilery?",
+   "Nie na mojej warcie."
+  ],
+  "lead": "MUTE zakrywa filmy, posty i komentarze, które mogą zepsuć ci film, serial, grę lub anime. Ty decydujesz, co otworzyć.",
+  "chrome": "Dodaj do Chrome za darmo",
+  "chrome2": "Dodaj do Chrome",
+  "firefox": "Dodaj do Firefoksa",
+  "firefox1": "Dodaj do Firefoksa za darmo",
+  "android": "Dodaj do Firefoksa na Androida",
+  "send": "Wyślij link na komputer",
+  "apps": "Wycisz słowa w aplikacjach",
+  "fine": "Za darmo. Bez konta. Wszystko zostaje w przeglądarce.",
+  "n_android": "Na Androidzie działa w Firefoksie. Chrome na telefonie nie obsługuje rozszerzeń.",
+  "n_ios": "Nie ma wersji na iPhone. Wyślij sobie link i dodaj na komputerze jednym kliknięciem.",
+  "mail": "Bloker spoilerów na komputer",
+  "bar": "filmy",
+  "search": "Szukaj",
+  "try_": "Spróbuj: otwórz zakryty film. To próba, w środku nie ma prawdziwych spoilerów.",
+  "vids": [
+   [
+    "Avengers: Doomsday, wyjaśnienie zakończenia",
+    "Kinogadka"
+   ],
+   [
+    "Lo-fi do nauki i relaksu",
+    "Cichy Kąt"
+   ],
+   [
+    "Harry Potter od HBO, recenzja 4. odcinka",
+    "Klub Serialowy"
+   ],
+   [
+    "Makaron w 10 minut",
+    "Kuchnia na co dzień"
+   ]
+  ],
+  "ep_h": "Jesteś na trzecim odcinku? Następne będą zakryte.",
+  "ep_p": "Zaznacz, gdzie jesteś. Obejrzany kolejny? Naciśnij +1, a zasłony przesuną się za tobą.",
+  "ep_alt": "Okno rozszerzenia: Harry Potter, sezon 1, odcinek 3, i przycisk +1",
+  "any_h": "Dowolny film, serial, gra lub anime",
+  "any_p": "W środku {n} gotowych list. Nie ma twojego? Wpisz dowolny tytuł. Zwiastuny i newsy zostają widoczne.",
+  "any_all": "Wszystkie tytuły",
+  "own_h": "To, co widzę, zostaje u ciebie.",
+  "own": [
+   [
+    "0",
+    "zapytań do sieci. Robot sprawdza to co tydzień."
+   ],
+   [
+    "0 zł",
+    "za wszystko. Bez konta i reklam."
+   ],
+   [
+    "2",
+    "kliknięcia, żeby zobaczyć. Przypadkiem się nie uda."
+   ]
+  ],
+  "more_h": "Warto wiedzieć",
+  "more": [
+   [
+    "Gdzie działa",
+    "YouTube, Reddit i X od razu. Każda inna strona, na przykład Google czy TikTok, po twojej zgodzie. Chrome i Firefox na komputerze, Firefox na Androidzie."
+   ],
+   [
+    "Czego nie złapie",
+    "Rozszerzenie czyta tekst: tytuły, posty i komentarze. Spoiler, który jest tylko na obrazku albo w kadrze filmu, przejdzie. W aplikacjach na telefonie też nie działa: do nich są poradniki o wyciszonych słowach."
+   ]
+  ],
+  "faq_h": "Pytania",
+  "faq": [
+   [
+    "Dlaczego prosi o dostęp do stron, które odwiedzam?",
+    "Żeby znaleźć spoiler na stronie, musi ją przeczytać. Sprawdzanie odbywa się w twojej przeglądarce, a rozszerzenie nie wysyła żadnych zapytań do sieci, więc nic o tym, co czytasz, nigdzie nie trafia."
+   ],
+   [
+    "Czy mogę otworzyć to, co zakryło?",
+    "Tak, dwoma kliknięciami. Pierwsze pyta, czy na pewno, żeby nie otworzyć spoilera przypadkiem."
+   ],
+   [
+    "Czy trzeba je wyłączyć po obejrzeniu?",
+    "Nie. Naciśnij „Obejrzane” obok tytułu, a resztę zostaw na następną premierę."
+   ]
+  ],
+  "how": "Jak działa i dowody",
+  "cmp": "Porównanie z innymi",
+  "src": "Kod źródłowy",
+  "plate": {
+   "show": "Kliknij, aby pokazać",
+   "short": "pokaż",
+   "again": "kliknij jeszcze raz",
+   "sure": "Na pewno?",
+   "sureS": "Tam może być spoiler. Kliknij jeszcze raz.",
+   "ep": "Odcinek 4. Jesteś na odcinku 3",
+   "seen": "Obejrzane",
+   "back": "Ukryj z powrotem"
+  }
+ },
+ "pt-BR": {
+  "legal": "Sem vínculo com estúdios ou editoras.",
+  "big": [
+   "Spoilers?",
+   "Não no meu turno."
+  ],
+  "lead": "O MUTE cobre vídeos, posts e comentários que podem estragar seu filme, série, jogo ou anime. Você decide o que abrir.",
+  "chrome": "Adicionar ao Chrome, grátis",
+  "chrome2": "Adicionar ao Chrome",
+  "firefox": "Adicionar ao Firefox",
+  "firefox1": "Adicionar ao Firefox, grátis",
+  "android": "Adicionar ao Firefox para Android",
+  "send": "Mandar o link para o computador",
+  "apps": "Silenciar palavras nos apps",
+  "fine": "Grátis. Sem conta. Nada sai do seu navegador.",
+  "n_android": "No Android funciona no Firefox. O Chrome do celular não roda extensões.",
+  "n_ios": "Não tem versão para iPhone. Mande o link para você e instale no computador com um clique.",
+  "mail": "Bloqueador de spoilers para o computador",
+  "bar": "vídeos",
+  "search": "Buscar",
+  "try_": "Teste: abra um vídeo coberto. É só uma demonstração, sem spoilers de verdade.",
+  "vids": [
+   [
+    "Vingadores: Doomsday, final explicado",
+    "Papo de Cinema"
+   ],
+   [
+    "Lo-fi para estudar e relaxar",
+    "Canto Calmo"
+   ],
+   [
+    "Harry Potter da HBO, análise do episódio 4",
+    "Clube da Série"
+   ],
+   [
+    "Macarrão em 10 minutos",
+    "Cozinha do Dia"
+   ]
+  ],
+  "ep_h": "Está no episódio 3? Os próximos ficam cobertos.",
+  "ep_p": "Marque o episódio em que você está. Viu mais um? Aperte +1, e as capas acompanham você.",
+  "ep_alt": "A janela da extensão: Harry Potter, temporada 1, episódio 3, com o botão +1",
+  "any_h": "Qualquer filme, série, jogo ou anime",
+  "any_p": "São {n} listas prontas. Não achou? Digite qualquer título. Trailers e notícias continuam visíveis.",
+  "any_all": "Todos os títulos",
+  "own_h": "O que eu vejo fica com você.",
+  "own": [
+   [
+    "0",
+    "requisições de rede. Um robô confere toda semana."
+   ],
+   [
+    "R$ 0",
+    "por tudo. Sem conta e sem anúncios."
+   ],
+   [
+    "2",
+    "cliques para ver. Nunca sem querer."
+   ]
+  ],
+  "more_h": "Bom saber",
+  "more": [
+   [
+    "Onde funciona",
+    "YouTube, Reddit e X na hora. Qualquer outro site, como Google ou TikTok, depois que você permitir. Chrome e Firefox no computador, Firefox no Android."
+   ],
+   [
+    "O que ela não pega",
+    "A extensão lê texto: títulos, posts e comentários. Um spoiler que está só numa imagem ou num quadro de vídeo passa. Nos apps do celular ela também não funciona: para eles, use os guias de palavras silenciadas."
+   ]
+  ],
+  "faq_h": "Perguntas",
+  "faq": [
+   [
+    "Por que ela pede para ler os sites que eu visito?",
+    "Para achar um spoiler na página, ela precisa ler a página. A verificação acontece dentro do seu navegador e a extensão não faz nenhuma requisição de rede, então nada sobre o que você lê é enviado para lugar nenhum."
+   ],
+   [
+    "Dá para abrir algo que ela cobriu?",
+    "Sim, com dois cliques. O primeiro pergunta se você tem certeza, para você não abrir um spoiler sem querer."
+   ],
+   [
+    "Preciso desligar depois de assistir?",
+    "Não. Aperte “Já vi” ao lado do título e deixe o resto ligado para o próximo lançamento."
+   ]
+  ],
+  "how": "Como funciona e as provas",
+  "cmp": "Comparação com outras",
+  "src": "Código-fonte",
+  "plate": {
+   "show": "Clique para mostrar",
+   "short": "mostrar",
+   "again": "clique de novo",
+   "sure": "Tem certeza?",
+   "sureS": "Pode ter spoiler aí. Clique de novo.",
+   "ep": "Episódio 4. Você está no 3",
+   "seen": "Já assisti",
+   "back": "Esconder de novo"
+  }
+ }
+}
