@@ -135,7 +135,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-29",
     "facts": [
       {
         "type": "release_country",
@@ -161,6 +161,20 @@
             "host": "economictimes.indiatimes.com",
             "url": "https://economictimes.indiatimes.com/entertainment/ott/the-rookie-season-9-when-will-new-season-air-heres-release-date-time-cast-and-where-to-watch/articleshow/136710242.cms",
             "quote": "The episode will be available on Hulu from the next day."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-07",
+        "place": "Australia",
+        "note": "Available to stream on Stan in Australia",
+        "sources": [
+          {
+            "host": "economictimes.indiatimes.com",
+            "url": "https://economictimes.indiatimes.com/entertainment/ott/the-rookie-season-9-when-will-new-season-air-heres-release-date-time-cast-and-where-to-watch/articleshow/136710242.cms",
+            "quote": "In Australia, the series is set to be available on Stan from January 7."
           }
         ],
         "status": "reported"

@@ -137,22 +137,8 @@
     "checked": "2026-12-20"
   },
   "intel": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-29",
     "facts": [
-      {
-        "type": "world_premiere",
-        "date": "",
-        "place": "",
-        "note": "Season 2 is set to premiere in 2027",
-        "sources": [
-          {
-            "host": "in.ign.com",
-            "url": "https://in.ign.com/spice-and-wolf-merchant-meets-the-wise-wolf/270640/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-release-details-revealed",
-            "quote": "Spice and Wolf: Merchant Meets the Wise Wolf has revealed a new visual for Season 2, which is set to premiere in 2027."
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "release_country",
         "date": "2027-01-13",
@@ -180,6 +166,20 @@
           }
         ],
         "status": "reported"
+      },
+      {
+        "type": "world_premiere",
+        "date": "",
+        "place": "",
+        "note": "Season 2 is set to premiere in 2027",
+        "sources": [
+          {
+            "host": "in.ign.com",
+            "url": "https://in.ign.com/spice-and-wolf-merchant-meets-the-wise-wolf/270640/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-release-details-revealed",
+            "quote": "Spice and Wolf: Merchant Meets the Wise Wolf has revealed a new visual for Season 2, which is set to premiere in 2027."
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
@@ -189,6 +189,19 @@
       "everyone_knows_from": "2027-01-22",
       "all_clear": "2027-02-04",
       "first_out": "2027-01-13"
+    },
+    "weekly": {
+      "official_day": "tuesday",
+      "platform": "Crunchyroll",
+      "leak_day": "",
+      "scan_day": "",
+      "break_until": "",
+      "sources": [
+        {
+          "host": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcEFmSVlKOHlLQkZvMG8tWHMxQTJFUkVPWXVrMkxWMnB6SmlaTGdDTnhjbjR6UFhJcFM3c2xmRHkxdXBtRGc4MTd5Q3JNVXd5ZnBDMFlwM2hDbk05ZDU4ZVl0em5WRE5Fbkl6eG9JUXhQdFJDVGhpeHNHVmJNdHphaDc1MlN0b0xxYkdsenpXNVBBMGFSYV9SS1lTbmJNUE9yR0pWaGE3UURYVktEajFTeDZR?oc=5"
+        }
+      ]
     }
   }
 }
