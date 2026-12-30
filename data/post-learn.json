@@ -97,7 +97,7 @@
    "kind": "release_soon",
    "key": "release:la-bola-negra",
    "mention": true,
-   "views": 116
+   "views": 119
   },
   {
    "date": "2026-12-13",
@@ -169,7 +169,7 @@
    "kind": "question",
    "key": "question:2026-12-20",
    "mention": false,
-   "views": 104
+   "views": 105
   },
   {
    "date": "2026-12-21",
@@ -196,7 +196,7 @@
    "kind": "manual",
    "key": "manual:hp-spoiler-1997",
    "mention": true,
-   "views": 1941
+   "views": 1943
   },
   {
    "date": "2026-12-24",
@@ -223,7 +223,7 @@
    "kind": "credits",
    "key": "credits:avengers-doomsday",
    "mention": true,
-   "views": 188
+   "views": 189
   },
   {
    "date": "2026-12-27",
@@ -232,7 +232,7 @@
    "kind": "release_soon",
    "key": "release:you-can-see-everything",
    "mention": false,
-   "views": 123
+   "views": 124
   },
   {
    "date": "2026-12-28",
@@ -240,7 +240,8 @@
    "text": "хто з ваших друзів вважає своїм обов'язком розповісти чим усе закінчиться",
    "kind": "question",
    "key": "question:2026-12-28",
-   "mention": false
+   "mention": false,
+   "views": 244
   },
   {
    "date": "2026-12-29",
@@ -263,35 +264,35 @@
   }
  ],
  "rejected": [],
- "median": 123,
+ "median": 119,
  "brain": {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "n": 72,
-  "median": 123,
+  "median": 119,
   "form": {
    "credits": {
     "n": 2,
-    "w": 0.133
+    "w": 0.138
    },
    "question": {
     "n": 4,
-    "w": 0.072
+    "w": 0.079
    },
    "relatable": {
     "n": 2,
-    "w": -0.066
+    "w": -0.061
    },
    "manual": {
     "n": 10,
-    "w": 0.099
+    "w": 0.109
    },
    "release_soon": {
     "n": 4,
-    "w": -0.094
+    "w": -0.086
    },
    "weekly_today": {
     "n": 1,
-    "w": -0.156
+    "w": -0.154
    }
   },
   "slot": {},
@@ -300,19 +301,19 @@
   "len": {
    "61–140": {
     "n": 27,
-    "w": 0.055
+    "w": 0.067
    },
    "141–250": {
     "n": 23,
-    "w": -0.071
+    "w": -0.059
    },
    "до 60": {
     "n": 12,
-    "w": 0.235
+    "w": 0.245
    },
    "250+": {
     "n": 10,
-    "w": -0.237
+    "w": -0.227
    }
   },
   "forecast": {

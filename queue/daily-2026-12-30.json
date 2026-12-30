@@ -1,0 +1,27 @@
+{
+ "threads": "головний спойлер дюни 3\nтримайся міцно бо там знову пісок",
+ "kind": "hidden",
+ "key": "hidden:dune-part-three:2026-12-30",
+ "slug": "dune-part-three",
+ "topic": "Дюна",
+ "topic_en": "Dune",
+ "fmt": "hidden",
+ "entities": [
+  {
+   "entity_type": "SPOILER",
+   "offset": 42,
+   "length": 15
+  }
+ ],
+ "marked": "головний спойлер дюни 3\nтримайся міцно бо ||там знову пісок||",
+ "slot": "15:00",
+ "publish_at": "2026-12-30T14:00:00.000Z",
+ "forecast": 311,
+ "usual": 119,
+ "mention": false,
+ "release": null,
+ "auto": true,
+ "daily": true,
+ "announced": false,
+ "created": "2026-12-30T08:34:37.247Z"
+}
