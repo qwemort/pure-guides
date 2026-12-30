@@ -261,6 +261,21 @@
     "обидва",
     "ще тримаюсь"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "threads_id": "18007223435813002",
+   "text": "головний спойлер дюни 3 тримайся міцно бо там знову пісок",
+   "kind": "hidden",
+   "key": "hidden:dune-part-three:2026-12-30",
+   "mention": false,
+   "slug": "dune-part-three",
+   "slot": "15:00",
+   "topic": "Дюна",
+   "topic_en": "Dune",
+   "fmt": "hidden",
+   "forecast": 311,
+   "marked": "головний спойлер дюни 3\nтримайся міцно бо ||там знову пісок||"
   }
  ],
  "rejected": [],
