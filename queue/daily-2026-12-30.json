@@ -22,6 +22,6 @@
  "release": null,
  "auto": true,
  "daily": true,
- "announced": false,
+ "announced": true,
  "created": "2026-12-30T08:34:37.247Z"
 }
