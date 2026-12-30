@@ -680,41 +680,8 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-30",
     "facts": [
-      {
-        "type": "merch_leak",
-        "date": "2026-11-27",
-        "place": "",
-        "note": "IMAX merchandise collection featuring script dialogue",
-        "sources": [
-          {
-            "host": "comingsoon.net",
-            "url": "https://www.comingsoon.net/movies/news/2232755-dune-part-three-imax-exclusive-collection",
-            "quote": "IMAX has unveiled its Dune: Part Three x IMAX merchandise collection, featuring apparel inspired by the upcoming film."
-          },
-          {
-            "host": "superherohype.com",
-            "url": "https://www.superherohype.com/movies/710048-dune-part-three-imax-exclusive-collection",
-            "quote": "IMAX has unveiled its Dune: Part Three x IMAX merchandise collection, featuring apparel inspired by the upcoming film."
-          }
-        ],
-        "status": "confirmed"
-      },
-      {
-        "type": "merch_leak",
-        "date": "2026-11-30",
-        "place": "",
-        "note": "Art book and companion merchandise announced",
-        "sources": [
-          {
-            "host": "superherohype.com",
-            "url": "https://www.superherohype.com/movies/710458-dune-part-three-surprise-sandworm-prop-behind-the-scenes",
-            "quote": "The film’s release will be followed by the launch of “The Art and Soul of Dune: Part Three,” a book detailing the journey of bringing Dune Messiah to life."
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "world_premiere",
         "date": "2026-12-02",
@@ -1130,6 +1097,20 @@
         "status": "reported"
       },
       {
+        "type": "merch_leak",
+        "date": "2026-12-18",
+        "place": "",
+        "note": "Official Dune collection phone cases go on sale",
+        "sources": [
+          {
+            "host": "absolutegeeks.com",
+            "url": "https://www.absolutegeeks.com/tech-news/your-iphone-18-pro-can-now-wear-a-dune-sandworm/",
+            "quote": "The accessory maker’s official Dune: Part Three collection goes on sale on December 18"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "2026-12-19",
         "place": "China",
@@ -1183,7 +1164,7 @@
       }
     ],
     "threat": {
-      "level": "leaking",
+      "level": "everyone_knows",
       "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-02",
       "everyone_knows_from": "2026-12-26",

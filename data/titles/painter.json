@@ -134,7 +134,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "facts": [
       {
         "type": "world_premiere",
@@ -154,6 +154,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "world_premiere",
+        "date": "2027-01-15",
+        "place": "United States",
+        "note": "Scheduled to premiere on Hulu",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/12/10/amber-midthunder-walton-goggins-painter-movie-hulu-2027.html",
+            "quote": "Presented by 20th Century Studios, the movie is scheduled to premiere on January 15, 2027"
+          }
+        ],
+        "status": "reported"
       }
     ],
     "threat": {
