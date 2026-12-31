@@ -137,7 +137,7 @@
     "checked": "2026-12-20"
   },
   "intel": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-31",
     "facts": [
       {
         "type": "release_country",
@@ -183,7 +183,7 @@
       }
     ],
     "threat": {
-      "level": "quiet",
+      "level": "whispers",
       "whispers_from": "2026-12-31",
       "leaking_from": "2027-01-11",
       "everyone_knows_from": "2027-01-22",
@@ -191,7 +191,7 @@
       "first_out": "2027-01-13"
     },
     "weekly": {
-      "official_day": "tuesday",
+      "official_day": "monday",
       "platform": "Crunchyroll",
       "leak_day": "",
       "scan_day": "",
@@ -199,7 +199,7 @@
       "sources": [
         {
           "host": "news.google.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcEFmSVlKOHlLQkZvMG8tWHMxQTJFUkVPWXVrMkxWMnB6SmlaTGdDTnhjbjR6UFhJcFM3c2xmRHkxdXBtRGc4MTd5Q3JNVXd5ZnBDMFlwM2hDbk05ZDU4ZVl0em5WRE5Fbkl6eG9JUXhQdFJDVGhpeHNHVmJNdHphaDc1MlN0b0xxYkdsenpXNVBBMGFSYV9SS1lTbmJNUE9yR0pWaGE3UURYVktEajFTeDZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmMyNER5aWtYekFCbnVCb2hZUkNocDRReG5PdnNsQjZWdU51RVdZajQzU3d0NkhhTk5oc05mUVFJc3kwVWMteG5TcXVJQU9CSl8wdDhrejA2ME1VV3NENEFoc2xJUnlfTGpmM1VGa1BEajhoMldqekpySmtuQnF3bU9sZ0RaakJITDYxZnhwWVF0Wlh3b2haVEtOQ1lSdWxrcFlxS0VHYU1SVjdLaHJHVQ?oc=5"
         }
       ]
     }
