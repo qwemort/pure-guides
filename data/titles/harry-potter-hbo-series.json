@@ -749,13 +749,13 @@
   },
   "changelog": [],
   "intel": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "facts": [
       {
         "type": "merch_leak",
         "date": "2026-11-22",
         "place": "",
-        "note": "LEGO set details leaked online",
+        "note": "LEGO Harry Potter sets leaked online",
         "sources": [
           {
             "host": "notebookcheck.net",

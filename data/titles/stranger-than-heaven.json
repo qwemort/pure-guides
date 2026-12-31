@@ -137,7 +137,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "facts": [
       {
         "type": "leak",
@@ -171,6 +171,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "leak",
+        "date": "2026-12-30",
+        "place": "Germany",
+        "note": "Physical discs reportedly spotted at retail stores early",
+        "sources": [
+          {
+            "host": "beebom.com",
+            "url": "https://beebom.com/stranger-than-heaven-early-retail-store-discs-released/",
+            "quote": "Physical PS5 copies of RGG Studio's upcoming action-adventure title have reportedly been spotted sitting on shelves at a local Müller retail store."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
