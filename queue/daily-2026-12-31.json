@@ -1,0 +1,29 @@
+{
+ "threads": "спойлер до новорічної ночі:\nо 00:00 буде 2027\nвибачте, хто ще не дивився",
+ "kind": "manual",
+ "key": "manual:ny-spoiler-2027",
+ "slug": null,
+ "topic": "Новий рік",
+ "topic_en": "New Year",
+ "fmt": "hidden",
+ "entities": [
+  {
+   "entity_type": "SPOILER",
+   "offset": 28,
+   "length": 17
+  }
+ ],
+ "marked": "спойлер до новорічної ночі:\n||о 00:00 буде 2027||\nвибачте, хто ще не дивився",
+ "slot": "15:00",
+ "publish_at": "2026-12-31T14:00:00.000Z",
+ "forecast": null,
+ "usual": 119,
+ "mention": true,
+ "channel": true,
+ "channel_text": "бот у тг пише, з якого дня по фільму вже повно спойлерів і до якої дати краще не лізти в тікток: {link}",
+ "release": null,
+ "auto": true,
+ "daily": true,
+ "announced": false,
+ "created": "2026-12-31T08:32:02.504Z"
+}
