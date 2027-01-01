@@ -145,18 +145,32 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-26",
+    "checked": "2027-01-01",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-04",
         "place": "Telluride Film Festival",
-        "note": "World premiered at the 53rd Telluride Film Festival",
+        "note": "Elsinore had its world premiere at the Telluride Film Festival.",
         "sources": [
           {
             "host": "deadline.com",
-            "url": "https://deadline.com/2026/09/telluride-film-festival-lineup-elsinore-the-debut-premieres-1237062950/",
-            "quote": "Making its world premiere in the Rockies will be Focus' anticipated Elsinore starring Andrew Scott"
+            "url": "https://deadline.com/2026/09/elsinore-review-andrew-scott-movie-1237063597/",
+            "quote": "What Elsinore, which had its world premiere Friday night at the Telluride Film Festival, has above all else is a performance for the ages by Andrew Scott"
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "early_screening",
+        "date": "2026-10-07",
+        "place": "BFI London Film Festival",
+        "note": "Elsinore made its European premiere at the BFI London Film Festival.",
+        "sources": [
+          {
+            "host": "digitalspy.com",
+            "url": "https://www.digitalspy.com/movies/a73617879/olivia-colman-andrew-scott-elsinore-first-look/",
+            "quote": "Elsinore will make its European premiere as the opening film of the BFI London Film Festival ."
           }
         ],
         "status": "reported"
@@ -165,20 +179,15 @@
         "type": "release_country",
         "date": "2026-11-20",
         "place": "United States",
-        "note": "Limited theatrical release in the United States",
+        "note": "release in United States",
         "sources": [
-          {
-            "host": "broadwayworld.com",
-            "url": "https://www.broadwayworld.com/bwwtv/article/ELSINORE-to-Open-in-Select-Theaters-Official-Trailer-Released-20260928",
-            "quote": "Focus Features will release ELSINORE in select theaters on November 20th."
-          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q137722359",
             "quote": ""
           }
         ],
-        "status": "confirmed"
+        "status": "reported"
       },
       {
         "type": "release_country",
@@ -271,7 +280,7 @@
       }
     ],
     "threat": {
-      "level": "quiet",
+      "level": "whispers",
       "whispers_from": "2026-12-31",
       "leaking_from": "2027-01-11",
       "everyone_knows_from": "2027-01-22",

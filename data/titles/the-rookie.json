@@ -135,7 +135,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "facts": [
       {
         "type": "release_country",
@@ -175,6 +175,20 @@
             "host": "economictimes.indiatimes.com",
             "url": "https://economictimes.indiatimes.com/entertainment/ott/the-rookie-season-9-when-will-new-season-air-heres-release-date-time-cast-and-where-to-watch/articleshow/136710242.cms",
             "quote": "In Australia, the series is set to be available on Stan from January 7."
+          }
+        ],
+        "status": "reported"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-08",
+        "place": "Germany",
+        "note": "Viewers in Germany can watch from January 8, 2027 on Sky and WOW.",
+        "sources": [
+          {
+            "host": "el-balad.com",
+            "url": "https://www.el-balad.com/17081633",
+            "quote": "while viewers in Germany can follow the new episodes from January 8, 2027, on Sky and WOW."
           }
         ],
         "status": "reported"
