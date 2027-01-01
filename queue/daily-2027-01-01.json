@@ -1,0 +1,21 @@
+{
+ "threads": "обіцянка на 2027: не читати коменти, поки не подивився\nпротримаюсь десь до обіду\nа ви?",
+ "kind": "manual",
+ "key": "manual:ny-promise-comments",
+ "slug": null,
+ "topic": "Новий рік",
+ "topic_en": "New Year",
+ "fmt": "text",
+ "slot": "19:30",
+ "publish_at": "2027-01-01T18:30:00.000Z",
+ "forecast": null,
+ "usual": 124,
+ "mention": true,
+ "channel": true,
+ "channel_text": "бот у тг пише, з якого дня по фільму вже повно спойлерів і до якої дати краще не лізти в тікток: {link}",
+ "release": null,
+ "auto": true,
+ "daily": true,
+ "announced": false,
+ "created": "2027-01-01T08:32:04.169Z"
+}

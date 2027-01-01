@@ -61,7 +61,7 @@
    "kind": "manual",
    "key": "manual:hook-title-vs-comments",
    "mention": true,
-   "views": 145
+   "views": 146
   },
   {
    "date": "2026-12-09",
@@ -142,7 +142,7 @@
    "kind": "manual",
    "key": "manual:friend-just-prepare",
    "mention": true,
-   "views": 301
+   "views": 302
   },
   {
    "date": "2026-12-18",
@@ -178,7 +178,7 @@
    "kind": "release_soon",
    "key": "release:harry-potter-hbo-series",
    "mention": true,
-   "views": 17
+   "views": 18
   },
   {
    "date": "2026-12-22",
@@ -196,7 +196,7 @@
    "kind": "manual",
    "key": "manual:hp-spoiler-1997",
    "mention": true,
-   "views": 1943
+   "views": 1944
   },
   {
    "date": "2026-12-24",
@@ -241,7 +241,7 @@
    "kind": "question",
    "key": "question:2026-12-28",
    "mention": false,
-   "views": 246
+   "views": 247
   },
   {
    "date": "2026-12-29",
@@ -261,7 +261,7 @@
     "обидва",
     "ще тримаюсь"
    ],
-   "views": 24
+   "views": 27
   },
   {
    "date": "2026-12-30",
@@ -276,7 +276,8 @@
    "topic_en": "Dune",
    "fmt": "hidden",
    "forecast": 311,
-   "marked": "головний спойлер дюни 3\nтримайся міцно бо ||там знову пісок||"
+   "marked": "головний спойлер дюни 3\nтримайся міцно бо ||там знову пісок||",
+   "views": 6
   },
   {
    "date": "2026-12-31",
@@ -293,75 +294,91 @@
   }
  ],
  "rejected": [],
- "median": 119,
+ "median": 124,
  "brain": {
-  "updated": "2026-12-31",
-  "n": 73,
-  "median": 119,
+  "updated": "2027-01-01",
+  "n": 74,
+  "median": 124,
   "form": {
    "credits": {
     "n": 2,
-    "w": 0.138
+    "w": 0.133
    },
    "question": {
     "n": 4,
-    "w": 0.079
+    "w": 0.071
    },
    "relatable": {
     "n": 2,
-    "w": -0.061
+    "w": -0.067
    },
    "manual": {
     "n": 11,
-    "w": 0.063
+    "w": 0.053
    },
    "release_soon": {
     "n": 4,
-    "w": -0.086
+    "w": -0.093
    },
    "weekly_today": {
     "n": 1,
-    "w": -0.154
+    "w": -0.157
+   },
+   "hidden": {
+    "n": 1,
+    "w": -0.185
    }
   },
   "slot": {
    "12:30": {
     "n": 1,
-    "w": -0.145
+    "w": -0.14
+   },
+   "15:00": {
+    "n": 1,
+    "w": -0.231
    }
   },
   "slug": {
    "avengers-doomsday": {
     "n": 1,
-    "w": -0.116
+    "w": -0.112
+   },
+   "dune-part-three": {
+    "n": 1,
+    "w": -0.185
    }
   },
   "fmt": {
    "poll": {
     "n": 1,
-    "w": -0.116
+    "w": -0.112
+   },
+   "hidden": {
+    "n": 1,
+    "w": -0.185
    }
   },
   "len": {
    "61–140": {
     "n": 27,
-    "w": 0.067
+    "w": 0.052
    },
    "141–250": {
     "n": 23,
-    "w": -0.059
+    "w": -0.072
    },
    "до 60": {
-    "n": 13,
-    "w": 0.197
+    "n": 14,
+    "w": 0.125
    },
    "250+": {
     "n": 10,
-    "w": -0.227
+    "w": -0.239
    }
   },
   "forecast": {
-   "n": 0,
+   "n": 1,
    "corr": null
   }
  }
