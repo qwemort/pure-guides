@@ -74,6 +74,17 @@ for (const it of items) {
     const last = rows[rows.length - 1], wk = rows.slice(-7);
     const sum = (k) => wk.reduce((a, x) => a + (x.v[k] || 0), 0);
     const u = last.v['users-7d'] || 0;
+    // 01.01.2027: сторож удалений. 30.12 (выход 1.6.0) удалили 9 раз вместо обычных 1–2, и мы узнали случайно.
+    // Смотрим позавчера: за вчера магазин удаления ещё не досчитал. Только по расписанию, чтобы ручной запуск не повторял.
+    const d2 = day(new Date(Date.now() - 2 * 864e5)), same = (d) => d.year === d2.year && d.month === d2.month && d.day === d2.day;
+    const gone = rows.find((x) => same(x.date))?.v.uninstalls || 0;
+    if (gone >= 5 && process.env.GITHUB_EVENT_NAME === 'schedule') {
+      const usual = rows.filter((x) => !same(x.date)).slice(0, -1).map((x) => x.v.uninstalls || 0), avg = usual.reduce((a, b) => a + b, 0) / Math.max(1, usual.length);
+      const q2 = new URLSearchParams([['metrics', 'uninstalls'], ['dimensions', 'app-version'], ['pageSize', '100']]);
+      for (const t of ['firstDate', 'lastDate']) for (const [k, v] of Object.entries(d2)) q2.append(`timeSpec.${t}.${k}`, v);
+      const by = await gget(`${API}/${name}:queryMetrics?${q2}`, token).then((r2) => (r2.metricRows || []).map((x) => [String(x.dimensionValues?.[0] ?? '?'), Number(x.metricValues?.[0]?.value || 0)]).filter((x) => x[1]).sort((a, b) => b[1] - a[1]).map((x) => `${x[0]}: ${x[1]}`).join(', ')).catch(() => '');
+      alerts.push(`⚠️ ${it.name}: ${ds(d2)} расширение удалили ${gone} раз (обычно ${avg.toFixed(1).replace('.', ',')} в день).${by ? ` По версиям: ${by}.` : ''} Напиши Claude «глянь удаления».`);
+    }
     state.items[it.name] = { ...state.items[it.name], date: ds(last.date), users_7d: u };
     const inst = sum('installs'), un = sum('uninstalls');
     const prevU = rows.length > 7 ? rows[rows.length - 8].v['users-7d'] || 0 : 0;
