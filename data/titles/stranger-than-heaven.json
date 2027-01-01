@@ -137,7 +137,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "facts": [
       {
         "type": "leak",
@@ -215,14 +215,19 @@
             "host": "theouterhaven.net",
             "url": "https://www.theouterhaven.net/playable-stranger-than-heaven-demo-ps5-xbox/",
             "quote": "Unfortunately, those of us on PC will have to wait until the game's launch on January 15, 2027, to get our hands on the demo."
+          },
+          {
+            "host": "vice.com",
+            "url": "https://www.vice.com/en/article/stranger-than-heaven-demo-ps5-xbox-series-x/",
+            "quote": "PC players will have to wait until January 15, 2027, to get their hands on the demo, which is also when the full game launches."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": {
       "level": "whispers",
-      "whispers_from": "2026-12-20",
+      "whispers_from": "2027-01-01",
       "leaking_from": "2027-01-12",
       "everyone_knows_from": "2027-01-23",
       "all_clear": "2027-02-05",
