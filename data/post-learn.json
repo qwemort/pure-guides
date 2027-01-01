@@ -291,6 +291,18 @@
    "topic_en": "New Year",
    "fmt": "hidden",
    "marked": "спойлер до новорічної ночі:\n||о 00:00 буде 2027||\nвибачте, хто ще не дивився"
+  },
+  {
+   "date": "2027-01-01",
+   "threads_id": "17960558343342182",
+   "text": "обіцянка на 2027: не читати коменти, поки не подивився протримаюсь десь до обіду а ви?",
+   "kind": "manual",
+   "key": "manual:ny-promise-comments",
+   "mention": true,
+   "slot": "19:30",
+   "topic": "Новий рік",
+   "topic_en": "New Year",
+   "fmt": "text"
   }
  ],
  "rejected": [],
