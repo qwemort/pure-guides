@@ -35689,7 +35689,7 @@
    {
     "q": "spoiler blocker",
     "total": 10,
-    "rank": 6,
+    "rank": 7,
     "top": [
      {
       "id": "eelacikjiplnmdingehjfdjcfegclmkg",
@@ -35722,16 +35722,16 @@
       "rating": "3.7"
      },
      {
+      "id": "ifinopelnonfmkeadpclelgkbdpmgoll",
+      "name": "Spoilr – IMDb Enhancer & Spoiler Blocker",
+      "users": "",
+      "rating": "4.4"
+     },
+     {
       "id": "aloilpojkoblacapdlknacjiljgjibng",
       "name": "Spoiler Blocker for Movies, Shows, Games & Anime — Pure Mute",
       "users": "",
       "rating": "5.0"
-     },
-     {
-      "id": "djcpdelddgalfpbclakajffmfgbnpabo",
-      "name": "YouTube Spoiler Blocker",
-      "users": "",
-      "rating": "0.0"
      },
      {
       "id": "gajcifjihldpaegdcnfdcjdjflgkiokc",
@@ -35740,10 +35740,10 @@
       "rating": "5.0"
      },
      {
-      "id": "ifinopelnonfmkeadpclelgkbdpmgoll",
-      "name": "Spoilr – IMDb Enhancer & Spoiler Blocker",
+      "id": "djcpdelddgalfpbclakajffmfgbnpabo",
+      "name": "YouTube Spoiler Blocker",
       "users": "",
-      "rating": "4.4"
+      "rating": "0.0"
      },
      {
       "id": "dhoclllpmblppmidhpmbmclajblnfbdb",
@@ -35832,10 +35832,10 @@
       "rating": "0.0"
      },
      {
-      "id": "glccaljhofbfiohpiobbcmjaflggbjnn",
-      "name": "TidyFlix: declutter and quality of life for Netflix",
+      "id": "djegpondcbecmaaonefglokmgckopnne",
+      "name": "Feed Blocker — Hide Posts by Keyword",
       "users": "",
-      "rating": "5.0"
+      "rating": "0.0"
      }
     ]
    },
@@ -35930,6 +35930,12 @@
       "rating": "5.0"
      },
      {
+      "id": "hmijoeophhplodchameaogmgdcphnode",
+      "name": "Spoilerproof: The 1-Click Spoiler Block",
+      "users": "",
+      "rating": "3.9"
+     },
+     {
       "id": "bnnpefgmimmcellmjcblicbolelnippd",
       "name": "Hide Spoilers for IMDb",
       "users": "",
@@ -35942,10 +35948,10 @@
       "rating": "5.0"
      },
      {
-      "id": "enafghmicnjmnebfmcnklceanlbpfolo",
-      "name": "Spoiler Shield",
+      "id": "dhoclllpmblppmidhpmbmclajblnfbdb",
+      "name": "Spoiler Block",
       "users": "",
-      "rating": "0.0"
+      "rating": "5.0"
      },
      {
       "id": "ofplbhckbbeohimppkfbcfjagcheiaia",
@@ -35954,22 +35960,16 @@
       "rating": "5.0"
      },
      {
-      "id": "nndkfaobnmghofjjeepekdgnodcnnakc",
-      "name": "Hide Spoilers works with Paramount Plus",
-      "users": "",
-      "rating": "0.0"
-     },
-     {
-      "id": "ihdckjmmfpfabbmfhipmjdojmbibopjj",
-      "name": "Spoiler Protection and Content Hiding",
-      "users": "",
-      "rating": "3.5"
-     },
-     {
       "id": "knllbjmieejiihihaecdhamhcfadaadc",
       "name": "Twitch && Youtube spoiler-free",
       "users": "",
       "rating": "4.5"
+     },
+     {
+      "id": "nndkfaobnmghofjjeepekdgnodcnnakc",
+      "name": "Hide Spoilers works with Paramount Plus",
+      "users": "",
+      "rating": "0.0"
      }
     ]
    },
@@ -35997,6 +35997,12 @@
       "rating": "3.7"
      },
      {
+      "id": "ifinopelnonfmkeadpclelgkbdpmgoll",
+      "name": "Spoilr – IMDb Enhancer & Spoiler Blocker",
+      "users": "",
+      "rating": "4.4"
+     },
+     {
       "id": "ligghpmfhnpcaedbddnjcgebmabembgm",
       "name": "Spoiler Alert",
       "users": "",
@@ -36013,12 +36019,6 @@
       "name": "YouTube Spoiler Blocker",
       "users": "",
       "rating": "0.0"
-     },
-     {
-      "id": "ifinopelnonfmkeadpclelgkbdpmgoll",
-      "name": "Spoilr – IMDb Enhancer & Spoiler Blocker",
-      "users": "",
-      "rating": "4.4"
      },
      {
       "id": "gbiapdhcgkbpficcccjfmhheakmgdlfb",
@@ -36043,7 +36043,7 @@
    {
     "q": "no spoilers",
     "total": 10,
-    "rank": 10,
+    "rank": null,
     "top": [
      {
       "id": "kfbhhaallccnekmpojknfjblchllocgb",
@@ -36100,8 +36100,8 @@
       "rating": "4.5"
      },
      {
-      "id": "aloilpojkoblacapdlknacjiljgjibng",
-      "name": "Spoiler Blocker for Movies, Shows, Games & Anime — Pure Mute",
+      "id": "dglgbepdhdpfihbiklibdcecpadcdcln",
+      "name": "Hide Spoilers: Block & Blur Spoilers",
       "users": "",
       "rating": "5.0"
      }
@@ -36271,28 +36271,22 @@
       "rating": "4.4"
      },
      {
-      "id": "djcpdelddgalfpbclakajffmfgbnpabo",
-      "name": "YouTube Spoiler Blocker",
-      "users": "",
-      "rating": "0.0"
-     },
-     {
       "id": "ghblpkpgmoelfodoplcdipaopmhfnmbl",
       "name": "YouTube Spoiler Blocker",
       "users": "",
       "rating": "5.0"
      },
      {
+      "id": "djcpdelddgalfpbclakajffmfgbnpabo",
+      "name": "YouTube Spoiler Blocker",
+      "users": "",
+      "rating": "0.0"
+     },
+     {
       "id": "ojkdlgahhkhbmcmaglkmljfdkpnmonpa",
       "name": "SpoilerSafe - Spoiler Blocker for YouTube, X, Reddit & TikTo",
       "users": "",
       "rating": "5.0"
-     },
-     {
-      "id": "enafghmicnjmnebfmcnklceanlbpfolo",
-      "name": "Spoiler Shield",
-      "users": "",
-      "rating": "0.0"
      },
      {
       "id": "jeiicdjopelafmfokikmaimcfhdgamem",
@@ -36305,6 +36299,12 @@
       "name": "SpoilerBlock for YouTube",
       "users": "",
       "rating": "0.0"
+     },
+     {
+      "id": "pofjpdfpoomceenepnablbjpfiomlfhi",
+      "name": "YouTube Keyword Blocker - Hide Unwanted Videos from Your Fee",
+      "users": "",
+      "rating": "2.7"
      }
     ]
    },
@@ -36368,8 +36368,8 @@
       "rating": "0.0"
      },
      {
-      "id": "egkhkmhcfiekpcagdmgkehmodiniglck",
-      "name": "YouTube without Spoilers",
+      "id": "biebcephpodngpmklmpelbpmefpgpeea",
+      "name": "YouTube Spoiler Blocker",
       "users": "",
       "rating": "0.0"
      }
