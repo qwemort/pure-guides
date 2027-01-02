@@ -8,6 +8,7 @@ on:
       only: { description: 'только эти тайтлы (slug через запятую), пусто = все', required: false, default: '' }
       max: { description: 'сколько поисков (100 единиц квоты каждый, 10 000 в день)', required: true, default: '92' }
       second: { description: 'второй поиск («… spoilers»)', type: boolean, required: true, default: false }
+      pub: { description: 'открытый ключ (base64), чтобы напечатать выборку в журнал зашифрованной', required: false, default: '' }
 permissions:
   contents: read
 jobs:
@@ -24,6 +25,7 @@ jobs:
           IN_ONLY: ${{ inputs.only }}
           IN_MAX: ${{ inputs.max }}
           IN_SECOND: ${{ inputs.second }}
+          PUB_KEY: ${{ inputs.pub }}
         run: |
           args=(--lang "$IN_LANG" --max "$IN_MAX"); [ -n "$IN_ONLY" ] && args+=(--only "$IN_ONLY"); [ "$IN_SECOND" = "true" ] && args+=(--q2)
           node tools/phrase-sample.mjs "${args[@]}"
