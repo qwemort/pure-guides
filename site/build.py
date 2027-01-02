@@ -63,10 +63,14 @@ def hub_lang(lang):         # у языков «только GTA 6» своих 
     return lang if lang in C['wave0'] else 'en'
 
 
+# «до 8 янв.» в конце предложения давало две и три точки подряд (ru, uk)
+_DOTS = re.compile(r'\b(янв|февр?|мар|апр|авг|сент?|окт|нояб?|дек|дн|січ|лют|бер|квіт|трав|черв|лип|серп|вер|жовт|лист|груд)\.{2,3}(?=[\s<"])')
+
+
 def write(path, html):
     f = DIST / path.lstrip('/') / 'index.html' if path.endswith('/') else DIST / path.lstrip('/')
     f.parent.mkdir(parents=True, exist_ok=True)
-    f.write_text(html, encoding='utf-8')
+    f.write_text(_DOTS.sub(r'\1.', html) if path.startswith(('/ru/', '/uk/')) else html, encoding='utf-8')
 
 
 def footer(hl):
