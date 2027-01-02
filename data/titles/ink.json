@@ -29,36 +29,38 @@
   "wikidata": "Q136391219",
   "checked": "2026-12-06",
   "published": "2026-12-06",
-  "modified": "2026-12-06",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
-        "ink",
-        "ink 2027",
-        "ink spoilers",
-        "ink ending",
-        "ink leak"
+        "danny boyle",
+        "guy pearce",
+        "jack o'connell",
+        "danny boyle's",
+        "dannyboyle",
+        "ink movie"
+      ],
+      "wide": [
+        "ink"
+      ],
+      "aka": [
+        "ink trailer",
+        "ink film",
+        "ink 2027"
       ],
       "balanced": []
     },
     "pt-BR": {
       "basic": [
-        "ink 2026",
         "ink",
-        "ink 2027",
-        "ink 2026 spoilers",
-        "ink 2026 final",
-        "ink 2026 vazamento"
+        "dannyboyle"
       ],
       "balanced": []
     },
     "pl": {
       "basic": [
         "ink",
-        "ink 2027",
-        "ink spoilery",
-        "ink zakończenie",
-        "ink przeciek"
+        "dannyboyle"
       ],
       "balanced": []
     },
@@ -66,10 +68,7 @@
       "basic": [
         "чернила",
         "ink",
-        "ink 2027",
-        "чернила спойлеры",
-        "чернила концовка",
-        "чернила слив"
+        "dannyboyle"
       ],
       "balanced": []
     },
@@ -77,10 +76,7 @@
       "basic": [
         "чорнила фільм",
         "ink",
-        "ink 2027",
-        "чорнила фільм спойлери",
-        "чорнила фільм кінцівка",
-        "чорнила фільм злив"
+        "dannyboyle"
       ],
       "balanced": []
     }
@@ -132,6 +128,10 @@
     {
       "date": "2026-12-06",
       "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "run": {

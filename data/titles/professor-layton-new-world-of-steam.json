@@ -29,13 +29,19 @@
   "wikidata": "Q116734043",
   "checked": "2026-11-21",
   "published": "2026-11-18",
-  "modified": "2026-11-18",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
+        "new world of steam",
+        "new professor layton"
+      ],
+      "wide": [
+        "professor layton"
+      ],
+      "aka": [
         "professor layton new world of steam",
         "layton new world of steam",
-        "new world of steam",
         "steam bison"
       ],
       "balanced": [
@@ -45,8 +51,6 @@
     },
     "de": {
       "basic": [
-        "professor layton neue welt des dampfes",
-        "layton neue welt des dampfes",
         "neue welt des dampfes",
         "steam bison"
       ],
@@ -57,8 +61,6 @@
     },
     "es": {
       "basic": [
-        "profesor layton nuevo mundo a vapor",
-        "layton nuevo mundo a vapor",
         "nuevo mundo a vapor",
         "steam bison"
       ],
@@ -69,8 +71,6 @@
     },
     "fr": {
       "basic": [
-        "professeur layton nouveau monde à vapeur",
-        "layton nouveau monde à vapeur",
         "nouveau monde à vapeur",
         "steam bison"
       ],
@@ -81,8 +81,6 @@
     },
     "it": {
       "basic": [
-        "professor layton nuovo mondo a vapore",
-        "layton nuovo mondo a vapore",
         "nuovo mondo a vapore",
         "steam bison"
       ],
@@ -111,7 +109,6 @@
     },
     "ko": {
       "basic": [
-        "레이튼 교수와 증기의 신세계",
         "증기의 신세계",
         "레이튼 신작",
         "스팀 바이슨"
@@ -129,8 +126,6 @@
     },
     "pl": {
       "basic": [
-        "professor layton new world of steam",
-        "layton new world of steam",
         "new world of steam",
         "steam bison"
       ],
@@ -141,8 +136,6 @@
     },
     "pt-BR": {
       "basic": [
-        "professor layton new world of steam",
-        "layton new world of steam",
         "new world of steam",
         "steam bison"
       ],
@@ -154,7 +147,6 @@
     "ru": {
       "basic": [
         "профессор лейтон новый паровой мир",
-        "layton new world of steam",
         "new world of steam",
         "стим бизон"
       ],
@@ -171,8 +163,6 @@
     },
     "tr": {
       "basic": [
-        "professor layton new world of steam",
-        "layton new world of steam",
         "new world of steam",
         "steam bison"
       ],
@@ -184,7 +174,6 @@
     "uk": {
       "basic": [
         "професор лейтон новий паровий світ",
-        "layton new world of steam",
         "new world of steam",
         "стім бізон"
       ],
@@ -244,7 +233,7 @@
         ],
         [
           "Which words should I mute?",
-          "The game title with words like ending, final chapter, culprit, true identity and spoilers. Muting only \"Layton\" also hides puzzle help."
+          "{WORDS}"
         ],
         [
           "Can I mute words on YouTube?",
@@ -275,7 +264,7 @@
         ],
         [
           "Какие слова скрыть?",
-          "Название игры вместе со словами концовка, последняя глава, виновник, кто он на самом деле, спойлеры. Если скрыть только «Лейтон», пропадёт и помощь с головоломками."
+          "{WORDS}"
         ],
         [
           "Можно ли скрыть слова на YouTube?",
@@ -306,7 +295,7 @@
         ],
         [
           "Які слова приховати?",
-          "Назву гри разом зі словами фінал, останній розділ, винуватець, хто він насправді, спойлери. Якщо приховати лише «Лейтон», зникне і допомога з головоломками."
+          "{WORDS}"
         ],
         [
           "Чи можна приховати слова на YouTube?",
@@ -337,7 +326,7 @@
         ],
         [
           "Jakie słowa wyciszyć?",
-          "Tytuł gry razem ze słowami zakończenie, ostatni rozdział, sprawca, prawdziwa tożsamość, spoilery. Samo „Layton” ukryje też pomoc z łamigłówkami."
+          "{WORDS}"
         ],
         [
           "Czy da się wyciszyć słowa na YouTube?",
@@ -368,7 +357,7 @@
         ],
         [
           "Welche Wörter sollte ich stummschalten?",
-          "Den Spieltitel mit Wörtern wie Ende, letztes Kapitel, Täter, wahre Identität und Spoiler. Nur „Layton“ blendet auch Rätselhilfe aus."
+          "{WORDS}"
         ],
         [
           "Kann ich auf YouTube Wörter stummschalten?",
@@ -399,7 +388,7 @@
         ],
         [
           "Quels mots masquer ?",
-          "Le titre du jeu avec des mots comme fin, dernier chapitre, coupable, vraie identité et spoilers. Masquer seulement « Layton » cache aussi l'aide aux énigmes."
+          "{WORDS}"
         ],
         [
           "Peut-on masquer des mots sur YouTube ?",
@@ -430,7 +419,7 @@
         ],
         [
           "¿Qué palabras silencio?",
-          "El título del juego con palabras como final, último capítulo, culpable, verdadera identidad y spoilers. Silenciar solo «Layton» también oculta la ayuda con puzles."
+          "{WORDS}"
         ],
         [
           "¿Puedo silenciar palabras en YouTube?",
@@ -461,7 +450,7 @@
         ],
         [
           "Quali parole silenziare?",
-          "Il titolo del gioco con parole come finale, ultimo capitolo, colpevole, vera identità e spoiler. Silenziare solo «Layton» nasconde anche l'aiuto con gli enigmi."
+          "{WORDS}"
         ],
         [
           "Posso silenziare parole su YouTube?",
@@ -492,7 +481,7 @@
         ],
         [
           "Quais palavras silenciar?",
-          "O título do jogo com palavras como final, último capítulo, culpado, verdadeira identidade e spoiler. Silenciar só «Layton» esconde também a ajuda com enigmas."
+          "{WORDS}"
         ],
         [
           "Dá para silenciar palavras no YouTube?",
@@ -523,7 +512,7 @@
         ],
         [
           "Hangi kelimeleri susturmalıyım?",
-          "Oyun adını son, son bölüm, suçlu, gerçek kimlik ve spoiler gibi kelimelerle birlikte. Sadece «Layton»ı susturmak bulmaca yardımını da gizler."
+          "{WORDS}"
         ],
         [
           "YouTube'da kelime susturabilir miyim?",
@@ -554,7 +543,7 @@
         ],
         [
           "どのワードをミュートすべき？",
-          "ゲームのタイトルに、結末、最終章、犯人、正体、ネタバレ、などを組み合わせます。「レイトン」だけだとナゾのヒントも消えます。"
+          "{WORDS}"
         ],
         [
           "YouTube でワードをミュートできる？",
@@ -585,7 +574,7 @@
         ],
         [
           "어떤 단어를 뮤트해야 하나요?",
-          "게임 제목에 결말, 마지막 챕터, 범인, 정체, 스포일러 같은 단어를 더하세요. \"레이튼\"만 뮤트하면 수수께끼 도움도 사라집니다."
+          "{WORDS}"
         ],
         [
           "YouTube에서 단어를 뮤트할 수 있나요?",
@@ -616,7 +605,7 @@
         ],
         [
           "应该屏蔽哪些词？",
-          "游戏名，加上结局、最终章、真凶、真实身份、剧透等词。只屏蔽“雷顿”也会挡掉谜题提示。"
+          "{WORDS}"
         ],
         [
           "YouTube 能屏蔽关键词吗？",
@@ -672,7 +661,12 @@
     "page": "avoid-professor-layton-new-world-of-steam-spoilers",
     "kind": "game"
   },
-  "changelog": [],
+  "changelog": [
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
+    }
+  ],
   "intel": {
     "checked": "2026-12-26",
     "facts": [

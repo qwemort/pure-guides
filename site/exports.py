@@ -9,6 +9,8 @@
 """
 import re
 
+import tested
+
 
 
 def _rx(s):
@@ -16,11 +18,23 @@ def _rx(s):
     return re.sub(r'\s+', r'\\s+', s)
 
 
+def _key(w): return re.sub(r'[\s:.\-]+', '', w)      # «avengers doomsday», «avengers: doomsday» и «avengersdoomsday» это одно название
+
+
 def _alts(words, budget=10**6):
-    """Варианты через |, в исходном порядке (сначала названия, потом имена), пока влезают в budget."""
-    out, n = [], 0
-    for w in dict.fromkeys(x.lower().strip() for x in words if x and len(x.strip()) >= 3):
-        r = _rx(w)
+    """Варианты через |, в исходном порядке (сначала названия, потом имена), пока влезают в budget.
+    Одно название в двух написаниях («avengers doomsday» и «avengers: doomsday») = один вариант с необязательным знаком: так ловятся оба, а места почти не тратится."""
+    ws = list(dict.fromkeys(x.lower().strip() for x in words if x and len(x.strip()) >= 3)); by = {}
+    for w in ws: by.setdefault(_key(w), []).append(w)
+    out, n, seen = [], 0, set()
+    for w in ws:
+        k = _key(w)
+        if k in seen: continue
+        seen.add(k); full = max(by[k], key=lambda x: len(re.findall(r'[:\-.]', x)))
+        r = _rx(full)
+        if len(by[k]) > 1: r = re.sub(r'\\?:\\s\+', r':?\\s+', r).replace('\\.', '\\.?')
+        if k in by[k]: r = r.replace('\\s+', '\\s*')      # есть слитная форма (#хэштег): пробел необязателен
+        r = re.sub(r'(?<=\w)\\?-(?=\w)', r'[\\s-]' + ('?' if k in by[k] else ''), r)      # «shangri-la» и «shangri la»
         if n + len(r) + 1 > budget:
             continue
         out.append(r); n += len(r) + 1
@@ -55,7 +69,7 @@ def build(titles, dist, base):
         W = t.get('words', {}).get('en')
         if not W:
             continue
-        names = [w for w in W.get('basic', []) + W.get('balanced', []) if w]
+        names = tested.names(W, t['names'].get('en'))
         if not names:
             continue
         name = t['names'].get('en') or t['slug']
@@ -144,7 +158,7 @@ def discord_titles(titles, vocab_all):
     for t in titles:
         rx, kw = {}, {}
         for lang, W in (t.get('words') or {}).items():
-            names = [w for w in (W.get('basic', []) + W.get('balanced', [])) if w]
+            names = tested.names(W, t['names'].get(lang))
             if not names:
                 continue
             if lang == 'en':

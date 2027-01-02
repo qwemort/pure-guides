@@ -15,17 +15,13 @@
  "keep_val": "2 Wochen danach",
  "click": "Zum Anzeigen klicken",
  "words_h": "Wörter zum Stummschalten",
- "words_intro": "In diesen Listen stehen keine Spoiler: nur Titel, Schreibweisen und allgemeine Wörter wie „Ende“. Tippe ein Wort an, um es zu kopieren, oder kopiere eine ganze Gruppe (eins pro Zeile).",
+ "w_intro": "Tippe eine Phrase an: Sie wird kopiert und abgehakt. Die Liste enthält keine Spoiler.",
+ "w_why": "Schalte den Titel selbst stumm, auch wenn damit ein paar News und Trailer verschwinden. Wir haben echte YouTube-Titel geprüft: Phrasen wie „Titel + Ende“ fangen fast nichts.",
+ "w_faq": "Den Titel selbst und seine Schreibweisen: {list}. Phrasen wie „Titel + Ende“ fangen fast nichts.",
  "words_in": "Wörter auf",
  "same_size": "In jeder Sprache gleich viele Wörter.",
- "core_h": "Basis",
- "core_sub": "Blendet Spoiler-Gerede aus, lässt News und Trailer stehen.",
- "strict_h": "Strenger Modus",
- "strict_sub": "Jede Schreibweise des Titels. Blendet fast alles aus.",
  "names_h": "Namen (Vorsicht)",
  "names_sub": "ein Name kann schon allein ein Spoiler sein, nur öffnen, wenn du sie kennst",
- "copy_core": "Basis-Liste kopieren",
- "copy_strict": "Strenge Liste kopieren",
  "copy_names": "Namen kopieren",
  "copied": "Kopiert",
  "where_h": "Wo du sie einfügst",
@@ -106,8 +102,8 @@
    "desc": "So vermeidest du Spoiler zu {name}: welche Wörter du auf X, Threads und TikTok stummschaltest, eine fertige Liste, die Videos und Posts auf YouTube, Reddit und X verwischt, und was kein Filter erwischt.",
    "lead": "Alle spielen unterschiedlich schnell, also steht das Ende im Netz, während viele noch mittendrin sind. Was du stummschaltest, wo, und was keine Einstellung erwischt.",
    "why_h": "Warum man schwer ausweicht",
-   "why": "<p>Streams, „Ende erklärt“-Videos und Reaktionen packen die großen Momente in Vorschaubilder und Titel, und das noch Wochen nach dem {D0}.</p><p>Schalte nicht einfach den Reihennamen stumm: Das blendet News, Guides und andere Spiele aus. Nimm die Kernliste unten und den strengen Modus für die ersten Wochen.</p>",
-   "nd_why": "<p>Streams, „Ende erklärt“-Videos und Reaktionen packen die großen Momente in Vorschaubilder und Titel, und das noch Wochen nach dem Start.</p><p>Schalte nicht einfach den Reihennamen stumm: Das blendet News, Guides und andere Spiele aus. Nimm die Kernliste unten und den strengen Modus für die ersten Wochen.</p>",
+   "why": "<p>Streams, „Ende erklärt“-Videos und Reaktionen packen die großen Momente in Vorschaubilder und Titel, und das noch Wochen nach dem {D0}.</p>",
+   "nd_why": "<p>Streams, „Ende erklärt“-Videos und Reaktionen packen die großen Momente in Vorschaubilder und Titel, und das noch Wochen nach dem Start.</p>",
    "unknown": "Story-Momente, die kein Trailer gezeigt hat.",
    "demo": "{name}: das Ende erklärt",
    "cover_line": "Das Ende",
@@ -118,7 +114,7 @@
     ],
     [
      "Welche Wörter sollte ich stummschalten?",
-     "Den Spieltitel mit Wörtern wie Ende, Endboss, wer stirbt und Spoiler. Nur der Reihenname blendet auch News und Guides aus."
+     "{WORDS}"
     ],
     [
      "Wie lange sollte ich Filter anlassen?",
@@ -132,7 +128,7 @@
    "nd_faq": [
     [
      "Welche Wörter sollte ich stummschalten?",
-     "Den Spieltitel mit Wörtern wie Ende, Endboss, wer stirbt und Spoiler. Nur der Reihenname blendet auch News und Guides aus."
+     "{WORDS}"
     ],
     [
      "Wie lange sollte ich Filter anlassen?",
@@ -148,8 +144,8 @@
    "desc": "So vermeidest du Spoiler zu {name}: welche Wörter du auf X, Threads und TikTok stummschaltest, eine fertige Liste, die Videos und Posts auf YouTube, Reddit und X verwischt, und was kein Filter erwischt.",
    "lead": "Spoiler kommen von Premieren und Pressevorführungen, dann vom Startwochenende. Was du stummschaltest, wo, und was keine Einstellung erwischt.",
    "why_h": "Warum man schwer ausweicht",
-   "why": "<p>Details sickern ein paar Tage vor dem {D0} von Premieren durch, „Ende erklärt“-Videos und Memes folgen am Startabend.</p><p>Schalte nicht einfach den Reihennamen stumm: Das blendet ältere Filme und harmlose News aus. Nimm die Kernliste unten.</p>",
-   "nd_why": "<p>Details sickern von Premieren und Pressevorführungen durch, „Ende erklärt“-Videos und Memes folgen am Startabend.</p><p>Schalte nicht einfach den Reihennamen stumm: Das blendet ältere Filme und harmlose News aus. Nimm die Kernliste unten.</p>",
+   "why": "<p>Details sickern ein paar Tage vor dem {D0} von Premieren durch, „Ende erklärt“-Videos und Memes folgen am Startabend.</p>",
+   "nd_why": "<p>Details sickern von Premieren und Pressevorführungen durch, „Ende erklärt“-Videos und Memes folgen am Startabend.</p>",
    "unknown": "Cameos und Wendungen, die die Trailer verschwiegen.",
    "demo": "{name}: das Ende erklärt",
    "cover_line": "Das Ende",
@@ -160,7 +156,7 @@
     ],
     [
      "Welche Wörter sollte ich stummschalten?",
-     "Den Filmtitel mit Wörtern wie Ende, Post-Credit, wer stirbt und Spoiler. Nur der Reihenname blendet auch ältere Filme aus."
+     "{WORDS}"
     ],
     [
      "Kann ich auf YouTube Wörter stummschalten?",
@@ -170,7 +166,7 @@
    "nd_faq": [
     [
      "Welche Wörter sollte ich stummschalten?",
-     "Den Filmtitel mit Wörtern wie Ende, Post-Credit, wer stirbt und Spoiler. Nur der Reihenname blendet auch ältere Filme aus."
+     "{WORDS}"
     ],
     [
      "Kann ich auf YouTube Wörter stummschalten?",
@@ -185,8 +181,8 @@
    "desc": "So vermeidest du Spoiler zu {name}: welche Wörter du auf X, Threads und TikTok stummschaltest, eine fertige Liste, die Videos und Posts auf YouTube, Reddit und X verwischt, und was kein Filter erwischt.",
    "lead": "Jede neue Folge bringt binnen Stunden Reaktionen, Memes und Theorien. Was du stummschaltest, wo, und was keine Einstellung erwischt.",
    "why_h": "Warum man schwer ausweicht",
-   "why": "<p>Ab dem {D0} wird jede Folge noch am selben Abend besprochen: Reaktionen, Zusammenfassungen und Memes packen die Wendung in Vorschaubilder und Titel.</p><p>Schalte nicht einfach den Seriennamen stumm: Das blendet Trailer und News aus. Nimm die Kernliste unten, bis du aufgeholt hast.</p>",
-   "nd_why": "<p>Jede Folge wird noch am selben Abend besprochen: Reaktionen, Zusammenfassungen und Memes packen die Wendung in Vorschaubilder und Titel.</p><p>Schalte nicht einfach den Seriennamen stumm: Das blendet Trailer und News aus. Nimm die Kernliste unten, bis du aufgeholt hast.</p>",
+   "why": "<p>Ab dem {D0} wird jede Folge noch am selben Abend besprochen: Reaktionen, Zusammenfassungen und Memes packen die Wendung in Vorschaubilder und Titel.</p>",
+   "nd_why": "<p>Jede Folge wird noch am selben Abend besprochen: Reaktionen, Zusammenfassungen und Memes packen die Wendung in Vorschaubilder und Titel.</p>",
    "unknown": "Wendungen in Folgen, die noch nicht draußen sind.",
    "demo": "{name}: die Folge, über die alle reden",
    "cover_line": "Die Wendung",
@@ -197,7 +193,7 @@
     ],
     [
      "Welche Wörter sollte ich stummschalten?",
-     "Den Seriennamen mit Wörtern wie Folge, Finale, wer stirbt und Spoiler. Nur der Name blendet auch Trailer aus."
+     "{WORDS}"
     ],
     [
      "Kann ich auf YouTube Wörter stummschalten?",
@@ -207,7 +203,7 @@
    "nd_faq": [
     [
      "Welche Wörter sollte ich stummschalten?",
-     "Den Seriennamen mit Wörtern wie Folge, Finale, wer stirbt und Spoiler. Nur der Name blendet auch Trailer aus."
+     "{WORDS}"
     ],
     [
      "Wie lange sollte ich Filter anlassen?",
@@ -226,8 +222,8 @@
    "desc": "So vermeidest du Spoiler zu {name}: welche Wörter du auf X, Threads und TikTok stummschaltest, eine fertige Liste, die Videos und Posts auf YouTube, Reddit und X verwischt, und was kein Filter erwischt.",
    "lead": "Manga-Leser wissen schon, was passiert, und jede Folge bringt Clips und Memes. Was du stummschaltest, wo, und was keine Einstellung erwischt.",
    "why_h": "Warum man schwer ausweicht",
-   "why": "<p>Basiert der Anime auf einem Manga, steht die Handlung schon im Netz, und Leser posten Seiten und „wartet nur ab“-Kommentare unter jedem Clip. Ab dem {D0} bringt jede Folge Reaktionen und Edits.</p><p>Schalte nicht einfach den Titel stumm: Das blendet News und Merch aus. Nimm die Kernliste unten.</p>",
-   "nd_why": "<p>Basiert der Anime auf einem Manga, steht die Handlung schon im Netz, und Leser posten Seiten und „wartet nur ab“-Kommentare unter jedem Clip. Jede Folge bringt Reaktionen und Edits.</p><p>Schalte nicht einfach den Titel stumm: Das blendet News und Merch aus. Nimm die Kernliste unten.</p>",
+   "why": "<p>Basiert der Anime auf einem Manga, steht die Handlung schon im Netz, und Leser posten Seiten und „wartet nur ab“-Kommentare unter jedem Clip. Ab dem {D0} bringt jede Folge Reaktionen und Edits.</p>",
+   "nd_why": "<p>Basiert der Anime auf einem Manga, steht die Handlung schon im Netz, und Leser posten Seiten und „wartet nur ab“-Kommentare unter jedem Clip. Jede Folge bringt Reaktionen und Edits.</p>",
    "unknown": "Manga-Seiten, als Bilder gepostet.",
    "demo": "{name}: diese Folge ändert alles",
    "cover_line": "Die Wendung",
@@ -238,7 +234,7 @@
     ],
     [
      "Welche Wörter sollte ich stummschalten?",
-     "Den Titel mit Wörtern wie Manga-Spoiler, Folge, wer stirbt und Leaks. Manga-Kapitelnummern sind auch Spoiler."
+     "{WORDS}"
     ],
     [
      "Kann ich auf YouTube Wörter stummschalten?",
@@ -248,7 +244,7 @@
    "nd_faq": [
     [
      "Welche Wörter sollte ich stummschalten?",
-     "Den Titel mit Wörtern wie Manga-Spoiler, Folge, wer stirbt und Leaks. Manga-Kapitelnummern sind auch Spoiler."
+     "{WORDS}"
     ],
     [
      "Spoilert der Manga den Anime?",

@@ -29,18 +29,21 @@
   "wikidata": "Q710324",
   "checked": "2026-11-21",
   "published": "2026-11-19",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "one piece",
+        "onepiece",
+        "luffy",
+        "zoro"
+      ],
+      "aka": [
         "one piece anime",
         "one piece chapter",
         "egghead"
       ],
       "balanced": [
-        "luffy",
-        "zoro",
         "shanks",
         "blackbeard"
       ]
@@ -48,9 +51,8 @@
     "de": {
       "basic": [
         "one piece",
-        "one piece anime",
-        "one piece chapter",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "luffy",
@@ -62,9 +64,8 @@
     "es": {
       "basic": [
         "one piece",
-        "one piece anime",
-        "one piece chapter",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "luffy",
@@ -76,9 +77,8 @@
     "fr": {
       "basic": [
         "one piece",
-        "one piece anime",
-        "one piece chapter",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "luffy",
@@ -90,9 +90,8 @@
     "it": {
       "basic": [
         "one piece",
-        "one piece anime",
-        "one piece chapter",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "luffy",
@@ -105,8 +104,8 @@
       "basic": [
         "ワンピース",
         "one piece",
-        "one piece anime",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "ルフィ",
@@ -119,8 +118,8 @@
       "basic": [
         "원피스",
         "one piece",
-        "one piece anime",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "루피",
@@ -132,9 +131,8 @@
     "pl": {
       "basic": [
         "one piece",
-        "one piece anime",
-        "one piece chapter",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "luffy",
@@ -146,9 +144,8 @@
     "pt-BR": {
       "basic": [
         "one piece",
-        "one piece anime",
-        "one piece chapter",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "luffy",
@@ -161,8 +158,8 @@
       "basic": [
         "ван-пис",
         "one piece",
-        "one piece anime",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "луффи",
@@ -174,9 +171,8 @@
     "tr": {
       "basic": [
         "one piece",
-        "one piece anime",
-        "one piece chapter",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "luffy",
@@ -189,8 +185,8 @@
       "basic": [
         "ван-піс",
         "one piece",
-        "one piece anime",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "луффі",
@@ -203,8 +199,8 @@
       "basic": [
         "海贼王",
         "one piece",
-        "one piece anime",
-        "egghead"
+        "egghead",
+        "onepiece"
       ],
       "balanced": [
         "路飞",
@@ -222,7 +218,7 @@
       "desc": "One Piece spoilers leak days before each chapter and the manga is far ahead of the anime. Words to mute on X, TikTok, Threads and Instagram.",
       "lead": "The manga is years ahead of the anime, and each new chapter leaks a few days before it comes out.",
       "why_h": "Two sources of spoilers at once",
-      "why": "<p>Eiichiro Oda's manga comes out weekly, and text and image leaks of the next chapter usually spread on X and Reddit a few days before the official release. If you read the manga, those leaks are the danger.</p><p>If you only watch the anime, everything in the manga is a spoiler. Big reveals turn into memes and thumbnails within hours. Mute the title together with words like chapter, leaks and manga.</p>"
+      "why": "<p>Eiichiro Oda's manga comes out weekly, and text and image leaks of the next chapter usually spread on X and Reddit a few days before the official release. If you read the manga, those leaks are the danger.</p><p>If you only watch the anime, everything in the manga is a spoiler. Big reveals turn into memes and thumbnails within hours.</p>"
     },
     "ru": {
       "name": "Ван-Пис",
@@ -239,7 +235,7 @@
       "desc": "Spoilery One Piece wyciekają kilka dni przed każdym rozdziałem, a manga jest daleko przed anime. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
       "lead": "Manga jest lata przed anime, a każdy nowy rozdział wycieka kilka dni przed premierą.",
       "why_h": "Dwa źródła spoilerów naraz",
-      "why": "<p>Manga Eiichiro Ody wychodzi co tydzień, a przecieki tekstowe i obrazkowe kolejnego rozdziału zwykle krążą po X i Reddicie kilka dni przed oficjalną premierą. Jeśli czytasz mangę, groźne są właśnie przecieki.</p><p>Jeśli oglądasz tylko anime, spoilerem jest wszystko, co już jest w mandze. Duże zwroty w kilka godzin stają się memami i miniaturkami. Wycisz tytuł razem ze słowami rozdział, przeciek i manga.</p>"
+      "why": "<p>Manga Eiichiro Ody wychodzi co tydzień, a przecieki tekstowe i obrazkowe kolejnego rozdziału zwykle krążą po X i Reddicie kilka dni przed oficjalną premierą. Jeśli czytasz mangę, groźne są właśnie przecieki.</p><p>Jeśli oglądasz tylko anime, spoilerem jest wszystko, co już jest w mandze. Duże zwroty w kilka godzin stają się memami i miniaturkami.</p>"
     },
     "de": {
       "name": "One Piece"
@@ -258,7 +254,7 @@
       "desc": "Os spoilers de One Piece vazam dias antes de cada capítulo e o mangá está muito à frente do anime. Palavras para silenciar no X, TikTok, Threads e Instagram.",
       "lead": "O mangá está anos à frente do anime, e cada capítulo novo vaza alguns dias antes de sair.",
       "why_h": "Duas fontes de spoiler ao mesmo tempo",
-      "why": "<p>O mangá de Eiichiro Oda sai toda semana, e vazamentos em texto e imagem do próximo capítulo costumam circular no X e no Reddit alguns dias antes do lançamento oficial. Se você lê o mangá, o perigo são os vazamentos.</p><p>Se você só assiste ao anime, tudo o que já está no mangá é spoiler. As grandes revelações viram meme e miniatura em poucas horas. Silencie o título junto com palavras como capítulo, vazamento e mangá.</p>"
+      "why": "<p>O mangá de Eiichiro Oda sai toda semana, e vazamentos em texto e imagem do próximo capítulo costumam circular no X e no Reddit alguns dias antes do lançamento oficial. Se você lê o mangá, o perigo são os vazamentos.</p><p>Se você só assiste ao anime, tudo o que já está no mangá é spoiler. As grandes revelações viram meme e miniatura em poucas horas.</p>"
     },
     "tr": {
       "name": "One Piece"
@@ -324,6 +320,10 @@
     {
       "date": "2026-11-21",
       "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "intel": {

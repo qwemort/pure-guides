@@ -29,14 +29,18 @@
   "wikidata": "Q124714245",
   "checked": "2026-11-21",
   "published": "2026-11-17",
-  "modified": "2026-12-12",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "dune part three",
         "dune part 3",
         "dune 3",
+        "dunepartthree",
         "dune messiah"
+      ],
+      "wide": [
+        "dune"
       ],
       "balanced": [
         "paul atreides",
@@ -282,7 +286,7 @@
         ],
         [
           "Which words should I mute?",
-          "The film title and Dune Messiah, with words like ending, spoilers, who dies and book vs movie."
+          "{WORDS}"
         ],
         [
           "Can I mute words on YouTube?",
@@ -311,7 +315,7 @@
         ],
         [
           "Які слова заглушити?",
-          "Назву фільму і «Месія Дюни» разом зі словами «кінцівка», «спойлери», «хто помре» та «книга проти фільму»."
+          "{WORDS}"
         ],
         [
           "Чи можна заглушити слова на YouTube?",
@@ -340,7 +344,7 @@
         ],
         [
           "Какие слова скрыть?",
-          "Название фильма и «Мессия Дюны» вместе со словами «концовка», «спойлеры», «кто умрёт» и «книга против фильма»."
+          "{WORDS}"
         ],
         [
           "Можно ли скрыть слова на YouTube?",
@@ -369,7 +373,7 @@
         ],
         [
           "Jakie słowa wyciszyć?",
-          "Tytuł filmu i „Mesjasz Diuny” razem ze słowami „zakończenie”, „spoilery”, „kto zginie” i „książka kontra film”."
+          "{WORDS}"
         ],
         [
           "Czy da się wyciszyć słowa na YouTube?",
@@ -397,7 +401,7 @@
         ],
         [
           "Welche Wörter soll ich stummschalten?",
-          "Den Filmtitel und Dune Messiah, dazu Wörter wie Ende, Spoiler, wer stirbt und Buch gegen Film."
+          "{WORDS}"
         ],
         [
           "Kann ich auf YouTube Wörter stummschalten?",
@@ -425,7 +429,7 @@
         ],
         [
           "Quels mots masquer ?",
-          "Le titre du film et Le Messie de Dune, avec des mots comme fin, spoilers, qui meurt et livre contre film."
+          "{WORDS}"
         ],
         [
           "Peut-on masquer des mots sur YouTube ?",
@@ -453,7 +457,7 @@
         ],
         [
           "¿Qué palabras silencio?",
-          "El título de la película y El mesías de Dune, con palabras como final, spoilers, quién muere y libro contra película."
+          "{WORDS}"
         ],
         [
           "¿Puedo silenciar palabras en YouTube?",
@@ -481,7 +485,7 @@
         ],
         [
           "Quali parole silenziare?",
-          "Il titolo del film e Il messia di Dune, con parole come finale, spoiler, chi muore e libro contro film."
+          "{WORDS}"
         ],
         [
           "Posso silenziare parole su YouTube?",
@@ -510,7 +514,7 @@
         ],
         [
           "Quais palavras devo silenciar?",
-          "O título do filme e O Messias de Duna, com palavras como final, spoilers, quem morre e livro x filme."
+          "{WORDS}"
         ],
         [
           "Dá para silenciar palavras no YouTube?",
@@ -523,7 +527,7 @@
       "desc": "Dune: Çöl Gezegeni Bölüm Üç {D} tarihinde vizyonda. Film Dune Mesihi'ni uyarlıyor, yani hikâye zaten internette. X, Threads ve TikTok'ta sessize alınacak kelimeler.",
       "lead": "Film 1969 tarihli <em>Dune Mesihi</em> romanını uyarlıyor, yani hikâye çoktan biliniyor. Neyi, nerede sessize alacağın ve hiçbir ayarın yakalayamadıkları.",
       "why_h": "En büyük spoiler kitabın kendisi",
-      "why": "<p>Çoğu filmde spoiler'lar vizyonla başlar. Bunda zaten var: Dune Mesihi'nin özeti tek aramalık mesafede ve kitabı okuyanlar onu fragmanların altında, “neler bekliyor” videolarında ve oyuncu haberlerinde anıyor. Okumadıysan Mesih'ten bahseden her şeyi spoiler say.</p><p>Filmin ayrıntıları {D0} tarihinden birkaç gün önce galalardan ve basın gösterimlerinden gelir, “kitap mı film mi” karşılaştırmaları da vizyon gecesi çıkar. Sadece “Dune” kelimesini sessize alma: Dune: Prophecy ve alakasız haberler de gizlenir.</p>",
+      "why": "<p>Çoğu filmde spoiler'lar vizyonla başlar. Bunda zaten var: Dune Mesihi'nin özeti tek aramalık mesafede ve kitabı okuyanlar onu fragmanların altında, “neler bekliyor” videolarında ve oyuncu haberlerinde anıyor. Okumadıysan Mesih'ten bahseden her şeyi spoiler say.</p><p>Filmin ayrıntıları {D0} tarihinden birkaç gün önce galalardan ve basın gösterimlerinden gelir, “kitap mı film mi” karşılaştırmaları da vizyon gecesi çıkar.</p>",
       "unknown": "Filmin kitapta neyi değiştireceği önceden bilinemez.",
       "demo": "Dune 3: sonun açıklaması",
       "cover_line": "Sonu",
@@ -538,7 +542,7 @@
         ],
         [
           "Hangi kelimeleri sessize almalıyım?",
-          "Filmin adını ve Dune Mesihi'ni; sonu, spoiler, kim ölüyor ve kitap mı film mi gibi kelimelerle birlikte."
+          "{WORDS}"
         ],
         [
           "YouTube'da kelime sessize alınabilir mi?",
@@ -566,7 +570,7 @@
         ],
         [
           "どの単語をミュートすればいい？",
-          "作品名と「砂漠の救世主」に、「結末」「ネタバレ」「誰が死ぬ」「原作との違い」などを組み合わせます。"
+          "{WORDS}"
         ],
         [
           "YouTubeで単語をミュートできる？",
@@ -594,7 +598,7 @@
         ],
         [
           "어떤 단어를 뮤트해야 하나요?",
-          "작품 제목과 \"듄의 메시아\"에 결말, 스포일러, 누가 죽어, 원작 vs 영화 같은 단어를 함께 쓰세요."
+          "{WORDS}"
         ],
         [
           "YouTube에서 단어를 뮤트할 수 있나요?",
@@ -622,7 +626,7 @@
         ],
         [
           "应该屏蔽哪些词？",
-          "片名和\"沙丘救世主\"，再加上结局、剧透、谁会死、原著对比电影等词。"
+          "{WORDS}"
         ],
         [
           "YouTube 能屏蔽词语吗？",
@@ -678,7 +682,12 @@
     "page": "avoid-dune-part-three-spoilers",
     "kind": "film"
   },
-  "changelog": [],
+  "changelog": [
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
+    }
+  ],
   "intel": {
     "checked": "2026-12-30",
     "facts": [

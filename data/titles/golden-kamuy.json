@@ -29,11 +29,15 @@
   "wikidata": "Q19781419",
   "checked": "2026-11-21",
   "published": "2026-11-19",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "golden kamuy",
+        "goldenkamuy",
+        "golden kamuy's"
+      ],
+      "aka": [
         "golden kamuy anime",
         "golden kamuy final season",
         "golden kamuy manga"
@@ -48,9 +52,7 @@
     "de": {
       "basic": [
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy final season",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "sugimoto",
@@ -62,9 +64,7 @@
     "es": {
       "basic": [
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy final season",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "sugimoto",
@@ -76,9 +76,7 @@
     "fr": {
       "basic": [
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy final season",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "sugimoto",
@@ -90,9 +88,7 @@
     "it": {
       "basic": [
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy final season",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "sugimoto",
@@ -105,8 +101,7 @@
       "basic": [
         "ゴールデンカムイ",
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "杉元",
@@ -119,8 +114,7 @@
       "basic": [
         "골든 카무이",
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "스기모토",
@@ -132,9 +126,7 @@
     "pl": {
       "basic": [
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy final season",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "sugimoto",
@@ -146,9 +138,7 @@
     "pt-BR": {
       "basic": [
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy final season",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "sugimoto",
@@ -161,8 +151,7 @@
       "basic": [
         "золотое божество",
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "сугимото",
@@ -174,9 +163,7 @@
     "tr": {
       "basic": [
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy final season",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "sugimoto",
@@ -189,8 +176,7 @@
       "basic": [
         "золоте божество",
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "суґімото",
@@ -203,8 +189,7 @@
       "basic": [
         "黄金神威",
         "golden kamuy",
-        "golden kamuy anime",
-        "golden kamuy manga"
+        "goldenkamuy"
       ],
       "balanced": [
         "杉元",
@@ -222,14 +207,14 @@
       "desc": "The Golden Kamuy manga is finished, so the hunt for the gold has a known ending. Words to mute on X, TikTok, Threads and Instagram.",
       "lead": "Satoru Noda's manga ended in 2022, so who finds the Ainu gold and who survives is already known to readers.",
       "why_h": "The treasure hunt is over in the manga",
-      "why": "<p>The story has a large cast that keeps shrinking, and readers discuss deaths and betrayals openly. Anime-only and live-action viewers are the ones at risk.</p><p>Mute the title with the main characters' names and words like manga, ending and final chapter.</p>"
+      "why": "<p>The story has a large cast that keeps shrinking, and readers discuss deaths and betrayals openly. Anime-only and live-action viewers are the ones at risk.</p>"
     },
     "ru": {
       "name": "Золотое божество",
       "desc": "Манга «Золотое божество» закончена, так что у охоты за золотом известная концовка. Слова для мьюта в X, TikTok, Threads и Instagram.",
       "lead": "Манга Сатору Ноды закончилась в 2022 году, и кто найдёт золото айнов и кто выживет, читатели уже знают.",
       "why_h": "В манге охота за сокровищем окончена",
-      "why": "<p>В истории большой состав героев, который всё время уменьшается, и читатели открыто обсуждают смерти и предательства. Рискуют те, кто смотрит только аниме или фильмы.</p><p>Мьють название вместе с именами главных героев и словами «манга», «концовка» и «последняя глава».</p>"
+      "why": "<p>В истории большой состав героев, который всё время уменьшается, и читатели открыто обсуждают смерти и предательства. Рискуют те, кто смотрит только аниме или фильмы.</p>"
     },
     "uk": {
       "name": "Золоте божество"
@@ -239,7 +224,7 @@
       "desc": "Manga Golden Kamuy jest skończona, więc polowanie na złoto ma znane zakończenie. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
       "lead": "Manga Satoru Nody skończyła się w 2022 roku, więc czytelnicy wiedzą, kto znajdzie złoto Ajnów i kto przeżyje.",
       "why_h": "W mandze polowanie się skończyło",
-      "why": "<p>Historia ma dużą obsadę, która ciągle się kurczy, a czytelnicy otwarcie omawiają śmierci i zdrady. Ryzykują widzowie samego anime i filmów aktorskich.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami manga, zakończenie i ostatni rozdział.</p>"
+      "why": "<p>Historia ma dużą obsadę, która ciągle się kurczy, a czytelnicy otwarcie omawiają śmierci i zdrady. Ryzykują widzowie samego anime i filmów aktorskich.</p>"
     },
     "de": {
       "name": "Golden Kamuy"
@@ -258,7 +243,7 @@
       "desc": "O mangá de Golden Kamuy terminou, então a caça ao ouro tem um final conhecido. Palavras para silenciar no X, TikTok, Threads e Instagram.",
       "lead": "O mangá de Satoru Noda terminou em 2022, então quem acha o ouro ainu e quem sobrevive os leitores já sabem.",
       "why_h": "No mangá a caça ao tesouro acabou",
-      "why": "<p>A história tem um elenco grande que vai diminuindo, e os leitores falam abertamente de mortes e traições. Quem corre risco é quem só vê o anime ou os filmes.</p><p>Silencie o título com os nomes dos protagonistas e palavras como mangá, final e último capítulo.</p>"
+      "why": "<p>A história tem um elenco grande que vai diminuindo, e os leitores falam abertamente de mortes e traições. Quem corre risco é quem só vê o anime ou os filmes.</p>"
     },
     "tr": {
       "name": "Golden Kamuy"
@@ -324,6 +309,10 @@
     {
       "date": "2026-11-21",
       "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "run": {

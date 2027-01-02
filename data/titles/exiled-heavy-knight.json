@@ -29,11 +29,14 @@
   "wikidata": "Q128758405",
   "checked": "2026-11-21",
   "published": "2026-11-19",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "exiled heavy knight",
+        "exiled heavy knight's"
+      ],
+      "aka": [
         "the exiled heavy knight knows how to game the system",
         "heavy knight anime",
         "heavy knight game the system"
@@ -47,7 +50,6 @@
     "de": {
       "basic": [
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight anime",
         "heavy knight game the system"
       ],
@@ -60,7 +62,6 @@
     "es": {
       "basic": [
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight anime",
         "heavy knight game the system"
       ],
@@ -73,7 +74,6 @@
     "fr": {
       "basic": [
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight anime",
         "heavy knight game the system"
       ],
@@ -86,7 +86,6 @@
     "it": {
       "basic": [
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight anime",
         "heavy knight game the system"
       ],
@@ -100,7 +99,6 @@
       "basic": [
         "重騎士 ゲーム知識",
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight game the system"
       ],
       "balanced": [
@@ -113,7 +111,6 @@
       "basic": [
         "추방된 중기사는 게임 지식으로 무쌍한다",
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight game the system"
       ],
       "balanced": [
@@ -125,7 +122,6 @@
     "pl": {
       "basic": [
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight anime",
         "heavy knight game the system"
       ],
@@ -138,7 +134,6 @@
     "pt-BR": {
       "basic": [
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight anime",
         "heavy knight game the system"
       ],
@@ -151,8 +146,8 @@
     "ru": {
       "basic": [
         "изгнанный тяжёлый рыцарь",
+        "изгнанный тяжелый рыцарь",
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight game the system"
       ],
       "balanced": [
@@ -164,7 +159,6 @@
     "tr": {
       "basic": [
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight anime",
         "heavy knight game the system"
       ],
@@ -178,7 +172,6 @@
       "basic": [
         "вигнаний важкий лицар",
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight game the system"
       ],
       "balanced": [
@@ -191,7 +184,6 @@
       "basic": [
         "被放逐的重骑士凭游戏知识无双",
         "exiled heavy knight",
-        "the exiled heavy knight knows how to game the system",
         "heavy knight game the system"
       ],
       "balanced": [
@@ -209,14 +201,14 @@
       "desc": "The Exiled Heavy Knight adapts a novel series that readers are ahead of. Words to mute on X, TikTok, Threads and Instagram.",
       "lead": "The anime adapts a Japanese novel series with a manga version, so readers already know where the story goes.",
       "why_h": "Readers are ahead of the anime",
-      "why": "<p>Stories built like a game, with builds, bosses and hidden routes, are easy to spoil with one screenshot of a later fight or a new ability.</p><p>Mute the title with the main characters' names and words like light novel, manga and spoilers.</p>"
+      "why": "<p>Stories built like a game, with builds, bosses and hidden routes, are easy to spoil with one screenshot of a later fight or a new ability.</p>"
     },
     "ru": {
       "name": "Изгнанный тяжёлый рыцарь",
       "desc": "«Изгнанный тяжёлый рыцарь» экранизирует серию романов, читатели которой впереди. Слова для мьюта в X, TikTok, Threads и Instagram.",
       "lead": "Аниме экранизирует японскую серию романов, у которой есть и манга, так что читатели уже знают, куда идёт история.",
       "why_h": "Читатели впереди аниме",
-      "why": "<p>Истории, устроенные как игра, с билдами, боссами и скрытыми путями, легко заспойлерить одним скрином поздней битвы или новой способности.</p><p>Мьють название вместе с именами главных героев и словами «ранобэ», «манга» и «спойлеры».</p>"
+      "why": "<p>Истории, устроенные как игра, с билдами, боссами и скрытыми путями, легко заспойлерить одним скрином поздней битвы или новой способности.</p>"
     },
     "uk": {
       "name": "Вигнаний важкий лицар"
@@ -226,7 +218,7 @@
       "desc": "The Exiled Heavy Knight adaptuje serię powieści, której czytelnicy są dalej. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
       "lead": "Anime adaptuje japońską serię powieści, która ma też mangę, więc czytelnicy wiedzą, dokąd zmierza historia.",
       "why_h": "Czytelnicy są przed anime",
-      "why": "<p>Historie zbudowane jak gra, z buildami, bossami i ukrytymi ścieżkami, łatwo zaspoilerować jednym zrzutem późnej walki albo nowej umiejętności.</p><p>Wycisz tytuł razem z imionami głównych bohaterów i słowami light novel, manga i spoilery.</p>"
+      "why": "<p>Historie zbudowane jak gra, z buildami, bossami i ukrytymi ścieżkami, łatwo zaspoilerować jednym zrzutem późnej walki albo nowej umiejętności.</p>"
     },
     "de": {
       "name": "The Exiled Heavy Knight Knows How to Game the System"
@@ -245,7 +237,7 @@
       "desc": "The Exiled Heavy Knight adapta uma série de novels em que os leitores estão à frente. Palavras para silenciar no X, TikTok, Threads e Instagram.",
       "lead": "O anime adapta uma série de novels japonesa que também tem mangá, então os leitores já sabem para onde a história vai.",
       "why_h": "Os leitores estão à frente do anime",
-      "why": "<p>Histórias montadas como jogo, com builds, chefes e rotas escondidas, são fáceis de estragar com um print de uma luta futura ou de uma habilidade nova.</p><p>Silencie o título com os nomes dos protagonistas e palavras como light novel, mangá e spoilers.</p>"
+      "why": "<p>Histórias montadas como jogo, com builds, chefes e rotas escondidas, são fáceis de estragar com um print de uma luta futura ou de uma habilidade nova.</p>"
     },
     "tr": {
       "name": "The Exiled Heavy Knight Knows How to Game the System"
@@ -311,6 +303,10 @@
     {
       "date": "2026-11-21",
       "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "intel": {

@@ -15,17 +15,13 @@
  "keep_val": "sonraki 2 hafta",
  "click": "Göstermek için tıkla",
  "words_h": "Sessize alınacak kelimeler",
- "words_intro": "Bu listelerde spoiler yok: yalnızca adlar, yazılışlar ve \"sonu\" gibi genel kelimeler. Kopyalamak için bir kelimeye dokun ya da bütün grubu kopyala (her satırda bir tane).",
+ "w_intro": "Bir ifadeye dokun: kopyalanır ve işaretlenir. Listede spoiler yok.",
+ "w_why": "Adın kendisini sessize al, bazı haberler ve fragmanlar da kaybolsa bile. Gerçek YouTube başlıklarında denedik: \"ad + final\" gibi ifadeler neredeyse hiçbir şeyi yakalamıyor.",
+ "w_faq": "Adın kendisi ve yazılışları: {list}. \"Ad + final\" gibi ifadeler neredeyse hiçbir şeyi yakalamıyor.",
  "words_in": "Kelimeler",
  "same_size": "Her dilde aynı sayıda kelime var.",
- "core_h": "Temel",
- "core_sub": "Spoiler konuşmalarını gizler, haberleri ve fragmanları bırakır.",
- "strict_h": "Katı mod",
- "strict_sub": "Adın her yazılışı. Neredeyse her şeyi gizler.",
  "names_h": "İsimler (dikkat)",
  "names_sub": "bir isim tek başına spoiler olabilir, yalnızca tanıyorsan aç",
- "copy_core": "Temel listeyi kopyala",
- "copy_strict": "Katı listeyi kopyala",
  "copy_names": "İsimleri kopyala",
  "copied": "Kopyalandı",
  "where_h": "Nereye yapıştırılır",
@@ -106,8 +102,8 @@
    "desc": "{name} spoilerlarından nasıl kaçınılır: X, Threads ve TikTok'ta susturulacak kelimeler, YouTube, Reddit ve X'te videoları ve gönderileri bulanıklaştıran hazır liste ve hiçbir filtrenin yakalayamadığı şeyler.",
    "lead": "Herkes farklı hızda oynuyor, bu yüzden birçok kişi yarıdayken son internette. Neyi, nerede susturmalı ve hiçbir ayarın yakalayamadığı şeyler.",
    "why_h": "Kaçınmak neden zor",
-   "why": "<p>Yayınlar, «son açıklandı» videoları ve tepkiler büyük anları küçük resimlere ve başlıklara taşır, bu da {D0} sonrasında haftalarca sürer.</p><p>Sadece serinin adını susturmayın: haberler, rehberler ve diğer oyunlar da gizlenir. Aşağıdaki temel listeyi kullanın, ilk haftalarda katı modu açın.</p>",
-   "nd_why": "<p>Yayınlar, «son açıklandı» videoları ve tepkiler büyük anları küçük resimlere ve başlıklara taşır, bu da çıkıştan sonra haftalarca sürer.</p><p>Sadece serinin adını susturmayın: haberler, rehberler ve diğer oyunlar da gizlenir. Aşağıdaki temel listeyi kullanın, ilk haftalarda katı modu açın.</p>",
+   "why": "<p>Yayınlar, «son açıklandı» videoları ve tepkiler büyük anları küçük resimlere ve başlıklara taşır, bu da {D0} sonrasında haftalarca sürer.</p>",
+   "nd_why": "<p>Yayınlar, «son açıklandı» videoları ve tepkiler büyük anları küçük resimlere ve başlıklara taşır, bu da çıkıştan sonra haftalarca sürer.</p>",
    "unknown": "Fragmanlarda görünmeyen hikâye anları.",
    "demo": "{name}: sonu açıklandı",
    "cover_line": "Son",
@@ -118,7 +114,7 @@
     ],
     [
      "Hangi kelimeleri susturmalıyım?",
-     "Oyun adını son, son boss, kim ölüyor ve spoiler gibi kelimelerle birlikte. Sadece seri adını susturmak haberleri ve rehberleri de gizler."
+     "{WORDS}"
     ],
     [
      "Filtreleri ne kadar açık tutmalıyım?",
@@ -132,7 +128,7 @@
    "nd_faq": [
     [
      "Hangi kelimeleri susturmalıyım?",
-     "Oyun adını son, son boss, kim ölüyor ve spoiler gibi kelimelerle birlikte. Sadece seri adını susturmak haberleri ve rehberleri de gizler."
+     "{WORDS}"
     ],
     [
      "Filtreleri ne kadar açık tutmalıyım?",
@@ -148,8 +144,8 @@
    "desc": "{name} spoilerlarından nasıl kaçınılır: X, Threads ve TikTok'ta susturulacak kelimeler, YouTube, Reddit ve X'te videoları ve gönderileri bulanıklaştıran hazır liste ve hiçbir filtrenin yakalayamadığı şeyler.",
    "lead": "Spoilerlar galalardan ve basın gösterimlerinden, sonra ilk hafta sonundan gelir. Neyi, nerede susturmalı ve hiçbir ayarın yakalayamadığı şeyler.",
    "why_h": "Kaçınmak neden zor",
-   "why": "<p>Ayrıntılar {D0} tarihinden birkaç gün önce galalardan sızar, «son açıklandı» videoları ve mimler vizyon gecesi gelir.</p><p>Sadece serinin adını susturmayın: eski filmler ve zararsız haberler de gizlenir. Aşağıdaki temel listeyi kullanın.</p>",
-   "nd_why": "<p>Ayrıntılar galalardan ve basın gösterimlerinden sızar, «son açıklandı» videoları ve mimler vizyon gecesi gelir.</p><p>Sadece serinin adını susturmayın: eski filmler ve zararsız haberler de gizlenir. Aşağıdaki temel listeyi kullanın.</p>",
+   "why": "<p>Ayrıntılar {D0} tarihinden birkaç gün önce galalardan sızar, «son açıklandı» videoları ve mimler vizyon gecesi gelir.</p>",
+   "nd_why": "<p>Ayrıntılar galalardan ve basın gösterimlerinden sızar, «son açıklandı» videoları ve mimler vizyon gecesi gelir.</p>",
    "unknown": "Fragmanların gizlediği kamera hücreleri ve sürprizler.",
    "demo": "{name}: sonu açıklandı",
    "cover_line": "Son",
@@ -160,7 +156,7 @@
     ],
     [
      "Hangi kelimeleri susturmalıyım?",
-     "Film adını son, jenerik sonrası sahne, kim ölüyor ve spoiler gibi kelimelerle birlikte. Sadece seri adını susturmak eski filmleri de gizler."
+     "{WORDS}"
     ],
     [
      "YouTube'da kelime susturabilir miyim?",
@@ -170,7 +166,7 @@
    "nd_faq": [
     [
      "Hangi kelimeleri susturmalıyım?",
-     "Film adını son, jenerik sonrası sahne, kim ölüyor ve spoiler gibi kelimelerle birlikte. Sadece seri adını susturmak eski filmleri de gizler."
+     "{WORDS}"
     ],
     [
      "YouTube'da kelime susturabilir miyim?",
@@ -185,8 +181,8 @@
    "desc": "{name} spoilerlarından nasıl kaçınılır: X, Threads ve TikTok'ta susturulacak kelimeler, YouTube, Reddit ve X'te videoları ve gönderileri bulanıklaştıran hazır liste ve hiçbir filtrenin yakalayamadığı şeyler.",
    "lead": "Her yeni bölüm birkaç saat içinde tepkiler, mimler ve teorilerle dolar. Neyi, nerede susturmalı ve hiçbir ayarın yakalayamadığı şeyler.",
    "why_h": "Kaçınmak neden zor",
-   "why": "<p>{D0} tarihinden itibaren her bölüm aynı gece konuşulur: tepkiler, özetler ve mimler sürprizi küçük resimlere ve başlıklara taşır.</p><p>Sadece dizinin adını susturmayın: fragmanlar ve haberler de gizlenir. Yetişene kadar aşağıdaki temel listeyi kullanın.</p>",
-   "nd_why": "<p>Her bölüm aynı gece konuşulur: tepkiler, özetler ve mimler sürprizi küçük resimlere ve başlıklara taşır.</p><p>Sadece dizinin adını susturmayın: fragmanlar ve haberler de gizlenir. Yetişene kadar aşağıdaki temel listeyi kullanın.</p>",
+   "why": "<p>{D0} tarihinden itibaren her bölüm aynı gece konuşulur: tepkiler, özetler ve mimler sürprizi küçük resimlere ve başlıklara taşır.</p>",
+   "nd_why": "<p>Her bölüm aynı gece konuşulur: tepkiler, özetler ve mimler sürprizi küçük resimlere ve başlıklara taşır.</p>",
    "unknown": "Henüz çıkmamış bölümlerdeki sürprizler.",
    "demo": "{name}: herkesin konuştuğu bölüm",
    "cover_line": "Sürpriz",
@@ -197,7 +193,7 @@
     ],
     [
      "Hangi kelimeleri susturmalıyım?",
-     "Dizi adını bölüm, final, kim ölüyor ve spoiler gibi kelimelerle birlikte. Sadece adı susturmak fragmanları da gizler."
+     "{WORDS}"
     ],
     [
      "YouTube'da kelime susturabilir miyim?",
@@ -207,7 +203,7 @@
    "nd_faq": [
     [
      "Hangi kelimeleri susturmalıyım?",
-     "Dizi adını bölüm, final, kim ölüyor ve spoiler gibi kelimelerle birlikte. Sadece adı susturmak fragmanları da gizler."
+     "{WORDS}"
     ],
     [
      "Filtreleri ne kadar açık tutmalıyım?",
@@ -226,8 +222,8 @@
    "desc": "{name} spoilerlarından nasıl kaçınılır: X, Threads ve TikTok'ta susturulacak kelimeler, YouTube, Reddit ve X'te videoları ve gönderileri bulanıklaştıran hazır liste ve hiçbir filtrenin yakalayamadığı şeyler.",
    "lead": "Mangayı okuyanlar ne olacağını biliyor, her bölüm de kesitler ve mimler getiriyor. Neyi, nerede susturmalı ve hiçbir ayarın yakalayamadığı şeyler.",
    "why_h": "Kaçınmak neden zor",
-   "why": "<p>Anime bir mangadan uyarlandıysa hikâye zaten internette, okuyanlar her kesitin altına sayfalar ve «bekle de gör» yorumları bırakıyor. {D0} tarihinden itibaren her bölüm tepki ve edit ekliyor.</p><p>Sadece adı susturmayın: haberler ve ürünler de gizlenir. Aşağıdaki temel listeyi kullanın.</p>",
-   "nd_why": "<p>Anime bir mangadan uyarlandıysa hikâye zaten internette, okuyanlar her kesitin altına sayfalar ve «bekle de gör» yorumları bırakıyor. Her bölüm tepki ve edit ekliyor.</p><p>Sadece adı susturmayın: haberler ve ürünler de gizlenir. Aşağıdaki temel listeyi kullanın.</p>",
+   "why": "<p>Anime bir mangadan uyarlandıysa hikâye zaten internette, okuyanlar her kesitin altına sayfalar ve «bekle de gör» yorumları bırakıyor. {D0} tarihinden itibaren her bölüm tepki ve edit ekliyor.</p>",
+   "nd_why": "<p>Anime bir mangadan uyarlandıysa hikâye zaten internette, okuyanlar her kesitin altına sayfalar ve «bekle de gör» yorumları bırakıyor. Her bölüm tepki ve edit ekliyor.</p>",
    "unknown": "Resim olarak paylaşılan manga sayfaları.",
    "demo": "{name}: bu bölüm her şeyi değiştiriyor",
    "cover_line": "Sürpriz",
@@ -238,7 +234,7 @@
     ],
     [
      "Hangi kelimeleri susturmalıyım?",
-     "Adı manga spoiler, bölüm, kim ölüyor ve sızıntı gibi kelimelerle birlikte. Manga bölüm numaraları da spoilerdır."
+     "{WORDS}"
     ],
     [
      "YouTube'da kelime susturabilir miyim?",
@@ -248,7 +244,7 @@
    "nd_faq": [
     [
      "Hangi kelimeleri susturmalıyım?",
-     "Adı manga spoiler, bölüm, kim ölüyor ve sızıntı gibi kelimelerle birlikte. Manga bölüm numaraları da spoilerdır."
+     "{WORDS}"
     ],
     [
      "Manga animeyi spoilerlar mı?",

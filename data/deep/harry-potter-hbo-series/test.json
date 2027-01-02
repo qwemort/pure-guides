@@ -22,8 +22,8 @@
   "harry potter episode 3": "vt s. st s. s. s. v. vo s. s. s. s. s. s. s. s. s. vb v. v. v. vo v. vb vt v. v. v. vb vo vb vb",
   "harry potter hbo": "vo vo s. s. s. s. s. v. v. v. s. s. s. s. s. st s. st s. s. v. vt v. v. vb v. v. v. v. v. vb v."
  },
- "caught": 77,
- "missed": 25,
+ "caught": 75,
+ "missed": 27,
  "old_caught": 1,
  "spoil_titles": {
   "n": 12,
@@ -34,23 +34,23 @@
   "caught": 13
  },
  "first3": {
-  "n": 48,
+  "n": 47,
   "phrases": [
-   "harry potter episode",
    "philosopher's stone",
+   "harry potter episode",
    "harry potter hbo"
   ]
  },
  "phrases": [
   [
-   "harry potter episode",
-   19,
-   0
-  ],
-  [
    "philosopher's stone",
    19,
    1
+  ],
+  [
+   "harry potter episode",
+   18,
+   0
   ],
   [
    "harry potter hbo",
@@ -89,7 +89,7 @@
   ],
   [
    "harry potter 2026",
-   3,
+   1,
    0
   ]
  ],
@@ -98,7 +98,7 @@
    "snape",
    "sorting hat"
   ],
-  "caught": 81,
+  "caught": 79,
   "old_caught": 1,
   "spoil_titles": 10,
   "spoil_all": 15
@@ -153,9 +153,9 @@
   "straight": 14
  },
  "first": {
-  "phrase": "harry potter episode",
+  "phrase": "philosopher's stone",
   "n": 19,
-  "spoil_all": 5
+  "spoil_all": 2
  },
  "by_query": [
   {

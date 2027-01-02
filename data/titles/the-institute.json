@@ -28,11 +28,20 @@
   "wikidata": null,
   "checked": null,
   "published": "2026-11-19",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
-        "the institute",
+        "the institute season",
+        "stephen king's the institute",
+        "theinstitute",
+        "the institute s2"
+      ],
+      "wide": [
+        "the institute"
+      ],
+      "aka": [
+        "the institute recap",
         "the institute series",
         "the institute stephen king",
         "the institute mgm+"
@@ -47,9 +56,7 @@
     "de": {
       "basic": [
         "das institut",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "luke ellis",
@@ -61,9 +68,7 @@
     "es": {
       "basic": [
         "el instituto",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "luke ellis",
@@ -75,9 +80,7 @@
     "fr": {
       "basic": [
         "l'institut",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "luke ellis",
@@ -89,9 +92,7 @@
     "it": {
       "basic": [
         "l'istituto",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "luke ellis",
@@ -103,9 +104,7 @@
     "ja": {
       "basic": [
         "インスティテュート",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "ルーク・エリス",
@@ -117,9 +116,7 @@
     "ko": {
       "basic": [
         "인스티튜트",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "루크 엘리스",
@@ -131,9 +128,7 @@
     "pl": {
       "basic": [
         "instytut",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "luke ellis",
@@ -145,9 +140,7 @@
     "pt-BR": {
       "basic": [
         "o instituto",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "luke ellis",
@@ -159,9 +152,7 @@
     "ru": {
       "basic": [
         "институт",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "люк эллис",
@@ -173,9 +164,7 @@
     "tr": {
       "basic": [
         "enstitü",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "luke ellis",
@@ -187,9 +176,7 @@
     "uk": {
       "basic": [
         "інститут",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "люк елліс",
@@ -201,9 +188,7 @@
     "zh-CN": {
       "basic": [
         "研究所",
-        "the institute",
-        "the institute series",
-        "the institute mgm+"
+        "the institute"
       ],
       "balanced": [
         "卢克·埃利斯",
@@ -221,14 +206,14 @@
       "desc": "The Institute adapts Stephen King's 2019 novel, so readers know how the escape and the ending go. Words to mute on X, TikTok, Threads and Instagram.",
       "lead": "The series adapts Stephen King's 2019 novel about kids held in a secret facility, so readers know who escapes and how it ends.",
       "why_h": "A Stephen King book is a big spoiler pool",
-      "why": "<p>King's fans are a huge community, and book discussions, reviews and \"book vs show\" videos cover the ending in detail. Weekly episodes keep the risk alive for the whole season.</p><p>Mute the title with Stephen King The Institute, the main characters' names and words like ending and book.</p>"
+      "why": "<p>King's fans are a huge community, and book discussions, reviews and \"book vs show\" videos cover the ending in detail. Weekly episodes keep the risk alive for the whole season.</p>"
     },
     "ru": {
       "name": "Институт",
       "desc": "«Институт» экранизирует роман Стивена Кинга 2019 года, так что читатели знают, чем кончится побег. Слова для мьюта в X, TikTok, Threads и Instagram.",
       "lead": "Сериал экранизирует роман Стивена Кинга 2019 года о детях в секретном учреждении, и читатели знают, кто сбежит и чем всё кончится.",
       "why_h": "Книга Кинга — огромный источник спойлеров",
-      "why": "<p>Фанатов Кинга огромное сообщество, и обсуждения книги, рецензии и ролики «книга против сериала» разбирают концовку подробно. Серии раз в неделю держат риск весь сезон.</p><p>Мьють название вместе с «Стивен Кинг Институт», именами главных героев и словами «концовка» и «книга».</p>"
+      "why": "<p>Фанатов Кинга огромное сообщество, и обсуждения книги, рецензии и ролики «книга против сериала» разбирают концовку подробно. Серии раз в неделю держат риск весь сезон.</p>"
     },
     "uk": {
       "name": "Інститут"
@@ -238,7 +223,7 @@
       "desc": "Instytut adaptuje powieść Stephena Kinga z 2019 roku, więc czytelnicy wiedzą, jak kończy się ucieczka. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
       "lead": "Serial adaptuje powieść Stephena Kinga z 2019 roku o dzieciach w tajnym ośrodku, więc czytelnicy wiedzą, kto ucieknie i jak to się skończy.",
       "why_h": "Książka Kinga to ogromne źródło spoilerów",
-      "why": "<p>Fani Kinga to ogromna społeczność, a dyskusje o książce, recenzje i filmiki „książka kontra serial” szczegółowo omawiają zakończenie. Odcinki co tydzień utrzymują ryzyko przez cały sezon.</p><p>Wycisz tytuł razem z Stephen King Instytut, imionami głównych bohaterów i słowami zakończenie i książka.</p>"
+      "why": "<p>Fani Kinga to ogromna społeczność, a dyskusje o książce, recenzje i filmiki „książka kontra serial” szczegółowo omawiają zakończenie. Odcinki co tydzień utrzymują ryzyko przez cały sezon.</p>"
     },
     "de": {
       "name": "Das Institut"
@@ -257,7 +242,7 @@
       "desc": "O Instituto adapta o livro de 2019 de Stephen King, então os leitores sabem como terminam a fuga e o final. Palavras para silenciar no X, TikTok, Threads e Instagram.",
       "lead": "A série adapta o livro de 2019 de Stephen King sobre crianças presas numa instalação secreta, então os leitores sabem quem escapa e como termina.",
       "why_h": "Um livro do Stephen King é uma mina de spoiler",
-      "why": "<p>Os fãs de King são uma comunidade enorme, e discussões do livro, resenhas e vídeos de \"livro vs série\" falam do final em detalhes. Episódios semanais mantêm o risco a temporada toda.</p><p>Silencie o título com Stephen King O Instituto, os nomes dos protagonistas e palavras como final e livro.</p>"
+      "why": "<p>Os fãs de King são uma comunidade enorme, e discussões do livro, resenhas e vídeos de \"livro vs série\" falam do final em detalhes. Episódios semanais mantêm o risco a temporada toda.</p>"
     },
     "tr": {
       "name": "Enstitü"
@@ -323,6 +308,10 @@
     {
       "date": "2026-11-21",
       "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "intel": {

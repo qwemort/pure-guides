@@ -32,6 +32,9 @@
     "narnia 2027",
     "narnia timeline"
    ],
+   "wide": [
+    "narnia"
+   ],
    "balanced": [
     "digory kirke",
     "polly plummer",
@@ -76,7 +79,12 @@
   "page": null,
   "kind": "film"
  },
- "changelog": [],
+ "changelog": [
+  {
+   "date": "2027-01-02",
+   "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
+  }
+ ],
  "intel": {
   "checked": "2027-01-02",
   "facts": [

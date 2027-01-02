@@ -15,17 +15,13 @@
  "keep_val": "2 semanas después",
  "click": "Haz clic para mostrar",
  "words_h": "Palabras que silenciar",
- "words_intro": "En estas listas no hay spoilers: solo títulos, grafías y palabras generales como «final». Toca una palabra para copiarla, o copia un grupo entero (una por línea).",
+ "w_intro": "Toca una frase: se copia y queda marcada. La lista no tiene spoilers.",
+ "w_why": "Silencia el propio título, aunque con él desaparezcan algunas noticias y tráileres. Probamos con títulos reales de YouTube: frases como «título + final» no atrapan casi nada.",
+ "w_faq": "El propio título y sus variantes: {list}. Frases como «título + final» no atrapan casi nada.",
  "words_in": "Palabras en",
  "same_size": "La misma cantidad de palabras en cada idioma.",
- "core_h": "Básico",
- "core_sub": "Oculta las charlas de spoilers y deja las noticias y los tráileres.",
- "strict_h": "Modo estricto",
- "strict_sub": "Todas las grafías del título. Oculta casi todo.",
  "names_h": "Nombres (con cuidado)",
  "names_sub": "un nombre puede ser un spoiler por sí solo, ábrelo solo si los conoces",
- "copy_core": "Copiar lista básica",
- "copy_strict": "Copiar lista estricta",
  "copy_names": "Copiar nombres",
  "copied": "Copiado",
  "where_h": "Dónde pegarlas",
@@ -106,8 +102,8 @@
    "desc": "Cómo evitar spoilers de {name}: qué palabras silenciar en X, Threads y TikTok, una lista que difumina vídeos y posts en YouTube, Reddit y X, y qué no atrapa ningún filtro.",
    "lead": "Cada uno juega a su ritmo, así que el final está en internet mientras muchos van por la mitad. Qué silenciar, dónde y qué no detiene ningún ajuste.",
    "why_h": "Por qué es difícil evitarlos",
-   "why": "<p>Directos, vídeos de «final explicado» y reacciones ponen los grandes momentos en miniaturas y títulos, y siguen durante semanas después del {D0}.</p><p>No silencies solo el nombre de la saga: también ocultas noticias, guías y otros juegos. Usa la lista principal de abajo y el modo estricto las primeras semanas.</p>",
-   "nd_why": "<p>Directos, vídeos de «final explicado» y reacciones ponen los grandes momentos en miniaturas y títulos, y siguen durante semanas después del lanzamiento.</p><p>No silencies solo el nombre de la saga: también ocultas noticias, guías y otros juegos. Usa la lista principal de abajo y el modo estricto las primeras semanas.</p>",
+   "why": "<p>Directos, vídeos de «final explicado» y reacciones ponen los grandes momentos en miniaturas y títulos, y siguen durante semanas después del {D0}.</p>",
+   "nd_why": "<p>Directos, vídeos de «final explicado» y reacciones ponen los grandes momentos en miniaturas y títulos, y siguen durante semanas después del lanzamiento.</p>",
    "unknown": "Momentos de la historia que los tráileres no mostraron.",
    "demo": "{name}: el final explicado",
    "cover_line": "El final",
@@ -118,7 +114,7 @@
     ],
     [
      "¿Qué palabras silencio?",
-     "El título del juego con palabras como final, jefe final, quién muere y spoilers. Silenciar solo el nombre de la saga también oculta noticias y guías."
+     "{WORDS}"
     ],
     [
      "¿Cuánto tiempo mantengo los filtros?",
@@ -132,7 +128,7 @@
    "nd_faq": [
     [
      "¿Qué palabras silencio?",
-     "El título del juego con palabras como final, jefe final, quién muere y spoilers. Silenciar solo el nombre de la saga también oculta noticias y guías."
+     "{WORDS}"
     ],
     [
      "¿Cuánto tiempo mantengo los filtros?",
@@ -148,8 +144,8 @@
    "desc": "Cómo evitar spoilers de {name}: qué palabras silenciar en X, Threads y TikTok, una lista que difumina vídeos y posts en YouTube, Reddit y X, y qué no atrapa ningún filtro.",
    "lead": "Los spoilers llegan de preestrenos y pases de prensa, y luego del primer fin de semana. Qué silenciar, dónde y qué no detiene ningún ajuste.",
    "why_h": "Por qué es difícil evitarlos",
-   "why": "<p>Los detalles se filtran de los preestrenos unos días antes del {D0}, y los vídeos de «final explicado» y los memes llegan la noche del estreno.</p><p>No silencies solo el nombre de la saga: también ocultas películas anteriores y noticias inofensivas. Usa la lista principal de abajo.</p>",
-   "nd_why": "<p>Los detalles se filtran de preestrenos y pases de prensa, y los vídeos de «final explicado» y los memes llegan la noche del estreno.</p><p>No silencies solo el nombre de la saga: también ocultas películas anteriores y noticias inofensivas. Usa la lista principal de abajo.</p>",
+   "why": "<p>Los detalles se filtran de los preestrenos unos días antes del {D0}, y los vídeos de «final explicado» y los memes llegan la noche del estreno.</p>",
+   "nd_why": "<p>Los detalles se filtran de preestrenos y pases de prensa, y los vídeos de «final explicado» y los memes llegan la noche del estreno.</p>",
    "unknown": "Cameos y giros que los tráileres ocultaron.",
    "demo": "{name}: el final explicado",
    "cover_line": "El final",
@@ -160,7 +156,7 @@
     ],
     [
      "¿Qué palabras silencio?",
-     "El título de la película con palabras como final, escena poscréditos, quién muere y spoilers. Silenciar solo el nombre de la saga también oculta las películas anteriores."
+     "{WORDS}"
     ],
     [
      "¿Puedo silenciar palabras en YouTube?",
@@ -170,7 +166,7 @@
    "nd_faq": [
     [
      "¿Qué palabras silencio?",
-     "El título de la película con palabras como final, escena poscréditos, quién muere y spoilers. Silenciar solo el nombre de la saga también oculta las películas anteriores."
+     "{WORDS}"
     ],
     [
      "¿Puedo silenciar palabras en YouTube?",
@@ -185,8 +181,8 @@
    "desc": "Cómo evitar spoilers de {name}: qué palabras silenciar en X, Threads y TikTok, una lista que difumina vídeos y posts en YouTube, Reddit y X, y qué no atrapa ningún filtro.",
    "lead": "Cada episodio nuevo trae en horas reacciones, memes y teorías. Qué silenciar, dónde y qué no detiene ningún ajuste.",
    "why_h": "Por qué es difícil evitarlos",
-   "why": "<p>Desde el {D0} cada episodio se comenta esa misma noche: reacciones, resúmenes y memes ponen el giro en miniaturas y títulos.</p><p>No silencies solo el nombre de la serie: también ocultas tráileres y noticias. Usa la lista principal de abajo hasta ponerte al día.</p>",
-   "nd_why": "<p>Cada episodio se comenta esa misma noche: reacciones, resúmenes y memes ponen el giro en miniaturas y títulos.</p><p>No silencies solo el nombre de la serie: también ocultas tráileres y noticias. Usa la lista principal de abajo hasta ponerte al día.</p>",
+   "why": "<p>Desde el {D0} cada episodio se comenta esa misma noche: reacciones, resúmenes y memes ponen el giro en miniaturas y títulos.</p>",
+   "nd_why": "<p>Cada episodio se comenta esa misma noche: reacciones, resúmenes y memes ponen el giro en miniaturas y títulos.</p>",
    "unknown": "Giros de episodios que aún no han salido.",
    "demo": "{name}: el episodio del que todos hablan",
    "cover_line": "El giro",
@@ -197,7 +193,7 @@
     ],
     [
      "¿Qué palabras silencio?",
-     "El nombre de la serie con palabras como episodio, final, quién muere y spoilers. Silenciar solo el nombre también oculta los tráileres."
+     "{WORDS}"
     ],
     [
      "¿Puedo silenciar palabras en YouTube?",
@@ -207,7 +203,7 @@
    "nd_faq": [
     [
      "¿Qué palabras silencio?",
-     "El nombre de la serie con palabras como episodio, final, quién muere y spoilers. Silenciar solo el nombre también oculta los tráileres."
+     "{WORDS}"
     ],
     [
      "¿Cuánto tiempo mantengo los filtros?",
@@ -226,8 +222,8 @@
    "desc": "Cómo evitar spoilers de {name}: qué palabras silenciar en X, Threads y TikTok, una lista que difumina vídeos y posts en YouTube, Reddit y X, y qué no atrapa ningún filtro.",
    "lead": "Los lectores del manga ya saben qué pasa, y cada episodio trae clips y memes. Qué silenciar, dónde y qué no detiene ningún ajuste.",
    "why_h": "Por qué es difícil evitarlos",
-   "why": "<p>Si el anime adapta un manga, la historia ya está en internet, y los lectores suben páginas y comentarios de «espera a ver» bajo cada clip. Desde el {D0} cada episodio suma reacciones y edits.</p><p>No silencies solo el título: también ocultas noticias y merch. Usa la lista principal de abajo.</p>",
-   "nd_why": "<p>Si el anime adapta un manga, la historia ya está en internet, y los lectores suben páginas y comentarios de «espera a ver» bajo cada clip. Cada episodio suma reacciones y edits.</p><p>No silencies solo el título: también ocultas noticias y merch. Usa la lista principal de abajo.</p>",
+   "why": "<p>Si el anime adapta un manga, la historia ya está en internet, y los lectores suben páginas y comentarios de «espera a ver» bajo cada clip. Desde el {D0} cada episodio suma reacciones y edits.</p>",
+   "nd_why": "<p>Si el anime adapta un manga, la historia ya está en internet, y los lectores suben páginas y comentarios de «espera a ver» bajo cada clip. Cada episodio suma reacciones y edits.</p>",
    "unknown": "Páginas del manga subidas como imágenes.",
    "demo": "{name}: este episodio lo cambia todo",
    "cover_line": "El giro",
@@ -238,7 +234,7 @@
     ],
     [
      "¿Qué palabras silencio?",
-     "El título con palabras como spoilers del manga, episodio, quién muere y filtraciones. Los números de capítulo del manga también son spoilers."
+     "{WORDS}"
     ],
     [
      "¿Puedo silenciar palabras en YouTube?",
@@ -248,7 +244,7 @@
    "nd_faq": [
     [
      "¿Qué palabras silencio?",
-     "El título con palabras como spoilers del manga, episodio, quién muere y filtraciones. Los números de capítulo del manga también son spoilers."
+     "{WORDS}"
     ],
     [
      "¿El manga destripa el anime?",

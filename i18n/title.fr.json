@@ -15,17 +15,13 @@
  "keep_val": "2 semaines après",
  "click": "Cliquer pour afficher",
  "words_h": "Mots à masquer",
- "words_intro": "Pas de spoilers dans ces listes : seulement des titres, des graphies et des mots généraux comme « fin ». Touche un mot pour le copier, ou copie tout un groupe (un par ligne).",
+ "w_intro": "Touche une expression : elle est copiée et cochée. La liste ne contient aucun spoiler.",
+ "w_why": "Masque le titre lui-même, même si quelques actus et bandes-annonces disparaissent avec. Nous avons testé de vrais titres YouTube : des expressions comme « titre + fin » n'attrapent presque rien.",
+ "w_faq": "Le titre lui-même et ses variantes : {list}. Des expressions comme « titre + fin » n'attrapent presque rien.",
  "words_in": "Mots en",
  "same_size": "Autant de mots dans chaque langue.",
- "core_h": "Essentiel",
- "core_sub": "Masque les discussions de spoilers, garde les actus et les bandes-annonces.",
- "strict_h": "Mode strict",
- "strict_sub": "Toutes les graphies du titre. Masque presque tout.",
  "names_h": "Noms (attention)",
  "names_sub": "un nom peut être un spoiler à lui seul, n'ouvre que si tu les connais",
- "copy_core": "Copier la liste essentielle",
- "copy_strict": "Copier la liste stricte",
  "copy_names": "Copier les noms",
  "copied": "Copié",
  "where_h": "Où les coller",
@@ -106,8 +102,8 @@
    "desc": "Éviter les spoilers de {name} : les mots à masquer sur X, Threads et TikTok, une liste prête qui floute vidéos et posts sur YouTube, Reddit et X, et ce qu'aucun filtre n'attrape.",
    "lead": "Chacun avance à son rythme, donc la fin est en ligne alors que beaucoup sont à mi-chemin. Quoi masquer, où, et ce qu'aucun réglage ne bloque.",
    "why_h": "Pourquoi c'est difficile à éviter",
-   "why": "<p>Streams, vidéos « fin expliquée » et réactions mettent les grands moments dans les miniatures et les titres, et ça dure des semaines après le {D0}.</p><p>Ne masquez pas simplement le nom de la série : cela cache aussi l'actu, les guides et les autres jeux. Prenez la liste principale ci-dessous et le mode strict les premières semaines.</p>",
-   "nd_why": "<p>Streams, vidéos « fin expliquée » et réactions mettent les grands moments dans les miniatures et les titres, et ça dure des semaines après la sortie.</p><p>Ne masquez pas simplement le nom de la série : cela cache aussi l'actu, les guides et les autres jeux. Prenez la liste principale ci-dessous et le mode strict les premières semaines.</p>",
+   "why": "<p>Streams, vidéos « fin expliquée » et réactions mettent les grands moments dans les miniatures et les titres, et ça dure des semaines après le {D0}.</p>",
+   "nd_why": "<p>Streams, vidéos « fin expliquée » et réactions mettent les grands moments dans les miniatures et les titres, et ça dure des semaines après la sortie.</p>",
    "unknown": "Les moments de l'histoire qu'aucune bande-annonce n'a montrés.",
    "demo": "{name} : la fin expliquée",
    "cover_line": "La fin",
@@ -118,7 +114,7 @@
     ],
     [
      "Quels mots masquer ?",
-     "Le titre du jeu avec des mots comme fin, boss final, qui meurt et spoilers. Masquer seulement le nom de la série cache aussi l'actu et les guides."
+     "{WORDS}"
     ],
     [
      "Combien de temps garder les filtres ?",
@@ -132,7 +128,7 @@
    "nd_faq": [
     [
      "Quels mots masquer ?",
-     "Le titre du jeu avec des mots comme fin, boss final, qui meurt et spoilers. Masquer seulement le nom de la série cache aussi l'actu et les guides."
+     "{WORDS}"
     ],
     [
      "Combien de temps garder les filtres ?",
@@ -148,8 +144,8 @@
    "desc": "Éviter les spoilers de {name} : les mots à masquer sur X, Threads et TikTok, une liste prête qui floute vidéos et posts sur YouTube, Reddit et X, et ce qu'aucun filtre n'attrape.",
    "lead": "Les spoilers viennent des avant-premières et projections presse, puis du premier week-end. Quoi masquer, où, et ce qu'aucun réglage ne bloque.",
    "why_h": "Pourquoi c'est difficile à éviter",
-   "why": "<p>Des détails fuitent des avant-premières quelques jours avant le {D0}, puis les vidéos « fin expliquée » et les mèmes arrivent le soir de la sortie.</p><p>Ne masquez pas simplement le nom de la saga : cela cache aussi les anciens films et l'actu inoffensive. Prenez la liste principale ci-dessous.</p>",
-   "nd_why": "<p>Des détails fuitent des avant-premières et projections presse, puis les vidéos « fin expliquée » et les mèmes arrivent le soir de la sortie.</p><p>Ne masquez pas simplement le nom de la saga : cela cache aussi les anciens films et l'actu inoffensive. Prenez la liste principale ci-dessous.</p>",
+   "why": "<p>Des détails fuitent des avant-premières quelques jours avant le {D0}, puis les vidéos « fin expliquée » et les mèmes arrivent le soir de la sortie.</p>",
+   "nd_why": "<p>Des détails fuitent des avant-premières et projections presse, puis les vidéos « fin expliquée » et les mèmes arrivent le soir de la sortie.</p>",
    "unknown": "Caméos et rebondissements cachés par les bandes-annonces.",
    "demo": "{name} : la fin expliquée",
    "cover_line": "La fin",
@@ -160,7 +156,7 @@
     ],
     [
      "Quels mots masquer ?",
-     "Le titre du film avec des mots comme fin, scène post-générique, qui meurt et spoilers. Masquer seulement le nom de la saga cache aussi les anciens films."
+     "{WORDS}"
     ],
     [
      "Peut-on masquer des mots sur YouTube ?",
@@ -170,7 +166,7 @@
    "nd_faq": [
     [
      "Quels mots masquer ?",
-     "Le titre du film avec des mots comme fin, scène post-générique, qui meurt et spoilers. Masquer seulement le nom de la saga cache aussi les anciens films."
+     "{WORDS}"
     ],
     [
      "Peut-on masquer des mots sur YouTube ?",
@@ -185,8 +181,8 @@
    "desc": "Éviter les spoilers de {name} : les mots à masquer sur X, Threads et TikTok, une liste prête qui floute vidéos et posts sur YouTube, Reddit et X, et ce qu'aucun filtre n'attrape.",
    "lead": "Chaque nouvel épisode amène en quelques heures réactions, mèmes et théories. Quoi masquer, où, et ce qu'aucun réglage ne bloque.",
    "why_h": "Pourquoi c'est difficile à éviter",
-   "why": "<p>À partir du {D0}, chaque épisode est commenté le soir même : réactions, résumés et mèmes mettent le rebondissement dans les miniatures et les titres.</p><p>Ne masquez pas simplement le nom de la série : cela cache aussi les bandes-annonces et l'actu. Gardez la liste principale jusqu'à ce que vous rattrapiez.</p>",
-   "nd_why": "<p>Chaque épisode est commenté le soir même : réactions, résumés et mèmes mettent le rebondissement dans les miniatures et les titres.</p><p>Ne masquez pas simplement le nom de la série : cela cache aussi les bandes-annonces et l'actu. Gardez la liste principale jusqu'à ce que vous rattrapiez.</p>",
+   "why": "<p>À partir du {D0}, chaque épisode est commenté le soir même : réactions, résumés et mèmes mettent le rebondissement dans les miniatures et les titres.</p>",
+   "nd_why": "<p>Chaque épisode est commenté le soir même : réactions, résumés et mèmes mettent le rebondissement dans les miniatures et les titres.</p>",
    "unknown": "Les rebondissements des épisodes pas encore sortis.",
    "demo": "{name} : l'épisode dont tout le monde parle",
    "cover_line": "Le rebondissement",
@@ -197,7 +193,7 @@
     ],
     [
      "Quels mots masquer ?",
-     "Le nom de la série avec des mots comme épisode, final, qui meurt et spoilers. Masquer seulement le nom cache aussi les bandes-annonces."
+     "{WORDS}"
     ],
     [
      "Peut-on masquer des mots sur YouTube ?",
@@ -207,7 +203,7 @@
    "nd_faq": [
     [
      "Quels mots masquer ?",
-     "Le nom de la série avec des mots comme épisode, final, qui meurt et spoilers. Masquer seulement le nom cache aussi les bandes-annonces."
+     "{WORDS}"
     ],
     [
      "Combien de temps garder les filtres ?",
@@ -226,8 +222,8 @@
    "desc": "Éviter les spoilers de {name} : les mots à masquer sur X, Threads et TikTok, une liste prête qui floute vidéos et posts sur YouTube, Reddit et X, et ce qu'aucun filtre n'attrape.",
    "lead": "Les lecteurs du manga savent déjà ce qui arrive, et chaque épisode amène extraits et mèmes. Quoi masquer, où, et ce qu'aucun réglage ne bloque.",
    "why_h": "Pourquoi c'est difficile à éviter",
-   "why": "<p>Si l'anime adapte un manga, l'histoire est déjà en ligne, et les lecteurs postent des planches et des « attendez de voir » sous chaque extrait. À partir du {D0}, chaque épisode ajoute réactions et edits.</p><p>Ne masquez pas simplement le titre : cela cache aussi l'actu et les produits dérivés. Prenez la liste principale ci-dessous.</p>",
-   "nd_why": "<p>Si l'anime adapte un manga, l'histoire est déjà en ligne, et les lecteurs postent des planches et des « attendez de voir » sous chaque extrait. Chaque épisode ajoute réactions et edits.</p><p>Ne masquez pas simplement le titre : cela cache aussi l'actu et les produits dérivés. Prenez la liste principale ci-dessous.</p>",
+   "why": "<p>Si l'anime adapte un manga, l'histoire est déjà en ligne, et les lecteurs postent des planches et des « attendez de voir » sous chaque extrait. À partir du {D0}, chaque épisode ajoute réactions et edits.</p>",
+   "nd_why": "<p>Si l'anime adapte un manga, l'histoire est déjà en ligne, et les lecteurs postent des planches et des « attendez de voir » sous chaque extrait. Chaque épisode ajoute réactions et edits.</p>",
    "unknown": "Planches du manga postées en images.",
    "demo": "{name} : cet épisode change tout",
    "cover_line": "Le rebondissement",
@@ -238,7 +234,7 @@
     ],
     [
      "Quels mots masquer ?",
-     "Le titre avec des mots comme spoilers du manga, épisode, qui meurt et fuites. Les numéros de chapitres du manga sont aussi des spoilers."
+     "{WORDS}"
     ],
     [
      "Peut-on masquer des mots sur YouTube ?",
@@ -248,7 +244,7 @@
    "nd_faq": [
     [
      "Quels mots masquer ?",
-     "Le titre avec des mots comme spoilers du manga, épisode, qui meurt et fuites. Les numéros de chapitres du manga sont aussi des spoilers."
+     "{WORDS}"
     ],
     [
      "Le manga spoile-t-il l'anime ?",

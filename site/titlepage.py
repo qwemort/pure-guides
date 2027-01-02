@@ -5,6 +5,7 @@ import datetime as dt, json, re
 from html import escape as _e
 from pathlib import Path
 import deep
+import tested
 
 R = Path(__file__).resolve().parent.parent
 try:   # 02.12.2026: ссылка-приглашение «site» в Telegram-канал (только uk-страницы)
@@ -84,7 +85,9 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     d = dt.date.fromisoformat(rel['date']) if rel.get('date') else None
     first = dt.date.fromisoformat(rel['first_anywhere']) if rel.get('first_anywhere') else None
     start = min(d, first) if d and first else d
-    tok = (lambda x: x.replace('{D}', fmt(S, d, True, True)).replace('{D0}', fmt(S, d, True))) if d else (lambda x: x)
+    words_a = tested.faq_words(t['words'][lang], S)          # 02.01.2027: ответ «какие слова скрыть» собирается из списка, а не пишется руками
+    tok0 = (lambda x: x.replace('{D}', fmt(S, d, True, True)).replace('{D0}', fmt(S, d, True))) if d else (lambda x: x)
+    tok = lambda x: tok0(x).replace('{WORDS}', words_a)
     full = fmt(S, d, False, True) if d else ''
     keep = u.get('keep_val', S['keep_season'] if t.get('season') and t['season'].get('every') else S['keep_val'])
     conf = rel.get('status') == 'confirmed'
@@ -151,33 +154,22 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
 
     dp = deep.page(t, lang, {**MS['en'], **M}, name, 'https://mutespoilers.com' + path_of_title(t, lang), credits_html)   # 02.01.2027: глубокая страница (data/deep), свой текст вместо общего
 
-    # слова
+    # слова (02.01.2027): главный список = название и его написания. «Название + ending» убрали: на 3471 живом заголовке ловит 1%
     W = t['words'][lang]
-    vocab = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab'].get(lang)
-    forms = W['basic'][:3]
-    core = [f'{f} {w}' for f in forms for w in vocab]
-    strict = W['basic']
-    names = W.get('balanced', [])
-    line = ', '.join((strict + core)[:25])
-    roots = strict + [f'{forms[0]} {w}' for w in vocab][:8] if forms else strict
-
-    def grp(title, sub, ws, btn, cls='', ghost=False):
-        return f'<div class="t-group{cls}"><h3>{esc(title)}</h3><p class="muted">{esc(sub)}</p>{chips(ws)}<button class="copyall{" ghost" if ghost else ""}" type="button">{esc(btn)}</button></div>'
-    nm = (f'<details class="t-group"><summary><b>{esc(S["names_h"])}</b> <span class="muted">{esc(S["names_sub"])}</span></summary>{chips(names)}'
+    basic, names, line = W['basic'], W.get('balanced', []), tested.line(W)
+    nm = (f'<details class="t-group ms-names"><summary><b>{esc(S["names_h"])}</b> <span class="muted">{esc(S["names_sub"])}</span></summary>{chips(names)}'
           f'<button class="copyall ghost" type="button">{esc(S["copy_names"])}</button></details>') if names else ''
-    words = f'<div class="t-groups">{grp(S["core_h"], S["core_sub"], core, S["copy_core"], " wide")}{grp(S["strict_h"], S["strict_sub"], strict, S["copy_strict"], "", True)}{nm}</div>'
 
     # блок соцсетей: вкладки, на телефоне идёт первым действием
     mail = 'mailto:?subject=' + re.sub(' ', '%20', 'Pure Spoiler Blocker') + '&body=' + (CH + t['slug']).replace('&', '%26').replace('?', '%3F').replace('=', '%3D')
-    def queue(ws):
-        return (f'<div class="ms-queue" data-key="ms:{t["slug"]}:{lang}" data-done="{esc(M["x_done"])}">' + chips(ws, 'chip q') +
-                f'<p class="ms-qline"><span class="ms-count" aria-live="polite"></span> <button type="button" class="ms-reset">{esc(M["x_reset"])}</button></p></div>')
+    queue = (f'<div class="ms-queue" data-key="ms:{t["slug"]}:{lang}" data-done="{esc(M["x_done"])}">' + chips(basic, 'chip q') +
+             f'<p class="ms-qline"><span class="ms-count" aria-live="polite"></span> <button type="button" class="ms-reset">{esc(M["x_reset"])}</button></p></div>')
     one = lambda ws: f'<p class="ms-line">{esc(ws)}</p><button class="copyall ms-copyline" type="button" data-text="{esc(ws)}">{esc(M["copy_line"])}</button>'
     tabs = [
-        ('x', 'X', f'<p>{S["plat_x"]}</p><p class="muted">{esc(M["x_how"])}</p>' + queue(core)),
+        ('x', 'X', f'<p>{S["plat_x"]}</p><p class="muted">{esc(M["x_how"])}</p>'),
         ('threads', 'Threads · Instagram', f'<p>{S["plat_threads"]}</p><p class="muted">{esc(M["line_how"])}</p>' + one(line)),
-        ('tiktok', 'TikTok', f'<p>{S["plat_tiktok"]}</p><p class="muted">{esc(M["tt_how"])}</p>' + one(', '.join(roots))),
-        ('bluesky', 'Bluesky', f'<p>{esc(M["bsky"])}</p><p class="muted">{esc(M["x_how"]).replace("X", "Bluesky")}</p>' + queue(strict + core[:8])),
+        ('tiktok', 'TikTok', f'<p>{S["plat_tiktok"]}</p><p class="muted">{esc(M["tt_how"])}</p>' + one(', '.join(basic))),
+        ('bluesky', 'Bluesky', f'<p>{esc(M["bsky"])}</p><p class="muted">{esc(M["x_how"]).replace("X", "Bluesky")}</p>'),
         ('mods', 'Discord · Reddit', mods_body(t, M, name, P)),
         ('youtube', 'YouTube', f'<p><b data-no="{esc(S["no_mute"])}">YouTube</b> {S["plat_youtube"]}</p><p>{esc(M["yt_more"])}</p>'
                                f'<a class="ms-mail" href="{esc(mail)}">{esc(M["send_pc"])}</a>'),
@@ -188,6 +180,11 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     panes = ''.join(f'<div role="tabpanel" id="pane-{k}" aria-labelledby="tab-{k}"{"" if i == 0 else " hidden"}>{body}</div>' for i, (k, _, body) in enumerate(tabs))
     where = (f'<section id="where" class="ms-where"><h2>{esc(S["where_h"])}</h2><p class="muted">{esc(M["where_sub"])}</p>{tabbar}{panes}'
              f'<p class="ms-also muted"><b>Reddit</b> {S["plat_reddit"]}</p></section>')
+    words = (f'<section id="mute-words" class="ms-words"><h2>{esc(S["words_h"])}</h2><p>{esc(S["w_why"])}</p><p class="muted">{esc(S["w_intro"])}</p>{queue}'
+             f'<p class="dp-act"><button class="copyall ms-copyline" type="button" data-text="{esc(line)}">{esc(M["copy_line"])}</button> '
+             f'<button type="button" class="ms-share" data-ok="{esc(S["copied"])}">{esc(M["share"])}</button></p>{nm}</section>')
+    own = None if dp else tested.section(t, lang, S, M, name, nm)      # есть проверка на этом языке: таблица с числами вместо голого списка
+    if own: words, where = own
 
     # соседи (модуль 8): тот же тип, ближайшие даты
     def near(o):
@@ -218,6 +215,9 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     ext_p = (S["ext_p"] if in_ext(t["slug"]) or "ext_p_new" not in S else S["ext_p_new"]).format(name=esc(name))
     if dp: kicker, lead_html, ext_p, checked, src = dp['kicker'].upper(), dp['lead'], dp['ext'], '', ''
 
+    # «что не поймает ни один фильтр»: на страницах с проверкой только своё, общие два совета стояли слово в слово на всех страницах
+    miss_html = (f'<section id="miss"><h2>{esc(S["miss_h"])}</h2><p>{esc(u["unknown"])}</p></section>' if own else
+                 f'<section id="miss"><h2>{esc(S["miss_h"])}</h2><div class="t-miss"><div><b>{S["miss1_b"]}</b>{S["miss1"]}</div><div><b>{S["miss2_b"]}</b>{esc(u["unknown"])}</div><div><b>{S["miss3_b"]}</b>{S["miss3"]}</div></div></section>')
     main = f'''<div class="ms-grid">
 <div class="ms-col">
  <div class="ms-top">
@@ -228,20 +228,12 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
   <p class="ms-checked muted">{checked}{src}</p>
  </div>
  {credits_html}
+ {words}
  {where}
- <section id="mute-words" class="ms-words"><h2>{esc(S["words_h"])}</h2><p>{S["words_intro"]}</p>
-  {words}
-  <button type="button" class="ms-share" data-ok="{esc(S["copied"])}">{esc(M["share"])}</button>
- </section>
  <div class="ms-read">
   <section id="why"><h2>{esc(u["why_h"])}</h2>{tok(u["why"])}</section>
   {sec_html}
-  <section id="miss"><h2>{esc(S["miss_h"])}</h2>
-   <div class="t-miss">
-    <div><b>{S["miss1_b"]}</b>{S["miss1"]}</div>
-    <div><b>{S["miss2_b"]}</b>{esc(u["unknown"])}</div>
-    <div><b>{S["miss3_b"]}</b>{S["miss3"]}</div>
-   </div></section>
+  {miss_html}
   {f'<section id="faq"><h2>{esc(S["faq_h"])}</h2><div class="t-faq">{faq_html}</div></section>' if faq else ''}
  </div>
 </div>

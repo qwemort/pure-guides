@@ -29,59 +29,42 @@
   "wikidata": "Q136735877",
   "checked": "2026-12-20",
   "published": "2026-12-20",
-  "modified": "2026-12-20",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "cocomelon the movie",
-        "cocomelon",
-        "cocomelon spoilers",
-        "cocomelon ending",
-        "cocomelon leak"
+        "cocomelon movie",
+        "cocomelonthemovie"
+      ],
+      "wide": [
+        "cocomelon"
       ],
       "balanced": []
     },
     "pt-BR": {
       "basic": [
-        "cocomelon o filme",
-        "cocomelon the movie",
-        "cocomelon",
-        "cocomelon spoilers",
-        "cocomelon final",
-        "cocomelon vazamento"
+        "cocomelon"
       ],
       "balanced": []
     },
     "pl": {
       "basic": [
-        "cocomelon film",
-        "cocomelon the movie",
-        "cocomelon",
-        "cocomelon spoilery",
-        "cocomelon zakończenie",
-        "cocomelon przeciek"
+        "cocomelon"
       ],
       "balanced": []
     },
     "ru": {
       "basic": [
         "кокомелон фильм",
-        "cocomelon the movie",
-        "cocomelon",
-        "кокомелон спойлеры",
-        "кокомелон концовка",
-        "кокомелон слив"
+        "cocomelon"
       ],
       "balanced": []
     },
     "uk": {
       "basic": [
         "кокомелон у кіно",
-        "cocomelon the movie",
-        "cocomelon",
-        "кокомелон у кіно спойлери",
-        "кокомелон у кіно кінцівка",
-        "кокомелон у кіно злив"
+        "cocomelon"
       ],
       "balanced": []
     }
@@ -94,35 +77,35 @@
       "desc": "CoComelon: The Movie is out {D}. Based on CoComelon, it arrives from Universal Pictures, DreamWorks Animation, Moonbug Entertainment and Prime Focus. Words to mute on X, Threads and TikTok.",
       "lead": "Family films face risks from early press screenings, premieres and promotional clips. A scene shared online can reveal the entire premise before release day.",
       "why_h": "Premieres and clips arrive early",
-      "why": "<p>For this film, spoilers start at early press screenings, red carpet reports and promotional clips released by Universal Pictures, DreamWorks Animation, Moonbug Entertainment and Prime Focus. Reviewers and attendees often post scene descriptions and plot details before {D0}. On TikTok, X and YouTube, short video clips and reaction thumbnails spread fast.</p><p>Mute the full title together with words like ending, spoilers and leak. Do not mute the bare word \"CoComelon\" because it is also the name of the original franchise, which hides unrelated posts about the series.</p>"
+      "why": "<p>For this film, spoilers start at early press screenings, red carpet reports and promotional clips released by Universal Pictures, DreamWorks Animation, Moonbug Entertainment and Prime Focus. Reviewers and attendees often post scene descriptions and plot details before {D0}. On TikTok, X and YouTube, short video clips and reaction thumbnails spread fast.</p><p>Do not mute the bare word \"CoComelon\" because it is also the name of the original franchise, which hides unrelated posts about the series.</p>"
     },
     "pt-BR": {
       "name": "CoComelon – O Filme",
       "desc": "CoComelon – O Filme estreia {D}. Baseado em CoComelon, ele chega pela Universal Pictures, DreamWorks Animation, Moonbug Entertainment e Prime Focus. Palavras para silenciar no X, Threads e TikTok.",
       "lead": "Filmes familiares enfrentam riscos de exibições de imprensa antecipadas, estreias e clipes promocionais. Uma cena compartilhada online pode revelar toda a premissa antes do dia do lançamento.",
       "why_h": "Estreias e clipes chegam cedo",
-      "why": "<p>Para este filme, os spoilers começam em exibições de imprensa antecipadas, relatos de tapete vermelho e clipes promocionais lançados pela Universal Pictures, DreamWorks Animation, Moonbug Entertainment e Prime Focus. Críticos e participantes costumam postar descrições de cenas e detalhes do enredo antes de {D0}. No TikTok, X e YouTube, clipes de vídeo curtos e miniaturas de reação se espalham rápido.</p><p>Silencie o título completo junto com palavras como final, spoilers e vazamento. Não silencie apenas a palavra \"CoComelon\" porque ela também é o nome da franquia original, o que oculta postagens não relacionadas sobre a série.</p>"
+      "why": "<p>Para este filme, os spoilers começam em exibições de imprensa antecipadas, relatos de tapete vermelho e clipes promocionais lançados pela Universal Pictures, DreamWorks Animation, Moonbug Entertainment e Prime Focus. Críticos e participantes costumam postar descrições de cenas e detalhes do enredo antes de {D0}. No TikTok, X e YouTube, clipes de vídeo curtos e miniaturas de reação se espalham rápido.</p><p>Não silencie apenas a palavra \"CoComelon\" porque ela também é o nome da franquia original, o que oculta postagens não relacionadas sobre a série.</p>"
     },
     "pl": {
       "name": "CoComelon: Film",
       "desc": "CoComelon: Film już wkinach {D}. Oparty na marce CoComelon, trafia dokin od Universal Pictures, DreamWorks Animation, Moonbug Entertainment oraz Prime Focus. Słowa do wyciszenia na X, Threads i TikTok.",
       "lead": "Filmy rodzinne są narażone na ryzyko związane z wczesnymi pokazami prasowymi, premierami oraz materiałami promocyjnymi. Scena udostępniona w sieci może zdradzić całą fabułę przed dniem premiery.",
       "why_h": "Premiery i klipy pojawiają się wcześnie",
-      "why": "<p>Wprzypadku tego filmu spoilery pojawiają się podczas wczesnych pokazów prasowych, relacji zczerwonego dywału oraz wmateriałach promocyjnych wydanych przez Universal Pictures, DreamWorks Animation, Moonbug Entertainment i Prime Focus. Recenzenci i uczestnicy często publikują opisy scen iszczegóły fabuły przed {D0}. Na platformach TikTok, X i YouTube krótkie klipy wideo ikratki miniaturowe zreakcjami rozprzestrzeniają się szybko.</p><p>Wycisz pełny tytuł wraz ze słowami takimi jak zakończenie, spoilery i wyciek. Nie wyciszaj samego słowa „CoComelon”, ponieważ jest to również nazwa oryginalnej franczyzy, co ukryłoby niepowiązane posty oserii.</p>"
+      "why": "<p>Wprzypadku tego filmu spoilery pojawiają się podczas wczesnych pokazów prasowych, relacji zczerwonego dywału oraz wmateriałach promocyjnych wydanych przez Universal Pictures, DreamWorks Animation, Moonbug Entertainment i Prime Focus. Recenzenci i uczestnicy często publikują opisy scen iszczegóły fabuły przed {D0}. Na platformach TikTok, X i YouTube krótkie klipy wideo ikratki miniaturowe zreakcjami rozprzestrzeniają się szybko.</p><p>Nie wyciszaj samego słowa „CoComelon”, ponieważ jest to również nazwa oryginalnej franczyzy, co ukryłoby niepowiązane posty oserii.</p>"
     },
     "ru": {
       "name": "Кокомелон: Фильм",
       "desc": "Фильм «Кокомелон: Фильм» выходит {D}. Созданный по мотивам франшизы «Кокомелон», он создан при участии Universal Pictures, DreamWorks Animation, Moonbug Entertainment и Prime Focus. Слова для скрытия на X, Threads и TikTok.",
       "lead": "Семейные фильмы сталкиваются с рисками из-за ранних пресс-показов, премьер и промороликов. Сцена, опубликованная в сети, может раскрыть всю завязку до премьеры.",
       "why_h": "Премьеры и ролики появляются заранее",
-      "why": "<p>Для этого фильма спойлеры появляются на ранних пресс-показах, в репортажах с красной дорожки и промороликах от Universal Pictures, DreamWorks Animation, Moonbug Entertainment и Prime Focus. Рецензенты и зрители часто публикуют описания сцен и детали сюжета до {D0}. В TikTok, X и YouTube короткие видеоролики и превью с реакциями распространяются быстро.</p><p>Скрывай полное название вместе с такими словами, как концовка, спойлеры и слив. Не скрывай отдельное слово «Кокомелон», потому что это также название оригинальной франшизы, из-за чего ты скроешь не относящиеся к делу публикации о сериале.</p>"
+      "why": "<p>Для этого фильма спойлеры появляются на ранних пресс-показах, в репортажах с красной дорожки и промороликах от Universal Pictures, DreamWorks Animation, Moonbug Entertainment и Prime Focus. Рецензенты и зрители часто публикуют описания сцен и детали сюжета до {D0}. В TikTok, X и YouTube короткие видеоролики и превью с реакциями распространяются быстро.</p><p>Не скрывай отдельное слово «Кокомелон», потому что это также название оригинальной франшизы, из-за чего ты скроешь не относящиеся к делу публикации о сериале.</p>"
     },
     "uk": {
       "name": "Кокомелон у кіно",
       "desc": "Фільм «Кокомелон у кіно» виходить {D}. Створений на основі CoComelon, він виходить за підтримки Universal Pictures, DreamWorks Animation, Moonbug Entertainment та Prime Focus. Слова, які варто заглушити в X, Threads та TikTok.",
       "lead": "Сімейні фільми стикаються з ризиками через ранні преспокази, прем'єри та рекламні кліпи. Сцена, опублікована в мережі, може розкрити всю завязку ще до дня виходу.",
       "why_h": "Прем'єри та кліпи з'являються завчасно",
-      "why": "<p>Для цього фільму спойлери починаються з ранніх преспоказів, репортажів із червоної доріжки та рекламних кліпів, випущених компаніями Universal Pictures, DreamWorks Animation, Moonbug Entertainment і Prime Focus. Рецензенти та відвідувачі часто публікують описи сцен і деталі сюжету до {D0}. У TikTok, X та YouTube короткі відеокліпи та прев'ю з реакціями поширюються швидко.</p><p>Заглуши повну назву разом зі словами на кшталт кінцівка, спойлери та злив. Не глуши саме слово «CoComelon», оскільки це також назва оригінальної франшизи, через що ти приховаєш непов'язані дописи про серіал.</p>"
+      "why": "<p>Для цього фільму спойлери починаються з ранніх преспоказів, репортажів із червоної доріжки та рекламних кліпів, випущених компаніями Universal Pictures, DreamWorks Animation, Moonbug Entertainment і Prime Focus. Рецензенти та відвідувачі часто публікують описи сцен і деталі сюжету до {D0}. У TikTok, X та YouTube короткі відеокліпи та прев'ю з реакціями поширюються швидко.</p><p>Не глуши саме слово «CoComelon», оскільки це також назва оригінальної франшизи, через що ти приховаєш непов'язані дописи про серіал.</p>"
     }
   },
   "old_urls": {},
@@ -133,6 +116,10 @@
     {
       "date": "2026-12-20",
       "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "run": {

@@ -29,63 +29,42 @@
   "wikidata": "Q137722359",
   "checked": "2026-12-06",
   "published": "2026-12-06",
-  "modified": "2026-12-06",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
-        "elsinore",
+        "elsinore"
+      ],
+      "aka": [
+        "elsinore's",
         "elsinore movie",
-        "simon stone elsinore",
-        "elsinore spoilers",
-        "elsinore ending",
-        "elsinore leak"
+        "simon stone elsinore"
       ],
       "balanced": []
     },
     "pt-BR": {
       "basic": [
-        "elsinore filme",
-        "elsinore",
-        "elsinore movie",
-        "simon stone elsinore",
-        "elsinore filme spoilers",
-        "elsinore filme final",
-        "elsinore filme vazamento"
+        "elsinore"
       ],
       "balanced": []
     },
     "pl": {
       "basic": [
         "ostatni hamlet",
-        "elsinore",
-        "elsinore movie",
-        "simon stone elsinore",
-        "ostatni hamlet spoilery",
-        "ostatni hamlet zakończenie",
-        "ostatni hamlet przeciek"
+        "elsinore"
       ],
       "balanced": []
     },
     "ru": {
       "basic": [
         "эльсинор",
-        "elsinore",
-        "elsinore movie",
-        "simon stone elsinore",
-        "эльсинор спойлеры",
-        "эльсинор концовка",
-        "эльсинор слив"
+        "elsinore"
       ],
       "balanced": []
     },
     "uk": {
       "basic": [
-        "elsinore",
-        "elsinore movie",
-        "simon stone elsinore",
-        "elsinore спойлери",
-        "elsinore кінцівка",
-        "elsinore злив"
+        "elsinore"
       ],
       "balanced": []
     }
@@ -98,35 +77,35 @@
       "desc": "Elsinore is out {D}. StudioCanal and ADS Service bring Simon Stone's film. Words to mute on X, Threads and TikTok, and what no filter catches.",
       "lead": "With a dramatic feature film, the risk is that early screenings and press reviews share plot details before opening day. What to mute, where, and what no setting can catch.",
       "why_h": "Press screenings and reviews",
-      "why": "<p>For this type of film, spoilers typically arrive before the release date from press screenings, early festival reviews and international premieres. Critics and early viewers may discuss key plot points, character fates and twists online. If you want to stay clean, be careful around film blogs, YouTube review thumbnails and comment sections.</p><p>Mute the title together with words like ending, spoilers and review on X, Threads and TikTok. Do not mute the bare word Elsinore on its own, because it is a common place name and hides unrelated posts.</p>"
+      "why": "<p>For this type of film, spoilers typically arrive before the release date from press screenings, early festival reviews and international premieres. Critics and early viewers may discuss key plot points, character fates and twists online. If you want to stay clean, be careful around film blogs, YouTube review thumbnails and comment sections.</p>"
     },
     "pt-BR": {
       "name": "Elsinore (filme)",
       "desc": "Elsinore (filme) estreia {D}. StudioCanal e ADS Service trazem o filme de Simon Stone. Palavras para silenciar no X, Threads e TikTok, e o que nenhum filtro alcança.",
       "lead": "Em um longa-metragem dramático, o risco é que exibições antecipadas e críticas da imprensa compartilhem detalhes da trama antes da estreia. O que silenciar, onde e o que nenhuma configuração consegue pegar.",
       "why_h": "Exibições para a imprensa e críticas",
-      "why": "<p>Para este tipo de filme, spoilers costumam chegar antes da data de lançamento vindos de exibições para a imprensa, primeiras críticas de festivais e estreias internacionais. Críticos e espectadores iniciais podem discutir pontos cruciais da história, destinos de personagens e reviravoltas online. Se você quiser se manter limpo, tome cuidado com blogs de cinema, miniaturas de análises no YouTube e seções de comentários.</p><p>Silencie o título junto com palavras como final, spoilers e crítica no X, Threads e TikTok. Não silencie a palavra Elsinore sozinha, pois é um nome de lugar comum e esconde publicações sem relação.</p>"
+      "why": "<p>Para este tipo de filme, spoilers costumam chegar antes da data de lançamento vindos de exibições para a imprensa, primeiras críticas de festivais e estreias internacionais. Críticos e espectadores iniciais podem discutir pontos cruciais da história, destinos de personagens e reviravoltas online. Se você quiser se manter limpo, tome cuidado com blogs de cinema, miniaturas de análises no YouTube e seções de comentários.</p>"
     },
     "pl": {
       "name": "Ostatni Hamlet",
       "desc": "Ostatni Hamlet wychodzi {D}. StudioCanal i ADS Service wprowadzają film Simona Stone'a. Słowa do wyciszenia na X, Threads i TikTok oraz to, czego żaden filtr nie wychwytuje.",
       "lead": "W przypadku dramatu fabularnego istnieje ryzyko, że przed premierą wczesne pokazy i recenzje prasowe ujawnią szczegóły fabuły. Co wyciszyć, gdzie i czego żadne ustawienie nie jest w stanie przechwycić.",
       "why_h": "Pokazy prasowe i recenzje",
-      "why": "<p>W przypadku tego typu filmu spoilery zazwyczaj pojawiają się przed datą premiery z pokazów prasowych, wczesnych recenzji festiwalowych i premier międzynarodowych. Krytycy i pierwsi widzowie mogą omawiać w internecie kluczowe punkty fabuły, losy postaci i zwroty akcji. Jeśli chcesz zachować czystość, uważaj na blogi filmowe, miniatury recenzji na YouTube i sekcje komentarzy.</p><p>Wycisz tytuł razem ze słowami takimi jak zakończenie, spoilery i recenzja na X, Threads i TikTok. Nie wyciszaj samego słowa Elsinore, ponieważ jest to powszechna nazwa miejsca i ukrywa powiązane wpisy.</p>"
+      "why": "<p>W przypadku tego typu filmu spoilery zazwyczaj pojawiają się przed datą premiery z pokazów prasowych, wczesnych recenzji festiwalowych i premier międzynarodowych. Krytycy i pierwsi widzowie mogą omawiać w internecie kluczowe punkty fabuły, losy postaci i zwroty akcji. Jeśli chcesz zachować czystość, uważaj na blogi filmowe, miniatury recenzji na YouTube i sekcje komentarzy.</p>"
     },
     "ru": {
       "name": "Эльсинор",
       "desc": "Эльсинор выходит {D}. StudioCanal и ADS Service привозят фильм Саймона Стоуна. Слова для блокировки в X, Threads и TikTok и то, что не уловит ни один фильтр.",
       "lead": "В случае с драматическим художественным فیلمом есть риск, что ранние показы и пресса поделятся деталями сюжета до премьеры. Что и где скрывать и чего не поймает ни одна настройка.",
       "why_h": "Пресс-показы и рецензии",
-      "why": "<p>Для фильмов такого рода спойлеры обычно появляются до даты релиза из-за пресс-показов, ранних фестивальных рецензий и международных премьер. Критики и первые зрители могут обсуждать в сети ключевые сюжетные повороты, судьбы персонажей и развязки. Если хочешь остаться в безопасности, будь осторожен с киноблогами, миниатюрами обзоров на YouTube и разделами комментариев.</p><p>Скрывай название вместе со словами вроде концовка, спойлеры и рецензия в X, Threads и TikTok. Не глуши простое слово Эльсинор само по себе, потому что это распространенное название места и оно скрывает несвязанные посты.</p>"
+      "why": "<p>Для фильмов такого рода спойлеры обычно появляются до даты релиза из-за пресс-показов, ранних фестивальных рецензий и международных премьер. Критики и первые зрители могут обсуждать в сети ключевые сюжетные повороты, судьбы персонажей и развязки. Если хочешь остаться в безопасности, будь осторожен с киноблогами, миниатюрами обзоров на YouTube и разделами комментариев.</p>"
     },
     "uk": {
       "name": "Elsinore",
       "desc": "Фільм Elsinore виходить {D}. Студії StudioCanal та ADS Service представляють стрічку Саймона Стоуна. Слова, які варто заглушити в X, Threads і TikTok, та те, чого не вловлює жоден фільтр.",
       "lead": "У випадку з драматичним повнометражним фільмом існує ризик, що до прем’єри ранні покази та преса розкридуть деталі сюжету. Що і де заглушити, а також чого не здатне зловити жодне налаштування.",
       "why_h": "Пресові покази та рецензії",
-      "why": "<p>Для такого типу фільмів спойлери зазвичай з’являються до дати виходу через пресові покази, ранні фестивальні рецензії та міжнародні прем’єри. Критики та перші глядачі можуть обговорювати ключові сюжетні повороти, долі персонажів і несподіванки в мережі. Якщо ти хочеш уникнути зайвого, остерігайся кіноблогів, обкладинок оглядів на YouTube та розділів коментарів.</p><p>Заглуши назву разом із такими словами, як кінцівка, спойлери та рецензія в X, Threads і TikTok. Не глуши саму лише назву Elsinore окремо, оскільки це поширена назва місця, через що ховатимуться сторонні дописи.</p>"
+      "why": "<p>Для такого типу фільмів спойлери зазвичай з’являються до дати виходу через пресові покази, ранні фестивальні рецензії та міжнародні прем’єри. Критики та перші глядачі можуть обговорювати ключові сюжетні повороти, долі персонажів і несподіванки в мережі. Якщо ти хочеш уникнути зайвого, остерігайся кіноблогів, обкладинок оглядів на YouTube та розділів коментарів.</p>"
     }
   },
   "old_urls": {},
@@ -137,6 +116,10 @@
     {
       "date": "2026-12-06",
       "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "run": {

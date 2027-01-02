@@ -63,10 +63,14 @@ def hub_lang(lang):         # у языков «только GTA 6» своих 
     return lang if lang in C['wave0'] else 'en'
 
 
+# «до 8 янв.» в конце предложения давало две и три точки подряд (ru, uk)
+_DOTS = re.compile(r'\b(янв|февр?|мар|апр|авг|сент?|окт|нояб?|дек|дн|січ|лют|бер|квіт|трав|черв|лип|серп|вер|жовт|лист|груд)\.{2,3}(?=[\s<"])')
+
+
 def write(path, html):
     f = DIST / path.lstrip('/') / 'index.html' if path.endswith('/') else DIST / path.lstrip('/')
     f.parent.mkdir(parents=True, exist_ok=True)
-    f.write_text(html, encoding='utf-8')
+    f.write_text(_DOTS.sub(r'\1.', html) if path.startswith(('/ru/', '/uk/')) else html, encoding='utf-8')
 
 
 def footer(hl):
@@ -395,7 +399,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     index = []
     for c, t in zip(cards, live):
         al = set(t['names'].values()) | {t['slug'].replace('-', ' ')}
-        for w in t['words'].values(): al |= set(w.get('basic', []))
+        for w in t['words'].values(): al |= set(w.get('basic', []) + w.get('wide', []) + w.get('aka', []))
         index.append({'n': c['name'], 'a': sorted(al), 'u': c['href'], 'm': Hs[t['media'] + '_h'], 'd': titlepage.fmt(s, c['d'], False, True) if c['d'] else ''})
     home = lambda l: f'{prefix(l)}/'
     ctx = {**common(lang, C['wave0'], home), 'main_class': 'ms-home h22-home'}

@@ -28,12 +28,16 @@
   "wikidata": null,
   "checked": null,
   "published": "2026-11-18",
-  "modified": "2026-11-18",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "godzilla minus zero",
+        "godzillaminuszero",
         "godzilla -0.0",
+        "godzilla minus zero's"
+      ],
+      "aka": [
         "godzilla minus one sequel",
         "gojira -0.0"
       ],
@@ -53,7 +57,8 @@
         "godzilla minus zero",
         "godzilla -0.0",
         "godzilla minus one sequel",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "koichi shikishima",
@@ -71,7 +76,8 @@
         "godzilla minus zero",
         "godzilla -0.0",
         "godzilla minus one sequel",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "koichi shikishima",
@@ -89,7 +95,8 @@
         "godzilla minus zero",
         "godzilla -0.0",
         "godzilla minus one sequel",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "koichi shikishima",
@@ -107,7 +114,8 @@
         "godzilla minus zero",
         "godzilla -0.0",
         "godzilla minus one sequel",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "koichi shikishima",
@@ -125,7 +133,8 @@
         "ゴジラ-0.0",
         "ゴジラ マイナスゼロ",
         "godzilla minus zero",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "敷島浩一",
@@ -143,7 +152,8 @@
         "고질라 마이너스 제로",
         "고질라 -0.0",
         "godzilla minus zero",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "시키시마 코이치",
@@ -161,7 +171,8 @@
         "godzilla minus zero",
         "godzilla -0.0",
         "godzilla minus one sequel",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "koichi shikishima",
@@ -179,7 +190,8 @@
         "godzilla minus zero",
         "godzilla -0.0",
         "godzilla minus one sequel",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "koichi shikishima",
@@ -197,7 +209,8 @@
         "годзилла минус ноль",
         "godzilla minus zero",
         "годзилла -0.0",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "коити сикисима",
@@ -215,7 +228,8 @@
         "godzilla minus zero",
         "godzilla -0.0",
         "godzilla minus one sequel",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "koichi shikishima",
@@ -233,7 +247,8 @@
         "ґодзілла мінус нуль",
         "godzilla minus zero",
         "годзілла мінус нуль",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "коїті сікісіма",
@@ -251,7 +266,8 @@
         "哥斯拉-0.0",
         "哥斯拉 负零",
         "godzilla minus zero",
-        "gojira -0.0"
+        "gojira -0.0",
+        "godzillaminuszero"
       ],
       "balanced": [
         "敷岛浩一",
@@ -290,7 +306,7 @@
         ],
         [
           "Which words should I mute?",
-          "The film title with words like ending, post credits, who dies and spoilers. Muting only \"Godzilla\" also hides the other films."
+          "{WORDS}"
         ],
         [
           "Can I mute words on YouTube?",
@@ -320,7 +336,7 @@
         ],
         [
           "Какие слова скрыть?",
-          "Название фильма вместе со словами концовка, сцена после титров, кто умрёт, спойлеры. Если скрыть только «Годзилла», пропадут и другие фильмы."
+          "{WORDS}"
         ],
         [
           "Можно ли скрыть слова на YouTube?",
@@ -350,7 +366,7 @@
         ],
         [
           "Які слова приховати?",
-          "Назву фільму разом зі словами фінал, сцена після титрів, хто помре, спойлери. Якщо приховати лише «Ґодзілла», зникнуть і інші фільми."
+          "{WORDS}"
         ],
         [
           "Чи можна приховати слова на YouTube?",
@@ -380,7 +396,7 @@
         ],
         [
           "Jakie słowa wyciszyć?",
-          "Tytuł filmu razem ze słowami zakończenie, scena po napisach, kto ginie, spoilery. Sama „Godzilla” ukryje też inne filmy."
+          "{WORDS}"
         ],
         [
           "Czy da się wyciszyć słowa na YouTube?",
@@ -410,7 +426,7 @@
         ],
         [
           "Welche Wörter sollte ich stummschalten?",
-          "Den Filmtitel mit Wörtern wie Ende, Post-Credit, wer stirbt und Spoiler. Nur „Godzilla“ blendet auch die anderen Filme aus."
+          "{WORDS}"
         ],
         [
           "Kann ich auf YouTube Wörter stummschalten?",
@@ -440,7 +456,7 @@
         ],
         [
           "Quels mots masquer ?",
-          "Le titre du film avec des mots comme fin, scène post-générique, qui meurt et spoilers. Masquer seulement « Godzilla » cache aussi les autres films."
+          "{WORDS}"
         ],
         [
           "Peut-on masquer des mots sur YouTube ?",
@@ -470,7 +486,7 @@
         ],
         [
           "¿Qué palabras silencio?",
-          "El título de la película con palabras como final, escena poscréditos, quién muere y spoilers. Silenciar solo «Godzilla» también oculta las otras películas."
+          "{WORDS}"
         ],
         [
           "¿Puedo silenciar palabras en YouTube?",
@@ -500,7 +516,7 @@
         ],
         [
           "Quali parole silenziare?",
-          "Il titolo del film con parole come finale, scena post-credit, chi muore e spoiler. Silenziare solo «Godzilla» nasconde anche gli altri film."
+          "{WORDS}"
         ],
         [
           "Posso silenziare parole su YouTube?",
@@ -530,7 +546,7 @@
         ],
         [
           "Quais palavras silenciar?",
-          "O título do filme com palavras como final, cena pós-créditos, quem morre e spoiler. Silenciar só «Godzilla» esconde também os outros filmes."
+          "{WORDS}"
         ],
         [
           "Dá para silenciar palavras no YouTube?",
@@ -560,7 +576,7 @@
         ],
         [
           "Hangi kelimeleri susturmalıyım?",
-          "Film adını son, jenerik sonrası sahne, kim ölüyor ve spoiler gibi kelimelerle birlikte. Sadece «Godzilla»yı susturmak diğer filmleri de gizler."
+          "{WORDS}"
         ],
         [
           "YouTube'da kelime susturabilir miyim?",
@@ -590,7 +606,7 @@
         ],
         [
           "どのワードをミュートすべき？",
-          "映画のタイトルに、結末、エンドロール後、誰が死ぬ、ネタバレ、などを組み合わせます。「ゴジラ」だけだとほかの映画も消えます。"
+          "{WORDS}"
         ],
         [
           "YouTube でワードをミュートできる？",
@@ -620,7 +636,7 @@
         ],
         [
           "어떤 단어를 뮤트해야 하나요?",
-          "영화 제목에 결말, 쿠키 영상, 누가 죽는지, 스포일러 같은 단어를 더하세요. \"고질라\"만 뮤트하면 다른 영화도 사라집니다."
+          "{WORDS}"
         ],
         [
           "YouTube에서 단어를 뮤트할 수 있나요?",
@@ -650,7 +666,7 @@
         ],
         [
           "应该屏蔽哪些词？",
-          "电影片名，加上结局、彩蛋、谁死了、剧透等词。只屏蔽“哥斯拉”也会挡掉其他电影。"
+          "{WORDS}"
         ],
         [
           "YouTube 能屏蔽关键词吗？",
@@ -706,7 +722,12 @@
     "page": "avoid-godzilla-minus-zero-spoilers",
     "kind": "film"
   },
-  "changelog": [],
+  "changelog": [
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
+    }
+  ],
   "intel": {
     "checked": "2026-11-29",
     "facts": [

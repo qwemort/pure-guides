@@ -7,7 +7,7 @@ let fail = 0; const ok = (c, m, x) => { console.log((c ? '  ok  ' : '  FAIL ') +
 const titles = JSON.parse(fs.readFileSync(process.argv[2] || 'dist/discord/titles.json', 'utf8'));
 ok(titles.length > 30, 'тайтлов для бота много', titles.length);
 ok(titles.every((t) => Object.values(t.rx).every((r) => r.length <= 260) && Object.values(t.kw).every((k) => k.every((w) => w.length <= 60))), 'все фильтры в лимитах Discord');
-ok(titles.filter((t) => t.rx.ru && t.rx.uk && t.rx.pl && t.rx['pt-BR']).length === titles.length, 'у всех тайтлов есть ru, uk, pl, pt-BR');
+ok(titles.every((t) => Object.keys(t.rx).join() === 'en' || (t.rx.ru && t.rx.uk && t.rx.pl && t.rx['pt-BR'])) && titles.filter((t) => t.rx.ru).length >= 70, 'у всех тайтлов есть ru, uk, pl, pt-BR (кроме страниц только на английском)');
 ok(MESSAGE.length <= 150, 'текст автору ≤150', MESSAGE.length);
 ok(COMMANDS.every((c) => c.name.length <= 32 && c.description.length <= 100 && (c.options || []).every((o) => o.description.length <= 100 && (o.choices || []).every((x) => x.name.length <= 100))), 'команды в лимитах');
 // Rust-regex Discord не знает lookaround и обратных ссылок

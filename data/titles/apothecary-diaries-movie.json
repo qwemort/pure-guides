@@ -28,18 +28,21 @@
   "wikidata": null,
   "checked": null,
   "published": "2026-11-17",
-  "modified": "2026-11-18",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
+        "apothecary diaries",
+        "maomao",
+        "apothecarydiaries",
+        "jinshi"
+      ],
+      "aka": [
         "apothecary diaries movie",
         "kusuriya no hitorigoto movie",
-        "apothecary diaries film",
-        "apothecary diaries"
+        "apothecary diaries film"
       ],
       "balanced": [
-        "maomao",
-        "jinshi",
         "gaoshun",
         "lakan",
         "gyokuyou",
@@ -50,10 +53,10 @@
     },
     "de": {
       "basic": [
-        "tagebücher der apothekerin film",
         "apothecary diaries movie",
         "kusuriya no hitorigoto film",
-        "tagebücher der apothekerin"
+        "tagebücher der apothekerin",
+        "apothecarydiaries"
       ],
       "balanced": [
         "maomao",
@@ -68,10 +71,10 @@
     },
     "es": {
       "basic": [
-        "diarios de la boticaria película",
         "apothecary diaries movie",
         "kusuriya no hitorigoto película",
-        "diarios de la boticaria"
+        "diarios de la boticaria",
+        "apothecarydiaries"
       ],
       "balanced": [
         "maomao",
@@ -86,10 +89,10 @@
     },
     "fr": {
       "basic": [
-        "carnets de l'apothicaire film",
         "apothecary diaries movie",
         "kusuriya no hitorigoto film",
-        "carnets de l'apothicaire"
+        "carnets de l'apothicaire",
+        "apothecarydiaries"
       ],
       "balanced": [
         "maomao",
@@ -104,10 +107,10 @@
     },
     "it": {
       "basic": [
-        "diari della speziale film",
         "apothecary diaries movie",
         "kusuriya no hitorigoto film",
-        "diari della speziale"
+        "diari della speziale",
+        "apothecarydiaries"
       ],
       "balanced": [
         "maomao",
@@ -122,10 +125,9 @@
     },
     "ja": {
       "basic": [
-        "薬屋のひとりごと 映画",
-        "劇場版 薬屋のひとりごと",
         "薬屋 映画",
-        "薬屋のひとりごと"
+        "薬屋のひとりごと",
+        "apothecarydiaries"
       ],
       "balanced": [
         "猫猫",
@@ -140,10 +142,9 @@
     },
     "ko": {
       "basic": [
-        "약사의 혼잣말 극장판",
-        "약사의 혼잣말 영화",
         "약사 극장판",
-        "약사의 혼잣말"
+        "약사의 혼잣말",
+        "apothecarydiaries"
       ],
       "balanced": [
         "마오마오",
@@ -158,10 +159,9 @@
     },
     "pl": {
       "basic": [
-        "apothecary diaries film",
-        "apothecary diaries movie",
         "kusuriya no hitorigoto movie",
-        "apothecary diaries"
+        "apothecary diaries",
+        "apothecarydiaries"
       ],
       "balanced": [
         "maomao",
@@ -176,10 +176,10 @@
     },
     "pt-BR": {
       "basic": [
-        "diários da boticária filme",
         "apothecary diaries movie",
         "kusuriya no hitorigoto filme",
-        "diários da boticária"
+        "diários da boticária",
+        "apothecarydiaries"
       ],
       "balanced": [
         "maomao",
@@ -194,10 +194,10 @@
     },
     "ru": {
       "basic": [
-        "монолог фармацевта фильм",
         "apothecary diaries movie",
         "kusuriya no hitorigoto movie",
-        "монолог фармацевта"
+        "монолог фармацевта",
+        "apothecarydiaries"
       ],
       "balanced": [
         "маомао",
@@ -214,8 +214,8 @@
       "basic": [
         "apothecary diaries filmi",
         "apothecary diaries movie",
-        "kusuriya no hitorigoto film",
-        "kusuriya no hitorigoto"
+        "kusuriya no hitorigoto",
+        "apothecarydiaries"
       ],
       "balanced": [
         "maomao",
@@ -230,10 +230,10 @@
     },
     "uk": {
       "basic": [
-        "монолог фармацевта фільм",
         "apothecary diaries movie",
         "kusuriya no hitorigoto movie",
-        "монолог фармацевта"
+        "монолог фармацевта",
+        "apothecarydiaries"
       ],
       "balanced": [
         "маомао",
@@ -248,10 +248,10 @@
     },
     "zh-CN": {
       "basic": [
-        "药屋少女的呢喃 剧场版",
         "药屋少女 电影",
         "药屋 剧场版",
-        "药屋少女的呢喃"
+        "药屋少女的呢喃",
+        "apothecarydiaries"
       ],
       "balanced": [
         "猫猫",
@@ -289,7 +289,7 @@
         ],
         [
           "Which words should I mute?",
-          "The film title in English, romaji and Japanese, with words like ending, spoilers and who dies. Japanese spoilers come first."
+          "{WORDS}"
         ],
         [
           "Can I mute words on YouTube?",
@@ -318,7 +318,7 @@
         ],
         [
           "Які слова заглушити?",
-          "Назву фільму англійською, ромадзі та японською разом зі словами «кінцівка», «спойлери», «хто помре». Японські спойлери зʼявляться першими."
+          "{WORDS}"
         ],
         [
           "Чи можна заглушити слова на YouTube?",
@@ -347,7 +347,7 @@
         ],
         [
           "Какие слова скрыть?",
-          "Название фильма на английском, ромадзи и японском вместе со словами «концовка», «спойлеры», «кто умрёт». Японские спойлеры появятся первыми."
+          "{WORDS}"
         ],
         [
           "Можно ли скрыть слова на YouTube?",
@@ -376,7 +376,7 @@
         ],
         [
           "Jakie słowa wyciszyć?",
-          "Tytuł filmu po angielsku, w romaji i po japońsku razem ze słowami „zakończenie”, „spoilery”, „kto zginie”. Japońskie spoilery pojawią się pierwsze."
+          "{WORDS}"
         ],
         [
           "Czy da się wyciszyć słowa na YouTube?",
@@ -390,7 +390,7 @@
       "desc": "Der Film zu Die Tagebücher der Apothekerin startet am {D} in Japan, ein internationaler Termin fehlt noch. Welche Wörter du auf X, Threads und TikTok stummschaltest.",
       "lead": "Zuerst kommt Japan, der Rest der Welt wartet. Die Geschichte ist neu, also hat niemand vorgelesen. Was du stummschaltest, wo, und was keine Einstellung fängt.",
       "why_h": "Japan sieht ihn zuerst",
-      "why": "<p>Bei einem weltweiten Start sehen alle den Film in derselben Woche. Hier bekommt Japan ihn am {D0}, und ein internationaler Termin ist nicht angekündigt. Eine Zeit lang wird er also auf japanischem X besprochen, von Fan-Accounts übersetzt und in YouTube-Videos zusammengefasst. Je länger die Wartezeit, desto mehr davon landet in Feeds außerhalb Japans.</p><p>Die Geschichte ist neu, geschrieben von der Autorin Natsu Hyūga, nicht aus den Romanen oder dem Manga. Leser können dich nicht warnen, und Namen aus den Büchern helfen nicht. Gleichzeitig läuft Staffel 3, also schalte lieber Film-Wörter stumm als den Serientitel, wenn du die Folgen weiter schauen willst.</p>",
+      "why": "<p>Bei einem weltweiten Start sehen alle den Film in derselben Woche. Hier bekommt Japan ihn am {D0}, und ein internationaler Termin ist nicht angekündigt. Eine Zeit lang wird er also auf japanischem X besprochen, von Fan-Accounts übersetzt und in YouTube-Videos zusammengefasst. Je länger die Wartezeit, desto mehr davon landet in Feeds außerhalb Japans.</p><p>Die Geschichte ist neu, geschrieben von der Autorin Natsu Hyūga, nicht aus den Romanen oder dem Manga. Leser können dich nicht warnen, und Namen aus den Büchern helfen nicht.</p>",
       "unknown": "Neue Figuren, die nur für den Film entstanden sind, lassen sich vor dem Start nicht auflisten.",
       "demo": "Apothecary Diaries Film: das Ende erklärt",
       "cover_line": "Die neue Geschichte",
@@ -405,7 +405,7 @@
         ],
         [
           "Welche Wörter soll ich stummschalten?",
-          "Den Filmtitel auf Englisch, in Romaji und auf Japanisch, dazu Wörter wie Ende, Spoiler und wer stirbt. Japanische Spoiler kommen zuerst."
+          "{WORDS}"
         ],
         [
           "Kann ich auf YouTube Wörter stummschalten?",
@@ -419,7 +419,7 @@
       "desc": "Le film Les Carnets de l'apothicaire sort au Japon le {D}, sans date internationale pour l'instant. Les mots à masquer sur X, Threads et TikTok pendant que le Japon en parle.",
       "lead": "Le Japon d'abord, le reste du monde attend. L'histoire est inédite, donc personne ne l'a lue avant. Quoi masquer, où, et ce qu'aucun réglage n'attrape.",
       "why_h": "Le Japon le voit en premier",
-      "why": "<p>Avec une sortie mondiale, tout le monde voit le film la même semaine. Ici, le Japon le reçoit le {D0} et aucune date internationale n'est annoncée : pendant un temps, le film sera commenté sur le X japonais, traduit par des comptes de fans et résumé dans des vidéos YouTube. Plus l'attente est longue, plus il en arrive dans les fils hors du Japon.</p><p>L'histoire est originale, écrite par l'autrice Natsu Hyūga, et pas tirée des romans ou du manga. Les lecteurs ne peuvent pas te prévenir et les noms des livres ne servent à rien. La saison 3 est diffusée en même temps, alors masque les mots liés au film plutôt que le titre de la série si tu veux continuer les épisodes.</p>",
+      "why": "<p>Avec une sortie mondiale, tout le monde voit le film la même semaine. Ici, le Japon le reçoit le {D0} et aucune date internationale n'est annoncée : pendant un temps, le film sera commenté sur le X japonais, traduit par des comptes de fans et résumé dans des vidéos YouTube. Plus l'attente est longue, plus il en arrive dans les fils hors du Japon.</p><p>L'histoire est originale, écrite par l'autrice Natsu Hyūga, et pas tirée des romans ou du manga. Les lecteurs ne peuvent pas te prévenir et les noms des livres ne servent à rien.</p>",
       "unknown": "Les nouveaux personnages créés pour le film ne peuvent pas être listés avant sa sortie.",
       "demo": "Carnets de l'apothicaire, le film : la fin expliquée",
       "cover_line": "L'histoire inédite",
@@ -434,7 +434,7 @@
         ],
         [
           "Quels mots masquer ?",
-          "Le titre du film en anglais, en romaji et en japonais, avec des mots comme fin, spoilers et qui meurt. Les spoilers japonais arrivent en premier."
+          "{WORDS}"
         ],
         [
           "Peut-on masquer des mots sur YouTube ?",
@@ -448,7 +448,7 @@
       "desc": "La película de Los diarios de la boticaria se estrena en Japón el {D}, aún sin fecha internacional. Qué palabras silenciar en X, Threads y TikTok mientras Japón la comenta.",
       "lead": "Primero Japón, el resto del mundo espera. La historia es nueva, así que nadie la ha leído antes. Qué silenciar, dónde y qué no detecta ningún ajuste.",
       "why_h": "Japón la ve primero",
-      "why": "<p>Con un estreno mundial, todos ven la película la misma semana. Aquí Japón la recibe el {D0} y no hay fecha internacional anunciada, así que durante un tiempo se comentará en el X japonés, la traducirán cuentas de fans y la resumirán vídeos de YouTube. Cuanto más larga la espera, más llega a los feeds fuera de Japón.</p><p>La historia es original, escrita por la autora Natsu Hyūga, no adaptada de las novelas ni del manga. Los lectores no pueden avisarte y los nombres de los libros no sirven. La temporada 3 se emite a la vez, así que silencia palabras de la película y no el título de la serie si quieres seguir los episodios.</p>",
+      "why": "<p>Con un estreno mundial, todos ven la película la misma semana. Aquí Japón la recibe el {D0} y no hay fecha internacional anunciada, así que durante un tiempo se comentará en el X japonés, la traducirán cuentas de fans y la resumirán vídeos de YouTube. Cuanto más larga la espera, más llega a los feeds fuera de Japón.</p><p>La historia es original, escrita por la autora Natsu Hyūga, no adaptada de las novelas ni del manga. Los lectores no pueden avisarte y los nombres de los libros no sirven.</p>",
       "unknown": "Los personajes nuevos creados para la película no se pueden listar hasta el estreno.",
       "demo": "Diarios de la boticaria, la película: el final explicado",
       "cover_line": "La historia nueva",
@@ -463,7 +463,7 @@
         ],
         [
           "¿Qué palabras silencio?",
-          "El título de la película en inglés, romaji y japonés, con palabras como final, spoilers y quién muere. Los spoilers en japonés llegan primero."
+          "{WORDS}"
         ],
         [
           "¿Puedo silenciar palabras en YouTube?",
@@ -477,7 +477,7 @@
       "desc": "Il film de I diari della speziale esce in Giappone il {D}, ancora senza data internazionale. Le parole da silenziare su X, Threads e TikTok mentre il Giappone ne parla.",
       "lead": "Prima il Giappone, il resto del mondo aspetta. La storia è nuova, quindi nessuno l'ha letta prima. Cosa silenziare, dove e cosa nessuna impostazione intercetta.",
       "why_h": "Il Giappone lo vede per primo",
-      "why": "<p>Con un'uscita mondiale tutti vedono il film nella stessa settimana. Qui il Giappone lo riceve il {D0} e non c'è una data internazionale, quindi per un po' il film sarà discusso sull'X giapponese, tradotto da account di fan e riassunto in video su YouTube. Più lunga l'attesa, più ne arriva nei feed fuori dal Giappone.</p><p>La storia è originale, scritta dall'autrice Natsu Hyūga, non tratta dai romanzi o dal manga. I lettori non possono avvisarti e i nomi dei libri non aiutano. La stagione 3 va in onda in contemporanea, quindi silenzia le parole sul film e non il titolo della serie se vuoi continuare gli episodi.</p>",
+      "why": "<p>Con un'uscita mondiale tutti vedono il film nella stessa settimana. Qui il Giappone lo riceve il {D0} e non c'è una data internazionale, quindi per un po' il film sarà discusso sull'X giapponese, tradotto da account di fan e riassunto in video su YouTube. Più lunga l'attesa, più ne arriva nei feed fuori dal Giappone.</p><p>La storia è originale, scritta dall'autrice Natsu Hyūga, non tratta dai romanzi o dal manga. I lettori non possono avvisarti e i nomi dei libri non aiutano.</p>",
       "unknown": "I nuovi personaggi creati per il film non si possono elencare prima dell'uscita.",
       "demo": "Diari della speziale, il film: il finale spiegato",
       "cover_line": "La storia nuova",
@@ -492,7 +492,7 @@
         ],
         [
           "Quali parole silenziare?",
-          "Il titolo del film in inglese, romaji e giapponese, con parole come finale, spoiler e chi muore. Gli spoiler in giapponese arrivano per primi."
+          "{WORDS}"
         ],
         [
           "Posso silenziare parole su YouTube?",
@@ -506,7 +506,7 @@
       "desc": "O filme de Os Diários da Boticária estreia no Japão em {D}, ainda sem data internacional. Quais palavras silenciar no X, Threads e TikTok enquanto o Japão comenta.",
       "lead": "Primeiro o Japão, o resto do mundo espera. A história é nova, então ninguém leu antes. O que silenciar, onde e o que nenhuma configuração pega.",
       "why_h": "O Japão vê primeiro",
-      "why": "<p>Numa estreia mundial, todo mundo vê o filme na mesma semana. Aqui o Japão recebe em {D0} e não há data internacional anunciada, então por um tempo o filme vai ser comentado no X japonês, traduzido por perfis de fãs e resumido em vídeos no YouTube. Quanto mais longa a espera, mais disso chega aos feeds fora do Japão.</p><p>A história é original, escrita pela autora Natsu Hyūga, e não adaptada dos romances ou do mangá. Leitores não podem te avisar e os nomes dos livros não ajudam. A 3ª temporada passa ao mesmo tempo, então silencie palavras do filme e não o título da série se quiser continuar vendo os episódios.</p>",
+      "why": "<p>Numa estreia mundial, todo mundo vê o filme na mesma semana. Aqui o Japão recebe em {D0} e não há data internacional anunciada, então por um tempo o filme vai ser comentado no X japonês, traduzido por perfis de fãs e resumido em vídeos no YouTube. Quanto mais longa a espera, mais disso chega aos feeds fora do Japão.</p><p>A história é original, escrita pela autora Natsu Hyūga, e não adaptada dos romances ou do mangá. Leitores não podem te avisar e os nomes dos livros não ajudam.</p>",
       "unknown": "Personagens novos criados para o filme não podem ser listados antes da estreia.",
       "demo": "Diários da Boticária, o filme: final explicado",
       "cover_line": "A história nova",
@@ -521,7 +521,7 @@
         ],
         [
           "Quais palavras devo silenciar?",
-          "O título do filme em inglês, romaji e japonês, com palavras como final, spoilers e quem morre. Spoilers em japonês chegam primeiro."
+          "{WORDS}"
         ],
         [
           "Dá para silenciar palavras no YouTube?",
@@ -535,7 +535,7 @@
       "desc": "The Apothecary Diaries filmi {D} tarihinde Japonya'da vizyona giriyor, uluslararası tarih henüz yok. Japonya önce konuşurken X, Threads ve TikTok'ta sessize alınacak kelimeler.",
       "lead": "Önce Japonya, dünyanın geri kalanı bekliyor. Hikâye yeni, yani kimse önceden okumadı. Neyi, nerede sessize alacağın ve hiçbir ayarın yakalayamadıkları.",
       "why_h": "Önce Japonya görüyor",
-      "why": "<p>Dünya çapında vizyonda herkes filmi aynı hafta izler. Burada Japonya filmi {D0} tarihinde alıyor ve uluslararası tarih açıklanmadı. Bir süre film Japonca X'te konuşulacak, hayran hesapları çevirecek, YouTube videoları özetleyecek. Bekleme uzadıkça bunun daha fazlası Japonya dışındaki akışlara ulaşır.</p><p>Hikâye özgün, yazar Natsu Hyūga tarafından yazıldı, romanlardan ya da mangadan uyarlanmadı. Okurlar seni uyaramaz, kitaplardaki isimler de işe yaramaz. Aynı anda 3. sezon yayında, bu yüzden bölümleri izlemeye devam etmek istiyorsan dizinin adını değil filmle ilgili kelimeleri sessize al.</p>",
+      "why": "<p>Dünya çapında vizyonda herkes filmi aynı hafta izler. Burada Japonya filmi {D0} tarihinde alıyor ve uluslararası tarih açıklanmadı. Bir süre film Japonca X'te konuşulacak, hayran hesapları çevirecek, YouTube videoları özetleyecek. Bekleme uzadıkça bunun daha fazlası Japonya dışındaki akışlara ulaşır.</p><p>Hikâye özgün, yazar Natsu Hyūga tarafından yazıldı, romanlardan ya da mangadan uyarlanmadı. Okurlar seni uyaramaz, kitaplardaki isimler de işe yaramaz. Aynı anda 3.</p>",
       "unknown": "Film için yaratılan yeni karakterler vizyondan önce listelenemez.",
       "demo": "Apothecary Diaries filmi: sonun açıklaması",
       "cover_line": "Yeni hikâye",
@@ -550,7 +550,7 @@
         ],
         [
           "Hangi kelimeleri sessize almalıyım?",
-          "Filmin İngilizce, romaji ve Japonca adını sonu, spoiler ve kim ölüyor gibi kelimelerle birlikte. Japonca spoiler'lar önce gelir."
+          "{WORDS}"
         ],
         [
           "YouTube'da kelime sessize alınabilir mi?",
@@ -564,7 +564,7 @@
       "desc": "『劇場版 薬屋のひとりごと』は{D}日本公開。海外公開日は未発表です。海外のファンが観るまでの間、X、Threads、TikTokでミュートする単語。",
       "lead": "日本で先に公開され、海外は待つことになります。完全新作の物語なので、先に知っている読者もいません。何を、どこでミュートするか、そしてどの設定でも防げないもの。",
       "why_h": "日本が先に観る",
-      "why": "<p>世界同時公開なら、みんな同じ週に観られます。この作品は{D0}に日本で公開され、海外の公開日は発表されていません。しばらくの間、日本のXで感想が語られ、ファンアカウントが翻訳し、YouTubeでまとめられます。待つ期間が長いほど、日本以外のタイムラインにも届きます。</p><p>物語は原作者・日向夏による完全新作で、小説や漫画の映像化ではありません。原作読者も内容を知らず、原作の名前から推測することもできません。第3期も同時期に放送中なので、エピソードを見続けたいならシリーズ名ではなく映画関連の単語をミュートしましょう。</p>",
+      "why": "<p>世界同時公開なら、みんな同じ週に観られます。この作品は{D0}に日本で公開され、海外の公開日は発表されていません。しばらくの間、日本のXで感想が語られ、ファンアカウントが翻訳し、YouTubeでまとめられます。待つ期間が長いほど、日本以外のタイムラインにも届きます。</p><p>物語は原作者・日向夏による完全新作で、小説や漫画の映像化ではありません。原作読者も内容を知らず、原作の名前から推測することもできません。</p>",
       "unknown": "映画のために作られた新キャラクターは、公開前にはリストにできません。",
       "demo": "劇場版 薬屋のひとりごと：結末を解説",
       "cover_line": "完全新作の物語",
@@ -579,7 +579,7 @@
         ],
         [
           "どの単語をミュートすればいい？",
-          "映画のタイトル（英語・ローマ字・日本語）に「結末」「ネタバレ」「誰が死ぬ」などを組み合わせます。"
+          "{WORDS}"
         ],
         [
           "YouTubeで単語をミュートできる？",
@@ -593,7 +593,7 @@
       "desc": "《극장판 약사의 혼잣말》은 {D} 일본 개봉, 해외 개봉일은 아직 없습니다. 일본에서 먼저 이야기되는 동안 X, Threads, TikTok에서 뮤트할 단어.",
       "lead": "일본에서 먼저 개봉하고 나머지 세계는 기다려야 합니다. 완전히 새로운 이야기라 미리 읽은 사람도 없습니다. 무엇을, 어디서 뮤트할지, 그리고 어떤 설정으로도 못 막는 것.",
       "why_h": "일본이 먼저 본다",
-      "why": "<p>전 세계 동시 개봉이면 모두 같은 주에 영화를 봅니다. 이 작품은 {D0}에 일본에서 개봉하고 해외 개봉일은 발표되지 않아서, 한동안 일본 X에서 이야기되고 팬 계정이 번역하고 YouTube 영상이 요약합니다. 기다림이 길수록 일본 밖 피드에도 더 많이 퍼집니다.</p><p>이야기는 원작자 휴가 나츠가 쓴 완전 신작으로, 소설이나 만화를 옮긴 것이 아닙니다. 원작 독자도 내용을 모르고, 책 속 이름으로 짐작할 수도 없습니다. 3기도 같은 시기에 방영 중이니, 에피소드를 계속 보려면 시리즈 제목 대신 영화 관련 단어를 뮤트하세요.</p>",
+      "why": "<p>전 세계 동시 개봉이면 모두 같은 주에 영화를 봅니다. 이 작품은 {D0}에 일본에서 개봉하고 해외 개봉일은 발표되지 않아서, 한동안 일본 X에서 이야기되고 팬 계정이 번역하고 YouTube 영상이 요약합니다. 기다림이 길수록 일본 밖 피드에도 더 많이 퍼집니다.</p><p>이야기는 원작자 휴가 나츠가 쓴 완전 신작으로, 소설이나 만화를 옮긴 것이 아닙니다. 원작 독자도 내용을 모르고, 책 속 이름으로 짐작할 수도 없습니다.</p>",
       "unknown": "영화를 위해 새로 만든 캐릭터는 개봉 전까지 목록에 넣을 수 없습니다.",
       "demo": "극장판 약사의 혼잣말: 결말 해석",
       "cover_line": "새로운 이야기",
@@ -608,7 +608,7 @@
         ],
         [
           "어떤 단어를 뮤트해야 하나요?",
-          "영화 제목(영어, 로마자, 일본어)에 결말, 스포일러, 누가 죽어 같은 단어를 함께 쓰세요. 일본어 스포일러가 먼저 나옵니다."
+          "{WORDS}"
         ],
         [
           "YouTube에서 단어를 뮤트할 수 있나요?",
@@ -622,7 +622,7 @@
       "desc": "《药屋少女的呢喃 剧场版》于{D}在日本上映，海外上映日期尚未公布。日本观众先讨论期间，在 X、Threads 和 TikTok 上要屏蔽哪些词。",
       "lead": "日本先上映，其他地区只能等待。这是全新的故事，没有人提前读过。屏蔽什么、在哪里屏蔽，以及任何设置都拦不住的内容。",
       "why_h": "日本先看到",
-      "why": "<p>全球同步上映时，大家在同一周看到电影。这部电影{D0}在日本上映，海外日期尚未公布，所以有一段时间它会在日本的 X 上被讨论，被粉丝账号翻译，被 YouTube 视频总结。等待越久，传到日本以外信息流里的内容就越多。</p><p>故事是原作者日向夏创作的全新剧情，不是改编自小说或漫画。原著读者也不知道内容，也没法从书里猜名字。第三季同时在播，如果你还想继续追剧，就屏蔽电影相关的词，而不是系列名。</p>",
+      "why": "<p>全球同步上映时，大家在同一周看到电影。这部电影{D0}在日本上映，海外日期尚未公布，所以有一段时间它会在日本的 X 上被讨论，被粉丝账号翻译，被 YouTube 视频总结。等待越久，传到日本以外信息流里的内容就越多。</p><p>故事是原作者日向夏创作的全新剧情，不是改编自小说或漫画。原著读者也不知道内容，也没法从书里猜名字。</p>",
       "unknown": "为电影新创作的角色，上映前无法列出。",
       "demo": "药屋少女的呢喃 剧场版：结局解析",
       "cover_line": "全新的故事",
@@ -637,7 +637,7 @@
         ],
         [
           "应该屏蔽哪些词？",
-          "电影的英文、罗马字和日文片名，再加上结局、剧透、谁会死等词。日文剧透会最先出现。"
+          "{WORDS}"
         ],
         [
           "YouTube 能屏蔽词语吗？",
@@ -694,7 +694,12 @@
     "kind": "anime",
     "tmpl": "film"
   },
-  "changelog": [],
+  "changelog": [
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
+    }
+  ],
   "intel": {
     "checked": "2026-12-21",
     "facts": [
