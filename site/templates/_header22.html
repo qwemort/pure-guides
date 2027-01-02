@@ -49,7 +49,7 @@
    {% for x in mn.lists %}<div class="h22-card k-{{ x.k }}">
     <span class="h22-row"><span class="tag k-{{ x.k }}">{{ x.tag }}</span><span class="h22-num">{{ x.when }}</span></span>
     <a class="h22-name" href="{{ x.href }}">{{ x.name }}</a>
-    <span class="h22-words">{% for w in x.show %}<span class="w">{{ w }}</span>{% endfor %}<span class="h22-sm">{{ mn.more }}</span></span>
+    <span class="h22-words">{% for w in x.show %}<span class="w">{{ w }}</span>{% endfor %}<span class="h22-sm">{{ x.more }}</span></span>
     <span class="h22-fill"></span>
     <button type="button" class="h22-copy" data-copy="{{ x.all_words }}" data-done="{{ u.copied }}">{{ u.copy_btn }}</button>
    </div>{% endfor %}

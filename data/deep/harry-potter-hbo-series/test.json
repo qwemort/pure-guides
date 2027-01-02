@@ -1,0 +1,201 @@
+{
+ "checked": "2027-01-02",
+ "queries": [
+  "harry potter episode 2",
+  "harry potter episode 3",
+  "harry potter hbo"
+ ],
+ "control": "harry potter movies",
+ "news": 10,
+ "show": 102,
+ "old": 20,
+ "results": {
+  "n": 97,
+  "spoil": 20,
+  "title": 12,
+  "below": 8,
+  "official": 5,
+  "clean": 72
+ },
+ "map": {
+  "harry potter episode 2": "v. v. vb v. v. v. v. v. v. v. v. s. s. s. s. s. v. v. v. s. st st s. s. st st st s. st v. v. v. v.",
+  "harry potter episode 3": "vt s. st s. s. s. v. vo s. s. s. s. s. s. s. s. s. vb v. v. v. vo v. vb vt v. v. v. vb vo vb vb",
+  "harry potter hbo": "vo vo s. s. s. s. s. v. v. v. s. s. s. s. s. st s. st s. s. v. vt v. v. vb v. v. v. v. v. vb v."
+ },
+ "caught": 77,
+ "missed": 25,
+ "old_caught": 1,
+ "spoil_titles": {
+  "n": 12,
+  "caught": 8
+ },
+ "first3": {
+  "n": 48,
+  "phrases": [
+   "harry potter episode",
+   "philosopher's stone",
+   "harry potter hbo"
+  ]
+ },
+ "phrases": [
+  [
+   "harry potter episode",
+   19,
+   0
+  ],
+  [
+   "philosopher's stone",
+   19,
+   1
+  ],
+  [
+   "harry potter hbo",
+   10,
+   0
+  ],
+  [
+   "hbo harry potter",
+   7,
+   0
+  ],
+  [
+   "new harry potter",
+   6,
+   0
+  ],
+  [
+   "harry potter series",
+   6,
+   0
+  ],
+  [
+   "harrypotterhbo",
+   6,
+   0
+  ],
+  [
+   "hbo's harry potter",
+   6,
+   0
+  ],
+  [
+   "harry potter season",
+   3,
+   0
+  ],
+  [
+   "harry potter 2026",
+   3,
+   0
+  ]
+ ],
+ "extra": {
+  "phrases": [
+   "snape",
+   "sorting hat"
+  ],
+  "caught": 81,
+  "old_caught": 1,
+  "spoil_titles": 10
+ },
+ "rejected": {
+  "n": 24,
+  "caught": 0,
+  "phrases": [
+   "harry potter hbo ending explained",
+   "harry potter hbo ending",
+   "harry potter hbo spoiler",
+   "harry potter hbo spoilers",
+   "harry potter hbo post credits",
+   "harry potter hbo leak",
+   "harry potter hbo twist",
+   "harry potter hbo who dies",
+   "harry potter series ending explained",
+   "harry potter series ending",
+   "harry potter series spoiler",
+   "harry potter series spoilers",
+   "harry potter series post credits",
+   "harry potter series leak",
+   "harry potter series twist",
+   "harry potter series who dies",
+   "harry potter show ending explained",
+   "harry potter show ending",
+   "harry potter show spoiler",
+   "harry potter show spoilers",
+   "harry potter show post credits",
+   "harry potter show leak",
+   "harry potter show twist",
+   "harry potter show who dies"
+  ]
+ },
+ "bare": {
+  "phrase": "harry potter",
+  "caught": 92,
+  "old_caught": 19
+ },
+ "says": {
+  "episode": 48,
+  "spoiler": 1,
+  "ending": 1,
+  "changes": 20
+ },
+ "apostrophe": {
+  "phrases": [
+   "philosopher's stone",
+   "hbo's harry potter"
+  ],
+  "curly": 9,
+  "straight": 14
+ },
+ "youtube": {
+  "harry_potter_episode_2": {
+   "n": 33,
+   "videos": 18,
+   "videos_title": 0,
+   "videos_below": 1,
+   "shorts": 15,
+   "shorts_title": 6
+  },
+  "harry_potter_episode_3": {
+   "n": 32,
+   "videos": 18,
+   "videos_title": 2,
+   "videos_below": 5,
+   "shorts": 14,
+   "shorts_title": 1
+  },
+  "harry_potter_hbo": {
+   "n": 32,
+   "videos": 17,
+   "videos_title": 1,
+   "videos_below": 2,
+   "shorts": 15,
+   "shorts_title": 2
+  },
+  "harry_potter_movies": {
+   "n": 29,
+   "videos": 7,
+   "videos_title": 0,
+   "videos_below": 0,
+   "shorts": 20,
+   "shorts_title": 0
+  }
+ },
+ "extension": {
+  "version": "1.6.0",
+  "show": 102,
+  "spoilers": 19,
+  "old": 20,
+  "ready": {
+   "show": 38,
+   "spoilers": 6,
+   "old": 0
+  },
+  "with_code": {
+   "show": 86,
+   "spoilers": 17,
+   "old": 2
+  },
+  "code": "PSS1.eyJ2IjoxLCJzIjpbeyJwIjoiaGFycnktcG90dGVyLWhibyIsIm0iOiJldmVyeXRoaW5nIiwiYSI6ImJsdXIifSx7InQiOiJIYXJyeSBQb3R0ZXIgc2hvd1xuaGFycnkgcG90dGVyIGVwaXNvZGVcbnBoaWxvc29waGVyJ3Mgc3RvbmVcbmhhcnJ5IHBvdHRlciBoYm9cbmhibyBoYXJyeSBwb3R0ZXJcbm5ldyBoYXJyeSBwb3R0ZXJcbmhhcnJ5IHBvdHRlciBzZXJpZXNcbmhhcnJ5cG90dGVyaGJvXG5oYm8ncyBoYXJyeSBwb3R0ZXJcbmhhcnJ5IHBvdHRlciBzZWFzb25cbmhhcnJ5IHBvdHRlciAyMDI2IiwibiI6InNuYXBlXG5zb3J0aW5nIGhhdCIsIm0iOiJldmVyeXRoaW5nIiwiYSI6ImJsdXIifV19"
+ }
+}

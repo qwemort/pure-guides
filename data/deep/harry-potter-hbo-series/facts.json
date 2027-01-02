@@ -1,0 +1,17 @@
+{
+ "_note": "Серии про запас (основные даты из data/episodes.json) и источники для глубокой страницы. Время = UTC, секунды.",
+ "season": 1,
+ "premiere_eps": 2,
+ "weekday": ["US, Sunday 8\u00a0pm\u00a0ET", "Europe, India, Australia, Monday"],
+ "episodes": [[1, 1798246800], [2, 1798246800], [3, 1799024400], [4, 1799629200], [5, 1800234000], [6, 1800838800], [7, 1801443600], [8, 1802048400]],
+ "sources": [
+  {"what": "Episode dates", "site": "deseret.com", "url": "https://www.deseret.com/entertainment/2026/12/01/harry-potter-hbo-series-release-schedule/"},
+  {"what": "UK time, from the HBO Max UK help page", "site": "westerosbrief.com", "url": "https://westerosbrief.com/harry-potter-hbo-series-uk-release-schedule/"},
+  {"what": "Stream and cable times in the US", "site": "westerosbrief.com", "url": "https://westerosbrief.com/harry-potter-hbo-series-usa-release-schedule/"},
+  {"what": "Time in India", "site": "filmibeat.com", "url": "https://www.filmibeat.com/hollywood/news/2026/harry-potter-episode-3-release-time-in-india-on-jiohotstar-hbo-542673.html"},
+  {"what": "Chapters behind the first two episodes", "site": "TheWrap, no link because the article is full of spoilers"},
+  {"what": "Muting on X", "site": "help.x.com", "url": "https://help.x.com/en/using-x/advanced-x-mute-options"},
+  {"what": "Filter keywords on TikTok", "site": "support.tiktok.com", "url": "https://support.tiktok.com/en/safety-hc/account-and-user-safety/user-safety"},
+  {"what": "Hidden words on Threads", "site": "help.instagram.com", "url": "https://help.instagram.com/171172755868764"}
+ ]
+}
