@@ -131,8 +131,8 @@ def w_dates(c):
     return f'<div class="dp-dates dp-where"><table class="ms-dates"><thead><tr><th scope="col">Date</th><th scope="col">Who can watch</th></tr></thead><tbody>{rows}</tbody></table></div>'
 
 
-APPS = [('X', 'x', 'one at a time'), ('TikTok', 'tiktok', 'one at a time'), ('Threads', 'threads', 'new filter'), ('Instagram', 'instagram', 'the whole line'),
-        ('Bluesky', 'bluesky', 'one at a time'), ('YouTube', 'youtube', 'no mute, 5 settings')]
+APPS = [('X', 'x', 'one phrase at a time'), ('TikTok', 'tiktok', 'one phrase at a time'), ('Threads', 'threads', 'in Hidden words'), ('Instagram', 'instagram', 'the whole line at once'),
+        ('Bluesky', 'bluesky', 'one phrase at a time'), ('YouTube', 'youtube', 'no word filter, 5 tips')]
 
 
 def w_apps(c):
