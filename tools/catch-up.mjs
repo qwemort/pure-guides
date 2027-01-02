@@ -23,7 +23,7 @@ const JOBS = {
   // daily-post: свой блок ниже (подготовить, показать, выложить)
   // было до 29.12: 'daily-post.yml': { inputs: { step: 'draft', regen: '0' }, crons: ['59 8 * * *'] },   // 02.12: черновик в 09:59 Варшавы ставит будильник pure-cron, здесь — запасной; 01.12: утренний черновик поста дня GitHub пропустил; только черновик (в режиме одобрения не публикует, вечерний выход — отдельный cron)
   'episodes.yml': { crons: ['11 4 * * *'] },   // 01.12: расписание серий раз в день
-  'title-intel.yml': {}, 'new-titles.yml': { inputs: { max: '3', dry: '0' } },   // 29.11: разведка опоздала на 9 ч, воскресные тайтлы GitHub пропустил
+  'title-intel.yml': {},   // 29.11: разведка опоздала на 9 ч. 02.01.2027: new-titles убран отсюда, робот выключен (Антон)
 };
 const api = async (p, opt = {}) => {
   const r = await fetch(`https://api.github.com/repos/${REPO}/${p}`, { ...opt, headers: { authorization: `Bearer ${TOKEN}`, accept: 'application/vnd.github+json', 'content-type': 'application/json' } });
