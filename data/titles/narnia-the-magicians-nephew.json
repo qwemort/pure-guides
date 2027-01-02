@@ -1,0 +1,212 @@
+{
+ "id": "narnia-magicians-nephew",
+ "slug": "narnia-the-magicians-nephew",
+ "media": "movies",
+ "url": "/movies/narnia-the-magicians-nephew/",
+ "names": {
+  "en": "Narnia: The Magician's Nephew",
+  "fr": "Narnia : Le Neveu du magicien",
+  "de": "Das Wunder von Narnia",
+  "pt-BR": "Nárnia: O Sobrinho do Mago"
+ },
+ "release": {
+  "date": "2027-02-12",
+  "status": "confirmed",
+  "source": "https://www.netflix.com/tudum/articles/narnia-release-date",
+  "platforms": null
+ },
+ "season": null,
+ "wikidata": null,
+ "checked": "2027-01-02",
+ "published": "2027-01-02",
+ "modified": "2027-01-02",
+ "words": {
+  "en": {
+   "basic": [
+    "magician's nephew",
+    "greta gerwig",
+    "narnia trailer",
+    "aslan",
+    "magicians nephew",
+    "new narnia",
+    "narnia 2027",
+    "narnia timeline"
+   ],
+   "balanced": [
+    "digory kirke",
+    "polly plummer",
+    "uncle andrew",
+    "white witch",
+    "aslan"
+   ]
+  }
+ },
+ "spoiler_blocklist": [],
+ "spoiler_safe_verified": true,
+ "texts": {
+  "en": {
+   "name": "Narnia: The Magician's Nephew",
+   "kicker": "FILM · IN CINEMAS {date}",
+   "cover_tag": "FILM · {date}",
+   "desc": "Narnia: The Magician's Nephew opens on February 12 and comes to Netflix on April 2. The book is from 1955, so the plot is already online. What to mute and when.",
+   "lead": "The film opens on February 12, but its story is a book from 1955, and the plot is already on YouTube. Waiting for Netflix means 51 days of spoilers, from the first IMAX previews on February 10 to April 2.",
+   "why_h": "The book is the biggest spoiler",
+   "why": "<p>The story came out in 1955, so summaries, audiobooks and chapter lists are everywhere, and nobody marks them as spoilers.</p>",
+   "unknown": "What the film changes cannot be predicted from the book.",
+   "demo": "The Magician's Nephew explained: the whole story",
+   "cover_line": "The story",
+   "faq": [
+    [
+     "When does Narnia: The Magician's Nephew come out?",
+     "IMAX previews start on February 10, 2027. Most countries get it on February 11 or 12, and it comes to Netflix on April 2, 2027."
+    ],
+    [
+     "Is it based on a book?",
+     "Yes, on The Magician's Nephew by C. S. Lewis, published in 1955. It has never been filmed before."
+    ],
+    [
+     "Will it be in cinemas in France?",
+     "No. Netflix skips a cinema release in France and shows the film there on April 2."
+    ]
+   ]
+  }
+ },
+ "old_urls": {},
+ "legacy": {
+  "page": null,
+  "kind": "film"
+ },
+ "changelog": [],
+ "intel": {
+  "checked": "2027-01-02",
+  "facts": [
+   {
+    "type": "early_screening",
+    "date": "2027-02-10",
+    "place": "United States",
+    "note": "IMAX sneak previews",
+    "sources": [
+     {
+      "host": "netflix.com",
+      "url": "https://www.netflix.com/tudum/articles/narnia-release-date",
+      "quote": "Sneak previews only in IMAX begin Feb. 10, 2027."
+     },
+     {
+      "host": "ibc.org",
+      "url": "https://www.ibc.org/displays-screens/news/netflix-readies-wide-theatrical-release-for-greta-gerwigs-narnia/22794",
+      "quote": "Previews of the film will begin on 10 February 2027, only in Imax."
+     }
+    ],
+    "status": "confirmed"
+   },
+   {
+    "type": "release_country",
+    "date": "2027-02-11",
+    "place": "United Kingdom",
+    "note": "",
+    "sources": [
+     {
+      "host": "screendaily.com",
+      "url": "https://www.screendaily.com/news/2027-uk-ireland-cinema-release-dates-latest-updates/5223666.article",
+      "quote": "Thursday, February 11 Narnia: The Magician’s Nephew (Sony)"
+     },
+     {
+      "host": "flicks.co.uk",
+      "url": "https://www.flicks.co.uk/news/narnia-the-magicians-nephew-uk-trailer-and-release-date/",
+      "quote": "screening in the UK exclusively in cinemas from February 11, 2027"
+     }
+    ],
+    "status": "confirmed"
+   },
+   {
+    "type": "release_country",
+    "date": "2027-02-11",
+    "place": "Australia",
+    "note": "",
+    "sources": [
+     {
+      "host": "hoyts.com.au",
+      "url": "https://www.hoyts.com.au/movies/narnia-the-magicians-nephew",
+      "quote": "11 Feb 2027"
+     },
+     {
+      "host": "the-numbers.com",
+      "url": "https://www.the-numbers.com/movie/Narnia-The-Magicians-Nephew-(2027)",
+      "quote": "February 11th, 2027 (Wide) (Australia)"
+     }
+    ],
+    "status": "confirmed"
+   },
+   {
+    "type": "release_country",
+    "date": "2027-02-11",
+    "place": "Germany",
+    "note": "",
+    "sources": [
+     {
+      "host": "the-numbers.com",
+      "url": "https://www.the-numbers.com/movie/Narnia-The-Magicians-Nephew-(2027)",
+      "quote": "February 11th, 2027 (Wide), released as Das Wunder von Narnia (Germany)"
+     },
+     {
+      "host": "themoviedb.org",
+      "url": "https://www.themoviedb.org/movie/1147572-narnia-the-magician-s-nephew/releases",
+      "quote": "Germany / Date: 02/11/2027"
+     }
+    ],
+    "status": "confirmed"
+   },
+   {
+    "type": "release_country",
+    "date": "2027-02-12",
+    "place": "United States",
+    "note": "",
+    "sources": [
+     {
+      "host": "netflix.com",
+      "url": "https://www.netflix.com/tudum/articles/narnia-release-date",
+      "quote": "in theaters on Feb. 12, 2027"
+     },
+     {
+      "host": "au.variety.com",
+      "url": "https://au.variety.com/2026/film/global/greta-gerwig-narnia-netflix-release-date-36132/",
+      "quote": "set to open in theatres on Feb. 12, 2027, and on Netflix on April 2, 2027"
+     }
+    ],
+    "status": "confirmed"
+   },
+   {
+    "type": "platform_later",
+    "date": "2027-04-02",
+    "place": "Netflix",
+    "note": "Worldwide, in France instead of cinemas",
+    "sources": [
+     {
+      "host": "netflix.com",
+      "url": "https://www.netflix.com/tudum/articles/narnia-release-date",
+      "quote": "on Netflix on April 2, 2027"
+     },
+     {
+      "host": "screendaily.com",
+      "url": "https://www.screendaily.com/news/netflix-to-skip-theatrical-release-for-narnia-the-magicians-nephew-in-france/5218361.article",
+      "quote": "Netflix will skip a theatrical release for Narnia: The Magician’s Nephew in France"
+     }
+    ],
+    "status": "confirmed"
+   }
+  ],
+  "threat": {
+   "level": "quiet",
+   "whispers_from": "2027-01-29",
+   "leaking_from": "2027-02-09",
+   "everyone_knows_from": "2027-02-20",
+   "all_clear": "2027-03-05",
+   "first_out": "2027-02-10"
+  }
+ },
+ "run": {
+  "state": "upcoming",
+  "ended": null,
+  "source": "netflix.com"
+ }
+}

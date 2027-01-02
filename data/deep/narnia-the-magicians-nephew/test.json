@@ -1,0 +1,218 @@
+{
+ "checked": "2027-01-02",
+ "queries": [
+  "narnia magician's nephew",
+  "narnia 2027",
+  "the magician's nephew explained"
+ ],
+ "control": "chronicles of narnia movies",
+ "news": 0,
+ "show": 72,
+ "old": 21,
+ "results": {
+  "n": 89,
+  "spoil": 11,
+  "title": 4,
+  "below": 7,
+  "official": 11,
+  "clean": 67
+ },
+ "map": {
+  "narnia magician's nephew": "vo vo v. v. v. v. v. s. v. v. v. v. v. v. v. v. v. vo v. v.",
+  "narnia 2027": "vo vo s. s. s. s. s. v. v. v. st s. s. s. s. s. s. s. s. s. v. vo vo v. v. v. v. v. v. vo v. v. v. v. v.",
+  "the magician's nephew explained": "v. vb v. vb v. v. v. s. s. s. s. st v. v. vt s. s. s. s. s. st s. s. s. s. vo vb vb vb v. vb vo vb vo"
+ },
+ "caught": 61,
+ "missed": 11,
+ "old_caught": 0,
+ "spoil_titles": {
+  "n": 3,
+  "caught": 2
+ },
+ "spoil_all": {
+  "n": 10,
+  "caught": 9
+ },
+ "first3": {
+  "n": 50,
+  "phrases": [
+   "magician's nephew",
+   "greta gerwig",
+   "narnia trailer"
+  ]
+ },
+ "phrases": [
+  [
+   "magician's nephew",
+   42,
+   0
+  ],
+  [
+   "greta gerwig",
+   8,
+   0
+  ],
+  [
+   "narnia trailer",
+   7,
+   0
+  ],
+  [
+   "aslan",
+   5,
+   0
+  ],
+  [
+   "magicians nephew",
+   4,
+   0
+  ],
+  [
+   "new narnia",
+   3,
+   0
+  ],
+  [
+   "narnia 2027",
+   2,
+   0
+  ],
+  [
+   "narnia timeline",
+   2,
+   0
+  ]
+ ],
+ "extra": {
+  "phrases": [
+   "jadis",
+   "narnia's lamppost"
+  ],
+  "caught": 62,
+  "old_caught": 0,
+  "spoil_titles": 3,
+  "spoil_all": 10
+ },
+ "rejected": {
+  "n": 24,
+  "caught": 0,
+  "phrases": [
+   "narnia ending explained",
+   "narnia ending",
+   "narnia spoiler",
+   "narnia spoilers",
+   "narnia post credits",
+   "narnia leak",
+   "narnia twist",
+   "narnia who dies",
+   "the magician's nephew ending explained",
+   "the magician's nephew ending",
+   "the magician's nephew spoiler",
+   "the magician's nephew spoilers",
+   "the magician's nephew post credits",
+   "the magician's nephew leak",
+   "the magician's nephew twist",
+   "the magician's nephew who dies",
+   "narnia the magician's nephew ending explained",
+   "narnia the magician's nephew ending",
+   "narnia the magician's nephew spoiler",
+   "narnia the magician's nephew spoilers",
+   "narnia the magician's nephew post credits",
+   "narnia the magician's nephew leak",
+   "narnia the magician's nephew twist",
+   "narnia the magician's nephew who dies"
+  ]
+ },
+ "bare": {
+  "phrase": "narnia",
+  "caught": 55,
+  "old_caught": 18
+ },
+ "says": {
+  "spoiler": 0,
+  "ending": 0,
+  "explained": 20,
+  "trailer": 22,
+  "aslan": 9
+ },
+ "apostrophe": {
+  "phrases": [
+   "magician's nephew"
+  ],
+  "curly": 11,
+  "straight": 31
+ },
+ "first": {
+  "phrase": "magician's nephew",
+  "n": 42,
+  "spoil_all": 8
+ },
+ "by_query": [
+  {
+   "q": "narnia magician's nephew",
+   "n": 20,
+   "spoil": 0
+  },
+  {
+   "q": "narnia 2027",
+   "n": 35,
+   "spoil": 1
+  },
+  {
+   "q": "the magician's nephew explained",
+   "n": 34,
+   "spoil": 10
+  }
+ ],
+ "youtube": {
+  "narnia_magician's_nephew": {
+   "n": 20,
+   "videos": 19,
+   "videos_title": 0,
+   "videos_below": 0,
+   "shorts": 1,
+   "shorts_title": 0
+  },
+  "narnia_2027": {
+   "n": 35,
+   "videos": 20,
+   "videos_title": 0,
+   "videos_below": 0,
+   "shorts": 15,
+   "shorts_title": 1
+  },
+  "the_magician's_nephew_explained": {
+   "n": 34,
+   "videos": 19,
+   "videos_title": 1,
+   "videos_below": 7,
+   "shorts": 15,
+   "shorts_title": 2
+  },
+  "chronicles_of_narnia_movies": {
+   "n": 29,
+   "videos": 14,
+   "videos_title": 0,
+   "videos_below": 0,
+   "shorts": 15,
+   "shorts_title": 0
+  }
+ },
+ "extension": {
+  "version": "1.6.0",
+  "show": 72,
+  "spoilers": 10,
+  "old": 21,
+  "ready": {
+   "show": 0,
+   "spoilers": 0,
+   "old": 0
+  },
+  "with_code": {
+   "show": 64,
+   "spoilers": 9,
+   "old": 0
+  },
+  "code": "PSS1.eyJ2IjoxLCJzIjpbeyJ0IjoiTmFybmlhOiBUaGUgTWFnaWNpYW4ncyBOZXBoZXdcbm1hZ2ljaWFuJ3MgbmVwaGV3XG5ncmV0YSBnZXJ3aWdcbm5hcm5pYSB0cmFpbGVyXG5hc2xhblxubWFnaWNpYW5zIG5lcGhld1xubmV3IG5hcm5pYVxubmFybmlhIDIwMjdcbm5hcm5pYSB0aW1lbGluZSIsIm4iOiIiLCJtIjoiZXZlcnl0aGluZyIsImEiOiJibHVyIn1dfQ"
+ }
+}

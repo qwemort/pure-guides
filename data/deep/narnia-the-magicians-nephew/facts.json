@@ -1,0 +1,21 @@
+{
+ "_note": "Даты по странам и источники для глубокой страницы «Нарнии». Фильм ещё не вышел: после 10.02 повторить проверку (SITE-BUILD.md, «Глубокая страница тайтла»).",
+ "cells": [["First screenings", "Feb 10", "IMAX, US and Canada"], ["In cinemas", "Feb 12", "Feb 11 in the UK and Australia"], ["On Netflix", "Apr 2", "51 days after the first screenings"]],
+ "dates": [
+  ["2027-02-10", "IMAX previews in the US and Canada. Cinemas in South Korea, Indonesia and the Philippines."],
+  ["2027-02-11", "UK, Germany, Italy, the Netherlands, Czechia, Australia, New Zealand, Japan, Brazil, Mexico."],
+  ["2027-02-12", "US and Canada in every cinema, India, Poland, Portugal, Sweden, Finland."],
+  ["2027-04-02", "Netflix, worldwide. In France only here: there is no cinema release."]
+ ],
+ "reddit": "Mute r/Narnia from its menu.",
+ "map_labels": {"t": "the title gives the plot away", "b": "the text under it does", "o": "official trailers"},
+ "sources": [
+  {"what": "IMAX previews, US cinemas and Netflix", "site": "netflix.com", "url": "https://www.netflix.com/tudum/articles/narnia-release-date"},
+  {"what": "UK date", "site": "screendaily.com", "url": "https://www.screendaily.com/news/2027-uk-ireland-cinema-release-dates-latest-updates/5223666.article"},
+  {"what": "No cinemas in France", "site": "screendaily.com", "url": "https://www.screendaily.com/news/netflix-to-skip-theatrical-release-for-narnia-the-magicians-nephew-in-france/5218361.article"},
+  {"what": "Dates in other countries", "site": "kinoafisha.info, no link because the page retells the plot"},
+  {"what": "Muting on X", "site": "help.x.com", "url": "https://help.x.com/en/using-x/advanced-x-mute-options"},
+  {"what": "Filter keywords on TikTok", "site": "support.tiktok.com", "url": "https://support.tiktok.com/en/safety-hc/account-and-user-safety/user-safety"},
+  {"what": "Hidden words on Threads", "site": "help.instagram.com", "url": "https://help.instagram.com/171172755868764"}
+ ]
+}
