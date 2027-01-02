@@ -31,5 +31,28 @@
   "yellowjackets": {"q": "Yellowjackets series"},
   "you-can-see-everything": {"q": "You Can See Everything A24"},
   "zelda-ocarina-of-time-remake": {"q": "Ocarina of Time remake"}
+ },
+ "ru": {
+  "apothecary-diaries-movie": {"q": "Монолог фармацевта фильм"},
+  "black-clover": {"q": "Чёрный клевер"},
+  "blade-runner-2099": {"q": "Бегущий по лезвию 2099"},
+  "boruto-two-blue-vortex": {"q": "Боруто два синих вихря"},
+  "cyberpunk-edgerunners-2": {"q": "Киберпанк Бегущие по краю 2"},
+  "dune-part-three": {"q": "Дюна 3"},
+  "firefly-wedding": {"q": "Светлячковая свадьба аниме"},
+  "frieren": {"q": "Фрирен"},
+  "godzilla-minus-zero": {"q": "Годзилла минус ноль"},
+  "gta-6": {"q": "ГТА 6"},
+  "hunger-games-sunrise-on-the-reaping": {"q": "Голодные игры рассвет жатвы"},
+  "jojo-steel-ball-run": {"q": "Джоджо стил болл ран"},
+  "kaiju-no-8": {"q": "Кайдзю номер 8"},
+  "mashle": {"q": "Магия и мускулы аниме"},
+  "one-piece": {"q": "Ван Пис"},
+  "overgeared": {"q": "Overgeared аниме"},
+  "the-hunting-wives": {"q": "Жёны-охотницы сериал"},
+  "yellowjackets": {"q": "Шершни сериал"},
+  "you-can-see-everything": {"q": "Увидеть всё фильм Натан Филдер"},
+  "zelda-ocarina-of-time-remake": {"q": "Ocarina of Time ремейк"},
+  "harry-potter-hbo-series": {"q": "Гарри Поттер сериал HBO"}
  }
 }
