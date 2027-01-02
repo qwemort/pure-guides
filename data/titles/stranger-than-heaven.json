@@ -128,8 +128,22 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "facts": [
+      {
+        "type": "leak",
+        "date": "2026-05-01",
+        "place": "",
+        "note": "Development build reportedly leaked",
+        "sources": [
+          {
+            "host": "notebookcheck.net",
+            "url": "https://www.notebookcheck.net/Stranger-Than-Heaven-PS5-disc-in-stores-2-weeks-before-release-date-with-leaks-possible.1491394.0.html",
+            "quote": "In May 2026, a development build for the historical action-adventure saga reportedly leaked."
+          }
+        ],
+        "status": "reported"
+      },
       {
         "type": "leak",
         "date": "2026-12-08",
@@ -178,6 +192,20 @@
         "status": "reported"
       },
       {
+        "type": "leak",
+        "date": "2026-12-30",
+        "place": "Germany",
+        "note": "Physical copies leaked at retail store",
+        "sources": [
+          {
+            "host": "beebom.com",
+            "url": "https://beebom.com/stranger-than-heaven-early-retail-store-discs-released/",
+            "quote": "Physical PS5 copies of RGG Studio's upcoming action-adventure title have reportedly been spotted sitting on shelves at a local Müller retail store."
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "release_country",
         "date": "2027-01-15",
         "place": "United States",
@@ -206,14 +234,19 @@
             "host": "theouterhaven.net",
             "url": "https://www.theouterhaven.net/playable-stranger-than-heaven-demo-ps5-xbox/",
             "quote": "Unfortunately, those of us on PC will have to wait until the game's launch on January 15, 2027, to get our hands on the demo."
+          },
+          {
+            "host": "vice.com",
+            "url": "https://www.vice.com/en/article/stranger-than-heaven-demo-ps5-xbox-series-x/",
+            "quote": "PC players will have to wait until January 15, 2027, to get their hands on the demo, which is also when the full game launches."
           }
         ],
-        "status": "reported"
+        "status": "confirmed"
       }
     ],
     "threat": {
       "level": "whispers",
-      "whispers_from": "2026-12-20",
+      "whispers_from": "2027-01-01",
       "leaking_from": "2027-01-12",
       "everyone_knows_from": "2027-01-23",
       "all_clear": "2027-02-05",
