@@ -2,6 +2,8 @@
  "_note": "Серии про запас (основные даты из data/episodes.json) и источники для глубокой страницы. Время = UTC, секунды.",
  "season": 1,
  "premiere_eps": 2,
+ "reddit": "Mute r/HarryPotteronHBO and r/harrypotter from their menus.",
+ "map_labels": {"o": "official trailers showing later episodes"},
  "weekday": ["US, Sunday 8\u00a0pm\u00a0ET", "Europe, India, Australia, Monday"],
  "episodes": [[1, 1798246800], [2, 1798246800], [3, 1799024400], [4, 1799629200], [5, 1800234000], [6, 1800838800], [7, 1801443600], [8, 1802048400]],
  "sources": [

@@ -463,6 +463,10 @@ main.h22-home .ms-depth{max-width:1320px;margin:0 auto;padding:0 32px 48px;box-s
 .dp-dates td:last-child,.dp-dates th:last-child{padding-right:0}
 .dp-dates{margin:0 0 16px}
 .dp-dates th:last-child{text-align:right}
+/* даты фильма по странам: дата слева, страны справа строкой */
+.dp-where thead th:last-child{text-align:left}
+.dp-where tbody th[scope=row]{width:132px;vertical-align:baseline}
+.dp-where .ms-dates td:last-child{text-align:left;white-space:normal;font-weight:400;line-height:1.5}
 .dp-dates .ms-st{margin-left:8px}
 .dp-dates .dp-out th,.dp-dates .dp-out td{color:var(--muted)!important;font-weight:400}
 .dp-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}

@@ -72,7 +72,6 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     name = t['names'].get(lang) or t['names']['en']
     kind, u = gen_texts(t, lang, S, name)
     P = f'/{lang.lower()}' if lang in DISCORD_LANGS else ''
-    dp = deep.page(t, lang, {**MS['en'], **M}, name, 'https://mutespoilers.com' + path_of_title(t, lang))   # 02.01.2027: глубокая страница (data/deep), свой текст вместо общего
     rel = t['release']
     d = dt.date.fromisoformat(rel['date']) if rel.get('date') else None
     first = dt.date.fromisoformat(rel['first_anywhere']) if rel.get('first_anywhere') else None
@@ -141,6 +140,8 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
         cr_text = cr_answer_shown or (CS['cr_soon'].format(date=fmt(S, d, False, True)) if d and today < d else CS['cr_out'])
         cr_src = f' <small class="muted">{esc(CS["cr_src"].format(hosts=", ".join(x["host"] for x in c.get("sources", []))))}</small>' if cr_answer else ''
         credits_html = f'<section id="credits" class="ms-credits"><h2>{esc(CS["cr_q"].format(name=name))}</h2><p>{esc(cr_text)}{cr_src}</p></section>'
+
+    dp = deep.page(t, lang, {**MS['en'], **M}, name, 'https://mutespoilers.com' + path_of_title(t, lang), credits_html)   # 02.01.2027: глубокая страница (data/deep), свой текст вместо общего
 
     # слова
     W = t['words'][lang]

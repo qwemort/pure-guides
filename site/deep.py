@@ -5,7 +5,8 @@
   test.json   — наша проверка на живых заголовках (pure-extensions: spoilershield/tools/phrase-test.py и tests/code-check.mjs);
   facts.json  — серии про запас и источники.
 Формат <язык>.html: куски между метками <!-- @имя -->. Обязательны title, h1, desc, kicker, lead, ext, now, words, faq, how.
-В тексте {{t.caught}} = число из test.json, {{clear}}/{{finale}}/{{checked}} = даты из данных, {{w.phrases}} и другие w.* = готовые блоки.
+В тексте {{t.caught}} = число из test.json, {{clear}}/{{finale}}/{{checked}} = даты из данных, {{w.phrases}} и другие w.* = готовые блоки,
+{{t.a+t.b}} = сумма.
 Цифры проверки руками не пишем: опечатка в имени = ошибка сборки, а не дыра на странице."""
 import json
 import re
@@ -97,8 +98,8 @@ def w_map(c):
     T = c['t']; res = T['results']; cls = {'t': ' t', 'b': ' b', 'o': ' o', '.': ''}
     rows = ''.join(f'<div><p>{E(q)}</p><div>' + ''.join(f'<i class="{x[0]}{cls[x[1]]}"></i>' for x in m.split()) + '</div></div>' for q, m in T['map'].items())
     alt = f'{res["n"]} search results in order: {res["title"]} titles name a scene, under {res["below"]} more the text does, {res["official"]} are official trailers, {res["clean"]} say nothing.'
-    key = ''.join(f'<li><i class="v{k}"></i><b>{n}</b> {lab}</li>' for k, n, lab in ((' t', res['title'], 'the title names a scene'), (' b', res['below'], 'the text under it does'),
-                  (' o', res['official'], 'official trailers showing later episodes'), ('', res['clean'], 'nothing')))
+    lab = {'t': 'the title names a scene', 'b': 'the text under it does', 'o': 'official trailers', '.': 'nothing', **c['f'].get('map_labels', {})}
+    key = ''.join(f'<li><i class="v{cls[k]}"></i><b>{n}</b> {E(lab[k])}</li>' for k, n in (('t', res['title']), ('b', res['below']), ('o', res['official']), ('.', res['clean'])))
     return (f'<figure class="dp-map"><div role="img" aria-label="{E(alt)}">{rows}</div>'
             f'<figcaption><ul>{key}</ul><p class="muted">Every search result in the order YouTube showed it. Wide is a video, narrow is a Short.</p></figcaption></figure>')
 
@@ -120,6 +121,39 @@ def w_schedule(c):
             f'<tbody>{rows}</tbody></table></div>')
 
 
+def w_dates(c):
+    """Фильм: кто видит раньше. facts.json dates: [[«2027-02-10», «где»], …]; прошедшее тише, ближайшее с меткой."""
+    rows, nxt = '', next((d for d, _ in c['f']['dates'] if d >= c['now'].date().isoformat()), None)
+    for d, where in c['f']['dates']:
+        x = date.fromisoformat(d); past = x < c['now'].date()
+        tag = ' <span class="ms-st ok">next</span>' if d == nxt else ''
+        rows += f'<tr{" class=dp-out" if past else ""}><th scope="row">{MON[x.month - 1][:3]} {x.day}{tag}</th><td>{E(where)}</td></tr>'
+    return f'<div class="dp-dates dp-where"><table class="ms-dates"><thead><tr><th scope="col">Date</th><th scope="col">Who can watch</th></tr></thead><tbody>{rows}</tbody></table></div>'
+
+
+APPS = [('X', 'x', 'Notifications, gear icon, Muted, Muted words. One phrase at a time.'),
+        ('TikTok', 'tiktok', 'Profile, menu, Settings and privacy, Content preferences, Filter keywords. One at a time, then turn on Smart filter: it hides similar spellings too.'),
+        ('Threads', 'threads', 'Profile, menu, Content preferences, Hidden words, New filter.'),
+        ('Instagram', 'instagram', 'Profile, menu, Content preferences, Specific words and phrases. Paste the whole line. It cleans suggested posts only, not the accounts you follow.'),
+        ('Bluesky', 'bluesky', 'Settings, Moderation, Mute words and tags, then Text and tags. One at a time.')]
+
+
+def w_apps(c):
+    """Куда вставлять: пути меню одни для всех тайтлов (сверены со справками 02.01.2027), строка про Reddit своя (facts.json reddit)."""
+    row = lambda n, t, a='': f'<div><dt>{n}</dt><dd>{t}{a}</dd></div>'
+    return ('<dl class="dp-apps">' + ''.join(row(n, t, f' <a href="/guides/{g}/">Steps for {n}</a>') for n, g, t in APPS)
+            + row('Reddit', 'It has no word mute. ' + E(c['f']['reddit']))
+            + row('YouTube', 'No word mute at all. Use the part below on a computer, and skip Shorts on the phone. <a href="/guides/youtube/">Steps for YouTube</a>') + '</dl>')
+
+
+def w_steps(c):
+    return ('<ol class="dp-steps"><li>Click the Spoiler Blocker icon in your browser and open "Share".</li><li>Put the code into "Paste a code from a friend".</li>'
+            '<li>Press "Add these lists".</li></ol>')
+
+
+def w_credits(c): return c['credits']
+
+
 def w_sources(c):
     return '<ul class="dp-src">' + ''.join('<li>' + E(x['what']) + ': ' + (f'<a href="{E(x["url"])}" rel="nofollow noopener">{E(x["site"])}</a>' if x.get('url') else E(x['site'])) + '</li>' for x in c['f']['sources']) + '</ul>'
 
@@ -139,7 +173,7 @@ def phrases(slug, lang):
     return [p for p, _, _ in _load(slug, lang)[1]['phrases']] if has(slug, lang) else None
 
 
-def page(t, lang, M, name, url, now=None):
+def page(t, lang, M, name, url, credits='', now=None):
     """dict(title, h1, desc, kicker, lead, ext, now, words, faq=[(вопрос, ответ)], faq_html, how) или None, если глубокой страницы нет."""
     slug = t['slug']
     if not has(slug, lang): return None
@@ -148,19 +182,22 @@ def page(t, lang, M, name, url, now=None):
     eps = _episodes(slug, F)
     th = (t.get('intel') or {}).get('threat') or {}
     chk = date.fromisoformat(T['checked'])
-    clear = date.fromisoformat(th['all_clear']) if th.get('all_clear') else _us(eps[-1][1]) + timedelta(days=21)
-    c = dict(t=T, f=F, M=M, slug=slug, lang=lang, name=blocks['h1'], url=url, now=now)
-    vals = {'checked': long_date(chk), 'checked_y': long_date(chk, True), 'clear': long_date(clear), 'finale': long_date(_us(eps[-1][1])), 'name': E(blocks['h1'])}
+    c = dict(t=T, f=F, M=M, slug=slug, lang=lang, name=blocks['h1'], url=url, now=now, credits=credits)
+    vals = {'checked': long_date(chk), 'checked_y': long_date(chk, True), 'name': E(blocks['h1'])}
+    if eps: vals['finale'] = long_date(_us(eps[-1][1]))
+    if th.get('all_clear') or eps: vals['clear'] = long_date(date.fromisoformat(th['all_clear']) if th.get('all_clear') else _us(eps[-1][1]) + timedelta(days=21))
 
     def sub(m):
         k = m.group(1)
         if k.startswith('w.'):
             if k[2:] not in WIDGETS: raise SystemExit(f'deep: {slug}/{lang}: нет блока {{{{{k}}}}}')
             return WIDGETS[k[2:]](c)
-        if k.startswith(('t.', 'f.')): return E(_dig(c[k[0]], k[2:], f'{slug}/{lang}'))
+        if k.startswith(('t.', 'f.')):                    # {{t.a.b}} или сумма {{t.a.b+t.c.d}}
+            v = [_dig(c[x[0]], x[2:], f'{slug}/{lang}') for x in k.split('+')]
+            return E(sum(v) if len(v) > 1 else v[0])
         if k not in vals: raise SystemExit(f'deep: {slug}/{lang}: нет значения {{{{{k}}}}}')
         return vals[k]
-    out = {k: re.sub(r'\{\{([\w.]+)\}\}', sub, v) for k, v in blocks.items()}
+    out = {k: re.sub(r'\{\{([\w.+]+)\}\}', sub, v) for k, v in blocks.items()}
     plain = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
     import html as _h
     out['faq'] = [(_h.unescape(plain(q)), _h.unescape(plain(a))) for q, a in re.findall(r'<dt>([\s\S]*?)</dt>\s*<dd>([\s\S]*?)</dd>', out['faq'])]
