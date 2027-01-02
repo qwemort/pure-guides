@@ -61,29 +61,32 @@ def table(T, slug, lang, M):
 def notes(T, t, name):
     """Выводы из чисел этого тайтла. Ничего не выдумываем: каждое предложение собирается из data/tested."""
     P, n, got, wide = T['phrases'], T['n'], T['caught'], T.get('wide'); out = []
+    of = lambda k: f'all {n}' if k == n else f'{k} of the {n}'
     if wide:
-        why = E(wide['why']) + (', so other posts go with it' if wide['why'].startswith('is ') else '')
+        w = f'"{E(wide["p"])}"'; why = E(wide['why']) + (', so other posts go with it' if wide['why'].startswith('is ') else ''); more = wide['all'] - got
         few = f'The {len(P)} narrow phrases match' if len(P) > 1 else 'The narrow phrase matches'
-        if catch(T): out.append(f'<b>The catch:</b> "{E(wide["p"])}" {why}. {few} only {got} of the {n}.')
-        else: out.append(f'<b>Narrow or wide?</b> {few} {got} of the {n} and {"hide" if len(P) > 1 else "hides"} little else. Plain "{E(wide["p"])}" makes it {wide["all"]}, but it {why}.')
-    elif len(P) == 1: out.append(f'<b>"{E(P[0][0])}" is enough.</b> It is in {got} of the {n} titles.')
-    else: out.append(f'<b>Together they match {got} of the {n}.</b>' + (f' The first one alone matches {P[0][1]}.' if P[0][1] < got else ''))
+        if catch(T): out.append(f'<b>The catch:</b> {w} {why}. {few} only {of(got)}.')
+        elif not more: out.append(f'<b>Together they match {of(got)}.</b> You do not need plain {w}: it finds nothing new and {why}.')
+        elif more <= 3: out.append(f'<b>{few} {of(got)}.</b> Plain {w} adds only {more} more, and it {why}.')
+        else: out.append(f'<b>Narrow or wide?</b> {few} {of(got)} and {"hide" if len(P) > 1 else "hides"} little else. Plain {w} brings it to {wide["all"]}, but it {why}.')
+    elif len(P) == 1: out.append(f'<b>"{E(P[0][0])}" is enough.</b> It is in {of(got)} titles.')
+    else: out.append(f'<b>Together they match {of(got)}.</b>' + (f' The first one alone matches {P[0][1]}.' if P[0][1] < got else ''))
     if T.get('spell'):
         (a, x), (b, y) = T['spell'][:2]
         out.append(f'<b>Write it both ways.</b> {x} titles say "{E(a)}" and {y} say "{E(b)}". We count them together, your app may not.')
     joined = next(((a, k) for a, k in P if ' ' not in a and k > 1 and any(re.sub(r'[^a-z0-9]', '', b.lower()) == a for b, _ in P if b != a and re.search(r'[\s\-:.]', b))), None)
     if joined: out.append(f'<b>Hashtags are a separate word.</b> "{E(joined[0])}" is in {joined[1]} of the titles, and the version with spaces does not catch it.')
-    short = re.sub(r'\s*:\s*', ' ', name).lower(); short = short if len(short) <= 30 else P[0][0]
+    short = re.sub(r'\s*:\s*', ' ', re.sub(r'\s*\([^)]*\)', '', name)).lower(); short = short if len(short) <= 30 else P[0][0]
     hit, tried = T['combos']['hit'], T['combos']['n']
     say = T.get('says') or {}; warn = say.get('spoiler', 0)
     out.append(f'<b>Skip "{E(short)} ending" and "{E(short)} spoilers".</b> We tried {tried} phrases like that and ' + ('not one title contains them.' if not hit else f'all of them together match {hit} of the {n}.')
-               + (f' The word "spoiler" is in {warn}.' if warn else ' No title has the word "spoiler" at all.'))
+               + (f' Only {warn} title{"" if warn == 1 else "s"} even say{"s" if warn == 1 else ""} "spoiler".' if warn else ' No title has the word "spoiler" at all.'))
     kinds = [f'{k} {w}' for k, w in ((say.get('trailer', 0), 'trailers'), (say.get('tell', 0), 'endings, recaps, reviews or breakdowns'), (say.get('num', 0), 'with an episode or chapter number')) if k >= 3]
     if kinds: out.append(f'<b>What came up in the search:</b> {", ".join(kinds)}.')
     miss = n - (wide['all'] if wide else got); foreign = min(T.get('foreign', 0), miss)
     if miss:
-        why = ('in other languages' if foreign == miss else f'{foreign} of them in other languages, the rest worded differently or without the name' if foreign else 'worded differently or without the name')
-        out.append(f'<b>What still gets through:</b> {miss} of the {n}, {why}.')
+        rest = 'worded differently or without the name'
+        out.append(f'<b>What still gets through:</b> ' + (f'{miss} of the {n}, in {"another language" if miss == 1 else "other languages"}.' if foreign == miss else f'{foreign} in other languages and {miss - foreign} {rest}.' if foreign else f'{miss} of the {n}, {rest}.'))
     return '<ul class="dp-notes">' + ''.join(f'<li>{x}</li>' for x in out) + '</ul>'
 
 
