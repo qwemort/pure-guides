@@ -137,7 +137,7 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2026-12-30",
+    "checked": "2027-01-02",
     "facts": [
       {
         "type": "world_premiere",
@@ -168,13 +168,32 @@
             "host": "theweek.in",
             "url": "https://www.theweek.in/news/entertainment/2026/12/10/amber-midthunder-walton-goggins-painter-movie-hulu-2027.html",
             "quote": "Presented by 20th Century Studios, the movie is scheduled to premiere on January 15, 2027"
+          },
+          {
+            "host": "hypebeast.com",
+            "url": "https://hypebeast.com/2026/12/hulu-painter-official-trailer-walton-goggins-amber-midthunder-release-info",
+            "quote": "Presented by 20th Century Studios, Painter premieres exclusively on Hulu on January 15, 2027."
+          }
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-15",
+        "place": "India",
+        "note": "Releasing on JioHotstar in India",
+        "sources": [
+          {
+            "host": "theweek.in",
+            "url": "https://www.theweek.in/news/entertainment/2026/12/10/amber-midthunder-walton-goggins-painter-movie-hulu-2027.html",
+            "quote": "Presented by 20th Century Studios, the movie is scheduled to premiere on January 15, 2027, with international audiences expected to watch it on Disney+ and JioHotstar (in India)."
           }
         ],
         "status": "reported"
       }
     ],
     "threat": {
-      "level": "quiet",
+      "level": "whispers",
       "whispers_from": "2027-01-01",
       "leaking_from": "2027-01-12",
       "everyone_knows_from": "2027-01-23",

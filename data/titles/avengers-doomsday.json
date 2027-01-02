@@ -704,22 +704,8 @@
     }
   ],
   "intel": {
-    "checked": "2026-12-19",
+    "checked": "2027-01-02",
     "facts": [
-      {
-        "type": "leak",
-        "date": "2026-12-03",
-        "place": "",
-        "note": "Major plot leak shared online.",
-        "sources": [
-          {
-            "host": "maxblizz.com",
-            "url": "https://maxblizz.com/avengers-doomsday-plot-leak-magneto-doctor-doom/",
-            "quote": "A new major plot leak hints at major details about Marvel's Avengers: Doomsday , shared by Heavy Spoilers (via YouTube )."
-          }
-        ],
-        "status": "reported"
-      },
       {
         "type": "merch_leak",
         "date": "2026-12-11",
@@ -901,6 +887,20 @@
         "status": "confirmed"
       },
       {
+        "type": "leak",
+        "date": "2027-01-01",
+        "place": "",
+        "note": "Reported online leak on New Year's Day",
+        "sources": [
+          {
+            "host": "movietalkies.com",
+            "url": "https://www.movietalkies.com/news/avengers-doomsday-leaked-online-in-hd-12978684",
+            "quote": "Avengers: Doomsday reportedly leaks online in 4K on New Year's Day, leaving Marvel fans shocked as spoilers circulate across social media"
+          }
+        ],
+        "status": "reported"
+      },
+      {
         "type": "early_screening",
         "date": "",
         "place": "",
@@ -963,7 +963,7 @@
       }
     ],
     "threat": {
-      "level": "leaking",
+      "level": "everyone_knows",
       "whispers_from": "2026-12-04",
       "leaking_from": "2026-12-14",
       "everyone_knows_from": "2026-12-26",

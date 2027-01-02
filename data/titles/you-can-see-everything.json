@@ -127,7 +127,7 @@
     }
   ],
   "intel": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "facts": [
       {
         "type": "world_premiere",
@@ -159,20 +159,6 @@
       },
       {
         "type": "release_country",
-        "date": "2026-10-16",
-        "place": "Canada",
-        "note": "Released in Canadian cinemas",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "Canadian viewers can watch You Can See Everything in cinemas from Oct 16 and VOD from Nov 24."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
         "date": "2026-11-06",
         "place": "Poland",
         "note": "release in Poland",
@@ -189,12 +175,12 @@
         "type": "release_country",
         "date": "2026-11-12",
         "place": "Australia",
-        "note": "Opened in Australian cinemas",
+        "note": "Released in Australian cinemas",
         "sources": [
           {
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "You Can See Everything opened in Australian cinemas on Thursday, November 12, 2026"
+            "quote": "You Can See Everything opened in Australian cinemas on Thursday, November 12, 2026 – at cinemas including Event Cinemas and Dendy ."
           },
           {
             "host": "wikidata.org",
@@ -203,6 +189,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2026-11-19",
+        "place": "Denmark",
+        "note": "Scandivanian theatrical rollout begins in Denmark",
+        "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/global/you-can-see-everything-sparks-frenzy-in-europe-1236938329/",
+            "quote": "Sony has the entire region, and opens across Denmark, Finland, Norway and Sweden in the space of 48 hours from Nov. 19."
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
@@ -213,7 +213,7 @@
           {
             "host": "yahoo.com",
             "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "You Can See Everything hit UK and Irish cinemas on Friday, November 20, 2026"
+            "quote": "You Can See Everything hit UK and Irish cinemas on Friday, November 20, 2026 – but there is no confirmed VOD or streaming release date in the UK."
           },
           {
             "host": "wikidata.org",
@@ -222,20 +222,6 @@
           }
         ],
         "status": "confirmed"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-20",
-        "place": "Ireland",
-        "note": "Released in Irish cinemas",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "You Can See Everything hit UK and Irish cinemas on Friday, November 20, 2026"
-          }
-        ],
-        "status": "reported"
       },
       {
         "type": "release_country",
@@ -247,34 +233,6 @@
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-24",
-        "place": "United States",
-        "note": "Digital VOD release in the US",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "You Can See Everything is now available to rent or buy in the US, following its digital release on November 24."
-          }
-        ],
-        "status": "reported"
-      },
-      {
-        "type": "release_country",
-        "date": "2026-11-24",
-        "place": "Canada",
-        "note": "Digital VOD release in Canada",
-        "sources": [
-          {
-            "host": "yahoo.com",
-            "url": "https://www.yahoo.com/entertainment/movies/articles/watch-see-everything-online-anywhere-012204078.html",
-            "quote": "Canadian viewers can watch You Can See Everything in cinemas from Oct 16 and VOD from Nov 24."
           }
         ],
         "status": "reported"
@@ -316,7 +274,7 @@
           {
             "host": "variety.com",
             "url": "https://variety.com/2026/film/global/you-can-see-everything-sparks-frenzy-in-europe-1236938329/",
-            "quote": "the company organized a nationwide series of sneak previews on Dec. 1 across roughly 100 theaters."
+            "quote": "In France, Victor Hadida, president of Metropolitan Filmexport, tells Variety that the company organized a nationwide series of sneak previews on Dec. 1 across roughly 100 theaters."
           },
           {
             "host": "wikidata.org",
@@ -330,17 +288,17 @@
         "type": "release_country",
         "date": "2026-12-03",
         "place": "Germany",
-        "note": "release in Germany",
+        "note": "Theatrical release in Germany",
         "sources": [
+          {
+            "host": "variety.com",
+            "url": "https://variety.com/2026/film/global/you-can-see-everything-sparks-frenzy-in-europe-1236938329/",
+            "quote": "There are similar hopes for another major market, Germany (Dec. 3)."
+          },
           {
             "host": "wikidata.org",
             "url": "https://www.wikidata.org/wiki/Q141336617",
             "quote": ""
-          },
-          {
-            "host": "variety.com",
-            "url": "https://variety.com/2026/film/global/you-can-see-everything-sparks-frenzy-in-europe-1236938329/",
-            "quote": "opening dates running from Nov. 19 through Dec. 9... Germany (Dec. 3)"
           }
         ],
         "status": "confirmed"

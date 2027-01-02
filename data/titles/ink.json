@@ -140,12 +140,12 @@
     "source": "wikidata"
   },
   "intel": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "facts": [
       {
         "type": "world_premiere",
         "date": "2026-09-02",
-        "place": "Italy",
+        "place": "Venice",
         "note": "World premiere at the Venice Film Festival",
         "sources": [
           {
@@ -381,6 +381,20 @@
           }
         ],
         "status": "confirmed"
+      },
+      {
+        "type": "release_country",
+        "date": "2027-01-08",
+        "place": "Ireland",
+        "note": "Theatrical release in Ireland",
+        "sources": [
+          {
+            "host": "readersfusion.com",
+            "url": "https://www.readersfusion.com/entertainment/ink-movie-netflix-release-date-cast-true-story/",
+            "quote": "In cinemas from January 8, 2027"
+          }
+        ],
+        "status": "reported"
       },
       {
         "type": "release_country",
