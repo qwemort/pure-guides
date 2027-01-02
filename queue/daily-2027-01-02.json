@@ -1,0 +1,21 @@
+{
+ "threads": "друг: я без спойлерів\nтеж друг: коротше, пам'ятаєш того мужика з початку?\n\nвсе, дякую, подивився",
+ "kind": "manual",
+ "key": "manual:friend-no-spoilers",
+ "slug": null,
+ "topic": "Кіно",
+ "topic_en": "Movie Threads",
+ "fmt": "text",
+ "slot": "12:30",
+ "publish_at": "2027-01-02T11:30:00.000Z",
+ "forecast": null,
+ "usual": 119,
+ "mention": true,
+ "channel": true,
+ "channel_text": "бот у тг пише, з якого дня по фільму вже повно спойлерів і до якої дати краще не лізти в тікток: {link}",
+ "release": null,
+ "auto": true,
+ "daily": true,
+ "announced": false,
+ "created": "2027-01-02T08:32:02.789Z"
+}
