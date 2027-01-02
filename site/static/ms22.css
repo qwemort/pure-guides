@@ -407,7 +407,8 @@ main.h22-home .ms-depth{max-width:1320px;margin:0 auto;padding:0 32px 48px;box-s
 
 /* ================= глубокая страница тайтла (02.01.2027, site/deep.py, data/deep) ================= */
 .ms-pane .dp{margin:0;order:0}   /* order: на телефоне общий шаблон ставит «Куда вставлять» выше слов, здесь слова первые */
-.dp>h2{font:30px/1.1 var(--f-head);text-transform:uppercase;margin:0 0 10px;scroll-margin-top:64px}
+.dp[id]{scroll-margin-top:48px}   /* переход по ссылке к блоку: заголовок не уезжает под липкие вкладки */
+.dp>h2{font:30px/1.1 var(--f-head);text-transform:uppercase;margin:0 0 10px}
 .dp>p{max-width:66ch;margin:0 0 14px;line-height:1.6}
 .dp>p:last-child{margin-bottom:0}
 .dp a:not(.ms-btn):not(.ms-mail){color:var(--text);text-underline-offset:3px}

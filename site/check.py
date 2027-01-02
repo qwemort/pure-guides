@@ -65,6 +65,7 @@ def main():
     for t in titles: forecast.level_now(t)
     pagespec.check(pages, titles, C['wave0'], title_langs, B)
     import deep; deep.check(titles, B, W)   # R26: глубокие страницы (data/deep), 02.01.2027
+    import own_text; own_text.check(W)      # R26w: у глубокой страницы не меньше 80% своего текста
     import factcheck; factcheck.check(titles, B); factcheck.check_run(titles, B, W)   # R18, R19: факты разведки на здравый смысл
     tmap = {f"/{t['media']}/{t['slug']}/": t for t in titles}
     vocab = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']
