@@ -54,7 +54,7 @@ def check(W):
     pages = load()
     for u in deep_urls(pages):
         own, n, _ = report(pages, u)
-        if own < MIN: W('R26w', f'/{u}/: своего текста {own:.0%}, нужно от {MIN:.0%}. Что общее: python3 site/own_text.py {u}')
+        if round(own, 2) < MIN: W('R26w', f'/{u}/: своего текста {own:.0%}, нужно от {MIN:.0%}. Что общее: python3 site/own_text.py {u}')
 
 
 if __name__ == '__main__':

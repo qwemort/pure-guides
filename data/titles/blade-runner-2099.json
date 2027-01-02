@@ -32,11 +32,18 @@
   "wikidata": "Q118215862",
   "checked": "2026-11-21",
   "published": "2026-11-18",
-  "modified": "2026-11-18",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "blade runner 2099",
+        "blade runner 2099's",
+        "bladerunner2099"
+      ],
+      "wide": [
+        "blade runner"
+      ],
+      "aka": [
         "blade runner series",
         "blade runner prime video",
         "br2099"
@@ -279,7 +286,7 @@
         ],
         [
           "Which words should I mute?",
-          "The series name with words like finale, ending, spoilers and who dies. Muting only \"Blade Runner\" also hides the films."
+          "{WORDS}"
         ],
         [
           "Can I mute words on YouTube?",
@@ -310,7 +317,7 @@
         ],
         [
           "Какие слова скрыть?",
-          "Название сериала вместе со словами финал, концовка, спойлеры, кто умрёт. Если скрыть только «Бегущий по лезвию», пропадут и фильмы."
+          "{WORDS}"
         ],
         [
           "Можно ли скрыть слова на YouTube?",
@@ -341,7 +348,7 @@
         ],
         [
           "Які слова приховати?",
-          "Назву серіалу разом зі словами фінал, спойлери, хто помре. Якщо приховати лише «Blade Runner», зникнуть і фільми."
+          "{WORDS}"
         ],
         [
           "Чи можна приховати слова на YouTube?",
@@ -372,7 +379,7 @@
         ],
         [
           "Jakie słowa wyciszyć?",
-          "Nazwę serialu razem ze słowami finał, zakończenie, spoilery, kto ginie. Samo „Blade Runner” ukryje też filmy."
+          "{WORDS}"
         ],
         [
           "Czy da się wyciszyć słowa na YouTube?",
@@ -403,7 +410,7 @@
         ],
         [
           "Welche Wörter sollte ich stummschalten?",
-          "Den Seriennamen mit Wörtern wie Finale, Ende, Spoiler und wer stirbt. Nur „Blade Runner“ blendet auch die Filme aus."
+          "{WORDS}"
         ],
         [
           "Kann ich auf YouTube Wörter stummschalten?",
@@ -434,7 +441,7 @@
         ],
         [
           "Quels mots masquer ?",
-          "Le nom de la série avec des mots comme final, fin, spoilers et qui meurt. Masquer seulement « Blade Runner » cache aussi les films."
+          "{WORDS}"
         ],
         [
           "Peut-on masquer des mots sur YouTube ?",
@@ -465,7 +472,7 @@
         ],
         [
           "¿Qué palabras silencio?",
-          "El nombre de la serie con palabras como final, spoilers y quién muere. Silenciar solo «Blade Runner» también oculta las películas."
+          "{WORDS}"
         ],
         [
           "¿Puedo silenciar palabras en YouTube?",
@@ -496,7 +503,7 @@
         ],
         [
           "Quali parole silenziare?",
-          "Il nome della serie con parole come finale, spoiler e chi muore. Silenziare solo «Blade Runner» nasconde anche i film."
+          "{WORDS}"
         ],
         [
           "Posso silenziare parole su YouTube?",
@@ -527,7 +534,7 @@
         ],
         [
           "Quais palavras silenciar?",
-          "O nome da série com palavras como final, spoiler e quem morre. Silenciar só «Blade Runner» esconde também os filmes."
+          "{WORDS}"
         ],
         [
           "Dá para silenciar palavras no YouTube?",
@@ -558,7 +565,7 @@
         ],
         [
           "Hangi kelimeleri susturmalıyım?",
-          "Dizinin adını final, son, spoiler ve kim ölüyor gibi kelimelerle birlikte. Sadece «Blade Runner»ı susturmak filmleri de gizler."
+          "{WORDS}"
         ],
         [
           "YouTube'da kelime susturabilir miyim?",
@@ -589,7 +596,7 @@
         ],
         [
           "どのワードをミュートすべき？",
-          "ドラマのタイトルに、最終回、結末、ネタバレ、誰が死ぬ、などを組み合わせます。「ブレードランナー」だけだと映画も消えます。"
+          "{WORDS}"
         ],
         [
           "YouTube でワードをミュートできる？",
@@ -620,7 +627,7 @@
         ],
         [
           "어떤 단어를 뮤트해야 하나요?",
-          "드라마 제목에 최종화, 결말, 스포일러, 누가 죽는지 같은 단어를 더하세요. \"블레이드 러너\"만 뮤트하면 영화도 사라집니다."
+          "{WORDS}"
         ],
         [
           "YouTube에서 단어를 뮤트할 수 있나요?",
@@ -651,7 +658,7 @@
         ],
         [
           "应该屏蔽哪些词？",
-          "剧名，加上大结局、结局、剧透、谁死了等词。只屏蔽“银翼杀手”也会挡掉电影。"
+          "{WORDS}"
         ],
         [
           "YouTube 能屏蔽关键词吗？",
@@ -707,7 +714,12 @@
     "page": "avoid-blade-runner-2099-spoilers",
     "kind": "show"
   },
-  "changelog": [],
+  "changelog": [
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
+    }
+  ],
   "intel": {
     "checked": "2026-12-15",
     "facts": [

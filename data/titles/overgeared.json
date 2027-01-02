@@ -29,11 +29,13 @@
   "wikidata": "Q140041688",
   "checked": "2026-11-21",
   "published": "2026-11-19",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
-        "overgeared",
+        "overgeared"
+      ],
+      "aka": [
         "overgeared anime",
         "overgeared season 2",
         "grid overgeared"
@@ -45,10 +47,7 @@
     },
     "de": {
       "basic": [
-        "overgeared",
-        "overgeared anime",
-        "overgeared season 2",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "shin youngwoo",
@@ -57,10 +56,7 @@
     },
     "es": {
       "basic": [
-        "overgeared",
-        "overgeared anime",
-        "overgeared season 2",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "shin youngwoo",
@@ -69,10 +65,7 @@
     },
     "fr": {
       "basic": [
-        "overgeared",
-        "overgeared anime",
-        "overgeared season 2",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "shin youngwoo",
@@ -81,10 +74,7 @@
     },
     "it": {
       "basic": [
-        "overgeared",
-        "overgeared anime",
-        "overgeared season 2",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "shin youngwoo",
@@ -94,9 +84,7 @@
     "ja": {
       "basic": [
         "テムパル",
-        "overgeared",
-        "overgeared anime",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "シン・ヨンウ",
@@ -106,9 +94,7 @@
     "ko": {
       "basic": [
         "템빨",
-        "overgeared",
-        "overgeared anime",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "신영우",
@@ -117,10 +103,7 @@
     },
     "pl": {
       "basic": [
-        "overgeared",
-        "overgeared anime",
-        "overgeared season 2",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "shin youngwoo",
@@ -129,10 +112,7 @@
     },
     "pt-BR": {
       "basic": [
-        "overgeared",
-        "overgeared anime",
-        "overgeared season 2",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "shin youngwoo",
@@ -142,9 +122,7 @@
     "ru": {
       "basic": [
         "сверхэкипированный",
-        "overgeared",
-        "overgeared anime",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "син ёну",
@@ -153,10 +131,7 @@
     },
     "tr": {
       "basic": [
-        "overgeared",
-        "overgeared anime",
-        "overgeared season 2",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "shin youngwoo",
@@ -166,9 +141,7 @@
     "uk": {
       "basic": [
         "надекіпірований",
-        "overgeared",
-        "overgeared anime",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "шін йону",
@@ -178,9 +151,7 @@
     "zh-CN": {
       "basic": [
         "神装铁匠",
-        "overgeared",
-        "overgeared anime",
-        "grid overgeared"
+        "overgeared"
       ],
       "balanced": [
         "申英宇",
@@ -196,14 +167,14 @@
       "desc": "Overgeared adapts a very long Korean web novel and webtoon that are far ahead. Words to mute on X, TikTok, Threads and Instagram.",
       "lead": "The anime adapts a Korean web novel with well over a thousand chapters and a webtoon, so the story is far ahead of the show.",
       "why_h": "A thousand chapters of head start",
-      "why": "<p>Readers know Grid's whole rise, his later classes and items and the biggest enemies. Webtoon panels are shared as art across anime and manhwa accounts.</p><p>Mute the title with Grid and words like webtoon, manhwa and web novel.</p>"
+      "why": "<p>Readers know Grid's whole rise, his later classes and items and the biggest enemies. Webtoon panels are shared as art across anime and manhwa accounts.</p>"
     },
     "ru": {
       "name": "Сверхэкипированный",
       "desc": "«Сверхэкипированный» экранизирует очень длинную корейскую веб-новеллу и вебтун, которые далеко впереди. Слова для мьюта в X, TikTok, Threads и Instagram.",
       "lead": "Аниме экранизирует корейскую веб-новеллу больше чем на тысячу глав и вебтун по ней, так что история сильно впереди сериала.",
       "why_h": "Тысяча глав форы",
-      "why": "<p>Читатели знают весь путь Грида, его поздние классы и предметы и главных врагов. Страницы вебтуна разлетаются как арт по аниме- и манхва-аккаунтам.</p><p>Мьють название вместе с «Грид» и словами «вебтун», «манхва» и «веб-новелла».</p>"
+      "why": "<p>Читатели знают весь путь Грида, его поздние классы и предметы и главных врагов. Страницы вебтуна разлетаются как арт по аниме- и манхва-аккаунтам.</p>"
     },
     "uk": {
       "name": "Надекіпірований"
@@ -213,7 +184,7 @@
       "desc": "Overgeared adaptuje bardzo długą koreańską web powieść i webtoon, które są daleko przed anime. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
       "lead": "Anime adaptuje koreańską web powieść liczącą grubo ponad tysiąc rozdziałów i webtoon, więc historia jest daleko przed serialem.",
       "why_h": "Tysiąc rozdziałów przewagi",
-      "why": "<p>Czytelnicy znają całą drogę Grida, jego późniejsze klasy i przedmioty oraz największych wrogów. Strony webtoona krążą jako art po kontach o anime i manhwie.</p><p>Wycisz tytuł razem z Grid i słowami webtoon, manhwa i web powieść.</p>"
+      "why": "<p>Czytelnicy znają całą drogę Grida, jego późniejsze klasy i przedmioty oraz największych wrogów. Strony webtoona krążą jako art po kontach o anime i manhwie.</p>"
     },
     "de": {
       "name": "Overgeared"
@@ -232,7 +203,7 @@
       "desc": "Overgeared adapta uma web novel coreana enorme e um webtoon que estão muito à frente. Palavras para silenciar no X, TikTok, Threads e Instagram.",
       "lead": "O anime adapta uma web novel coreana com bem mais de mil capítulos e um webtoon, então a história está muito à frente da série.",
       "why_h": "Mil capítulos de vantagem",
-      "why": "<p>Os leitores conhecem toda a ascensão de Grid, as classes e itens futuros e os maiores inimigos. Os quadros do webtoon circulam como arte em contas de anime e manhwa.</p><p>Silencie o título com Grid e palavras como webtoon, manhwa e web novel.</p>"
+      "why": "<p>Os leitores conhecem toda a ascensão de Grid, as classes e itens futuros e os maiores inimigos. Os quadros do webtoon circulam como arte em contas de anime e manhwa.</p>"
     },
     "tr": {
       "name": "Overgeared"
@@ -298,6 +269,10 @@
     {
       "date": "2026-11-21",
       "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "intel": {

@@ -15,17 +15,13 @@
  "keep_val": "2 settimane dopo",
  "click": "Clicca per mostrare",
  "words_h": "Parole da silenziare",
- "words_intro": "In queste liste non ci sono spoiler: solo titoli, grafie e parole generiche come «finale». Tocca una parola per copiarla, o copia un intero gruppo (una per riga).",
+ "w_intro": "Tocca una frase: viene copiata e spuntata. Nell'elenco non ci sono spoiler.",
+ "w_why": "Silenzia il titolo stesso, anche se con lui spariscono alcune notizie e trailer. Abbiamo provato su titoli reali di YouTube: frasi come «titolo + finale» non prendono quasi nulla.",
+ "w_faq": "Il titolo stesso e le sue varianti: {list}. Frasi come «titolo + finale» non prendono quasi nulla.",
  "words_in": "Parole in",
  "same_size": "Lo stesso numero di parole in ogni lingua.",
- "core_h": "Base",
- "core_sub": "Nasconde i discorsi sugli spoiler, lascia notizie e trailer.",
- "strict_h": "Modalità rigida",
- "strict_sub": "Ogni grafia del titolo. Nasconde quasi tutto.",
  "names_h": "Nomi (attenzione)",
  "names_sub": "un nome può essere già uno spoiler, aprilo solo se li conosci",
- "copy_core": "Copia lista base",
- "copy_strict": "Copia lista rigida",
  "copy_names": "Copia nomi",
  "copied": "Copiato",
  "where_h": "Dove incollarle",
@@ -106,8 +102,8 @@
    "desc": "Come evitare gli spoiler di {name}: quali parole silenziare su X, Threads e TikTok, una lista pronta che sfoca video e post su YouTube, Reddit e X, e cosa nessun filtro blocca.",
    "lead": "Ognuno gioca al suo ritmo, quindi il finale è online mentre molti sono a metà. Cosa silenziare, dove e cosa nessuna impostazione può fermare.",
    "why_h": "Perché è difficile evitarli",
-   "why": "<p>Live, video «finale spiegato» e reaction mettono i momenti chiave in miniature e titoli, e vanno avanti per settimane dopo il {D0}.</p><p>Non silenziare solo il nome della serie: nasconderesti notizie, guide e altri giochi. Usa la lista principale qui sotto e la modalità rigida nelle prime settimane.</p>",
-   "nd_why": "<p>Live, video «finale spiegato» e reaction mettono i momenti chiave in miniature e titoli, e vanno avanti per settimane dopo l'uscita.</p><p>Non silenziare solo il nome della serie: nasconderesti notizie, guide e altri giochi. Usa la lista principale qui sotto e la modalità rigida nelle prime settimane.</p>",
+   "why": "<p>Live, video «finale spiegato» e reaction mettono i momenti chiave in miniature e titoli, e vanno avanti per settimane dopo il {D0}.</p>",
+   "nd_why": "<p>Live, video «finale spiegato» e reaction mettono i momenti chiave in miniature e titoli, e vanno avanti per settimane dopo l'uscita.</p>",
    "unknown": "Momenti della storia che i trailer non hanno mostrato.",
    "demo": "{name}: il finale spiegato",
    "cover_line": "Il finale",
@@ -118,7 +114,7 @@
     ],
     [
      "Quali parole silenziare?",
-     "Il titolo del gioco con parole come finale, boss finale, chi muore e spoiler. Silenziare solo il nome della serie nasconde anche notizie e guide."
+     "{WORDS}"
     ],
     [
      "Per quanto tenere i filtri?",
@@ -132,7 +128,7 @@
    "nd_faq": [
     [
      "Quali parole silenziare?",
-     "Il titolo del gioco con parole come finale, boss finale, chi muore e spoiler. Silenziare solo il nome della serie nasconde anche notizie e guide."
+     "{WORDS}"
     ],
     [
      "Per quanto tenere i filtri?",
@@ -148,8 +144,8 @@
    "desc": "Come evitare gli spoiler di {name}: quali parole silenziare su X, Threads e TikTok, una lista pronta che sfoca video e post su YouTube, Reddit e X, e cosa nessun filtro blocca.",
    "lead": "Gli spoiler arrivano da anteprime e proiezioni stampa, poi dal primo weekend. Cosa silenziare, dove e cosa nessuna impostazione può fermare.",
    "why_h": "Perché è difficile evitarli",
-   "why": "<p>I dettagli trapelano dalle anteprime qualche giorno prima del {D0}, e video «finale spiegato» e meme arrivano la sera dell'uscita.</p><p>Non silenziare solo il nome della saga: nasconderesti i film precedenti e notizie innocue. Usa la lista principale qui sotto.</p>",
-   "nd_why": "<p>I dettagli trapelano da anteprime e proiezioni stampa, e video «finale spiegato» e meme arrivano la sera dell'uscita.</p><p>Non silenziare solo il nome della saga: nasconderesti i film precedenti e notizie innocue. Usa la lista principale qui sotto.</p>",
+   "why": "<p>I dettagli trapelano dalle anteprime qualche giorno prima del {D0}, e video «finale spiegato» e meme arrivano la sera dell'uscita.</p>",
+   "nd_why": "<p>I dettagli trapelano da anteprime e proiezioni stampa, e video «finale spiegato» e meme arrivano la sera dell'uscita.</p>",
    "unknown": "Cameo e colpi di scena nascosti dai trailer.",
    "demo": "{name}: il finale spiegato",
    "cover_line": "Il finale",
@@ -160,7 +156,7 @@
     ],
     [
      "Quali parole silenziare?",
-     "Il titolo del film con parole come finale, scena post-credit, chi muore e spoiler. Silenziare solo il nome della saga nasconde anche i film precedenti."
+     "{WORDS}"
     ],
     [
      "Posso silenziare parole su YouTube?",
@@ -170,7 +166,7 @@
    "nd_faq": [
     [
      "Quali parole silenziare?",
-     "Il titolo del film con parole come finale, scena post-credit, chi muore e spoiler. Silenziare solo il nome della saga nasconde anche i film precedenti."
+     "{WORDS}"
     ],
     [
      "Posso silenziare parole su YouTube?",
@@ -185,8 +181,8 @@
    "desc": "Come evitare gli spoiler di {name}: quali parole silenziare su X, Threads e TikTok, una lista pronta che sfoca video e post su YouTube, Reddit e X, e cosa nessun filtro blocca.",
    "lead": "Ogni nuovo episodio porta in poche ore reaction, meme e teorie. Cosa silenziare, dove e cosa nessuna impostazione può fermare.",
    "why_h": "Perché è difficile evitarli",
-   "why": "<p>Dal {D0} ogni episodio viene commentato la sera stessa: reaction, riassunti e meme mettono il colpo di scena in miniature e titoli.</p><p>Non silenziare solo il nome della serie: nasconderesti trailer e notizie. Usa la lista principale qui sotto finché non sei in pari.</p>",
-   "nd_why": "<p>Ogni episodio viene commentato la sera stessa: reaction, riassunti e meme mettono il colpo di scena in miniature e titoli.</p><p>Non silenziare solo il nome della serie: nasconderesti trailer e notizie. Usa la lista principale qui sotto finché non sei in pari.</p>",
+   "why": "<p>Dal {D0} ogni episodio viene commentato la sera stessa: reaction, riassunti e meme mettono il colpo di scena in miniature e titoli.</p>",
+   "nd_why": "<p>Ogni episodio viene commentato la sera stessa: reaction, riassunti e meme mettono il colpo di scena in miniature e titoli.</p>",
    "unknown": "Colpi di scena di episodi non ancora usciti.",
    "demo": "{name}: l'episodio di cui parlano tutti",
    "cover_line": "Il colpo di scena",
@@ -197,7 +193,7 @@
     ],
     [
      "Quali parole silenziare?",
-     "Il nome della serie con parole come episodio, finale, chi muore e spoiler. Silenziare solo il nome nasconde anche i trailer."
+     "{WORDS}"
     ],
     [
      "Posso silenziare parole su YouTube?",
@@ -207,7 +203,7 @@
    "nd_faq": [
     [
      "Quali parole silenziare?",
-     "Il nome della serie con parole come episodio, finale, chi muore e spoiler. Silenziare solo il nome nasconde anche i trailer."
+     "{WORDS}"
     ],
     [
      "Per quanto tenere i filtri?",
@@ -226,8 +222,8 @@
    "desc": "Come evitare gli spoiler di {name}: quali parole silenziare su X, Threads e TikTok, una lista pronta che sfoca video e post su YouTube, Reddit e X, e cosa nessun filtro blocca.",
    "lead": "Chi legge il manga sa già cosa succede, e ogni episodio porta clip e meme. Cosa silenziare, dove e cosa nessuna impostazione può fermare.",
    "why_h": "Perché è difficile evitarli",
-   "why": "<p>Se l'anime adatta un manga, la storia è già online, e i lettori postano tavole e commenti «aspetta di vedere» sotto ogni clip. Dal {D0} ogni episodio aggiunge reaction ed edit.</p><p>Non silenziare solo il titolo: nasconderesti notizie e merch. Usa la lista principale qui sotto.</p>",
-   "nd_why": "<p>Se l'anime adatta un manga, la storia è già online, e i lettori postano tavole e commenti «aspetta di vedere» sotto ogni clip. Ogni episodio aggiunge reaction ed edit.</p><p>Non silenziare solo il titolo: nasconderesti notizie e merch. Usa la lista principale qui sotto.</p>",
+   "why": "<p>Se l'anime adatta un manga, la storia è già online, e i lettori postano tavole e commenti «aspetta di vedere» sotto ogni clip. Dal {D0} ogni episodio aggiunge reaction ed edit.</p>",
+   "nd_why": "<p>Se l'anime adatta un manga, la storia è già online, e i lettori postano tavole e commenti «aspetta di vedere» sotto ogni clip. Ogni episodio aggiunge reaction ed edit.</p>",
    "unknown": "Tavole del manga postate come immagini.",
    "demo": "{name}: questo episodio cambia tutto",
    "cover_line": "Il colpo di scena",
@@ -238,7 +234,7 @@
     ],
     [
      "Quali parole silenziare?",
-     "Il titolo con parole come spoiler del manga, episodio, chi muore e leak. Anche i numeri dei capitoli del manga sono spoiler."
+     "{WORDS}"
     ],
     [
      "Posso silenziare parole su YouTube?",
@@ -248,7 +244,7 @@
    "nd_faq": [
     [
      "Quali parole silenziare?",
-     "Il titolo con parole come spoiler del manga, episodio, chi muore e leak. Anche i numeri dei capitoli del manga sono spoiler."
+     "{WORDS}"
     ],
     [
      "Il manga spoilera l'anime?",

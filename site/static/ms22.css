@@ -496,3 +496,13 @@ main.h22-home .ms-depth{max-width:1320px;margin:0 auto;padding:0 32px 48px;box-s
  .dp-apps{grid-template-columns:repeat(2,minmax(0,1fr))}
  .dp-two{grid-template-columns:1fr;gap:20px}
 }
+/* проверенные списки на обычных страницах (02.01.2027, site/tested.py): слова первыми и на телефоне */
+.ms-pane .ms-words,.ms-pane .ms-where{order:0}
+.dp-ph .dp-next th,.dp-ph .dp-next td{border-top:1px solid var(--line);padding-top:12px}   /* широкое слово отдельно от узких: оно прячет и чужое */
+.dp-ph .dp-wide .dp-bar i{background:var(--muted)}
+.dp-apps1 a{text-align:center;padding:11px 8px}
+.dp>.dp-how{margin:20px 0 0;font-size:15px}
+.dp-act .copyall{min-height:44px;padding:0 18px}
+.ms-words .ms-names{margin:20px 0 0;border-radius:6px}
+.ms-words>.ms-queue{margin:12px 0 0}
+.ms-words+.ms-where:not(.dp){margin-top:32px}

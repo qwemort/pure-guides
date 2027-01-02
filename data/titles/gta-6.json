@@ -30,13 +30,17 @@
   "wikidata": "Q23648408",
   "checked": "2026-11-21",
   "published": "2026-11-04",
-  "modified": "2026-11-18",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "gta 6",
-        "gta vi",
         "gta6",
+        "gtavi",
+        "gta 6's",
+        "gta vi"
+      ],
+      "aka": [
         "grand theft auto vi"
       ],
       "balanced": [
@@ -279,7 +283,7 @@
       "keep_val": "PC: months",
       "lead": "Out on PS5 and Xbox Series X|S, with no PC date yet. Most spoilers come through YouTube thumbnails and Reddit titles, where nothing can be muted. Here is what works.",
       "why_h": "Why GTA 6 is hard to avoid",
-      "why": "<p>The game came out on {D0}. After a launch like this the whole internet plays at once: streams, full playthroughs, \"ending explained\" videos and memes for weeks. Review copies also reach the press before launch, so some story details could circulate even earlier.</p><p>Muting plain \"GTA\" also hides trailers, news and every other GTA game. Use the core list below and keep strict mode for the first weeks after launch.</p>",
+      "why": "<p>The game came out on {D0}. After a launch like this the whole internet plays at once: streams, full playthroughs, \"ending explained\" videos and memes for weeks. Review copies also reach the press before launch, so some story details could circulate even earlier.</p><p>Muting plain \"GTA\" also hides trailers, news and every other GTA game.</p>",
       "unknown": "Characters and missions the trailers never showed.",
       "demo": "GTA 6 ending explained: the final mission",
       "cover_line": "The ending",
@@ -294,7 +298,7 @@
           "id": "pc",
           "nav": "Playing on PC",
           "h": "If you play on PC",
-          "html": "<p>No PC release date has been announced. Plan for months, not days: use filters you can leave on, not a week offline. Set the core list once, keep YouTube history paused, and add names to the list only after the trailers you have seen.</p>"
+          "html": "<p>No PC release date has been announced. Plan for months, not days: use filters you can leave on, not a week offline. Set the list once, keep YouTube history paused, and add names to the list only after the trailers you have seen.</p>"
         }
       ],
       "faq": [
@@ -312,7 +316,7 @@
         ],
         [
           "Which words should I mute for GTA 6?",
-          "The game name in both spellings (GTA 6 and GTA VI) together with story words such as ending, leak, twist and who dies. Muting only the name also hides harmless news."
+          "{WORDS}"
         ],
         [
           "Is there a GTA 6 spoiler blocker extension?",
@@ -329,7 +333,7 @@
       "keep_val": "ПК: месяцы",
       "lead": "Вышла на PS5 и Xbox Series X|S, даты для ПК пока нет. Больше всего спойлеров идёт через превью на YouTube и заголовки на Reddit, где слова скрыть нельзя. Вот что работает.",
       "why_h": "Почему от спойлеров GTA 6 трудно уйти",
-      "why": "<p>Игра вышла {D0}. После такого релиза весь интернет играет одновременно: стримы, полные прохождения, ролики «концовка объяснена» и мемы неделями. Копии для обзоров ещё до выхода попадают к прессе, так что часть сюжета могла разойтись и раньше.</p><p>Если скрыть просто «GTA», пропадут и трейлеры, и новости, и все остальные игры серии. Возьми основной список ниже, а строгий режим оставь на первые недели после выхода.</p>",
+      "why": "<p>Игра вышла {D0}. После такого релиза весь интернет играет одновременно: стримы, полные прохождения, ролики «концовка объяснена» и мемы неделями. Копии для обзоров ещё до выхода попадают к прессе, так что часть сюжета могла разойтись и раньше.</p><p>Если скрыть просто «GTA», пропадут и трейлеры, и новости, и все остальные игры серии.</p>",
       "unknown": "Персонажи и миссии, которых не было в трейлерах.",
       "demo": "Концовка GTA 6 объяснена: финальная миссия",
       "cover_line": "Концовка",
@@ -344,7 +348,7 @@
           "id": "pc",
           "nav": "Если играете на ПК",
           "h": "Если ты играешь на ПК",
-          "html": "<p>Дату выхода на ПК не объявили. Рассчитывай на месяцы, а не дни: нужны фильтры, которые можно не выключать, а не неделя без интернета. Настрой основной список один раз, держи историю YouTube выключенной и добавляй имена в список только из трейлеров, которые уже видел.</p>"
+          "html": "<p>Дату выхода на ПК не объявили. Рассчитывай на месяцы, а не дни: нужны фильтры, которые можно не выключать, а не неделя без интернета. Настрой список один раз, держи историю YouTube выключенной и добавляй имена в список только из трейлеров, которые уже видел.</p>"
         }
       ],
       "faq": [
@@ -362,7 +366,7 @@
         ],
         [
           "Какие слова скрыть для GTA 6?",
-          "Название игры в обоих написаниях (GTA 6 и GTA VI) вместе со словами о сюжете: концовка, слив, твист, кто умрёт. Если скрыть только название, пропадут и безобидные новости."
+          "{WORDS}"
         ],
         [
           "Есть ли расширение, которое блокирует спойлеры GTA 6?",
@@ -379,7 +383,7 @@
       "keep_val": "ПК: місяці",
       "lead": "Вийшла на PS5 і Xbox Series X|S, дати для ПК поки немає. Найбільше спойлерів іде через прев'ю на YouTube і заголовки на Reddit, де слова приховати не можна. Ось що працює.",
       "why_h": "Чому від спойлерів GTA 6 важко сховатися",
-      "why": "<p>Гра вийшла {D0}. Після такого релізу весь інтернет грає одразу: стріми, повні проходження, ролики «пояснення фіналу» і меми тижнями. Копії для оглядів ще до виходу потрапляють до преси, тож частина сюжету могла розійтися й раніше.</p><p>Якщо приховати просто «GTA», зникнуть і трейлери, і новини, і всі інші ігри серії. Візьми основний список нижче, а суворий режим залиш на перші тижні після виходу.</p>",
+      "why": "<p>Гра вийшла {D0}. Після такого релізу весь інтернет грає одразу: стріми, повні проходження, ролики «пояснення фіналу» і меми тижнями. Копії для оглядів ще до виходу потрапляють до преси, тож частина сюжету могла розійтися й раніше.</p><p>Якщо приховати просто «GTA», зникнуть і трейлери, і новини, і всі інші ігри серії.</p>",
       "unknown": "Персонажі та місії, яких не було в трейлерах.",
       "demo": "Фінал GTA 6 пояснено: остання місія",
       "cover_line": "Фінал",
@@ -394,7 +398,7 @@
           "id": "pc",
           "nav": "Якщо граєте на ПК",
           "h": "Якщо граєш на ПК",
-          "html": "<p>Дату виходу на ПК не оголосили. Розраховуйте на місяці, а не дні: потрібні фільтри, які можна не вимикати, а не тиждень без інтернету. Налаштуйте основний список один раз, тримайте історію YouTube вимкненою і додавайте імена до списку лише з трейлерів, які вже бачили.</p>"
+          "html": "<p>Дату виходу на ПК не оголосили. Розраховуйте на місяці, а не дні: потрібні фільтри, які можна не вимикати, а не тиждень без інтернету. Налаштуйте список один раз, тримайте історію YouTube вимкненою і додавайте імена до списку лише з трейлерів, які вже бачили.</p>"
         }
       ],
       "faq": [
@@ -412,7 +416,7 @@
         ],
         [
           "Які слова приховати для GTA 6?",
-          "Назву гри в обох написаннях (GTA 6 і GTA VI) разом зі словами про сюжет: фінал, злив, твіст, хто помре. Якщо приховати лише назву, зникнуть і безпечні новини."
+          "{WORDS}"
         ],
         [
           "Чи є розширення, яке блокує спойлери GTA 6?",
@@ -429,7 +433,7 @@
       "keep_val": "PC: miesiące",
       "lead": "Wyszła na PS5 i Xbox Series X|S, daty na PC jeszcze nie ma. Najwięcej spoilerów idzie przez miniatury na YouTube i tytuły na Reddicie, gdzie słów nie da się wyciszyć. Oto co działa.",
       "why_h": "Dlaczego trudno uniknąć spoilerów GTA 6",
-      "why": "<p>Gra wyszła {D0}. Po takiej premierze cały internet gra naraz: streamy, pełne przejścia, filmy „zakończenie wyjaśnione” i memy przez tygodnie. Kopie recenzenckie trafiają do dziennikarzy jeszcze przed premierą, więc część fabuły mogła krążyć jeszcze wcześniej.</p><p>Wyciszenie samego „GTA” ukryje też zwiastuny, newsy i każdą inną grę z serii. Weź podstawową listę poniżej, a tryb ścisły zostaw na pierwsze tygodnie po premierze.</p>",
+      "why": "<p>Gra wyszła {D0}. Po takiej premierze cały internet gra naraz: streamy, pełne przejścia, filmy „zakończenie wyjaśnione” i memy przez tygodnie. Kopie recenzenckie trafiają do dziennikarzy jeszcze przed premierą, więc część fabuły mogła krążyć jeszcze wcześniej.</p><p>Wyciszenie samego „GTA” ukryje też zwiastuny, newsy i każdą inną grę z serii.</p>",
       "unknown": "Postacie i misje, których nie pokazały zwiastuny.",
       "demo": "Zakończenie GTA 6 wyjaśnione: ostatnia misja",
       "cover_line": "Zakończenie",
@@ -444,7 +448,7 @@
           "id": "pc",
           "nav": "Gram na PC",
           "h": "Jeśli grasz na PC",
-          "html": "<p>Daty premiery na PC nie ogłoszono. Licz się z miesiącami, nie dniami: potrzebujesz filtrów, które możesz zostawić włączone, a nie tygodnia offline. Ustaw podstawową listę raz, trzymaj historię YouTube wstrzymaną i dodawaj imiona tylko z tych zwiastunów, które już widziałeś.</p>"
+          "html": "<p>Daty premiery na PC nie ogłoszono. Licz się z miesiącami, nie dniami: potrzebujesz filtrów, które możesz zostawić włączone, a nie tygodnia offline. Ustaw listę raz, trzymaj historię YouTube wstrzymaną i dodawaj imiona tylko z tych zwiastunów, które już widziałeś.</p>"
         }
       ],
       "faq": [
@@ -462,7 +466,7 @@
         ],
         [
           "Jakie słowa wyciszyć dla GTA 6?",
-          "Nazwę gry w obu zapisach (GTA 6 i GTA VI) razem ze słowami o fabule: zakończenie, wyciek, zwrot akcji, kto ginie. Wyciszenie samej nazwy ukryje też niegroźne newsy."
+          "{WORDS}"
         ],
         [
           "Czy jest rozszerzenie blokujące spoilery GTA 6?",
@@ -479,7 +483,7 @@
       "keep_val": "PC: Monate",
       "lead": "Erschienen für PS5 und Xbox Series X|S, ein PC-Termin fehlt noch. Die meisten Spoiler kommen über YouTube-Vorschaubilder und Reddit-Titel, wo man nichts stummschalten kann. Das hilft.",
       "why_h": "Warum man GTA-6-Spoilern schwer entkommt",
-      "why": "<p>Das Spiel ist am {D0} erschienen. Nach so einem Release spielt das ganze Internet gleichzeitig: Streams, komplette Durchläufe, „Ende erklärt“-Videos und Memes über Wochen. Testmuster gehen außerdem schon vor dem Release an die Presse, deshalb konnten Story-Details auch früher auftauchen.</p><p>Wer nur „GTA“ stummschaltet, verliert auch Trailer, News und alle anderen GTA-Spiele. Nimm die Kernliste unten und heb den strengen Modus für die ersten Wochen nach dem Release auf.</p>",
+      "why": "<p>Das Spiel ist am {D0} erschienen. Nach so einem Release spielt das ganze Internet gleichzeitig: Streams, komplette Durchläufe, „Ende erklärt“-Videos und Memes über Wochen. Testmuster gehen außerdem schon vor dem Release an die Presse, deshalb konnten Story-Details auch früher auftauchen.</p><p>Wer nur „GTA“ stummschaltet, verliert auch Trailer, News und alle anderen GTA-Spiele.</p>",
       "unknown": "Figuren und Missionen, die kein Trailer gezeigt hat.",
       "demo": "GTA 6 Ende erklärt: die letzte Mission",
       "cover_line": "Das Ende",
@@ -512,7 +516,7 @@
         ],
         [
           "Welche Wörter sollte ich für GTA 6 stummschalten?",
-          "Den Spielnamen in beiden Schreibweisen (GTA 6 und GTA VI) zusammen mit Story-Wörtern wie Ende, Leak, Twist und wer stirbt. Nur den Namen stummzuschalten blendet auch harmlose News aus."
+          "{WORDS}"
         ],
         [
           "Gibt es eine Erweiterung, die GTA-6-Spoiler blockiert?",
@@ -529,7 +533,7 @@
       "keep_val": "PC : des mois",
       "lead": "Disponible sur PS5 et Xbox Series X|S, sans date PC pour l'instant. La plupart des spoilers passent par les miniatures YouTube et les titres Reddit, où rien ne se masque. Voici ce qui marche.",
       "why_h": "Pourquoi les spoilers de GTA 6 sont difficiles à éviter",
-      "why": "<p>Le jeu est sorti le {D0}. Après une sortie pareille, tout internet joue en même temps : streams, parties complètes, vidéos « fin expliquée » et mèmes pendant des semaines. Les copies presse arrivent aussi avant la sortie, donc une partie de l'histoire a pu fuiter plus tôt.</p><p>Masquer simplement « GTA » cache aussi les bandes-annonces, l'actu et tous les autres GTA. Prenez la liste principale ci-dessous et gardez le mode strict pour les premières semaines après la sortie.</p>",
+      "why": "<p>Le jeu est sorti le {D0}. Après une sortie pareille, tout internet joue en même temps : streams, parties complètes, vidéos « fin expliquée » et mèmes pendant des semaines. Les copies presse arrivent aussi avant la sortie, donc une partie de l'histoire a pu fuiter plus tôt.</p><p>Masquer simplement « GTA » cache aussi les bandes-annonces, l'actu et tous les autres GTA.</p>",
       "unknown": "Personnages et missions qu'aucune bande-annonce n'a montrés.",
       "demo": "Fin de GTA 6 expliquée : la dernière mission",
       "cover_line": "La fin",
@@ -562,7 +566,7 @@
         ],
         [
           "Quels mots masquer pour GTA 6 ?",
-          "Le nom du jeu dans les deux graphies (GTA 6 et GTA VI) avec des mots d'histoire comme fin, fuite, twist et qui meurt. Masquer seulement le nom cache aussi l'actu inoffensive."
+          "{WORDS}"
         ],
         [
           "Existe-t-il une extension qui bloque les spoilers de GTA 6 ?",
@@ -579,7 +583,7 @@
       "keep_val": "PC: meses",
       "lead": "Ya a la venta en PS5 y Xbox Series X|S, todavía sin fecha para PC. La mayoría de spoilers llegan por miniaturas de YouTube y títulos de Reddit, donde no se puede silenciar nada. Esto funciona.",
       "why_h": "Por qué es difícil esquivar los spoilers de GTA 6",
-      "why": "<p>El juego salió el {D0}. Tras un lanzamiento así, todo internet juega a la vez: directos, partidas completas, vídeos de «final explicado» y memes durante semanas. Además, la prensa recibe copias para reseñas antes del lanzamiento, así que parte de la historia pudo circular antes.</p><p>Silenciar solo «GTA» también oculta tráileres, noticias y cualquier otro GTA. Usa la lista principal de abajo y deja el modo estricto para las primeras semanas tras el lanzamiento.</p>",
+      "why": "<p>El juego salió el {D0}. Tras un lanzamiento así, todo internet juega a la vez: directos, partidas completas, vídeos de «final explicado» y memes durante semanas. Además, la prensa recibe copias para reseñas antes del lanzamiento, así que parte de la historia pudo circular antes.</p><p>Silenciar solo «GTA» también oculta tráileres, noticias y cualquier otro GTA.</p>",
       "unknown": "Personajes y misiones que ningún tráiler mostró.",
       "demo": "Final de GTA 6 explicado: la última misión",
       "cover_line": "El final",
@@ -612,7 +616,7 @@
         ],
         [
           "¿Qué palabras silencio para GTA 6?",
-          "El nombre del juego en sus dos grafías (GTA 6 y GTA VI) junto con palabras de la historia como final, filtración, giro y quién muere. Silenciar solo el nombre también oculta noticias inofensivas."
+          "{WORDS}"
         ],
         [
           "¿Hay alguna extensión que bloquee spoilers de GTA 6?",
@@ -629,7 +633,7 @@
       "keep_val": "PC: mesi",
       "lead": "È uscito su PS5 e Xbox Series X|S, ancora senza data per PC. Quasi tutti gli spoiler arrivano da miniature di YouTube e titoli su Reddit, dove non si può silenziare nulla. Ecco cosa funziona.",
       "why_h": "Perché è difficile evitare gli spoiler di GTA 6",
-      "why": "<p>Il gioco è uscito il {D0}. Dopo un lancio così gioca tutto internet insieme: live, partite complete, video «finale spiegato» e meme per settimane. Le copie per le recensioni arrivano alla stampa prima del lancio, quindi parte della trama può essere circolata prima.</p><p>Silenziare solo «GTA» nasconde anche trailer, notizie e ogni altro GTA. Usa la lista principale qui sotto e tieni la modalità rigida per le prime settimane dopo l'uscita.</p>",
+      "why": "<p>Il gioco è uscito il {D0}. Dopo un lancio così gioca tutto internet insieme: live, partite complete, video «finale spiegato» e meme per settimane. Le copie per le recensioni arrivano alla stampa prima del lancio, quindi parte della trama può essere circolata prima.</p><p>Silenziare solo «GTA» nasconde anche trailer, notizie e ogni altro GTA.</p>",
       "unknown": "Personaggi e missioni che nessun trailer ha mostrato.",
       "demo": "Finale di GTA 6 spiegato: l'ultima missione",
       "cover_line": "Il finale",
@@ -662,7 +666,7 @@
         ],
         [
           "Quali parole silenziare per GTA 6?",
-          "Il nome del gioco in entrambe le grafie (GTA 6 e GTA VI) insieme a parole di trama come finale, leak, colpo di scena e chi muore. Silenziare solo il nome nasconde anche notizie innocue."
+          "{WORDS}"
         ],
         [
           "Esiste un'estensione che blocca gli spoiler di GTA 6?",
@@ -679,7 +683,7 @@
       "keep_val": "PC: meses",
       "lead": "Já saiu para PS5 e Xbox Series X|S, ainda sem data para PC. A maioria dos spoilers chega por miniaturas do YouTube e títulos no Reddit, onde nada pode ser silenciado. Veja o que funciona.",
       "why_h": "Por que é difícil fugir dos spoilers de GTA 6",
-      "why": "<p>O jogo saiu em {D0}. Depois de um lançamento assim, a internet inteira joga ao mesmo tempo: lives, partidas completas, vídeos de «final explicado» e memes por semanas. A imprensa também recebe cópias para análise antes do lançamento, então parte da história pode ter vazado antes.</p><p>Silenciar só «GTA» também esconde trailers, notícias e qualquer outro GTA. Use a lista principal abaixo e deixe o modo rígido para as primeiras semanas após o lançamento.</p>",
+      "why": "<p>O jogo saiu em {D0}. Depois de um lançamento assim, a internet inteira joga ao mesmo tempo: lives, partidas completas, vídeos de «final explicado» e memes por semanas. A imprensa também recebe cópias para análise antes do lançamento, então parte da história pode ter vazado antes.</p><p>Silenciar só «GTA» também esconde trailers, notícias e qualquer outro GTA.</p>",
       "unknown": "Personagens e missões que nenhum trailer mostrou.",
       "demo": "Final de GTA 6 explicado: a última missão",
       "cover_line": "O final",
@@ -712,7 +716,7 @@
         ],
         [
           "Quais palavras silenciar para GTA 6?",
-          "O nome do jogo nas duas grafias (GTA 6 e GTA VI) junto com palavras da história como final, vazamento, reviravolta e quem morre. Silenciar só o nome também esconde notícias inofensivas."
+          "{WORDS}"
         ],
         [
           "Existe extensão que bloqueia spoilers de GTA 6?",
@@ -729,7 +733,7 @@
       "keep_val": "PC: aylar",
       "lead": "PS5 ve Xbox Series X|S için çıktı, PC tarihi henüz yok. Spoilerların çoğu YouTube küçük resimleri ve Reddit başlıklarından geliyor, oralarda hiçbir şey susturulamıyor. İşe yarayanlar:",
       "why_h": "GTA 6 spoilerlarından kaçmak neden zor",
-      "why": "<p>Oyun {D0} tarihinde çıktı. Böyle bir çıkıştan sonra bütün internet aynı anda oynar: yayınlar, tam oynanışlar, «son açıklandı» videoları ve haftalarca mimler. İnceleme kopyaları da çıkıştan önce basına ulaşır, bu yüzden hikâyenin bir kısmı daha önce de dolaşmış olabilir.</p><p>Sadece «GTA» kelimesini susturmak fragmanları, haberleri ve diğer tüm GTA oyunlarını da gizler. Aşağıdaki temel listeyi kullanın, katı modu çıkıştan sonraki ilk haftalara bırakın.</p>",
+      "why": "<p>Oyun {D0} tarihinde çıktı. Böyle bir çıkıştan sonra bütün internet aynı anda oynar: yayınlar, tam oynanışlar, «son açıklandı» videoları ve haftalarca mimler. İnceleme kopyaları da çıkıştan önce basına ulaşır, bu yüzden hikâyenin bir kısmı daha önce de dolaşmış olabilir.</p>",
       "unknown": "Fragmanlarda hiç görünmeyen karakterler ve görevler.",
       "demo": "GTA 6 sonu açıklandı: son görev",
       "cover_line": "Son",
@@ -762,7 +766,7 @@
         ],
         [
           "GTA 6 için hangi kelimeleri susturmalıyım?",
-          "Oyunun adını iki yazımıyla (GTA 6 ve GTA VI) son, sızıntı, sürpriz ve kim ölüyor gibi hikâye kelimeleriyle birlikte. Sadece adı susturmak zararsız haberleri de gizler."
+          "{WORDS}"
         ],
         [
           "GTA 6 spoilerlarını engelleyen bir eklenti var mı?",
@@ -779,7 +783,7 @@
       "keep_val": "PC：数か月",
       "lead": "PS5 と Xbox Series X|S で発売済み、PC版の日付はまだありません。ネタバレの多くは YouTube のサムネイルと Reddit のタイトルから来ますが、そこではミュートできません。効く対策をまとめました。",
       "why_h": "GTA 6 のネタバレを避けにくい理由",
-      "why": "<p>ゲームは{D0}に発売されました。これだけの大型タイトルでは、ネット全体が一斉にプレイします。配信、通しプレイ、「結末解説」動画、ミームが何週間も続きます。レビュー用コピーは発売前にメディアへ届くため、ストーリーの一部はそれより前に出回った可能性もあります。</p><p>「GTA」だけをミュートすると、トレーラーやニュース、ほかの GTA シリーズまで消えます。下の基本リストを使い、厳しいモードは発売後の数週間だけにしましょう。</p>",
+      "why": "<p>ゲームは{D0}に発売されました。これだけの大型タイトルでは、ネット全体が一斉にプレイします。配信、通しプレイ、「結末解説」動画、ミームが何週間も続きます。レビュー用コピーは発売前にメディアへ届くため、ストーリーの一部はそれより前に出回った可能性もあります。</p><p>「GTA」だけをミュートすると、トレーラーやニュース、ほかの GTA シリーズまで消えます。</p>",
       "unknown": "トレーラーに一度も出ていないキャラクターやミッション。",
       "demo": "GTA 6 結末解説：最後のミッション",
       "cover_line": "結末",
@@ -812,7 +816,7 @@
         ],
         [
           "GTA 6 でミュートすべきワードは？",
-          "ゲーム名の両方の表記（GTA 6 と GTA VI）に、結末、リーク、どんでん返し、誰が死ぬ、などのストーリー語を組み合わせます。名前だけをミュートすると無害なニュースも消えます。"
+          "{WORDS}"
         ],
         [
           "GTA 6 のネタバレをブロックする拡張機能はある？",
@@ -829,7 +833,7 @@
       "keep_val": "PC: 몇 달",
       "lead": "PS5와 Xbox Series X|S로 출시되었고 PC 날짜는 아직 없습니다. 스포일러 대부분은 뮤트가 안 되는 YouTube 썸네일과 Reddit 제목으로 들어옵니다. 효과 있는 방법을 정리했습니다.",
       "why_h": "GTA 6 스포일러를 피하기 어려운 이유",
-      "why": "<p>게임은 {D0}에 출시되었습니다. 이런 대작은 출시 후 인터넷 전체가 동시에 플레이합니다. 방송, 전체 플레이, \"결말 해석\" 영상, 밈이 몇 주씩 이어집니다. 리뷰용 사본은 출시 전에 언론에 전달되므로 스토리 일부가 그 전에 퍼졌을 수도 있습니다.</p><p>\"GTA\"만 뮤트하면 트레일러, 뉴스, 다른 GTA 시리즈까지 사라집니다. 아래 기본 목록을 쓰고 엄격 모드는 출시 후 몇 주간만 켜 두세요.</p>",
+      "why": "<p>게임은 {D0}에 출시되었습니다. 이런 대작은 출시 후 인터넷 전체가 동시에 플레이합니다. 방송, 전체 플레이, \"결말 해석\" 영상, 밈이 몇 주씩 이어집니다. 리뷰용 사본은 출시 전에 언론에 전달되므로 스토리 일부가 그 전에 퍼졌을 수도 있습니다.</p><p>\"GTA\"만 뮤트하면 트레일러, 뉴스, 다른 GTA 시리즈까지 사라집니다.</p>",
       "unknown": "트레일러에 한 번도 나오지 않은 캐릭터와 미션.",
       "demo": "GTA 6 결말 해석: 마지막 미션",
       "cover_line": "결말",
@@ -862,7 +866,7 @@
         ],
         [
           "GTA 6는 어떤 단어를 뮤트해야 하나요?",
-          "게임 이름의 두 표기(GTA 6, GTA VI)에 결말, 유출, 반전, 누가 죽는지 같은 스토리 단어를 더하세요. 이름만 뮤트하면 무해한 뉴스도 사라집니다."
+          "{WORDS}"
         ],
         [
           "GTA 6 스포일러를 막는 확장 프로그램이 있나요?",
@@ -879,7 +883,7 @@
       "keep_val": "PC：几个月",
       "lead": "已登陆 PS5 和 Xbox Series X|S，PC 版还没有日期。大多数剧透来自 YouTube 缩略图和 Reddit 标题，而这两处都无法屏蔽关键词。下面是有效的办法。",
       "why_h": "为什么 GTA 6 剧透很难躲",
-      "why": "<p>游戏已于{D0}发售。这样的大作发售后，全网同时开玩：直播、通关视频、“结局解析”视频和梗图会持续好几周。评测版在发售前就会到媒体手里，所以部分剧情可能更早就流出了。</p><p>只屏蔽“GTA”会连预告、新闻和其他 GTA 作品一起挡掉。使用下面的基础列表，严格模式留到发售后的头几周再开。</p>",
+      "why": "<p>游戏已于{D0}发售。这样的大作发售后，全网同时开玩：直播、通关视频、“结局解析”视频和梗图会持续好几周。评测版在发售前就会到媒体手里，所以部分剧情可能更早就流出了。</p>",
       "unknown": "预告里从未出现过的角色和任务。",
       "demo": "GTA 6 结局解析：最后一个任务",
       "cover_line": "结局",
@@ -912,7 +916,7 @@
         ],
         [
           "GTA 6 应该屏蔽哪些词？",
-          "游戏名的两种写法（GTA 6 和 GTA VI），再加上结局、泄露、反转、谁死了等剧情词。只屏蔽名字也会挡掉无害的新闻。"
+          "{WORDS}"
         ],
         [
           "有没有屏蔽 GTA 6 剧透的扩展？",
@@ -981,7 +985,12 @@
     "kind": "game",
     "keep_old": true
   },
-  "changelog": [],
+  "changelog": [
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
+    }
+  ],
   "intel": {
     "checked": "2026-12-10",
     "facts": [

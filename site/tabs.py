@@ -98,7 +98,7 @@ def restructure(main_html, t, lang, M, S_fmt=None, deep=None):
                  credits.group(0) if credits else '', dates,
                  (f'<details class="ms-more"><summary>{E(g("src_h"))}</summary>{src.group(0)}</details>' if src else '')]
     panes = [('now', g('tab_now'), ''.join(now_parts)),
-             ('words', g('tab_words'), where.group(0) + words.group(0))]
+             ('words', g('tab_words'), words.group(0) + where.group(0))]   # 02.01.2027: сначала что скрыть, потом куда вставить
     if st: panes.append(('streamers', g('tab_streamers'), st.group(0)))
     panes.append(('faq', g('tab_faq'), (faq.group(0) if faq else '') + '<div class="ms-read">' + read_rest + '</div>'))
     if deep:                                            # 02.01.2027: глубокая страница

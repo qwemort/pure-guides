@@ -29,17 +29,19 @@
   "wikidata": "Q113110865",
   "checked": "2026-11-21",
   "published": "2026-11-19",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "shangri-la frontier",
-        "shangri la frontier",
+        "sunraku",
+        "shangrilafrontier"
+      ],
+      "aka": [
         "shangri-la frontier season 3",
         "shanfro"
       ],
       "balanced": [
-        "sunraku",
         "oikatzo",
         "arthur pencilgon",
         "emul"
@@ -47,10 +49,8 @@
     },
     "de": {
       "basic": [
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shangri-la frontier season 3",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "sunraku",
@@ -61,10 +61,8 @@
     },
     "es": {
       "basic": [
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shangri-la frontier season 3",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "sunraku",
@@ -75,10 +73,8 @@
     },
     "fr": {
       "basic": [
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shangri-la frontier season 3",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "sunraku",
@@ -89,10 +85,8 @@
     },
     "it": {
       "basic": [
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shangri-la frontier season 3",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "sunraku",
@@ -104,9 +98,8 @@
     "ja": {
       "basic": [
         "シャングリラ・フロンティア",
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "サンラク",
@@ -118,9 +111,8 @@
     "ko": {
       "basic": [
         "샹그릴라 프론티어",
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "산라쿠",
@@ -131,10 +123,8 @@
     },
     "pl": {
       "basic": [
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shangri-la frontier season 3",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "sunraku",
@@ -145,10 +135,8 @@
     },
     "pt-BR": {
       "basic": [
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shangri-la frontier season 3",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "sunraku",
@@ -160,9 +148,8 @@
     "ru": {
       "basic": [
         "рубеж шангри-ла",
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "санраку",
@@ -173,10 +160,8 @@
     },
     "tr": {
       "basic": [
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shangri-la frontier season 3",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "sunraku",
@@ -188,9 +173,8 @@
     "uk": {
       "basic": [
         "рубіж шангрі-ла",
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "санраку",
@@ -202,9 +186,8 @@
     "zh-CN": {
       "basic": [
         "香格里拉·开拓异境",
-        "shangri-la frontier",
-        "shangri la frontier",
-        "shanfro"
+        "shanfro",
+        "shangrilafrontier"
       ],
       "balanced": [
         "桑拉克",
@@ -222,14 +205,14 @@
       "desc": "Shangri-La Frontier is based on a long web novel and manga that are ahead of the anime. Words to mute on X, TikTok, Threads and Instagram.",
       "lead": "The anime adapts a web novel by Katarina and its manga, and both are far ahead of what the show has covered.",
       "why_h": "The game has more bosses than the anime has shown",
-      "why": "<p>The story is built around unique monsters and the secrets of the game world, and readers know which ones fall and what is behind them. Boss reveals are shared as panels.</p><p>Mute the title with Sunraku and words like manga, web novel and boss.</p>"
+      "why": "<p>The story is built around unique monsters and the secrets of the game world, and readers know which ones fall and what is behind them. Boss reveals are shared as panels.</p>"
     },
     "ru": {
       "name": "Рубеж Шангри-Ла",
       "desc": "«Рубеж Шангри-Ла» основан на длинной веб-новелле и манге, которые впереди аниме. Слова для мьюта в X, TikTok, Threads и Instagram.",
       "lead": "Аниме экранизирует веб-новеллу Катарины и мангу по ней, и обе далеко впереди того, что показал сериал.",
       "why_h": "В игре больше боссов, чем показало аниме",
-      "why": "<p>История построена вокруг уникальных монстров и секретов игрового мира, и читатели знают, кто из них падёт и что за ними стоит. Раскрытия боссов разлетаются страницами манги.</p><p>Мьють название вместе с «Санраку» и словами «манга», «веб-новелла» и «босс».</p>"
+      "why": "<p>История построена вокруг уникальных монстров и секретов игрового мира, и читатели знают, кто из них падёт и что за ними стоит. Раскрытия боссов разлетаются страницами манги.</p>"
     },
     "uk": {
       "name": "Рубіж Шангрі-Ла"
@@ -239,7 +222,7 @@
       "desc": "Shangri-La Frontier opiera się na długiej web powieści i mandze, które są przed anime. Słowa do wyciszenia na X, TikToku, Threads i Instagramie.",
       "lead": "Anime adaptuje web powieść Katariny i mangę na jej podstawie, a obie są daleko przed serialem.",
       "why_h": "Gra ma więcej bossów, niż pokazało anime",
-      "why": "<p>Historia kręci się wokół unikalnych potworów i sekretów świata gry, a czytelnicy wiedzą, które padną i co się za nimi kryje. Odkrycia bossów krążą jako strony mangi.</p><p>Wycisz tytuł razem z Sunraku i słowami manga, web powieść i boss.</p>"
+      "why": "<p>Historia kręci się wokół unikalnych potworów i sekretów świata gry, a czytelnicy wiedzą, które padną i co się za nimi kryje. Odkrycia bossów krążą jako strony mangi.</p>"
     },
     "de": {
       "name": "Shangri-La Frontier"
@@ -258,7 +241,7 @@
       "desc": "Shangri-La Frontier é baseado numa web novel longa e num mangá que estão à frente do anime. Palavras para silenciar no X, TikTok, Threads e Instagram.",
       "lead": "O anime adapta uma web novel de Katarina e o mangá dela, e os dois estão muito à frente do que a série mostrou.",
       "why_h": "O jogo tem mais chefes do que o anime mostrou",
-      "why": "<p>A história gira em torno de monstros únicos e dos segredos do mundo do jogo, e os leitores sabem quais caem e o que existe por trás deles. As revelações de chefes circulam como páginas do mangá.</p><p>Silencie o título com Sunraku e palavras como mangá, web novel e chefe.</p>"
+      "why": "<p>A história gira em torno de monstros únicos e dos segredos do mundo do jogo, e os leitores sabem quais caem e o que existe por trás deles. As revelações de chefes circulam como páginas do mangá.</p>"
     },
     "tr": {
       "name": "Shangri-La Frontier"
@@ -324,6 +307,10 @@
     {
       "date": "2026-11-21",
       "what": "свой текст (lead, why, desc) на en/ru/pl/pt-BR"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "intel": {

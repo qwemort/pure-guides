@@ -33,51 +33,38 @@
   "wikidata": "Q131436081",
   "checked": "2026-12-20",
   "published": "2026-12-20",
-  "modified": "2026-12-20",
+  "modified": "2027-01-02",
   "words": {
     "en": {
       "basic": [
         "stranger than heaven",
-        "stranger than heaven spoilers",
-        "stranger than heaven ending",
-        "stranger than heaven leak"
+        "stranger than heaven's",
+        "strangerthanheaven"
       ],
       "balanced": []
     },
     "pt-BR": {
       "basic": [
-        "stranger than heaven",
-        "stranger than heaven spoilers",
-        "stranger than heaven final",
-        "stranger than heaven vazamento"
+        "stranger than heaven"
       ],
       "balanced": []
     },
     "pl": {
       "basic": [
-        "stranger than heaven",
-        "stranger than heaven spoilery",
-        "stranger than heaven zakończenie",
-        "stranger than heaven przeciek"
+        "stranger than heaven"
       ],
       "balanced": []
     },
     "ru": {
       "basic": [
         "страннее чем рай",
-        "stranger than heaven",
-        "страннее чем рай спойлеры",
-        "страннее чем рай концовка",
-        "страннее чем рай слив"
+        "stranger than heaven"
       ],
       "balanced": []
     },
     "uk": {
       "basic": [
-        "stranger than heaven",
-        "stranger than heaven спойлери",
-        "stranger than heaven кінцівка",
-        "stranger than heaven злив"
+        "stranger than heaven"
       ],
       "balanced": []
     }
@@ -90,35 +77,35 @@
       "desc": "Stranger Than Heaven comes out on {D} on PS5, Xbox Series X|S and PC. Spoilers leak through early streams and datamining.",
       "lead": "Ryu ga Gotoku Studio's game launches in January 2027, and early access players, livestreams, and game files will put major plot points online before the official release.",
       "why_h": "Streams and datamining leak details",
-      "why": "<p>Big story games face leaks from early review copies, streams, and files on the Microsoft Store and Steam. People post final boss fights and story outcomes on YouTube and Reddit right away.</p><p>Mute the full title together with words like spoilers, ending, and leak. Stranger Than Heaven uses common words, so do not mute the bare title to avoid hiding unrelated posts.</p>"
+      "why": "<p>Big story games face leaks from early review copies, streams, and files on the Microsoft Store and Steam. People post final boss fights and story outcomes on YouTube and Reddit right away.</p>"
     },
     "pt-BR": {
       "name": "Stranger Than Heaven",
       "desc": "Stranger Than Heaven será lançado em {D} para PS5, Xbox Series X|S e PC. Spoilers vazam através de transmissões antecipadas e mineração de dados.",
       "lead": "O jogo do Ryu ga Gotoku Studio chega em janeiro de 2027, e jogadores com acesso antecipado, transmissões ao vivo e arquivos do jogo colocarão pontos importantes da trama na internet antes do lançamento oficial.",
       "why_h": "Transmissões e mineração de dados vazam detalhes",
-      "why": "<p>Jogos com grandes histórias enfrentam vazamentos de cópias antecipadas para análise, transmissões e arquivos na Microsoft Store e Steam. As pessoas publicam lutas contra chefes finais e desfechos da história no YouTube e Reddit imediatamente.</p><p>Silencie o título completo junto com palavras como spoilers, final e vazamento. Stranger Than Heaven usa palavras comuns, então não silencie apenas o título para evitar ocultar publicações não relacionadas.</p>"
+      "why": "<p>Jogos com grandes histórias enfrentam vazamentos de cópias antecipadas para análise, transmissões e arquivos na Microsoft Store e Steam. As pessoas publicam lutas contra chefes finais e desfechos da história no YouTube e Reddit imediatamente.</p>"
     },
     "pl": {
       "name": "Stranger Than Heaven",
       "desc": "Stranger Than Heaven ukazuje się {D} na PS5, Xbox Series X|S i PC. Spoilery wyciekają poprzez wczesne transmisje i datamining.",
       "lead": "Gra od Ryu ga Gotoku Studio debiutuje w styczniu 2027 roku, a gracze z wczesnego dostępu, transmisje na żywo oraz pliki gry umieszczają główne wątki fabularne w sieci przed oficjalną premierą.",
       "why_h": "Transmisje i datamining ujawniają szczegóły",
-      "why": "<p>Gry o rozbudowanej fabule mierzą się z wyciekami z wczesnych kopii recenzenckich, transmisji oraz plików w sklepach Microsoft Store i Steam. Ludzie od razu publikują walki z ostatecznym bossem i zakończenia fabularne na YouTube i Reddit.</p><p>Wycisz pełny tytuł razem ze słowami takimi jak spoilery, zakończenie i wyciek. Tytuł Stranger Than Heaven składa się z powszechnych słów, dlatego nie wyciszaj samego tytułu, aby uniknąć ukrywania niepowiązanych postów.</p>"
+      "why": "<p>Gry o rozbudowanej fabule mierzą się z wyciekami z wczesnych kopii recenzenckich, transmisji oraz plików w sklepach Microsoft Store i Steam. Ludzie od razu publikują walki z ostatecznym bossem i zakończenia fabularne na YouTube i Reddit.</p>"
     },
     "ru": {
       "name": "Страннее, чем рай",
       "desc": "Игра Страннее, чем рай выходит {D} на PS5, Xbox Series X|S и ПК. Спойлеры утекают через ранние стримы и датамайнинг.",
       "lead": "Игра от Ryu ga Gotoku Studio выходит в январе 2027 года, а игроки с ранним доступом, прямые трансляции и файлы игры выложат в сеть главные сюжетные повороты еще до официального релиза.",
       "why_h": "Стримы и датамайнинг сливают детали",
-      "why": "<p>Крупные сюжетные игры сталкиваются с утечками из ранних копий для обзоров, стримов и файлов в Microsoft Store и Steam. Люди сразу публикуют битвы с финальными боссами и развязку сюжета на YouTube и Reddit.</p><p>Скрывай полное название вместе со словами вроде спойлеры, концовка и слив. Страннее, чем рай использует обычные слова, поэтому не глуши голое название, чтобы не скрыть несвязанные посты.</p>"
+      "why": "<p>Крупные сюжетные игры сталкиваются с утечками из ранних копий для обзоров, стримов и файлов в Microsoft Store и Steam. Люди сразу публикуют битвы с финальными боссами и развязку сюжета на YouTube и Reddit.</p>"
     },
     "uk": {
       "name": "Stranger Than Heaven",
       "desc": "Stranger Than Heaven виходить {D} на PS5, Xbox Series X|S і ПК. Спойлери з’являються через ранні стріми та датамайнінг.",
       "lead": "Гра від Ryu ga Gotoku Studio виходить у січні 2027 року, а гравці з раннім доступом, прямі трансляції та файли гри викладуть головні сюжетні моменти в мережу ще до офіційної прем’єри.",
       "why_h": "Стріми та датамайнінг призводять до зливів",
-      "why": "<p>Великі сюжетні ігри стикаються зі зливами через ранні копії для оглядів, стріми та файли в Microsoft Store і Steam. Люди одразу публікують битви з фінальними босами та розв’язки сюжету на YouTube і Reddit.</p><p>Заглуши повну назву разом зі словами на кшталт спойлери, кінцівка та злив. Stranger Than Heaven використовує звичайні слова, тому не глуши саму назву, щоб не приховати пости, які не стосуються гри.</p>"
+      "why": "<p>Великі сюжетні ігри стикаються зі зливами через ранні копії для оглядів, стріми та файли в Microsoft Store і Steam. Люди одразу публікують битви з фінальними босами та розв’язки сюжету на YouTube і Reddit.</p>"
     }
   },
   "old_urls": {},
@@ -129,6 +116,10 @@
     {
       "date": "2026-12-20",
       "what": "добавлен роботом новых тайтлов (new-titles.mjs)"
+    },
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
     }
   ],
   "run": {

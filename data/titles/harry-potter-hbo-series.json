@@ -32,8 +32,8 @@
   "words": {
     "en": {
       "basic": [
-        "harry potter episode",
         "philosopher's stone",
+        "harry potter episode",
         "harry potter hbo",
         "hbo harry potter",
         "new harry potter",
@@ -42,6 +42,9 @@
         "hbo's harry potter",
         "harry potter season",
         "harry potter 2026"
+      ],
+      "wide": [
+        "harry potter"
       ],
       "balanced": [
         "hermione",
@@ -301,7 +304,7 @@
         ],
         [
           "Which words should I mute?",
-          "The series name with words like episode, ending, spoilers and book vs show. Muting only \"Harry Potter\" also hides the films."
+          "{WORDS}"
         ],
         [
           "Can I mute words on YouTube?",
@@ -336,7 +339,7 @@
         ],
         [
           "Какие слова скрыть?",
-          "Название сериала вместе со словами серия, концовка, спойлеры, книга и сериал. Если скрыть только «Гарри Поттер», пропадут и фильмы."
+          "{WORDS}"
         ],
         [
           "Можно ли скрыть слова на YouTube?",
@@ -371,7 +374,7 @@
         ],
         [
           "Які слова приховати?",
-          "Назву серіалу разом зі словами серія, фінал, спойлери, книжка і серіал. Якщо приховати лише «Гаррі Поттер», зникнуть і фільми."
+          "{WORDS}"
         ],
         [
           "Чи можна приховати слова на YouTube?",
@@ -406,7 +409,7 @@
         ],
         [
           "Jakie słowa wyciszyć?",
-          "Nazwę serialu razem ze słowami odcinek, zakończenie, spoilery, książka a serial. Samo „Harry Potter” ukryje też filmy."
+          "{WORDS}"
         ],
         [
           "Czy da się wyciszyć słowa na YouTube?",
@@ -437,7 +440,7 @@
         ],
         [
           "Welche Wörter sollte ich stummschalten?",
-          "Den Seriennamen mit Wörtern wie Folge, Ende, Spoiler und Buch gegen Serie. Nur „Harry Potter“ blendet auch die Filme aus."
+          "{WORDS}"
         ],
         [
           "Kann ich auf YouTube Wörter stummschalten?",
@@ -472,7 +475,7 @@
         ],
         [
           "Quels mots masquer ?",
-          "Le nom de la série avec des mots comme épisode, fin, spoilers et livre contre série. Masquer seulement « Harry Potter » cache aussi les films."
+          "{WORDS}"
         ],
         [
           "Peut-on masquer des mots sur YouTube ?",
@@ -507,7 +510,7 @@
         ],
         [
           "¿Qué palabras silencio?",
-          "El nombre de la serie con palabras como episodio, final, spoilers y libro vs serie. Silenciar solo «Harry Potter» también oculta las películas."
+          "{WORDS}"
         ],
         [
           "¿Puedo silenciar palabras en YouTube?",
@@ -538,7 +541,7 @@
         ],
         [
           "Quali parole silenziare?",
-          "Il nome della serie con parole come episodio, finale, spoiler e libro contro serie. Silenziare solo «Harry Potter» nasconde anche i film."
+          "{WORDS}"
         ],
         [
           "Posso silenziare parole su YouTube?",
@@ -573,7 +576,7 @@
         ],
         [
           "Quais palavras silenciar?",
-          "O nome da série com palavras como episódio, final, spoiler e livro vs série. Silenciar só «Harry Potter» esconde também os filmes."
+          "{WORDS}"
         ],
         [
           "Dá para silenciar palavras no YouTube?",
@@ -604,7 +607,7 @@
         ],
         [
           "Hangi kelimeleri susturmalıyım?",
-          "Dizinin adını bölüm, son, spoiler ve kitap mı dizi mi gibi kelimelerle birlikte. Sadece «Harry Potter»ı susturmak filmleri de gizler."
+          "{WORDS}"
         ],
         [
           "YouTube'da kelime susturabilir miyim?",
@@ -635,7 +638,7 @@
         ],
         [
           "どのワードをミュートすべき？",
-          "ドラマのタイトルに、第何話、結末、ネタバレ、原作との違い、などを組み合わせます。「ハリー・ポッター」だけだと映画も消えます。"
+          "{WORDS}"
         ],
         [
           "YouTube でワードをミュートできる？",
@@ -666,7 +669,7 @@
         ],
         [
           "어떤 단어를 뮤트해야 하나요?",
-          "드라마 제목에 회차, 결말, 스포일러, 원작 vs 드라마 같은 단어를 더하세요. \"해리 포터\"만 뮤트하면 영화도 사라집니다."
+          "{WORDS}"
         ],
         [
           "YouTube에서 단어를 뮤트할 수 있나요?",
@@ -697,7 +700,7 @@
         ],
         [
           "应该屏蔽哪些词？",
-          "剧名，加上第几集、结局、剧透、原著对比剧集等词。只屏蔽“哈利·波特”也会挡掉电影。"
+          "{WORDS}"
         ],
         [
           "YouTube 能屏蔽关键词吗？",
@@ -753,7 +756,12 @@
     "page": "avoid-harry-potter-hbo-series-spoilers",
     "kind": "show"
   },
-  "changelog": [],
+  "changelog": [
+    {
+      "date": "2027-01-02",
+      "what": "списки слов проверены на живых заголовках, советы «название + ending» убраны"
+    }
+  ],
   "intel": {
     "checked": "2026-12-31",
     "facts": [

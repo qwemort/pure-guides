@@ -395,7 +395,7 @@ def home_page(lang, s, Hs, live, cards, today, titles):
     index = []
     for c, t in zip(cards, live):
         al = set(t['names'].values()) | {t['slug'].replace('-', ' ')}
-        for w in t['words'].values(): al |= set(w.get('basic', []))
+        for w in t['words'].values(): al |= set(w.get('basic', []) + w.get('wide', []) + w.get('aka', []))
         index.append({'n': c['name'], 'a': sorted(al), 'u': c['href'], 'm': Hs[t['media'] + '_h'], 'd': titlepage.fmt(s, c['d'], False, True) if c['d'] else ''})
     home = lambda l: f'{prefix(l)}/'
     ctx = {**common(lang, C['wave0'], home), 'main_class': 'ms-home h22-home'}

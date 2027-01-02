@@ -239,7 +239,7 @@ HARD RULES (a program checks them; breaking one throws the text away):
 - desc: 120-190 characters, one or two plain sentences, like the examples.
 - lead: 25-45 words, why this title is risky, plain words.
 - why_h: a short heading, max 55 characters.
-- why: exactly two <p> paragraphs, 60-140 words total, only <p> and <em> tags. Say where spoilers usually appear for this type of title (source material if FACT SHEET lists one, press screenings and premieres for films, streams and datamining for games, weekly episodes and manga readers for anime), and one practical tip about muting: mute the full title together with words like ending, spoilers and leak; only if the title is a common word or shares a name with a franchise or a book, warn not to mute that bare word because it hides unrelated posts. Never suggest muting people's or companies' names.
+- why: exactly two <p> paragraphs, 60-140 words total, only <p> and <em> tags. Say where spoilers usually appear for this type of title (source material if FACT SHEET lists one, press screenings and premieres for films, streams and datamining for games, weekly episodes and manga readers for anime), and one practical tip about muting: mute the title itself. Never advise phrases like "title + ending" or "title + spoilers": our test on real titles shows they catch almost nothing. Only if the title is a common word or shares a name with a franchise or a book, warn not to mute that bare word because it hides unrelated posts. Never suggest muting people's or companies' names.
 - basic: 2-4 lowercase mute phrases, ONLY variants of the title name (with and without subtitle, number as digit, romaji if given). No character names, no words like "ending".
 - Style: short sentences, calm, honest ("lowers the risk", not "protects from everything"). No hype, no exclamation marks, no em dashes, no "Whether you're", no questions to the reader.`;
 
@@ -384,14 +384,12 @@ for (const c of ranked) {
   const page = await writePage(c, F, t);
   if (page.error) { skipped.push(`${c.name}: ${page.error}`); say(`  ✗ ${page.error}`); continue; }
   t.texts = page.texts;
-  // слова: название и его варианты + «название + спойлеры / концовка / слив» на языке страницы (имён героев до выхода не берём)
-  const VOC = loadJson(path.join(ROOT, 'data', 'vocab.json'), {}).vocab || {};
+  // слова: название и его варианты на языке страницы (имён героев до выхода не берём). Числа проверки: Actions → phrase-sample, tools/phrase-pick.mjs
   for (const l of SITE_LANGS) {
     const full = mute(t.names[l]);
     const short0 = mute(String(t.names[l]).split(/[:：–-]\s/)[0]);
     const short = short0.split(' ').length >= 2 || short0.length > 6 ? short0 : full;
-    const combos = [1, 2, 5].map((i) => (VOC[l] || VOC.en || [])[i]).filter(Boolean).map((v) => `${short} ${v}`);
-    t.words[l] = { basic: [...new Set([full, ...page.basic, ...combos])].filter(Boolean).slice(0, 8), balanced: [] };
+    t.words[l] = { basic: [...new Set([full, short, ...page.basic])].filter(Boolean).slice(0, 8), balanced: [] };   // 02.01.2027: без «название + ending»: на живых заголовках не ловит ничего
   }
   // B–E. строгая проверка целиком: статус, дубль, языки, слова (03.12, план Е.4)
   const sc = strictCheck({ c, t, catalog, anilistIds: ANILIST_IDS, classes: meta.classes, countries: meta.countries, today: TODAY, langs: SITE_LANGS });

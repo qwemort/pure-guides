@@ -16,6 +16,7 @@ import json
 from datetime import date
 
 import exports
+import tested
 
 MEDIA = {'games': 'Game', 'movies': 'Movie', 'tv': 'TV', 'anime': 'Anime'}
 CHAT_UNSAFE = {'spoiler', 'spoilers', 'ending', 'leak', 'twist'}
@@ -50,11 +51,11 @@ def data(titles, vocab, base, today=None):
         W = (t.get('words') or {}).get('en')
         if not W:
             continue
-        names = [w for w in dict.fromkeys(x.lower().strip() for x in W.get('basic', []) + W.get('balanced', []) if x and len(x.strip()) >= 3)]
+        names = [w for w in dict.fromkeys(x.lower().strip() for x in tested.names(W, t['names'].get('en')) if x and len(x.strip()) >= 3)]
         if not names:
             continue
         name = t['names'].get('en') or t['slug']
-        basic = [w.lower() for w in W.get('basic', [])][:3]
+        basic = [w.lower() for w in (W.get('wide') or []) + W.get('basic', []) if not w.endswith("'s")][:3]
         # одиночные «ending», «leak», «spoiler» в чате режут обычные фразы («stream ending», «no spoilers pls») — только сочетания
         spo = list(dict.fromkeys([v for v in vocab if v not in CHAT_UNSAFE] + [f'{n} ending' for n in basic] + [f'{n} spoiler*' for n in basic] + [f'{n} leak*' for n in basic]))
         allw = names

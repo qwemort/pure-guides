@@ -15,7 +15,6 @@ import forecast
 
 R = Path(__file__).resolve().parent.parent
 UI = json.loads((R / 'site/content/ui22.json').read_text(encoding='utf-8'))
-VOCAB = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']
 KIND = {'movies': 'film', 'games': 'game', 'anime': 'anime', 'tv': 'series'}
 ORDER = ['movies', 'tv', 'anime', 'games']   # порядок плашек «Films Series Anime Games»
 # событие-спойлер: первый показ где-либо. Какие типы и в каком окне вокруг главной даты.
@@ -144,13 +143,10 @@ def by_slug():
 def words(t, lang):
     """Слова для меню и кнопки Copy list: те же, что на странице тайтла (формы названия + словарь, затем строгие)."""
     ph = deep.phrases(t['slug'], lang)          # глубокая страница: проверенные фразы вместо сочетаний
-    if ph: return ph[:7], deep.both_marks(ph)
+    if ph: return ph[:7], deep.both_marks(ph), len(ph) - 7
     W = t['words'].get(lang) or t['words']['en']
-    voc = VOCAB.get(lang, VOCAB['en'])
-    forms = W['basic'][:3]
-    core = [f'{f} {w}' for f in forms for w in voc]
-    show = (W['basic'][:3] + W.get('balanced', [])[:4])[:7]
-    return show, W['basic'] + core
+    full = list(dict.fromkeys(W['basic'] + W.get('aka', [])))      # 02.01.2027: само название и написания, без «название + ending»
+    return W['basic'][:7], deep.both_marks(full), len(full) - len(W['basic'][:7])
 
 
 def menu(lang):
@@ -168,13 +164,11 @@ def menu(lang):
     bs = by_slug()
     near = sorted(rs, key=lambda r: (not (-21 <= (r['rel'] - TODAY).days <= 14), r['slug'] not in BIG, abs((r['rel'] - TODAY).days)))
     lists = []
-    more = '+ ' + ', '.join(VOCAB.get(lang, VOCAB['en'])[2:4]) + '…'
     for r in near[:4]:
-        show, full = words(bs[r['slug']], lang)
-        rest = len(deep.phrases(r['slug'], lang) or []) - len(show)      # у глубокой страницы только проверенные фразы, общих слов вроде «ending» в списке нет
+        show, full, rest = words(bs[r['slug']], lang)
         when = f"{r['nxt'][1]} · {f(r['nxt'][0])}" if r['nxt'] else l['out_d'].format(d=f(r['rel']))
         lists.append({'name': r['name'], 'href': r['href'], 'k': KIND[r['mk']], 'tag': u['tag'][r['mk']], 'when': when,
-                      'show': show, 'all_words': '\n'.join(dict.fromkeys(full)), 'more': f'+ {rest}' if rest > 0 else more})
+                      'show': show, 'all_words': '\n'.join(dict.fromkeys(full)), 'more': f'+ {rest}' if rest > 0 else ''})
     ev = spoiler_events(lang)
     wd = l['wd']
     days = []
@@ -188,7 +182,7 @@ def menu(lang):
         bd = TODAY + timedelta(days=days.index(busy))
         busy_t = u['busy'].format(d=f(bd), what=', '.join(e['name'] for e in ev[bd][:3]))
     live = [t for t in TITLES if LIVE(t, lang)]
-    _MENU[lang] = {'u': u, 'top': top, 'lists': lists, 'more': more, 'days': days, 'busy': busy_t, 'n_titles': len(live),
+    _MENU[lang] = {'u': u, 'top': top, 'lists': lists, 'days': days, 'busy': busy_t, 'n_titles': len(live),
                    'types': [{'k': KIND[m], 'mk': m, 'label': u['types'][m]} for m in ORDER]}
     return _MENU[lang]
 
