@@ -1,0 +1,16 @@
+{
+ "_note": "Числа проверки списков слов на живых заголовках YouTube. Пишет tools/phrase-pick.mjs, руками не править.",
+ "checked": "2027-01-02",
+ "days": 240,
+ "control": 1790,
+ "titles": {
+  "apothecary-diaries-movie": {"checked":"2027-01-02","q":"Монолог фармацевта фильм","n":50,"caught":48,"phrases":[["монолог фармацевта",34],["монологфармацевта",19],["маомао",11],["монолога фармацевта",4],["kusuriyanohitorigoto",3],["монологу фармацевта",2]],"combos":{"n":24,"hit":0},"foreign":1,"says":{"spoiler":0,"tell":2,"num":0,"trailer":5}},
+  "avengers-doomsday": {"checked":"2027-01-02","q":"Мстители: Судный день","n":50,"caught":47,"phrases":[["доктор дум",21],["мстители судный день",17],["мстители 5",10],["avengers doomsday",6],["мстителей судный день",3],["мстителисудныйдень",3],["avengers 5",1],["мстителям 5",1]],"combos":{"n":16,"hit":0},"foreign":0,"says":{"spoiler":3,"tell":16,"num":0,"trailer":17},"ctl":1},
+  "black-clover": {"checked":"2027-01-02","q":"Чёрный клевер","n":50,"caught":47,"phrases":[["blackclover",21],["чёрныйклевер",17],["black clover",11],["чёрный клевер",9],["черный клевер",8],["чёрного клевера",5],["чёрном клевере",3],["черного клевера",2]],"combos":{"n":24,"hit":0},"foreign":1,"says":{"spoiler":0,"tell":7,"num":1,"trailer":1}},
+  "blade-runner-2099": {"checked":"2027-01-02","q":"Бегущий по лезвию 2099","n":45,"caught":41,"phrases":[["бегущий по лезвию 2099",33],["blade runner 2099",14],["бегущего по лезвию 2099",1],["bladerunner2099",1]],"combos":{"n":16,"hit":0},"foreign":0,"says":{"spoiler":1,"tell":12,"num":1,"trailer":15},"wide":{"p":"бегущий по лезвию","n":35,"all":43,"why":"прячет и старые фильмы"}},
+  "boruto-two-blue-vortex": {"checked":"2027-01-02","q":"Боруто два синих вихря","n":50,"caught":49,"phrases":[["боруто",46],["boruto",4],["борутодвасинихвихря",2]],"combos":{"n":24,"hit":0},"foreign":1,"says":{"spoiler":1,"tell":11,"num":33,"trailer":0}},
+  "cyberpunk-edgerunners-2": {"checked":"2027-01-02","q":"Киберпанк Бегущие по краю 2","n":50,"caught":45,"phrases":[["edgerunners",24],["бегущие по краю",19],["киберпанк 2",3]],"combos":{"n":24,"hit":0},"foreign":0,"says":{"spoiler":0,"tell":8,"num":0,"trailer":12},"also":["cyberpunkedgerunners2"]},
+  "dune-part-three": {"checked":"2027-01-02","q":"Дюна 3","n":46,"caught":40,"phrases":[["дюна 3",18],["дюна часть третья",7],["dune part three",5],["дюна часть 3",4],["dune part 3",3],["dune 3",2],["дюна3",2],["дюны 3",1]],"combos":{"n":16,"hit":0},"foreign":0,"says":{"spoiler":3,"tell":13,"num":0,"trailer":13},"wide":{"p":"дюна","n":31,"all":42,"why":"прячет и первые два фильма, и книги"}},
+  "frieren": {"checked":"2027-01-02","q":"Фрирен","n":50,"caught":48,"phrases":[["фрирен",48],["frieren",9],["провожающая в последний путь",4]],"combos":{"n":24,"hit":0},"foreign":0,"says":{"spoiler":0,"tell":1,"num":1,"trailer":0}}
+ }
+}

@@ -156,11 +156,17 @@
     },
     "ru": {
       "basic": [
+        "blackclover",
+        "чёрныйклевер",
+        "black clover",
         "чёрный клевер",
         "черный клевер",
-        "black clover",
-        "black bulls",
-        "blackclover"
+        "чёрного клевера",
+        "чёрном клевере",
+        "черного клевера"
+      ],
+      "aka": [
+        "black bulls"
       ],
       "balanced": [
         "аста",

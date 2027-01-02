@@ -184,7 +184,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
              f'<p class="dp-act"><button class="copyall ms-copyline" type="button" data-text="{esc(line)}">{esc(M["copy_line"])}</button> '
              f'<button type="button" class="ms-share" data-ok="{esc(S["copied"])}">{esc(M["share"])}</button></p>{nm}</section>')
     own = None if dp else tested.section(t, lang, S, M, name, nm)      # есть проверка на этом языке: таблица с числами вместо голого списка
-    if own: words, where = own
+    if own: words, where = own[0], own[1] or where
 
     # соседи (модуль 8): тот же тип, ближайшие даты
     def near(o):
