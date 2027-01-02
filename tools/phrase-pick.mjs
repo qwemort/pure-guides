@@ -44,10 +44,10 @@ for (const [slug, L] of Object.entries(LISTS)) {
   const rows = L.p.map((p) => [p, hits([p], T)]).sort((a, b) => b[1] - a[1]); const P = rows.filter((r) => r[1]).map((r) => r[0]);
   const forms = [name, ...L.p.filter((p) => !/'s$/.test(p)).slice(0, 2)]; const combos = [...new Set(forms.map((f) => norm(f).trim()))].flatMap((f) => VOCAB.map((w) => `${f} ${w}`));
   const caught = hits(P, T); const miss = raw.filter(([n]) => !P.some((p) => has(p, n)));
-  const foreign = miss.filter(([, x]) => !/[a-z]{3,}/i.test(x.replace(/#\S+/g, ' ').replace(/\b(official|trailer|teaser|pv|op|ed|netflix|hbo|tv)\b/gi, ' '))).length; const withWide = L.wide ? miss.filter(([n]) => has(L.wide, n)).length : 0;
+  const foreign = miss.filter(([, x]) => LANG === 'ru' ? !/[а-яё]{3,}/i.test(x.replace(/#\S+/g, ' ')) : !/[a-z]{3,}/i.test(x.replace(/#\S+/g, ' ').replace(/\b(official|trailer|teaser|pv|op|ed|netflix|hbo|tv)\b/gi, ' '))).length; const withWide = L.wide ? miss.filter(([n]) => has(L.wide, n)).length : 0;
   const r = { q: v.q, n: T.length, caught, phrases: rows.filter((x) => x[1]), combos: { n: combos.length, hit: hits(combos, T) }, foreign: L.wide ? 0 : foreign };
   const say = (rx) => raw.filter(([, x]) => rx.test(x)).length;      // что это за ролики и предупреждают ли они (сами заголовки не храним)
-  r.says = { spoiler: say(/spoiler/i), tell: say(/\b(ending|endings|explained|recaps?|breakdown|summary|review|reviewed|theory|theories)\b/i), num: say(/\b(?:episodes?|eps?|chapters?|ch)\.?\s?#?\d+|\bs\d{1,2}\s?[:.]?\s?e\d{1,3}\b/i), trailer: say(/\b(trailer|teaser|pv)\b/i) };
+  r.says = LANG === 'ru' ? { spoiler: say(/спойлер|spoiler/i), tell: say(/концовк|финал|объясн|разбор|обзор|пересказ|теори|итоги|смысл|ending|explained|recap|review|theory/i), num: say(/\d+\s*(?:-?(?:я|ая|й|ый))?\s*(?:сери|эпизод|глав)|(?:сери[яию]|эпизод|глав[аеу])\s*№?\s*\d+|\bs\d{1,2}\s?e\d{1,3}\b/i), trailer: say(/трейлер|тизер|trailer|teaser/i) } : { spoiler: say(/spoiler/i), tell: say(/\b(ending|endings|explained|recaps?|breakdown|summary|review|reviewed|theory|theories)\b/i), num: say(/\b(?:episodes?|eps?|chapters?|ch)\.?\s?#?\d+|\bs\d{1,2}\s?[:.]?\s?e\d{1,3}\b/i), trailer: say(/\b(trailer|teaser|pv)\b/i) };
   if (S2?.titles[slug]) r.q2 = S2.titles[slug].q;
   const zero = rows.filter((x) => !x[1]).map((x) => x[0]); if (zero.length) r.also = zero;       // формы, которых в выборке не было: только в копию строкой
   if (L.wide) r.wide = { p: L.wide, n: hits([L.wide], T), all: hits([...P, L.wide], T), why: L.why };

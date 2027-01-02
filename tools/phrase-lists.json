@@ -75,5 +75,15 @@
   "yellowjackets": { "p": [ "yellowjackets" ] },
   "you-can-see-everything": { "p": [ "you can see everything", "youcanseeeverything", "nathan fielder" ], "ctx": [ "you can see everything", "youcanseeeverything", "a24", "holmes" ] },
   "zelda-ocarina-of-time-remake": { "p": [ "ocarina of time remake", "oot remake", "ocarina of time switch 2", "zelda remake" ], "wide": "ocarina of time", "why": "hides the 1998 game too" }
+ },
+ "ru": {
+  "apothecary-diaries-movie": {"p": ["монолог фармацевта", "монологфармацевта", "маомао", "монолога фармацевта", "монологу фармацевта", "kusuriyanohitorigoto"]},
+  "avengers-doomsday": {"p": ["доктор дум", "мстители судный день", "мстители 5", "avengers doomsday", "avengers 5", "мстителей судный день", "мстителисудныйдень", "мстителям 5"]},
+  "black-clover": {"p": ["blackclover", "чёрныйклевер", "black clover", "чёрный клевер", "черный клевер", "чёрного клевера", "чёрном клевере", "черного клевера"]},
+  "blade-runner-2099": {"p": ["бегущий по лезвию 2099", "blade runner 2099", "бегущего по лезвию 2099", "bladerunner2099"], "wide": "бегущий по лезвию", "why": "прячет и старые фильмы"},
+  "boruto-two-blue-vortex": {"p": ["боруто", "boruto", "борутодвасинихвихря"]},
+  "cyberpunk-edgerunners-2": {"p": ["бегущие по краю", "edgerunners", "киберпанк 2", "cyberpunkedgerunners2"]},
+  "dune-part-three": {"p": ["дюна 3", "дюна часть третья", "dune part three", "дюна часть 3", "dune part 3", "dune 3", "дюна3", "дюны 3"], "wide": "дюна", "why": "прячет и первые два фильма, и книги"},
+  "frieren": {"p": ["фрирен", "frieren", "провожающая в последний путь"]}
  }
 }
