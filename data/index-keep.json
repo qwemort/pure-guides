@@ -1,6 +1,14 @@
 {
- "_": "26.12.2026: страницы тайтлов, открытые для Google (Search Console 27.11-24.12: был клик или 20+ показов). Остальные noindex,follow: для людей живут. Новые релизы на английском открываются сами (new_from). Правило: site/indexing.py 29.12.2026 (Антон: «б в да»): Гарри Поттер на pt-BR, fr, es.",
+ "_": "26.12.2026: страницы тайтлов, открытые для Google (Search Console 27.11-24.12: был клик или 20+ показов). Остальные noindex,follow: для людей живут. Новые релизы на английском открываются сами (new_from). Правило: site/indexing.py 29.12.2026 (Антон: «б в да»): Гарри Поттер на pt-BR, fr, es. 02.01.2027 (Антон: «минимум два языка убрать»): closed_langs целиком закрыты от Google (для людей работают), кроме closed_except.",
  "new_from": "2026-11-26",
+ "closed_langs": [
+  "uk",
+  "pl",
+  "pt-BR"
+ ],
+ "closed_except": [
+  "/pt-br/tv/harry-potter-hbo-series/"
+ ],
  "keep": [
   "/anime/apothecary-diaries-movie/",
   "/anime/attack-on-titan/",

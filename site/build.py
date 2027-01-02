@@ -289,16 +289,17 @@ HOME_FF = {l: json.loads((SITE.parent / f'i18n/home.{l}.json').read_text(encodin
 
 def common(lang, page_langs, path_of):
     hl = hub_lang(lang)
+    live = [l for l in page_langs if not indexing.lang_closed(l)]   # 02.01.2027: закрытые от Google языки не упоминаем в hreflang
     return dict(
         lang_attr=lang,
         home_href=prefix(hl) + '/',
         media_nav=[{'href': f'{prefix(hl)}/{m}/', 'label': C['media'][m].get(hl, C['media'][m]['en'])} for m in C['media']]
                   + [{'href': f'{prefix(hl)}/calendar/', 'label': HUBS[hl]['cal_nav']}],
         footer_langs=[{'code': l, 'label': LABELS.get(l, l), 'href': path_of(l)} for l in page_langs],
-        hreflang=[{'code': l, 'href': BASE + path_of(l)} for l in page_langs] if len(page_langs) > 1 else [],
+        hreflang=[{'code': l, 'href': BASE + path_of(l)} for l in live] if lang in live and len(live) > 1 else [],
         x_default=BASE + path_of('en'),
         foot=footer(hl), lang_hub=hl,
-        noindex=False,
+        noindex=indexing.lang_closed(lang),
         mn=home22.menu(hl), cmp_href=f'{prefix(hl)}/extension/compare/', cal_href=f'{prefix(hl)}/calendar/',
         chrome_href=FACTS['links']['chrome'] + '?utm_source=mutespoilers&utm_medium=header', firefox_href=FACTS['links']['firefox'] + '?utm_source=mutespoilers&utm_medium=header',
         get_chrome=S(lang)['cta'] if hl != lang else '', get_firefox=HOME_FF.get(lang, '') if hl != lang else '',   # 29.12: на fr/es… шапка английская, а кнопка на своём языке
@@ -518,6 +519,8 @@ def main():
     not_found()
     streamers_page(st_items, sitemap)
 
+    # закрытые от Google языки в sitemap не попадают, кроме исключений (02.01.2027, data/index-keep.json)
+    sitemap = {l: keep for l, urls in sitemap.items() if (keep := [x for x in urls if not indexing.lang_closed(l, x[0].replace(BASE, ''))])}
     # sitemap: индекс + файл на язык
     for lang, urls in sitemap.items():
         body = ''.join(f'<url><loc>{escape(u)}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + '</url>\n' for u, d in urls)

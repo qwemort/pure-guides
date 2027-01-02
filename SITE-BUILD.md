@@ -51,6 +51,7 @@
 ## Какие страницы видит Google (26.12.2026)
 
 - Правило: `site/indexing.py`. Страница тайтла открыта, если она есть в `data/index-keep.json` (был клик или 20+ показов в Search Console за 27.11–24.12) или это английская страница с релизом не раньше `new_from`.
+- Языки, закрытые от Google целиком (02.01.2027): `closed_langs` в `data/index-keep.json` (uk, pl, pt-BR). Все их страницы `noindex,follow`, вне sitemap и hreflang; для людей, Telegram и Threads работают. Исключения: `closed_except` (Гарри Поттер на pt-BR). Вернуть язык: убрать его из `closed_langs`.
 - Остальные страницы тайтлов: `noindex,follow`, вне sitemap и hreflang. Для людей работают. В robots.txt их не закрывать, иначе Google не увидит noindex.
 - Открыть страницу: добавить её адрес в `keep` и собрать сайт. `site/check.py` (R04) сверяет страницы с правилом.
 - Заголовок страницы тайтла всегда «How to avoid … spoilers»; ответ про сцену после титров отдельным блоком ниже.
