@@ -94,7 +94,10 @@ def main():
             if bad in main_txt or bad in d.title or bad in d.h1: B('R03', f'{u}: «{bad}» в тексте')
         # R14 случайный noindex
         key0 = LANGP.sub('/', u)
-        if 'noindex' in d.meta_robots and key0 not in tmap and u not in ('/bye/', '/badge/') and not u.endswith('/404.html'): B('R14', f'{u}: noindex в HTML')   # /bye/ (после удаления расширения) и /badge/ (плашка для OBS) закрыты нарочно
+        import indexing   # 02.01.2027: языки из closed_langs закрыты от Google целиком
+        closed = indexing.lang_closed(lang, u)
+        if closed and 'noindex' not in d.meta_robots: B('R14', f'{u}: язык закрыт от Google, а страница открыта')
+        if 'noindex' in d.meta_robots and not closed and key0 not in tmap and u not in ('/bye/', '/badge/') and not u.endswith('/404.html'): B('R14', f'{u}: noindex в HTML')   # /bye/ (после удаления расширения) и /badge/ (плашка для OBS) закрыты нарочно
         # R11 canonical
         if d.canon != BASE + u: B('R11', f'{u}: canonical {d.canon}')
         # R11 hreflang в обе стороны
