@@ -10,6 +10,7 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
+import deep
 import forecast
 
 R = Path(__file__).resolve().parent.parent
@@ -142,6 +143,8 @@ def by_slug():
 
 def words(t, lang):
     """Слова для меню и кнопки Copy list: те же, что на странице тайтла (формы названия + словарь, затем строгие)."""
+    ph = deep.phrases(t['slug'], lang)          # глубокая страница: проверенные фразы вместо сочетаний
+    if ph: return ph[:7], deep.both_marks(ph)
     W = t['words'].get(lang) or t['words']['en']
     voc = VOCAB.get(lang, VOCAB['en'])
     forms = W['basic'][:3]
@@ -165,12 +168,13 @@ def menu(lang):
     bs = by_slug()
     near = sorted(rs, key=lambda r: (not (-21 <= (r['rel'] - TODAY).days <= 14), r['slug'] not in BIG, abs((r['rel'] - TODAY).days)))
     lists = []
+    more = '+ ' + ', '.join(VOCAB.get(lang, VOCAB['en'])[2:4]) + '…'
     for r in near[:4]:
         show, full = words(bs[r['slug']], lang)
+        rest = len(deep.phrases(r['slug'], lang) or []) - len(show)      # у глубокой страницы только проверенные фразы, общих слов вроде «ending» в списке нет
         when = f"{r['nxt'][1]} · {f(r['nxt'][0])}" if r['nxt'] else l['out_d'].format(d=f(r['rel']))
         lists.append({'name': r['name'], 'href': r['href'], 'k': KIND[r['mk']], 'tag': u['tag'][r['mk']], 'when': when,
-                      'show': show, 'all_words': '\n'.join(dict.fromkeys(full))})
-    more = '+ ' + ', '.join(VOCAB.get(lang, VOCAB['en'])[2:4]) + '…'
+                      'show': show, 'all_words': '\n'.join(dict.fromkeys(full)), 'more': f'+ {rest}' if rest > 0 else more})
     ev = spoiler_events(lang)
     wd = l['wd']
     days = []

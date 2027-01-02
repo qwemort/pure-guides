@@ -12,6 +12,9 @@ DEF = {'vd_rel': 'Release', 'vd_notset': 'Not set', 'vd_out': 'Out', 'tab_now': 
        'vd_details': 'Details', 'src_h': 'Sources and how we checked', 'vd_label': 'Quick answers', 'tabs_label': 'Page sections'}
 
 
+DEEP_ORDER = ('words', 'now', 'faq', 'streamers')
+
+
 def _cut(s, start, end=None, incl_end=True):
     """Кусок s от маркера start до маркера end (end включается). None если метки нет."""
     i = s.find(start)
@@ -22,7 +25,8 @@ def _cut(s, start, end=None, incl_end=True):
     return s[i:j + (len(end) if incl_end else 0)]
 
 
-def restructure(main_html, t, lang, M, S_fmt=None):
+def restructure(main_html, t, lang, M, S_fmt=None, deep=None):
+    """deep: куски глубокой страницы (site/deep.py page()) — тогда вкладки Now / Words / Questions берутся из неё, а не из общего шаблона."""
     g = lambda k: M.get(k) or DEF[k]
     head_end = main_html.find('<div class="ms-grid">')
     if head_end < 0: return main_html
@@ -85,6 +89,8 @@ def restructure(main_html, t, lang, M, S_fmt=None):
     if S_fmt:                                           # «следующая серия»: из data/episodes.json (робот tools/episodes.mjs)
         ep = episodes.cell(t['slug'], S_fmt, M, lang)
         if ep: cells.append(ep)
+    if deep and deep.get('cells'):                      # у глубокой страницы карточка может быть своя (фильм: когда первые показы, кино, Netflix)
+        cells = [f'<div><p class="ms-vk">{E(c[0])}</p><p class="ms-vv">{E(c[1])}</p>' + (f'<p class="ms-vs">{E(c[2])}</p>' if len(c) > 2 else '') + '</div>' for c in deep['cells']]
     verdict = f'<section class="ms-vd" aria-label="{E(g("vd_label"))}" data-n="{len(cells)}">{"".join(cells)}</section>' if cells else ''
 
     # вкладки
@@ -95,6 +101,13 @@ def restructure(main_html, t, lang, M, S_fmt=None):
              ('words', g('tab_words'), where.group(0) + words.group(0))]
     if st: panes.append(('streamers', g('tab_streamers'), st.group(0)))
     panes.append(('faq', g('tab_faq'), (faq.group(0) if faq else '') + '<div class="ms-read">' + read_rest + '</div>'))
+    if deep:                                            # 02.01.2027: глубокая страница
+        qa = ''.join(f'<details open><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in deep['faq'])
+        own = {'now': deep['now'], 'words': deep['words'],
+               'streamers': (st.group(0) if st else '') + f'<section class="ms-where dp dp-mods">{deep["mods"]}</section>',
+               'faq': f'<section id="faq" class="dp"><h2>{E(deep["faq_h"])}</h2><div class="t-faq">{qa}</div></section>' + deep['how']}
+        names = {k: lab for k, lab, _ in panes}; names['now'] = deep.get('tab_now') or names['now']
+        panes = [(k, names[k], own[k]) for k in DEEP_ORDER if k in names]   # действие (слова) первым и на компьютере: лид обещает «фразы ниже»
     tabbar = f'<div class="ms-tabs ms-ptabs" role="tablist" aria-label="{E(g("tabs_label"))}">' + ''.join(
         f'<button role="tab" type="button" id="ptab-{k}" aria-controls="ppane-{k}" aria-selected="{"true" if i == 0 else "false"}"{"" if i == 0 else " tabindex=\"-1\""}>{E(lab)}</button>'
         for i, (k, lab, _) in enumerate(panes)) + '</div>'

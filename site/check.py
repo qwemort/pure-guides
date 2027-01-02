@@ -64,6 +64,8 @@ def main():
     from build import title_langs
     for t in titles: forecast.level_now(t)
     pagespec.check(pages, titles, C['wave0'], title_langs, B)
+    import deep; deep.check(titles, B, W)   # R26: глубокие страницы (data/deep), 02.01.2027
+    import own_text; own_text.check(W)      # R26w: у глубокой страницы не меньше 80% своего текста
     import factcheck; factcheck.check(titles, B); factcheck.check_run(titles, B, W)   # R18, R19: факты разведки на здравый смысл
     tmap = {f"/{t['media']}/{t['slug']}/": t for t in titles}
     vocab = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab']
@@ -143,7 +145,8 @@ def main():
             need = 35 if lang == 'en' else 30 if lg == 'pt-BR' else 26
             if nw < need: (B if lang == 'en' else W)('R01', f'{u}: сводка {nw} слов (<{need})')
             if 'class="ms-dates"' not in raw: B('R01', f'{u}: нет таблицы дат')
-            if raw.count('class="chip') < 12: B('R01', f'{u}: слов в HTML меньше 12')
+            least = 6 if deep.has(t['slug'], lang) else 12   # глубокая страница: мало фраз, но каждая проверена на живых заголовках (02.01.2027)
+            if raw.count('class="chip') < least: B('R01', f'{u}: слов в HTML меньше {least}')
             # R04 порог данных: без своего текста страница обязана быть noindex; слов не меньше 12
             w = t['words'].get(lg, {})
             nwords = len(w.get('basic', [])) + len(w.get('balanced', [])) + len(vocab.get(lg, []))
@@ -152,7 +155,7 @@ def main():
             want = indexing.is_open(t, lg, u)
             if want == ('noindex' in d.meta_robots): B('R04', f'{u}: ' + ('должна быть открыта, но стоит noindex' if want else 'должна быть закрыта от индекса, но открыта'))
             if thin: W('R04', f'{key}: закрыт от индекса, пока нет своего текста')
-            if nwords < 12: B('R04', f'{u}: слов {nwords} (<12)')
+            if nwords < least: B('R04', f'{u}: слов {nwords} (<{least})')
             # R16 честность про расширение (28.11): у тайтла, которого нет во встроенных списках, не писать «готовый список есть»
             ext = json.loads((R / 'data/extension-lists.json').read_text(encoding='utf-8'))['slugs'] if (R / 'data/extension-lists.json').exists() else None
             if ext is not None and t['slug'] not in ext and re.search(r'has a ready list for|есть готовый список для|ma gotową listę|tem uma lista pronta', raw):

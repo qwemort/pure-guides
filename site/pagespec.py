@@ -37,6 +37,9 @@ SPEC = {
     'anime':  {'must': COMMON, 'may': ['forecast', 'week', 'episode', 'credits', 'tab_streamers'], 'never': []},
 }
 TAB_ORDER = ['ptab-now', 'ptab-words', 'ptab-streamers', 'ptab-faq']
+# Глубокая страница (data/deep, 02.01.2027): слова первыми; прогноз по датам и «неделя» заменены своими разделами, вместо них проверка на живых заголовках.
+DEEP_ORDER = ['ptab-words', 'ptab-now', 'ptab-faq', 'ptab-streamers']
+DEEP_MUST = {'фразы с числами': 'class="dp-ph"', 'карта выдачи': 'class="dp-map"', 'серии или страны по датам': 'class="dp-dates', 'код для расширения': 'id="code"', 'как проверяли': 'id="how"', 'источники': 'class="dp-src"'}
 
 
 def _ui_strings():
@@ -60,7 +63,7 @@ def _ui_strings():
 
 def check(pages, titles, wave0, title_langs, B):
     """pages: {url: (file, raw, doc)}. B(rule, msg) — блокирующая ошибка."""
-    import forecast, episodes
+    import deep, forecast, episodes
     leaks = _ui_strings()
     for t in titles:
         spec = SPEC.get(t['media'])
@@ -78,14 +81,17 @@ def check(pages, titles, wave0, title_langs, B):
             for k in spec['never']:
                 if k in has: B('R17', f'{u}: блок «{k}» не бывает у типа {t["media"]}')
             # «может быть» = должен быть ровно тогда, когда есть данные
-            want = {'forecast': bool(forecast.render(t, [], '#', lang)),
-                    'week': bool(forecast.weekly_html(t, lang)),
+            dp = deep.has(t['slug'], lang)
+            for what, mark in DEEP_MUST.items():
+                if dp and mark not in raw: B('R17', f'{u}: глубокая страница без блока «{what}»')
+            want = {'forecast': not dp and bool(forecast.render(t, [], '#', lang)),
+                    'week': not dp and bool(forecast.weekly_html(t, lang)),
                     'episode': bool(episodes.cell(t['slug'], lambda d, **k: str(d), {}, lang))}
             for k, w in want.items():
                 if k in spec['may'] and w != (k in has):
                     B('R17', f'{u}: блок «{k}» {"потерялся" if w else "лишний"} (данные {"есть" if w else "нет"})')
             order = [x for x in re.findall(r'role="tab" type="button" id="(ptab-[a-z]+)"', raw)]
-            if order != [x for x in TAB_ORDER if x in order]:
+            if order != [x for x in (DEEP_ORDER if dp else TAB_ORDER) if x in order]:
                 B('R17', f'{u}: вкладки не по порядку: {order}')
             if lang != 'en':
                 body = re.sub(r'<script[\s\S]*?</script>', '', raw)

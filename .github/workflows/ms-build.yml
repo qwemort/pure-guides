@@ -4,7 +4,7 @@ name: ms-build
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'img/ext/**', 'fonts/**', 'tools/layout-check.py', 'tools/meaning-test.py', 'tools/fact-sanity-test.mjs', 'tools/lib/fact-sanity.mjs', 'tools/title-strict-test.mjs', 'tools/lib/title-strict.mjs', 'data/places.json', 'i18n/ms-title.json', 'i18n/ms-forecast.json', 'functions/**', 'bye/**', 's/**', 'data/channel-big.json', 'tools/request-test.mjs', 'tools/discord-bot-test.mjs', 'data/titles/**', 'data/vocab.json', 'data/leaks.json', 'data/episodes.json', 'data/privacy-proof.json', 'data/extension-lists.json', 'i18n/ms-hubs.json', 'i18n/title.*.json', '.github/workflows/ms-build.yml']
+    paths: ['site/**', 'img/ext/**', 'fonts/**', 'tools/layout-check.py', 'tools/meaning-test.py', 'tools/fact-sanity-test.mjs', 'tools/lib/fact-sanity.mjs', 'tools/title-strict-test.mjs', 'tools/lib/title-strict.mjs', 'data/places.json', 'i18n/ms-title.json', 'i18n/ms-forecast.json', 'functions/**', 'bye/**', 's/**', 'data/channel-big.json', 'tools/request-test.mjs', 'tools/discord-bot-test.mjs', 'data/titles/**', 'data/deep/**', 'data/index-keep.json', 'data/vocab.json', 'data/leaks.json', 'data/episodes.json', 'data/privacy-proof.json', 'data/extension-lists.json', 'i18n/ms-hubs.json', 'i18n/title.*.json', '.github/workflows/ms-build.yml']
   workflow_dispatch: {}
   schedule:   # каждый день: уровни угрозы, «сегодня» в окнах недели и отбой пересчитываются по дате, даже без новых данных (28.11)
     - cron: '7 0 * * *'
@@ -72,3 +72,18 @@ jobs:
         run: |
           npx -y wrangler@4.177.0 pages deploy dist --project-name "$PROJECT" --branch main --commit-hash "$GITHUB_SHA" | tee out.txt
           echo "Выложено: https://$PROJECT.pages.dev" >> "$GITHUB_STEP_SUMMARY"
+  preview:
+    # 02.01.2027: Антон читает новую страницу ДО выкладки. Запуск вручную с ветки (Actions → ms-build → Run workflow → ветка):
+    # сайт ветки открывается на https://preview.mutespoilers.pages.dev, от Google закрыт заголовком из _headers, живой сайт не трогает.
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: { group: ms-preview, cancel-in-progress: true }
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: 46c19d640541b2912a55b2acacf1a94e
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: mutespoilers-dist, path: dist }
+      - run: npx -y wrangler@4.177.0 pages deploy dist --project-name mutespoilers --branch preview --commit-hash "$GITHUB_SHA" --commit-dirty=true | tee -a "$GITHUB_STEP_SUMMARY"

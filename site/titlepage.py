@@ -4,6 +4,7 @@
 import datetime as dt, json, re
 from html import escape as _e
 from pathlib import Path
+import deep
 
 R = Path(__file__).resolve().parent.parent
 try:   # 02.12.2026: ссылка-приглашение «site» в Telegram-канал (только uk-страницы)
@@ -44,6 +45,23 @@ def fmt(S, d, long=False, year=False):
 
 def chips(ws, cls='chip'):
     return '<div class="chips">' + ''.join(f'<button class="{cls}" type="button">{esc(w)}</button>' for w in ws) + '</div>'
+
+
+def mods_body(t, M, name, P):
+    """Discord и Reddit: сначала бот MuteSpoilers (одна команда), ниже готовые файлы для тех, кто ставит фильтры руками (11.12)."""
+    return (f'<div class="ms-bot"><p>{esc(M["mods_bot"].format(name=name))}</p>'
+            f'<p class="ms-bot-act"><a class="ms-btn" href="{DISCORD_INVITE}" rel="noopener">{esc(M["mods_bot_btn"])}</a> '
+            f'<a href="{P}/discord/">{esc(M["mods_bot_more"])}</a></p></div>'
+            f'<p>{esc(M["mods"])}</p><p class="muted">{esc(M["mods_how"])}</p>'
+            f'<p><a href="/lists/{t["slug"]}/discord.txt">Discord AutoMod</a> · <a href="/lists/{t["slug"]}/reddit-automod.yaml">Reddit AutoModerator</a> · <a href="/lists/{t["slug"]}/ublock.txt">uBlock Origin</a></p>')
+
+
+def mods_short(t, name):
+    """То же для глубокой страницы (только EN): без общих объяснений, они есть на /discord/ и в самих файлах."""
+    f = f'/lists/{t["slug"]}'
+    return (f'<h2>Your own server or subreddit</h2><p>Type <b>/protect {esc(name)}</b> in our free Discord bot, or take a ready file for your mod tools.</p>'
+            f'<p class="ms-bot-act"><a class="ms-btn" href="{DISCORD_INVITE}" rel="noopener">Add the bot</a> <a href="/discord/">About the bot</a></p>'
+            f'<p><a href="{f}/discord.txt">Discord AutoMod</a> · <a href="{f}/reddit-automod.yaml">Reddit AutoModerator</a> · <a href="{f}/ublock.txt">uBlock Origin</a></p>')
 
 
 def gen_texts(t, lang, S, name):
@@ -131,6 +149,8 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
         cr_src = f' <small class="muted">{esc(CS["cr_src"].format(hosts=", ".join(x["host"] for x in c.get("sources", []))))}</small>' if cr_answer else ''
         credits_html = f'<section id="credits" class="ms-credits"><h2>{esc(CS["cr_q"].format(name=name))}</h2><p>{esc(cr_text)}{cr_src}</p></section>'
 
+    dp = deep.page(t, lang, {**MS['en'], **M}, name, 'https://mutespoilers.com' + path_of_title(t, lang), credits_html)   # 02.01.2027: глубокая страница (data/deep), свой текст вместо общего
+
     # слова
     W = t['words'][lang]
     vocab = json.loads((R / 'data/vocab.json').read_text(encoding='utf-8'))['vocab'].get(lang)
@@ -158,12 +178,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
         ('threads', 'Threads · Instagram', f'<p>{S["plat_threads"]}</p><p class="muted">{esc(M["line_how"])}</p>' + one(line)),
         ('tiktok', 'TikTok', f'<p>{S["plat_tiktok"]}</p><p class="muted">{esc(M["tt_how"])}</p>' + one(', '.join(roots))),
         ('bluesky', 'Bluesky', f'<p>{esc(M["bsky"])}</p><p class="muted">{esc(M["x_how"]).replace("X", "Bluesky")}</p>' + queue(strict + core[:8])),
-        # 11.12: сначала бот MuteSpoilers (одна команда), ниже — готовые файлы для тех, кто ставит фильтры руками
-        ('mods', 'Discord · Reddit', f'<div class="ms-bot"><p>{esc(M["mods_bot"].format(name=name))}</p>'
-                                    f'<p class="ms-bot-act"><a class="ms-btn" href="{DISCORD_INVITE}" rel="noopener">{esc(M["mods_bot_btn"])}</a> '
-                                    f'<a href="{P}/discord/">{esc(M["mods_bot_more"])}</a></p></div>'
-                                    f'<p>{esc(M["mods"])}</p><p class="muted">{esc(M["mods_how"])}</p>'
-                                    f'<p><a href="/lists/{t["slug"]}/discord.txt">Discord AutoMod</a> · <a href="/lists/{t["slug"]}/reddit-automod.yaml">Reddit AutoModerator</a> · <a href="/lists/{t["slug"]}/ublock.txt">uBlock Origin</a></p>'),
+        ('mods', 'Discord · Reddit', mods_body(t, M, name, P)),
         ('youtube', 'YouTube', f'<p><b data-no="{esc(S["no_mute"])}">YouTube</b> {S["plat_youtube"]}</p><p>{esc(M["yt_more"])}</p>'
                                f'<a class="ms-mail" href="{esc(mail)}">{esc(M["send_pc"])}</a>'),
     ]
@@ -190,20 +205,25 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     # 26.12 (Антон «1 и 2 делай»): клики из поиска шли с «how to avoid … spoilers», поэтому заголовок всегда об этом;
     # ответ про сцену после титров остаётся своим блоком ниже и в вопросах для Google (было с 09.12 в заголовке)
     h1_tpl = S['h1']
-    h1 = h1_tpl.format(name=name)
+    if dp: name_h = dp['h1']
+    else: name_h = name
+    h1 = h1_tpl.format(name=name_h)
     # 02.12: одно очень длинное слово («Сверхэкипированный») рвалось на телефоне — такому заголовку шрифт меньше
     h1_cls = ' class="h1-long"' if max((len(w) for w in re.split(r'\s+', h1)), default=0) > 15 else ''
-    h1_html = re.sub('([«„《]?)\x00([»”》]?)', lambda m: ('<span class="nowrap">' if len(name) <= 24 else '<span>') + m.group(1) + esc(name) + m.group(2) + '</span>', esc(h1_tpl.format(name='\x00')))
+    h1_html = re.sub('([«„《]?)\x00([»”》]?)', lambda m: ('<span class="nowrap">' if len(name_h) <= 24 else '<span>') + m.group(1) + esc(name_h) + m.group(2) + '</span>', esc(h1_tpl.format(name='\x00')))
     cover = re.sub(r'\s?:\s', ':<br>', esc(name), count=1)
     kicker = u.get('kicker', S['kicker_film']).format(date=full.upper()).rstrip(' ·')
     cover_tag = u.get('cover_tag', S['cover_tag_film']).format(date=full.upper()).rstrip(' ·')
+    lead_html = f'{u["lead"]} {esc(bluf_tail)}'
+    ext_p = (S["ext_p"] if in_ext(t["slug"]) or "ext_p_new" not in S else S["ext_p_new"]).format(name=esc(name))
+    if dp: kicker, lead_html, ext_p, checked, src = dp['kicker'].upper(), dp['lead'], dp['ext'], '', ''
 
     main = f'''<div class="ms-grid">
 <div class="ms-col">
  <div class="ms-top">
   <p class="t-kicker">{esc(kicker)}</p>
   <h1{h1_cls}>{h1_html}</h1>
-  <p class="t-lead ms-bluf">{u["lead"]} {esc(bluf_tail)}</p>
+  <p {"data-dp " if dp else ""}class="t-lead ms-bluf">{lead_html}</p>
   <a class="ms-jump" href="#get-ext">{esc(M["jump_ext"])}</a>
   <p class="ms-checked muted">{checked}{src}</p>
  </div>
@@ -230,7 +250,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
  <div class="t-date ms-dates-card" id="release-timeline">{table}{bar}</div>
  <div class="t-ext ms-ext" id="get-ext"><h3>{esc(S["ext_h"])}</h3>
   <div class="t-demo">{esc(u["demo"])}<span class="veil">{S["ext_veil"].format(name=esc(name))}</span></div>
-  <p>{(S["ext_p"] if in_ext(t["slug"]) or "ext_p_new" not in S else S["ext_p_new"]).format(name=esc(name))}</p>
+  <p>{ext_p}</p>
   <a class="cta" href="{CH}{t["slug"]}">{esc(S["cta"])}</a>
   <small>{S["ext_small"].replace("<a>", f'<a href="{FF}{t["slug"]}">')}</small>
   <p class="ms-ext-phone"><a class="cta ms-ff-android" href="{FF}{t["slug"]}-android" hidden>{esc(M["ff_android"])}</a><a class="ms-mail" href="{esc(mail)}">{esc(M["send_pc"])}</a></p></div>
@@ -247,10 +267,12 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     if th.get('leaking_from') and th.get('all_clear') and 'desc_fc_soon' in Ml and today.isoformat() < th['all_clear']:
         lf, ac = dt.date.fromisoformat(th['leaking_from']), dt.date.fromisoformat(th['all_clear'])
         page_desc = (Ml['desc_fc_soon'] if today < lf else Ml['desc_fc_now']).format(name=name, clear=fmt(S, ac, True), **{'from': fmt(S, lf, True)})
+    if dp: page_title, page_desc, faq_ld = dp['title'], dp['desc'], dp['faq']
     if cr_answer and cr_sure:   # ответ подтверждён двумя сайтами — в вопросы для Google
         faq_ld = list(faq_ld) + [((S.get('cr_q') or EN_S['cr_q']).format(name=name), cr_answer)]
+    if dp: dp['mods'], dp['faq_h'] = mods_short(t, name), S['faq_h']
     return main, dict(h1=h1, desc=page_desc, title=page_title, faq=faq_ld,
-                      name=name, release=(rel.get('date') if conf else None))
+                      name=name, release=(rel.get('date') if conf else None), deep=dp)
 
 
 def jsonld(t, lang, info, url, crumbs, base):

@@ -465,6 +465,7 @@ def main():
     shutil.copy(R / 'img/spoiler-link.png', DIST / 'img/spoiler-link.png')
     # 11.12: картинки для карточек бота в каталогах (top.gg): на них ссылается описание бота, поэтому должны лежать на сайте
     shutil.copytree(R / 'img/discord', DIST / 'img/discord')
+    if (R / 'img/deep').exists(): shutil.copytree(R / 'img/deep', DIST / 'img/deep')   # картинки для ссылок к глубоким страницам: tools/deep-og.mjs (02.01.2027)
     shutil.copytree(R / 'img/ext', DIST / 'img/ext')   # окно расширения на 5 языках: pure-extensions spoilershield/tests/site-popups.mjs
     titles = [json.loads(p.read_text(encoding='utf-8')) for p in sorted((R / 'data/titles').glob('*.json'))]
     print(f'списков для модераторов и uBlock: {exports.build(titles, DIST, BASE)}')
@@ -498,7 +499,7 @@ def main():
             main_html = forecast.inject(main_html, t, lang)   # прогноз угрозы из intel (робот title-intel), 28.11.2026
             if lang == 'en' and t['slug'] in st_slugs:   # п. 5: блок для стримеров (28.11.2026)
                 main_html = main_html.replace('<div class="ms-grid">', f'<div class="st-block"><span><b>Streaming {name}?</b> Spoiler filter for your Twitch, Kick, YouTube or Discord chat in one click.</span><a class="ms-ghost" href="/streamers/?t={t["slug"]}">Chat filter</a></div><div class="ms-grid">', 1)
-            main_html = tabs.restructure(main_html, t, lang, {**titlepage.MS['en'], **titlepage.MS.get(lang, {})}, lambda d, s=s, **k: titlepage.fmt(s, d, **k))   # вкладки (Антон 01.12.2026)
+            main_html = tabs.restructure(main_html, t, lang, {**titlepage.MS['en'], **titlepage.MS.get(lang, {})}, lambda d, s=s, **k: titlepage.fmt(s, d, **k), deep=info['deep'])   # вкладки (Антон 01.12.2026)
             crumbs = {'home': prefix(hl) + '/', 'home_label': C['home'].get(hl, 'Home'),
                       'media': f"{prefix(hl)}/{t['media']}/", 'media_label': C['media'][t['media']].get(hl, C['media'][t['media']]['en'])}
             ctx = common(lang, langs, path_of); ctx['main_class'] = 't-wrap ms-title k-' + home22.KIND[t['media']]   # 04.12: цвет типа (дизайн 22)
@@ -507,6 +508,7 @@ def main():
             ctx['hreflang'] = [{'code': l, 'href': BASE + path_of(l)} for l in opened] if lang in opened and 'en' in opened and len(opened) > 1 else []
             ctx['jsonld'] = titlepage.jsonld(t, lang, info, BASE + path_of(lang),
                                              [(crumbs['home_label'], crumbs['home']), (crumbs['media_label'], crumbs['media']), (name, path_of(lang))], BASE)
+            if info['deep'] and (R / f"img/deep/{t['slug']}.png").exists(): ctx['og_image'] = f"{BASE}/img/deep/{t['slug']}.png"
             html = env.get_template('title.html').render(**ctx, title=info['title'], description=info['desc'], canonical=BASE + path_of(lang),
                                                          name=name, main_html=main_html, crumbs=crumbs)
             write(path_of(lang), html)
