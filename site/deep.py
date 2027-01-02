@@ -6,7 +6,7 @@
   facts.json  — серии про запас и источники.
 Формат <язык>.html: куски между метками <!-- @имя -->. Обязательны title, h1, desc, kicker, lead, ext, now, words, faq, how.
 В тексте {{t.caught}} = число из test.json, {{clear}}/{{finale}}/{{checked}} = даты из данных, {{w.phrases}} и другие w.* = готовые блоки,
-{{t.a+t.b}} = сумма.
+{{t.a+t.b}} = сумма, {{t.a|none}} = слово вместо нуля.
 Цифры проверки руками не пишем: опечатка в имени = ошибка сборки, а не дыра на странице."""
 import json
 import re
@@ -131,24 +131,17 @@ def w_dates(c):
     return f'<div class="dp-dates dp-where"><table class="ms-dates"><thead><tr><th scope="col">Date</th><th scope="col">Who can watch</th></tr></thead><tbody>{rows}</tbody></table></div>'
 
 
-APPS = [('X', 'x', 'Notifications, gear icon, Muted, Muted words. One phrase at a time.'),
-        ('TikTok', 'tiktok', 'Profile, menu, Settings and privacy, Content preferences, Filter keywords. One at a time, then turn on Smart filter: it hides similar spellings too.'),
-        ('Threads', 'threads', 'Profile, menu, Content preferences, Hidden words, New filter.'),
-        ('Instagram', 'instagram', 'Profile, menu, Content preferences, Specific words and phrases. Paste the whole line. It cleans suggested posts only, not the accounts you follow.'),
-        ('Bluesky', 'bluesky', 'Settings, Moderation, Mute words and tags, then Text and tags. One at a time.')]
+APPS = [('X', 'x', 'one at a time'), ('TikTok', 'tiktok', 'one at a time'), ('Threads', 'threads', 'new filter'), ('Instagram', 'instagram', 'the whole line'),
+        ('Bluesky', 'bluesky', 'one at a time'), ('YouTube', 'youtube', 'no mute, 5 settings')]
 
 
 def w_apps(c):
-    """Куда вставлять: пути меню одни для всех тайтлов (сверены со справками 02.01.2027), строка про Reddit своя (facts.json reddit)."""
-    row = lambda n, t, a='': f'<div><dt>{n}</dt><dd>{t}{a}</dd></div>'
-    return ('<dl class="dp-apps">' + ''.join(row(n, t, f' <a href="/guides/{g}/">Steps for {n}</a>') for n, g, t in APPS)
-            + row('Reddit', 'It has no word mute. ' + E(c['f']['reddit']))
-            + row('YouTube', 'No word mute at all. Use the part below on a computer, and skip Shorts on the phone. <a href="/guides/youtube/">Steps for YouTube</a>') + '</dl>')
+    """Куда вставлять: ссылки на наши гайды с точными путями меню. Сами пути на странице не повторяем: общий текст делает страницы одинаковыми (02.01.2027)."""
+    return '<ul class="dp-apps">' + ''.join(f'<li><a href="/guides/{g}/"><b>{n}</b> <span>{t}</span></a></li>' for n, g, t in APPS) + '</ul>'
 
 
 def w_steps(c):
-    return ('<ol class="dp-steps"><li>Click the Spoiler Blocker icon in your browser and open "Share".</li><li>Put the code into "Paste a code from a friend".</li>'
-            '<li>Press "Add these lists".</li></ol>')
+    return '<p>In the extension window open "Share", put it into "Paste a code from a friend" and press "Add these lists".</p>'
 
 
 def w_credits(c): return c['credits']
@@ -188,19 +181,21 @@ def page(t, lang, M, name, url, credits='', now=None):
     if th.get('all_clear') or eps: vals['clear'] = long_date(date.fromisoformat(th['all_clear']) if th.get('all_clear') else _us(eps[-1][1]) + timedelta(days=21))
 
     def sub(m):
-        k = m.group(1)
+        k, zero = m.group(1), m.group(2)                  # {{t.old_caught|none}}: ноль словом
         if k.startswith('w.'):
             if k[2:] not in WIDGETS: raise SystemExit(f'deep: {slug}/{lang}: нет блока {{{{{k}}}}}')
             return WIDGETS[k[2:]](c)
         if k.startswith(('t.', 'f.')):                    # {{t.a.b}} или сумма {{t.a.b+t.c.d}}
             v = [_dig(c[x[0]], x[2:], f'{slug}/{lang}') for x in k.split('+')]
-            return E(sum(v) if len(v) > 1 else v[0])
+            v = sum(v) if len(v) > 1 else v[0]
+            return E(zero if zero and v == 0 else v)
         if k not in vals: raise SystemExit(f'deep: {slug}/{lang}: нет значения {{{{{k}}}}}')
         return vals[k]
-    out = {k: re.sub(r'\{\{([\w.+]+)\}\}', sub, v) for k, v in blocks.items()}
+    out = {k: re.sub(r'\{\{([\w.+]+)(?:\|(\w+))?\}\}', sub, v) for k, v in blocks.items()}
     plain = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
     import html as _h
     out['faq'] = [(_h.unescape(plain(q)), _h.unescape(plain(a))) for q, a in re.findall(r'<dt>([\s\S]*?)</dt>\s*<dd>([\s\S]*?)</dd>', out['faq'])]
+    out['cells'] = F.get('cells')                         # карточка быстрых ответов: [[подпись, значение, строка ниже], …] вместо общей
     if len(out['faq']) < 3: raise SystemExit(f'deep: {slug}/{lang}: вопросов меньше трёх')
     for k in ('title', 'desc', 'kicker', 'h1', 'tab_now'):
         if k in out: out[k] = _h.unescape(plain(out[k]))

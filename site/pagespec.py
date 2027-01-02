@@ -39,7 +39,7 @@ SPEC = {
 TAB_ORDER = ['ptab-now', 'ptab-words', 'ptab-streamers', 'ptab-faq']
 # Глубокая страница (data/deep, 02.01.2027): слова первыми; прогноз по датам и «неделя» заменены своими разделами, вместо них проверка на живых заголовках.
 DEEP_ORDER = ['ptab-words', 'ptab-now', 'ptab-faq', 'ptab-streamers']
-DEEP_MUST = {'фразы с числами': 'class="dp-ph"', 'карта выдачи': 'class="dp-map"', 'серии по датам': 'class="dp-dates"', 'код для расширения': 'id="code"', 'как проверяли': 'id="how"', 'источники': 'class="dp-src"'}
+DEEP_MUST = {'фразы с числами': 'class="dp-ph"', 'карта выдачи': 'class="dp-map"', 'серии или страны по датам': 'class="dp-dates', 'код для расширения': 'id="code"', 'как проверяли': 'id="how"', 'источники': 'class="dp-src"'}
 
 
 def _ui_strings():

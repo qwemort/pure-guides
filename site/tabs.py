@@ -89,6 +89,8 @@ def restructure(main_html, t, lang, M, S_fmt=None, deep=None):
     if S_fmt:                                           # «следующая серия»: из data/episodes.json (робот tools/episodes.mjs)
         ep = episodes.cell(t['slug'], S_fmt, M, lang)
         if ep: cells.append(ep)
+    if deep and deep.get('cells'):                      # у глубокой страницы карточка может быть своя (фильм: когда первые показы, кино, Netflix)
+        cells = [f'<div><p class="ms-vk">{E(c[0])}</p><p class="ms-vv">{E(c[1])}</p>' + (f'<p class="ms-vs">{E(c[2])}</p>' if len(c) > 2 else '') + '</div>' for c in deep['cells']]
     verdict = f'<section class="ms-vd" aria-label="{E(g("vd_label"))}" data-n="{len(cells)}">{"".join(cells)}</section>' if cells else ''
 
     # вкладки

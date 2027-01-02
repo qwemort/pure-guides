@@ -56,6 +56,14 @@ def mods_body(t, M, name, P):
             f'<p><a href="/lists/{t["slug"]}/discord.txt">Discord AutoMod</a> · <a href="/lists/{t["slug"]}/reddit-automod.yaml">Reddit AutoModerator</a> · <a href="/lists/{t["slug"]}/ublock.txt">uBlock Origin</a></p>')
 
 
+def mods_short(t, name):
+    """То же для глубокой страницы (только EN): без общих объяснений, они есть на /discord/ и в самих файлах."""
+    f = f'/lists/{t["slug"]}'
+    return (f'<h2>Your own server or subreddit</h2><p>Type <b>/protect {esc(name)}</b> in our free Discord bot, or take a ready file for your mod tools.</p>'
+            f'<p class="ms-bot-act"><a class="ms-btn" href="{DISCORD_INVITE}" rel="noopener">Add the bot</a> <a href="/discord/">About the bot</a></p>'
+            f'<p><a href="{f}/discord.txt">Discord AutoMod</a> · <a href="{f}/reddit-automod.yaml">Reddit AutoModerator</a> · <a href="{f}/ublock.txt">uBlock Origin</a></p>')
+
+
 def gen_texts(t, lang, S, name):
     """Общие тексты по типу + свои тексты тайтла (свои важнее). Как в старом gen-title.py."""
     L = t['legacy']
@@ -262,7 +270,7 @@ def render_main(t, lang, S, titles, path_of_title, today=None):
     if dp: page_title, page_desc, faq_ld = dp['title'], dp['desc'], dp['faq']
     if cr_answer and cr_sure:   # ответ подтверждён двумя сайтами — в вопросы для Google
         faq_ld = list(faq_ld) + [((S.get('cr_q') or EN_S['cr_q']).format(name=name), cr_answer)]
-    if dp: dp['mods'] = mods_body(t, M, name, P); dp['faq_h'] = S['faq_h']
+    if dp: dp['mods'], dp['faq_h'] = mods_short(t, name), S['faq_h']
     return main, dict(h1=h1, desc=page_desc, title=page_title, faq=faq_ld,
                       name=name, release=(rel.get('date') if conf else None), deep=dp)
 
